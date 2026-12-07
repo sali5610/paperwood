@@ -1,0 +1,44 @@
+{
+  "id": "roof-002",
+  "family": "roof",
+  "topic": "architecture",
+  "variant": "shallow gray tile awning",
+  "batch": "general-architecture-01",
+  "version": "1.0.0",
+  "visualApproval": "owner-approved 2026-12-08",
+  "master": {
+    "libraryPath": "/Paperwood/roof-002-approved-master.png",
+    "sha256": "c0cc1aafd644b9822c357497b2801e27e2ff42b4432fe2435267e316b6c7f887",
+    "width": 2172,
+    "height": 724,
+    "mode": "RGBA",
+    "alphaBounds": [
+      89,
+      247,
+      2082,
+      534
+    ]
+  },
+  "source": {
+    "libraryPath": "/Paperwood/roof-002-original-source.png",
+    "sha256": "dbac23eda9204e9c7f18d3233de74fdbd21e9976d386dd76deae8e8deeb71403"
+  },
+  "review": {
+    "libraryPath": "/Paperwood/roof-002-review.jpg",
+    "sha256": "e9aeaddf7e736bb3ecad64e12f2898aa9a59cb3b8e75d58c183b4d3df8d76cf5"
+  },
+  "archiveReadback": "all 3 SHA256 match",
+  "layers": [
+    {
+      "id": "roof-body",
+      "static": true
+    }
+  ],
+  "state": "static",
+  "anchor": {
+    "x": 0.5,
+    "y": 0.7375690607734806,
+    "status": "provisional; scene registration pending"
+  },
+  "technicalStatus": "alpha bounds checked; composition/attachment/desktop/mobile/live not verified"
+}
