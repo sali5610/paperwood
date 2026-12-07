@@ -59,7 +59,7 @@ function advance(dt){simTime+=dt;const since=simTime-exchangeAt;if(since>=.43&&r
 function loop(ms){frame=0;if(!motion)return;const dt=lastFrame?Math.min(.05,(ms-lastFrame)/1000):0;lastFrame=ms;clock.advance(dt,advance);render(simTime);frame=requestAnimationFrame(loop)}
 function animate(){if(frame)cancelAnimationFrame(frame);frame=0;lastFrame=0;render(simTime);if(motion)frame=requestAnimationFrame(loop)}
 function triggerExchange(){if(simTime-exchangeAt<1.05&&motion)return;goal=!goal;exchangeAt=simTime;document.getElementById('exchange').textContent=goal?'Thử lại':'Nhận sách';if(!motion){received=goal;exchange.reset(0);status.textContent=received?'Tiểu An đã nhận sách.':'Tiểu An ghé nhận sách.';render()}else{status.textContent=goal?'Ông chủ đang trao sách…':'Tiểu An trả sách…';exchange.set(1)}}
-function touchCat(){catAt=simTime;catSpring.set(1);status.textContent='Mèo vẫn ngủ, khẽ cựa mình.';render()}
+function touchCat(){catAt=simTime;catSpring.set(1);status.textContent=motion?'Mèo vẫn ngủ, khẽ cựa mình.':'Mèo đang ngủ. Chuyển động đã tắt.';render()}
 
 try{await Promise.all(Object.entries(ART).map(async([k,v])=>I[k]=await load(v)));
  stock=paperSheet({size:384,color:'#d8c6a5',seed:71,fibres:.75,mottle:.06,tooth:.045,grain:.025});backstock=paperSheet({size:384,color:'#78604a',seed:72,fibres:.7,mottle:.055,tooth:.045,grain:.025});
@@ -67,6 +67,7 @@ try{await Promise.all(Object.entries(ART).map(async([k,v])=>I[k]=await load(v)))
  for(let id of ['exchange','cat','grid','motion'])document.getElementById(id).disabled=false;
  document.getElementById('motion').setAttribute('aria-pressed',String(motion));
  document.getElementById('exchange').onclick=triggerExchange;document.getElementById('cat').onclick=touchCat;
+ C.addEventListener('click',e=>{const b=C.getBoundingClientRect(),x=(e.clientX-b.left)*W/b.width,y=(e.clientY-b.top)*H/b.height;const [cx,cy]=P(2.3,-2.62);if(Math.abs(x-cx)<60&&y>cy-62&&y<cy+12)touchCat();else{const [ax,ay]=P(-.45,-.55);if(Math.abs(x-ax)<80&&y>ay-175&&y<ay+8)triggerExchange()}});
  document.getElementById('grid').onclick=e=>{debug=!debug;e.currentTarget.setAttribute('aria-pressed',String(debug));render()};
  document.getElementById('motion').onclick=e=>{motion=!motion;if(!motion){received=goal;exchange.reset(0);catSpring.reset(0);status.textContent=received?'Tiểu An đã nhận sách.':'Tiểu An ghé nhận sách.'}e.currentTarget.setAttribute('aria-pressed',String(motion));animate()};
  status.textContent='Tiểu An ghé nhận sách.';animate();
