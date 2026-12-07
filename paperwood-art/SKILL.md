@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   status: pilot
 ---
 
@@ -85,4 +85,7 @@ An object with an opening, rim, interior, contents or overlapping movable parts 
 ## Recovery and completeness gate v1.1 (2026-12-08)
 - Asset Lab must include all established batches 01–05, including one roof and six architecture/furniture objects from Batch 02. Missing original masters must be searched for first and checksum-verified; if unavailable, generate separately versioned replacements using Batch 05 visual direction. Owner authorizes restoration, not automatic approval of new art. Label recovered derivatives or newly generated replacements accurately; preserve immutable previous approval records and never replace an approved SHA with unreviewed bytes.
 - Keep full-resolution raster recovery assets and manifest archived privately (Paperwood/paperwood-restored-01-02.zip in Library). The public permanent Asset Lab contains preview derivatives. Older imported packs must merge missing restored assets without overriding existing originals, and must identify preview-only parts. Verify all five batch tabs are populated and existing animation remains functional before deployment.
-- Restored Batch 01/02 candidate manifest: references/recovery-01-02-20261208.json. The previously approved roof master was not recovered; a smaller historical roof reference differs from the approved SHA. Current replacement art is pending owner visual review and composition QA.
+- Restored Batch 01/02 candidate manifest: references/recovery-01-02-20261208.json. The previously approved roof master was not recovered; a smaller historical roof reference differs from the approved SHA. Owner approved all seven replacement sprites on 2026-12-08; composition QA remains pending.
+
+## Approved restoration baseline v1.2 (2026-12-08)
+Batch 01 and 02 restored assets (roof, doorframe, window, shelf, counter, table, chair) are now owner-approved visual masters for new work. Their immutable checksums are recorded in references/recovery-01-02-20261208.json; archive the full-resolution PNGs privately without byte changes. Preserve the older approved roof record and any earlier masters as historical versions; the restored sprites have different bytes, and the original roof was not recovered. Use restored approved assets for the default library, with Batch 05 remaining the preferred art-direction reference. Visual approval does not certify scene attachment, scale, occlusion or integration. Maintain the single permanent Asset Lab URL.

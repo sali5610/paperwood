@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "status": "restored-candidate",
-  "approved": false,
+  "status": "owner-approved-restoration",
+  "approved": true,
   "source": "Generated isolated seven-prop sheet, using approved Batch 05 style as direction",
   "archive": "Paperwood/paperwood-restored-01-02.zip",
   "originalRoof": {
@@ -106,5 +106,10 @@
       ]
     }
   ],
-  "qa": "Local Chromium mobile: 29 groups, 62 PNG/layers, tabs 1/6/5/6/11, roof/window decode, existing plant animation. No actual iPhone or scene QA."
+  "qa": "Local Chromium mobile: 29 groups, 62 PNG/layers, tabs 1/6/5/6/11, roof/window decode, existing plant animation. No actual iPhone or scene QA.",
+  "approval": {
+    "date": "2026-12-08",
+    "scope": "Visual approval of all seven restored PNGs; approved replacement baseline, not recovery of original bytes or certification of scene integration.",
+    "evidence": "Owner explicitly replied Duyệt to completed Batch 01–02 restoration."
+  }
 }
