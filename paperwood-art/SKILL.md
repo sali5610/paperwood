@@ -2,13 +2,23 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "1.4.0"
+  version: "1.5.0"
   status: pilot
 ---
 
 # Paperwood Art
 
 **First action in every new session:** follow the Mandatory cross-chat master retrieval section (v1.3) below. Inspect the actual Batch 05 original source/archive and Lão Lý character reference in private Library before creating art. See the v1.4 character reference gate below.
+
+## Mandatory high-quality artwork gate (v1.5, owner direction 2026-12-08)
+
+High-quality artwork is the default for EVERY generation, including drafts, batch sheets, characters, props, environments, illustrations, states and replacement assets. A draft may have incomplete gameplay integration, but must never intentionally use inferior artwork quality to save time.
+
+- Generate at the highest suitable native resolution and quality supported by the image tool for the requested aspect ratio and intended use. Aim for enough genuine pixels and detail for close-up inspection, full-size display and animation; choose smaller coherent batches or isolated generations when a crowded sheet would reduce per-asset quality. Do not claim unsupported quality settings or guaranteed pixel counts.
+- Match the actual approved Batch 05 and Lão Lý references. Artistic quality means deliberate geometric paper composition, coherent material tones, crisp silhouettes, carefully placed detail, credible proportions, and expressive character design; increased resolution or texture alone is not quality.
+- Inspect full-resolution output at 100% and intended game scale before presentation. Check blur, pixelation, compression, malformed anatomy, distorted objects, stray pixels, halos, real alpha, internal openings, edge integrity, layer seams, occlusion and consistency across states. Reject and correct failing artwork; never silently pass a low-quality result.
+- Preserve original native-resolution source bytes and lossless RGBA production derivatives for transparent assets. Cropping and layer extraction must not unnecessarily downsample, blur, or recompress. Keep master and runtime/preview derivatives clearly separate. Never upscale a thumbnail to impersonate a high-resolution master.
+- If image-tool limits, inaccessible reference files or other blockers prevent the required quality, disclose the specific limitation and mark the result unverified/candidate rather than lowering the quality bar or claiming completion. Existing approved master bytes remain immutable.
 
 ## Mandatory workflow v0.2
 Read [workflow-v02.md](references/workflow-v02.md) FIRST. It supersedes conflicting earlier guidance. Freeze canonical reference context, approve one isolated roof specimen before scaling, run `scripts/preflight.py` with a real review record, then compose static scene, then animate, then release. Do not reuse rejected generated scenes or screenshot context. Fail closed when evidence or approval is missing. Current demo v09 remains experimental; no new release until gates pass.
