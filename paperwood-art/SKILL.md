@@ -2,11 +2,14 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
   status: pilot
 ---
 
 # Paperwood Art
+
+## Mandatory workflow v0.2
+Read [workflow-v02.md](references/workflow-v02.md) FIRST. It supersedes conflicting earlier guidance. Freeze canonical reference context, approve one isolated roof specimen before scaling, run `scripts/preflight.py` with a real review record, then compose static scene, then animate, then release. Do not reuse rejected generated scenes or screenshot context. Fail closed when evidence or approval is missing. Current demo v09 remains experimental; no new release until gates pass.
 
 ## First read
 Read references/art-direction.md, references/production.md, and actual project rules (AGENTS.md, design and gameplay contracts). Inspect the actual reference images, not just their names. Explicit user decisions outrank upstream tutorials and generated mockups. Read references/sources.md before importing external code or artwork. The canonical reference images are intentionally not in this public repository. Obtain the private reference bundle from the owner before producing art; never silently substitute generic style.
