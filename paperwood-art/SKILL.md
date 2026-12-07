@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "1.10.0"
+  version: "1.11.0"
   status: pilot
 ---
 
@@ -169,3 +169,9 @@ Storefronts do not require a signboard. Convey lesson theme through visible merc
 - Generate and archive native lossless RGBA cutouts; preserve source registration across rig layers. Use small thumbnails only in gallery grids. Load separate sufficiently detailed, lossless web derivatives for inspector and motion; do not reuse thumbnail data URLs as detail images or publish private masters. No gratuitous resizing or lossy compression. Size Canvas backing store to actual CSS display size × devicePixelRatio, maintaining logical coordinates. Avoid unnecessary CSS enlargement of undersized rasters and disclose when native detail is insufficient.
 - QA includes a numerical native/preview/display pixel inventory, a real 100% zoom inspection, light/dark backgrounds, static and moving detail comparisons at desktop and high-DPR mobile viewport. Verify actual loaded image naturalWidth/naturalHeight and canvas backing resolution. Do not mark visual clarity PASS merely because rendering succeeds. Existing low-resolution approvals remain preserved; replacement artwork requires owner review and a separate version.
 - HSK-01 audit: approved atlas 1448 × 1086; teacher idle 92 × 312 native vs 68 × 232 preview; sign 297 × 189 native vs 192 × 122 preview; desk-a only 81 × 105 native. Native resolution and additional preview downsampling are both limiting detail. Existing artwork not replaced; higher-detail production remains outstanding. Restoring native preview sizes alone does not recover missing source detail.
+
+
+## HSK-01 character replacement and shared calico NPC (owner approval 2026-12-08)
+- Owner approved new teacher (4 poses), boy (5), girl (5) and explicitly requested keeping the calico cat (5) as a separate reusable NPC. Stable IDs hsk01-teacher, hsk01-boy, hsk01-girl; new hsk01-cat-001 in characters topic, HSK01 reuse mapping. Do not confuse cat with Tiểu Ngữ (hsk01-ai); preserve assistant identity.
+- Approved three native source sheets and 19 RGBA cutouts archived privately at /Paperwood/hsk01-hd-characters-approved.zip SHA-256 464d7dff166d1faec9056c99960e4ef85c09b6e78b22b2ec3fe4f32a1369b184; read-back archive and every source/sprite hash verified. Native teacher 769–799px, boy 734–792px, girl 504–564px, cat 247–280px (cat is not HD). Web derivatives lossless WebP at up to 600px, retain native when smaller, inspector reports native size. Old masters remain immutable in earlier archives.
+- Replace only the approved three character groups; old wrist masks incompatible with new sprite geometry and intentionally not used. New pose preview is not a rig; new wrist layers and articulated animation need re-authoring and visual QA. Cat may be reused by ID without duplicating artwork. Remaining HSK01 assistant and props still need native-detail upgrades. DPR-aware canvas implemented; actual live and device QA pending. Do not describe committed code as verified live deployment.
