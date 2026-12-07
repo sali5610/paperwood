@@ -140,3 +140,9 @@ HSK02: owner approved storefront/prop artwork, explicitly rejected the character
 
 ## Storefront semantic storytelling (v1.7, owner direction 2026-12-08)
 Storefronts do not require a signboard. Convey lesson theme through visible merchandise, tools, furnishings, characters and meaningful activity; the scene should communicate its purpose without a label. Do not bake blank signboards, plaques or sign mounts into architecture by default. Signs are optional independent props only when context warrants them. Keep lesson titles and instructional text in functional UI, not in artwork. For HSK02, communicate self-introduction and names through name cards, registration materials, card storage and interpersonal interactions. Remove the built-in facade plaque in the next candidate without changing other approved props or character approval status.
+
+
+## Review-first navigation (v1.7, owner feedback 2026-12-08)
+- Prioritize inspecting artwork over management controls. On wide screens use a persistent topic sidebar, grouped gallery, and adjacent sticky inspector; on mobile/tablet use a single topic selector, gallery and dedicated full-screen inspector, never force scrolling past the gallery to reach the selected asset.
+- Provide explicit previous/next navigation and position within the current filtered review list; preserve topic, filters, combination selection and gallery scroll on return. Keep import/export and secondary filters collapsed by default, and make artwork previews the largest element.
+- Keep review navigation independent of asset rig/state rendering. Confirm the asset payload and rig are unchanged during UI-only edits; test actual browser rendering and interactions in desktop/mobile before claiming device QA. Deployment workflow success is not visual QA.
