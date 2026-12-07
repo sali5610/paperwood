@@ -1,0 +1,24 @@
+{
+  "batch": "04",
+  "revision": "motion-v2",
+  "status": "owner-approved",
+  "approved_date": "2026-12-07",
+  "archive": "paperwood-batch-04-motion-v2.zip",
+  "archive_sha256": "95c51cfafc2c6f21044a6704d990d1c98842d880f44dd283ef432961e12d55cd",
+  "png_count": 22,
+  "assets": [
+    "book-stack-001",
+    "teapot-001",
+    "teacup-001",
+    "basket-001",
+    "lantern-001",
+    "potted-plant-001"
+  ],
+  "scope": "Visual and state baseline; preserve archive bytes. Not production certification.",
+  "outstanding": [
+    "Exact book and basket state registration",
+    "Teapot idle/rig consistency",
+    "Page-turn, tea stream, independent basket contents",
+    "Real iPhone and game scene QA"
+  ]
+}
