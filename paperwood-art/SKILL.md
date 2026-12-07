@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.5.0"
+  version: "2.5.1"
   status: pilot
 ---
 
@@ -263,3 +263,7 @@ Preserve the exact approved work-package sequence: HD-03 Tiểu Ngữ (hsk01-ai)
 
 ## HD-04 gesture approval (owner decision 2026-12-08)
 - Owner approved wave and thanks hand icons; HD04 visual scope is now 8/8. Stable IDs hsk01-wave and hsk01-thanks. Original source 1983×793 RGBA SHA256 b122e4a3d9bd41ea079ecb661f62515d333db59b801745efbe5c355c4467a776. Private /Paperwood/hsk01-hd04-hands-approved.zip SHA256 076d08ac58a2b71be6a9a85dc7412d3e4916a77f3baf629f8a2e1b129ee760f8; archive readback, CRC, source and sprite hashes verified. Native alpha crops 449×657 (wave) and 630×619 (thanks); retain original pixels, remove isolated low-alpha noise, lossless WebP derivatives max 520px. Visual cutouts reviewed on light background. Static icons only, not articulated hand rigs. Thanks icon is a symbolic gesture, not typical Chinese thanks etiquette. Asset Lab integration commit f780be899d3b676359b84e7f2afde576b06d27dd; live and integrated browser verification not yet established. HD03 cat remains pending despite owner choosing to proceed to HD04; next batch HD05 architecture; Rig Final remains outstanding.
+
+
+## HD-05 architecture approval (owner decision 2026-12-08)
+- Six HSK01 visual replacements approved: hsk01-sign, hsk01-frame, hsk01-door-left, hsk01-door-right, hsk01-awning, hsk01-window. Preserve earlier private masters and exact IDs. Original 1536×1024 RGBA SHA256 73fdd8d00742285da438731354c8026d7072f1afd15706db27d615cacd5b8e60; private /Paperwood/hsk01-hd05-architecture-approved.zip SHA256 19eff3653fe701f06f534960c58399541e2d6c7d822de17b88091cce909a16f2. Archive readback, CRC, source, all six native PNG and preview hashes verified. Native crops 552×326, 628×519, 188×414, 191×414, 531×242, 313×329; actual alpha, independent connected components, 4px transparent padding, visually reviewed light and dark contact sheets. Window and upper door panels are opaque paper, doorway opening transparent. Separate door leaves, frame, sign, awning and window are static assets, not a fitted door assembly; proposed pivots only. No new generic duplicates. See approved/hsk01-hd05-architecture.json. Lossless WebP max 600px public previews integrated by ID at 3dda40fcae78a821434c712e4a0a434c9f221700; only the changed six asset motions are disabled pending new layer registration; old archive immutable. Cached packs display latest preview without overwriting private archive. Existing approved HD04 gestures were already recorded; HD04 visual scope 8/8, HD03 cat upgrade still pending. Next HD06 remaining furniture, then HD07 decor, HD08 speech bubbles, HD09 shared preview quality, Rig Final. Live and integrated browser/device verification pending.
