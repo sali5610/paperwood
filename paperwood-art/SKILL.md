@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "0.7.0"
+  version: "0.8.0"
   status: pilot
 ---
 
@@ -65,3 +65,10 @@ Batch 04 Motion V2 is owner-approved as the visual/state baseline; freeze its si
 - Do not use noisy torn-paper texture over a generic rendered object as a substitute for geometric composition. No photographic lighting, gradient volumes, extruded bevels, random tiny facets, toy-like simplification or arbitrary decorative plates. Curves are permitted where the real object requires them; the goal is geometric craftsmanship, not forced squares.
 - Every state preserves the same material, scale, cut-paper construction and anchor. Separate functional moving parts and content before inventing new states. No need for redundant frames when a rigid transform suffices.
 - Before handing off: inspect the actual prior approved sprites when available and review the new contact sheet both at full size and thumbnail size. Record missing technical checks and avoid declaring a candidate production-ready.
+
+
+## Preferred visual master: Batch 05 (v0.8, owner decision)
+The owner explicitly prefers the Batch 05 kitchen utensil art over prior batches. Use the approved Batch 05 sprites as the FIRST visual reference for future props, materials and paper geometry; Batch 01–04 remain immutable approved assets and architectural references, not targets for an automatic redraw. Reference manifest: approved/props.batch-05.json.
+- Favor confidently cut broad polygonal paper planes with clearly readable same-material tonal contrast. Keep functional silhouettes credible, with selected organic curves, varied shape sizes and asymmetric joins; avoid excessive tiny torn pieces, uniform squares, gradients, extruded depth, ornamental inserts or arbitrary color patches. Matte fibers are secondary to shape design. Inspect actual PNGs at full and thumbnail sizes.
+- Retain state and layer contracts from v0.6. Keep sprite bytes stable when animating; never treat generated GIF contact sheets as independently rigged game sprites. A state/animation reference is not proof of complete production rigging.
+- Asset Lab is the review and management surface: group by batch and prop, show approval separately from technical readiness, expose original PNGs, layer/state previews, pivots, motion demonstrations and outstanding work. The public Pages shell must not contain private master artwork without explicit permission; support a portable private asset pack and local storage. Preserve existing demo URLs. Keep approval manifests and source archives versioned; local user notes/favorites do not modify immutable originals or GitHub approval records.
