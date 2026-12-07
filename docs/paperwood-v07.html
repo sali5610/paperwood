@@ -11,13 +11,13 @@ function load(src){return new Promise((ok,no)=>{let im=new Image();im.onload=()=
 function fillSheet(sheet,x,y,w,h){g.save();g.beginPath();g.rect(x,y,w,h);g.clip();g.fillStyle=g.createPattern(sheet,'repeat');g.fillRect(x,y,w,h);g.restore()}
 function shadow(x,z,w){let [u,v,k]=P(x,z);g.save();g.translate(u,v);g.scale(1,.25);let rr=w*k*.65;const grad=g.createRadialGradient(0,0,0,0,0,rr);grad.addColorStop(0,'rgba(85,55,35,.32)');grad.addColorStop(1,'rgba(85,55,35,0)');g.fillStyle=grad;g.fillRect(-rr,-rr,rr*2,rr*2);g.restore()}
 function draw(n,x,z,h,opt={}){let im=I[n], [u,v,k]=P(x,z,opt.base||0);let hh=h*k,ww=hh*im.width/im.height;let a=opt.anchor??.5;g.save();if(opt.shadow)shadow(x,z,Math.min(ww/k,.6));g.translate(u,v);if(opt.flip)g.scale(-1,1);g.drawImage(im,-ww*a,-hh,ww,hh);g.restore();return {left:u-ww*a,top:v-hh,w:ww,h:hh}}
-function street(){// real artwork projected as depth strips, no vector stone outlines
+function street(){// actual paper paving; source already includes shallow perspective, use intact rows
   const tex=I['paving-surface'];let y0=598,y1=850;g.save();g.beginPath();g.rect(0,y0,W,y1-y0);g.clip();
-  for(let y=y0;y<y1;y+=2){let d=(y-cam.horizon)/(y0-cam.horizon);let tw=440*d;let sy=((Math.log(d)*310)%tex.height+tex.height)%tex.height;for(let x=500-Math.ceil(500/tw)*tw;x<W;x+=tw)g.drawImage(tex,0,Math.min(sy,tex.height-2),tex.width,2,x,y,tw,2.1)}
+  for(let row=0,y=y0-12;y<y1;row++){const tw=420+row*85, th=tw*tex.height/tex.width;for(let x=-(row%2?tw*.48:0);x<W;x+=tw)g.drawImage(tex,x,y,tw,th);y+=th}
   g.restore()
 }
 function storefront(){// retain painted left/right sides; repeat middle roof/curtain bay instead of stretching silhouettes
- const im=I.storefront, s=1.90, l=99,m=127,r=im.width-l-m, x=(W-(l+2*m+r)*s)/2, y=105;
+ const im=I.storefront, s=1.90, l=108,m=112,r=im.width-l-m, x=(W-(l+2*m+r)*s)/2, y=105;
  g.drawImage(im,0,0,l,im.height,x,y,l*s,im.height*s);
  for(let i=0;i<2;i++)g.drawImage(im,l,0,m,im.height,x+(l+i*m)*s,y,m*s,im.height*s);
  g.drawImage(im,l+m,0,r,im.height,x+(l+2*m)*s,y,r*s,im.height*s);
@@ -29,15 +29,17 @@ function render(t=0){g.clearRect(0,0,W,H);fillSheet(stock,0,0,W,H);
  draw('wall-window',-4.40,.6,3.35);draw('wall-window',4.40,.6,3.35,{flip:true});
  // one textured interior layer, then furniture, seller and front occluder
  fillSheet(backstock,245,342,510,260);
- draw('bookshelf',-1.48,1.15,metrics.shelf);
- draw('bookshelf',.86,1.15,metrics.shelf);
+ // flooring under shelves: genuine stone art, toned into the shop by a warm shadow
+ g.save();g.beginPath();g.rect(245,551,510,54);g.clip();g.drawImage(I['paving-surface'],245,550,510,167);g.fillStyle='rgba(77,48,30,.34)';g.fillRect(245,550,510,55);g.restore();
+ draw('bookshelf',-1.43,1.15,metrics.shelf,{shadow:true});
+ draw('bookshelf',.96,1.15,metrics.shelf,{shadow:true,flip:true});
  // street, counter, and facade overlap based on actual asset baselines
  street();
- draw(received?'seller-rest':'seller-offer',.84,.22,1.05,{base:.35,anchor:received?.51:.72});
+ draw(received?'seller-rest':'seller-offer', .70,.22,1.05,{base:.23,anchor:received?.51:.72});
  draw('counter',.95,-.55,1.12,{shadow:true}); // .92m work surface; extra height is books
  storefront();
  draw('shopper',-3.10,-1.68,metrics.adult,{shadow:true});
- draw(received?'an-hold':'an-reach',-.68,-1.52,metrics.an,{anchor:received?.52:.32,shadow:true});
+ draw(received?'an-hold':'an-reach',-.68,-1.52,metrics.an,{anchor:received?.52:.29,shadow:true});
  draw('plant',3.10,-1.48,.67,{shadow:true});
  draw('stool',2.12,-1.55,.43,{shadow:true});
  draw('cat',2.30,-2.62,metrics.cat,{shadow:true});
