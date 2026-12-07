@@ -1,0 +1,31 @@
+{
+  "id": "character.lao-ly.reference",
+  "version": "1.0.0",
+  "status": "owner-designated-canonical-reference",
+  "date": "2026-12-08",
+  "scope": "Character art direction and expression reference; paired with Batch 05 object style",
+  "archive": {
+    "path": "/Paperwood/lao-ly-character-reference-original.jpeg",
+    "format": "JPEG",
+    "mode": "RGB",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "bytes": 430881,
+    "sha256": "bc2c0657696809699fa7bed1265032825128ee2c8b12e27469351485d6b6db4a",
+    "readback": "byte-identical verified"
+  },
+  "expressions": [
+    "knowing-relaxed",
+    "delighted-reading",
+    "inquisitive-magnifier",
+    "overwhelmed",
+    "peaceful-tea"
+  ],
+  "limitations": [
+    "white-background reference sheet",
+    "not isolated transparent assets",
+    "no production rig or motion QA"
+  ]
+}

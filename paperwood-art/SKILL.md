@@ -2,13 +2,13 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "1.3.0"
+  version: "1.4.0"
   status: pilot
 ---
 
 # Paperwood Art
 
-**First action in every new session:** follow the Mandatory cross-chat master retrieval section (v1.3) below. Inspect the actual Batch 05 original source and archive in private Library before creating art.
+**First action in every new session:** follow the Mandatory cross-chat master retrieval section (v1.3) below. Inspect the actual Batch 05 original source/archive and Lão Lý character reference in private Library before creating art. See the v1.4 character reference gate below.
 
 ## Mandatory workflow v0.2
 Read [workflow-v02.md](references/workflow-v02.md) FIRST. It supersedes conflicting earlier guidance. Freeze canonical reference context, approve one isolated roof specimen before scaling, run `scripts/preflight.py` with a real review record, then compose static scene, then animate, then release. Do not reuse rejected generated scenes or screenshot context. Fail closed when evidence or approval is missing. Current demo v09 remains experimental; no new release until gates pass.
@@ -99,3 +99,12 @@ Batch 05 is the immutable, owner-approved visual reference. Its original full-re
 3. Use /Paperwood/batch-05-original-source.png (1536 × 1024 RGBA; SHA-256 309f1311ad4e53ea1d3b23649fd029f5adc8642e44b3952220732aa915e6ff97) and /Paperwood/batch-05-style-reference.png (1440 × 1080 contact sheet) for visual matching. Use the 12 individual original-resolution PNGs in the archive for production and derivatives. Batch 05 artwork remains the preferred geometry-first style; older approved assets remain valid without redraw.
 4. Other approved archives in the same private Library directory: paperwood-restored-01-02.zip (owner-approved replacements), batch-03-approved-master.zip (SHA-256 2f0dbc9feee37ebe4474d002dd1383a15970f1bcecd0de394831bac2ef0e448e), batch-04-approved-motion-v2.zip (SHA-256 95c51cfafc2c6f21044a6704d990d1c98842d880f44dd283ef432961e12d55cd). Preserve all original bytes.
 5. For future approved batches: upload immutable archive + original source + contact sheet to private Library, materialize a read-back copy, verify checksum, update the GitHub manifest and master index. Never mark a batch archived merely because a temporary sandbox file or checksum exists. Never publish private full-resolution master art in the public repo. Keep the existing single Asset Lab URL.
+
+## Canonical character reference: Lão Lý (v1.4, owner-provided 2026-12-08)
+The original owner-supplied Lão Lý expression sheet is a mandatory visual reference alongside Batch 05. Batch 05 governs object construction and material geometry; Lão Lý governs character shape language, expressive faces and handcrafted personality. Both share the same geometry-first Paperwood style.
+- Retrieve /Paperwood/lao-ly-character-reference-original.jpeg from the private ChatGPT Library; materialize and visually inspect the original 1536 × 1024 RGB JPEG before character generation. SHA-256 bc2c0657696809699fa7bed1265032825128ee2c8b12e27469351485d6b6db4a. Verified byte-identical read-back on 2026-12-08. This is also the reference checksum in the historical roof approval record.
+- Preserve Lão Lý's identity: angular bark-brown head, branching crown with olive and deep green leaves, large round antique-gold spectacles, ivory angular eyebrows and pointed layered beard, deep forest-green robe with restrained cream trim and leaf motifs. Maintain recognizable silhouette, palette, glasses geometry, facial proportions and branch/leaf placement across states.
+- Use irregular interlocking broad polygonal paper planes and angular organic silhouettes, with selective curves for glasses and expressions. Matte visible paper fiber supports the geometry, not the reverse. No volumetric 3D shading, cartoon outlines, generic chibi simplification or gratuitous decoration. Use controlled same-material tonal variation.
+- Five expressions/poses in source: relaxed/knowing half-lidded smile; delighted attentive reading with open book; inquisitive/thinking with magnifier; overwhelmed with hand to head and stacks of papers; peaceful closed-eye tea drinking. Preserve identity while changing eyebrows, eyes, mouth, hands and relevant props. The reference demonstrates pose-specific supporting effects; they must not be baked into unrelated states.
+- Reference only: the original is a white-background JPEG expression sheet, not transparent production sprites or a validated character rig. For production derive separately registered head, glasses, face parts, beard, body, arms/hands, foliage, props and effects as needed; maintain correct occlusion and pivots. Do not overwrite the original image or invent a completed rig from this sheet.
+- In a new session, retrieve the actual original Lão Lý image as well as Batch 05 source before generating Paperwood art; use task-appropriate emphasis. If unavailable, report the missing reference rather than pretending to inspect it. See approved/character.lao-ly.reference.json.
