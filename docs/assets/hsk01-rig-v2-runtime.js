@@ -19,7 +19,7 @@ function draw(g,im,x,t,reduce){
   const [shelf,books,open,plant]=imgs,k=fit(shelf,290,274),w=shelf.width*k,h=shelf.height*k,X=240-w/2,Y=313-h;
   g.drawImage(shelf,X,Y,w,h);
   const put=(i,cx,bottom,maxW,maxH,dy=0)=>{const q=fit(i,w*maxW,h*maxH),iw=i.width*q,ih=i.height*q;g.drawImage(i,X+w*cx-iw/2,Y+h*bottom-ih+dy,iw,ih);};
-  put(books,.34,.282,.32,.155,-lift*7);put(open,.66,.282,.32,.16);put(plant,.31,.49,.25,.17);put(books,.67,.70,.34,.16);put(open,.36,.89,.42,.16);
+  if(x.hskRig?.shelfHD06){put(books,.33,.352,.30,.23,-lift*7);put(open,.67,.352,.30,.23);put(plant,.32,.625,.27,.22);put(books,.68,.625,.30,.22);put(open,.43,.900,.45,.22);}else{put(books,.34,.282,.32,.155,-lift*7);put(open,.66,.282,.32,.16);put(plant,.31,.49,.25,.17);put(books,.67,.70,.34,.16);put(open,.36,.89,.42,.16);}
  }else if(m==='hsk-hinge'){
   const i=imgs[0],s=fit(i,190,252),w=i.width*s,h=i.height*s,left=x.hskRig.joint[0]===0;
   // Original oblique art remains unchanged. Hinge axis is a constant outer edge.
