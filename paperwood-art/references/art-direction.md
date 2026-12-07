@@ -18,3 +18,9 @@ Hanzi front or shallow oblique camera; merchandise, interiors, shopkeepers and s
 
 ## Motion
 Hinges and anchors, subtle sway and overshoot, no rubbery stretching. Believable gaze, posture and acting; not whole-body sliding. Rig only with authored parts that avoid gaps. Reduced motion supported. Stable poses when motion adds no learning value.
+
+## Owner review gate — 2026-12-07, after v09
+The original Lao Ly geometric paper-cut reference is the material and shape authority, including for architecture. The subsequent architecture atlas with realistic curved roof tiles, simulated wood volume, orange-brown lighting and rendered bevels is REJECTED. Do not import or publish it. The v10 composition experiment is not approved either. Spatial correctness must not shift the illustration into realistic 3D miniature, watercolor, or a photographed craft model.
+- Construct roofs from angular, overlapping cardstock strips and broad geometric planes, not cylindrical rendered tiles. Construct frames and shelves from clearly cut paper pieces, with a few deliberate layers and small functional details. Use muted ink green, olive, kraft, brick and cream; no dominant amber glow or photorealistic woodgrain. Preserve textured matte paper, restrained overlap shadows, and readable silhouettes at mobile scale. No white sticker outline.
+- Keep a front/shallow-oblique camera, separately authored props, ground contacts and consistent scale. Realistic perspective and lighting are implementation constraints, not a license to change the visual language.
+- Next art gate: one isolated architectural element compared visually with the original approved Lao Ly reference. Reject drift before creating further assets or composing a scene. No complete generated storefront/website screenshot as a substitute for modular resources. Do not release a new demo until actual composed output can be visually checked against the original reference. Keep the existing stable GitHub Pages URL.
