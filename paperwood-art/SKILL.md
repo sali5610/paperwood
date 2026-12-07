@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.4.0"
+  version: "2.5.0"
   status: pilot
 ---
 
@@ -250,3 +250,8 @@ Preserve the exact approved work-package sequence: HD-03 Tiểu Ngữ (hsk01-ai)
 
 ## HD-03 Tiểu Ngữ approval (owner decision 2026-12-08)
 - Owner approved only the two full-body Tiểu Ngữ poses (wave/read), retaining flower clip and slate coat. Stable ID hsk01-ai. Source 1536×1024 RGBA SHA256 f674dae227f4943f6668bdee102a30594af3aca0cadeff41ea94f7042587b60b. Native extracted sprites 435×1017 and 403×1011; source unmodified. Private /Paperwood/hsk01-hd03-ai-approved.zip SHA256 cd1e09ba063860fbb09919d7ecd628ce2c1c102ad2962d54edaf6fcb5e40a649, readback archive, CRC and source/sprite hashes verified. Lossless WebP previews 257×600 and 239×600 integrated by stable ID, commit d81e6bb70d80ac955338892787cf167ae2710e14. Static pose selector only; no articulated layers or validated animation yet. Live and browser/device QA pending. Cat HD03 is not approved by this decision; rejected concept boards and premature HD04 expression sheet must not be used. Continue HD03 cat before HD04.
+
+
+## Cat activity extension (v2.5, owner-approved 2026-12-08)
+- Owner approved four new individual cat poses: sit, lie, stretch, play. Keep stable hsk01-cat-001 and all earlier pose IDs; earlier Wave/Cheer anatomy corrections retain candidate status until explicitly approved. Original four 1086×1448 RGBA source files are immutable in private /Paperwood/hsk01-cat-activities-approved.zip, SHA256 decf183a5b84f7649966cdf600dc0ef42186cbdef53e3e500e6fce263d090adc. See manifest for source hashes, registered sizes, ground, component ownership and exact layer/preview hashes. Do not replace or redraw approved art.
+- Native derivatives remove low-opacity background residue and preserve intended independent components. Inspector, export and motion reference the same registered raster layers: fixed body, exposed tail tip, and for play, paw tip, ball, impact marks. Four front/rear limb ownership retained; the lying far hind leg is occluded. Tail and paw deformation keep cut boundary pinned, ball rotates independently, no duplicate full-pose crossfade. Preview up to 600px lossless WebP, independent state clips, reduced-motion static. All four states render in local Chromium Canvas2D harness, desktop 1440×900 DPR1 and mobile 390×844 DPR3; six samples per viewport without JS errors or overflow. Full-body lying/sitting/stretch transitions, actual breathing, articulated rig, integrated production and physical iPhone QA remain pending. Never imply tail-tip animation is full-body stretch motion.
