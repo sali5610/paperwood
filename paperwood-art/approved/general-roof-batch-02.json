@@ -1,0 +1,88 @@
+{
+  "batch": "general-roof-02",
+  "visualApproval": "owner approved 2026-12-08",
+  "archive": {
+    "libraryPath": "/Paperwood/general-roof-batch-02-approved.zip",
+    "sha256": "a901bbec507b16dd79948d6d9beda3f43f30b090619054d6068bec78caa7ac41",
+    "readbackVerified": true,
+    "crcVerified": true
+  },
+  "source": {
+    "libraryPath": "/Paperwood/general-roof-batch-02-original.png",
+    "sha256": "a16b4a706a41dc66f06240feb9d9badd0aebcf9c7349083dc9efcacad57b05f4",
+    "dimensions": [
+      1774,
+      887
+    ]
+  },
+  "review": "/Paperwood/general-roof-batch-02-review.jpg",
+  "assets": [
+    {
+      "id": "roof-007",
+      "variant": "steep-gable",
+      "dimensions": [
+        752,
+        429
+      ],
+      "sha256": "ed6e2303dad950de4af8d08db18c787bc64b7904aee396ba57ea07a7c212ec97",
+      "topic": "architecture",
+      "state": "static",
+      "layers": [
+        "roof-body"
+      ],
+      "anchorStatus": "provisional"
+    },
+    {
+      "id": "roof-008",
+      "variant": "hip-roof",
+      "dimensions": [
+        856,
+        352
+      ],
+      "sha256": "ddcae09d784a54400012daa8f074928e3e4eaa196f91252c192569412d010261",
+      "topic": "architecture",
+      "state": "static",
+      "layers": [
+        "roof-body"
+      ],
+      "anchorStatus": "provisional"
+    },
+    {
+      "id": "roof-009",
+      "variant": "mono-pitch",
+      "dimensions": [
+        774,
+        342
+      ],
+      "sha256": "7e95d160ed3bf966cc74bc2821c0228fc95113340932aebb5867b08ef4d83b9a",
+      "topic": "architecture",
+      "state": "static",
+      "layers": [
+        "roof-body"
+      ],
+      "anchorStatus": "provisional"
+    },
+    {
+      "id": "roof-010",
+      "variant": "two-tier",
+      "dimensions": [
+        853,
+        364
+      ],
+      "sha256": "15dc1e3fdfd6263a722131d29f02db6b028abc05a002bf50bf4a8f9f6f12c2ba",
+      "topic": "architecture",
+      "state": "static",
+      "layers": [
+        "roof-body"
+      ],
+      "anchorStatus": "provisional"
+    }
+  ],
+  "previewIntegration": {
+    "commit": "c5d3369148db57bb7f03b05bdc9700909a12a897",
+    "url": "https://sali5610.github.io/paperwood/assets/",
+    "includes": "roof-002 through roof-010",
+    "liveStatus": "unverified; network unavailable"
+  },
+  "technicalStatus": "archive and derivative hashes verified; scene attachment and integrated device QA pending"
+}
