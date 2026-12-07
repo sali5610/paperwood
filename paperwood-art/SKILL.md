@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "1.5.0"
+  version: "1.6.0"
   status: pilot
 ---
 
@@ -124,3 +124,10 @@ The original owner-supplied Lão Lý expression sheet is a mandatory visual refe
 - Each lesson in the Project Source New HSK Course 1 has one distinct HSK-01 through HSK-15 batch, with a themed storefront or neighborhood space, reusable architecture, NPCs and props mapped to actual lesson vocabulary. Do not silently alter the app curriculum. No Vietnamese or other baked text in artwork; use runtime labels. Keep existing approved shared assets immutable. Produce missing assets, not duplicate masters.
 - HSK-01 greeting atlas explicitly owner-approved; private original SHA-256 9758ea6e6b1afb426171dfd26bc991727dc7548c07305f595a88978a52a9aa4e; private archive Paperwood/hsk01-approved-master.zip SHA-256 cca26a93f4c262983ee6ea308cf714c0e5769d64eae12ba5fd3441da8f4544bb, re-read from Library and verified including 53 derivative hashes. 43 asset groups. Atlas approval is not individual rig approval. Pose swap previews for teacher, boy, girl and assistant; rigid pendulum previews for sign/lantern; door hinge foreshortening prototype. Baked contents on shelf, desk, chalkboard and plant remain unrigged; character anatomy continuity and complete independent parts need further QA. No private master bytes in public repo. Asset Lab at the one existing URL only. 
 - HSK-01 preview integration committed to main; live verification blocked by network. Do not report production or real-device QA as passed.
+
+
+## Topic-first Asset Lab (v1.6, owner direction 2026-12-08)
+- Batch is production provenance only, not the primary browsing or reuse boundary. Keep original IDs, batch, immutable approved source and existing layer/state/pivot/motion data.
+- Maintain a shared asset catalog across every batch and lesson, including HSK. Each asset has a stable primary semantic topic (architecture, furniture, kitchen, food, tea, school, decor, characters, expressions, effects) and may have multiple scene-context tags (classroom, cooking, teahouse, market, home and future contexts). Extend taxonomy when justified; never duplicate raster bytes simply to put an asset in several scenes.
+- Every new batch must register each asset's topic and applicable contexts in the Asset Lab catalog; unclassified assets must stay visible for review. Never group new releases by batch as the primary UI. Use specific asset IDs for combination manifests and preserve cross-topic selection. Combination selection is an ID-based shortlist, not a composed scene or a verified compatibility claim.
+- Use topic browsing, cross-context search/filter, inspector and combination selection on the sole canonical demo URL https://sali5610.github.io/paperwood/assets/ . Automatically load available preview assets; keep master archives private. Verify desktop/mobile and the live page before claiming QA or deployment.
