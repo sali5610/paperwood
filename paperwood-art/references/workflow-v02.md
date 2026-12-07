@@ -28,3 +28,6 @@ Require approved asset hashes, static scene review, real browser evidence and mo
 
 ## Pilot record
 Local preflight run on actual files: old isolated lantern PNG technical pass only, missing approval blocks release; rejected realistic architecture atlas and full-screen mockup both fail isolated-asset metadata gate; mockup also touches edge. These are file/record tests, not a model capable of recognizing art quality. No new specimen approved.
+
+## Clarification: curves are allowed (owner decision)
+Geometric papercraft does not mean polygon-only art. Use a deliberate mix of straight cuts, irregular polygons and clean curved paper silhouettes wherever the real subject needs them, including roof ridges and tile ends. The rejected quality is realistic volumetric rendering, not curvature. Depth comes from overlapping matte cardstock with shallow contact shadows, not cylindrical shading, realistic material simulation or heavy bevels. Ordinary Chinese residential architecture remains the structural reference: restrained eaves and simple ridge, no fantasy temple ornaments. Foliage, lanterns and decorative props must remain separate from roof assets. This clarification supersedes any earlier instruction that implies only straight/angular edges are allowed.
