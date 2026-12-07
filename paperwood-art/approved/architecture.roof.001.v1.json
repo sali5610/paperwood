@@ -1,0 +1,47 @@
+{
+  "id": "architecture.roof.001",
+  "version": "1.0.0",
+  "kind": "isolated_asset",
+  "reference_sha256": "bc2c0657696809699fa7bed1265032825128ee2c8b12e27469351485d6b6db4a",
+  "source_sha256": "c1ce19e1994d8915e555cc8f55ad69b0d80861f175df49305e4cb60b3749346b",
+  "asset_sha256": "c1ce19e1994d8915e555cc8f55ad69b0d80861f175df49305e4cb60b3749346b",
+  "contains_baked_props": false,
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "ground_anchor": [
+    0.5,
+    0.9323204419889503
+  ],
+  "anchor_note": "Provisional lower attachment anchor; roof is not grounded. Verify at composition.",
+  "review": {
+    "geometry": "PASS",
+    "paper_material": "PASS",
+    "palette": "PASS",
+    "detail": "PASS",
+    "silhouette": "PASS",
+    "independence": "PASS",
+    "owner_approval": "Duyệt — explicit approval of immediately preceding roof image, 2026-12-07",
+    "approved_sha256": "c1ce19e1994d8915e555cc8f55ad69b0d80861f175df49305e4cb60b3749346b",
+    "comparison_evidence": "Owner reviewed successive roof specimens against Lao Ly and approved final image after removal of ornate ridge curls."
+  },
+  "technical": {
+    "result": "READY_FOR_COMPOSITION",
+    "size": [
+      2172,
+      724
+    ],
+    "format": "RGBA PNG",
+    "transparent_fraction": 0.44601622355849946,
+    "opaque_fraction": 0.5318391786982489,
+    "bounds": [
+      20,
+      122,
+      2151,
+      675
+    ],
+    "verification": "Local preflight.py --release passed. Master binary retained in local reference bundle, not committed. Scene QA pending."
+  },
+  "source_filename": "a_clean_high_detail_papercraft_style_asset_on_a_t.png"
+}
