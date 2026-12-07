@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "1.7.0"
+  version: "1.8.0"
   status: pilot
 ---
 
@@ -146,3 +146,10 @@ Storefronts do not require a signboard. Convey lesson theme through visible merc
 - Prioritize inspecting artwork over management controls. On wide screens use a persistent topic sidebar, grouped gallery, and adjacent sticky inspector; on mobile/tablet use a single topic selector, gallery and dedicated full-screen inspector, never force scrolling past the gallery to reach the selected asset.
 - Provide explicit previous/next navigation and position within the current filtered review list; preserve topic, filters, combination selection and gallery scroll on return. Keep import/export and secondary filters collapsed by default, and make artwork previews the largest element.
 - Keep review navigation independent of asset rig/state rendering. Confirm the asset payload and rig are unchanged during UI-only edits; test actual browser rendering and interactions in desktop/mobile before claiming device QA. Deployment workflow success is not visual QA.
+
+
+## Curriculum-linked discovery (v1.8, owner feedback 2026-12-08)
+- The HSK lesson filter is independent of semantic topic, production batch and scene context. Use the actual course book's lesson numbering and scope (New HSK Course 1, 2026 edition, 15 lessons, printed pages 1–121).
+- Map assets to every relevant lesson by stable ID; distinguish content-related assets from plausible scene reuse. Never count reusable scenery as completed vocabulary coverage or a finished lesson scene. Source curriculum facts and inferred reuse are distinct.
+- New assets must register applicable lesson numbers, semantic topic and context tags. Preserve one canonical asset rather than duplicate artwork for each lesson. Combination manifests should include lesson mappings. Lesson selection begins at all topics, and subsequent topic/search filters and previous/next review operate on the selected subset.
+- Keep the lesson selector visible, not buried under secondary filters. Show related and reusable asset counts, and lesson metadata in the inspector. Preserve existing IDs, artwork and rigs during navigation changes.
