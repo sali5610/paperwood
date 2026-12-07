@@ -1,0 +1,37 @@
+// Paperwood HSK02 candidate rig. Inspector and renderer consume the exact same part files.
+window.PW_HSK02Rig=(()=>{
+ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+ function defaults(a){return Object.fromEntries((a.variables||[]).map(v=>[v.key,v.value]));}
+ function draw(g,im,a,values,t=0,reduce=false){
+  const v={...defaults(a),...values};const get=k=>im['hsk02-'+k+'.png']||im[k+'.png']; const wave=reduce?0:Math.sin(t*2.3); const motion=a.motion;
+  function d(k,x,y,w,opt={}){const i=get(k);if(!i)return;const h=w*i.height/i.width;const {px=.5,py=.5,angle=0,alpha=1,sx=1,sy=1}=opt;g.save();g.translate(x,y);g.rotate(angle);g.scale(sx,sy);g.globalAlpha=alpha;g.drawImage(i,-px*w,-py*h,w,h);g.restore();}
+  function fit(k,x,y,ww,hh,opts={}){const i=get(k);if(!i)return 0;const w=Math.min(ww,hh*i.width/i.height);d(k,x,y,w,opts);return w;}
+  if(motion==='hsk02-lamp'){const o={px:.5,py:38/270},angle=wave*v.wind*.11;d('lamp-off-back',240,79,105,o);d('lamp-off-front',240,79,105,{...o,angle});d('lamp-light',240,79,105,{...o,angle,alpha:v.light});return true;}
+  if(motion==='hsk02-curtain'){const w=364,rod=get('curtain-rod'),h=w*rod.height/rod.width;const xs=[.083,.354,.636,.919];for(let j=0;j<4;j++){const x=58+w*xs[j], y=77+h*.75;const k='curtain-panel-0'+(j+1),i=get(k);if(!i)continue;const pw=91,ph=pw*i.height/i.width;g.save();g.translate(x-pw/2,y);const theta=1.35*v.lift,curve=f=>theta<.001?f:Math.sin(theta*f)/theta;for(let r=0;r<i.height;r+=2){const n=Math.min(2,i.height-r),f=r/i.height;const shift=(reduce?0:Math.sin(t*2.3-j*.65+f*1.8))*v.wind*9*f*f;g.drawImage(i,0,r,i.width,n,shift,curve(f)*ph,pw,(curve((r+n)/i.height)-curve(f))*ph+.2);}g.restore();}d('curtain-rod',240,77,w,{py:0});return true;}
+  if(motion==='hsk02-plant'){const k=a.id.replace('hsk02-','');const pot=get(k+'-pot'),fol=get(k+'-foliage');if(!pot||!fol)return false;const pw=137,ph=pw*pot.height/pot.width,top=295-ph,rootY=top+ph*.13;d(k+'-rear',240,295,pw,{py:1});const fw=185,fh=fw*fol.height/fol.width;g.save();g.translate(240-fw*.5,rootY-fh*.98);for(let r=0;r<fol.height;r+=2){const n=Math.min(2,fol.height-r),f=r/fol.height;g.drawImage(fol,0,r,fol.width,n,wave*v.wind*10*(1-f)**2,r*fh/fol.height,fw,n*fh/fol.height+.2);}g.restore();d(k+'-front',240,295,pw,{py:1});return true;}
+  if(motion==='hsk02-door'){const sx=Math.max(.12,1-.88*v.open);fit('door-left',112,305,145,260,{px:0,py:1,sx});fit('door-right',368,305,145,260,{px:1,py:1,sx});return true;}
+  if(motion==='hsk02-card'){const w=230;d('card-tray-back',240,260,w,{py:1});d('card-label',240+40*v.pull,220-130*v.pull,145,{angle:-.12*v.pull,py:1});d('card-tray-front',240,260,w,{py:1});return true;}
+  if(motion==='hsk02-tag'){d('tag-rect',240,53,150,{px:.5,py:.02,angle:wave*v.wind*.13});return true;}
+  if(motion==='hsk02-stamp'){d('card-label',305,279,165,{py:1});d('ink-pad',121,278,142,{py:1});const p=clamp(v.press,0,1);d('seal',305,192+p*65,98,{py:1});return true;}
+  if(motion==='hsk02-boy'||motion==='hsk02-girl'){const names=motion==='hsk02-boy'?['boy-intro','boy-bow','boy-welcome']:['girl-intro','girl-reassure'];const n=names[clamp(Math.round(v.pose),0,names.length-1)];const p=a.parts.find(p=>p.file==='hsk02-'+n+'.png'),height=Math.max(...a.parts.map(p=>p.nativeH||p.h));const w=(p?.nativeW||get(n).width)*275/height;d(n,240,315,w,{py:1});return true;}
+  if(motion==='hsk02-wrist'){const k=a.poseBase,i=get(k);if(!i)return false;const w=Math.min(320,275*i.width/i.height),h=w*i.height/i.width;d(k+'-body',240,315,w,{py:1});const [px,py]=a.joint;d(k+'-hand',240-w*.5+px*w,315-h+py*h,w,{px,py,angle:(reduce?0:wave)*v.gesture*.10});return true;}
+  return false;
+ }
+ function setup(canvas,a,values){const rect=canvas.getBoundingClientRect(),dpr=window.devicePixelRatio||1;const width=Math.max(1,Math.round(rect.width*dpr)),height=Math.max(1,Math.round(rect.height*dpr));if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height;}const g=canvas.getContext('2d');const scale=Math.min(width/480,height/340);g.setTransform(scale,0,0,scale,(width-480*scale)/2,(height-340*scale)/2);return g;}
+ function autoValues(a,values,t){const v={...values};const phase=(1-Math.cos(t*1.8))/2;for(const k of ['open','pull','press','lift'])if(k in v)v[k]=phase;if('pose' in v){const def=a.variables.find(q=>q.key==='pose');v.pose=Math.floor(t/1.8)%(def.max+1);}return v;}
+ async function mount({asset,stage,active,schedule,onError}){
+  const c=document.createElement('canvas');c.style.cssText='width:100%;height:100%;display:block;object-fit:contain';stage.replaceChildren(c);const controls=document.createElement('div');controls.className='section hsk02-controls';controls.style.cssText='display:grid;gap:10px;margin:12px 0';stage.insertAdjacentElement('afterend',controls);
+  const title=document.createElement('div');title.className='eyebrow';title.textContent='Biến điều khiển · HSK 02';controls.append(title);
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;let automatic=!reduce;const values=defaults(asset);let controlsByKey={};
+  const autoLabel=document.createElement('label'),auto=document.createElement('input');auto.type='checkbox';auto.checked=automatic;auto.disabled=reduce;autoLabel.append(auto,document.createTextNode(' Tự chạy motion / state'));controls.append(autoLabel);auto.onchange=()=>{automatic=auto.checked;};
+  const choices=asset.motion==='hsk02-boy'?['Tự giới thiệu','Xin lỗi','Làm quen']:['Tự giới thiệu','Không sao'];
+  for(const v of asset.variables||[]){const row=document.createElement('label');row.style.cssText='display:grid;gap:5px;font-size:13px';const caption=document.createElement('span');caption.textContent=v.label;row.append(caption);let input;if(v.key==='pose'){input=document.createElement('select');for(let i=v.min;i<=v.max;i++){const o=document.createElement('option');o.value=i;o.textContent=choices[i]||String(i);input.append(o)}}else{input=document.createElement('input');Object.assign(input,{type:'range',min:v.min,max:v.max,step:v.step});input.style.width='100%';}input.value=v.value;input.setAttribute('aria-label',v.label);row.append(input);controls.append(row);controlsByKey[v.key]=input;input.oninput=()=>{values[v.key]=Number(input.value);automatic=false;auto.checked=false;};}
+  const reset=document.createElement('button');reset.type='button';reset.textContent='Đặt lại biến';reset.onclick=()=>{Object.assign(values,defaults(asset));for(const [k,i] of Object.entries(controlsByKey))i.value=values[k];automatic=false;auto.checked=false;};controls.append(reset);
+  const hint=document.createElement('small');hint.textContent=reduce?'Reduced motion: chỉnh state bằng tay.':'Kéo slider để điều khiển thủ công; bật tự chạy để xem chuyển động.';controls.append(hint);
+  let im={};try{await Promise.all(asset.parts.map(p=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>{im[p.file]=i;ok()};i.onerror=()=>no(new Error('Không đọc được '+p.file));i.src=p.src})));}catch(e){if(active())onError(e);return;}
+  if(!active())return;const start=performance.now();let rafPending=false;
+  function tick(now){if(!active())return;const t=(now-start)/1000,g=setup(c);g.clearRect(-1000,-1000,2480,2340);const v=automatic?autoValues(asset,values,t):values;draw(g,im,asset,v,reduce?0:t,reduce);if(automatic)for(const[k,i]of Object.entries(controlsByKey))i.value=v[k];schedule(requestAnimationFrame(tick));}
+  schedule(requestAnimationFrame(tick));
+ }
+ return {draw,defaults,setup,autoValues,mount};
+})();

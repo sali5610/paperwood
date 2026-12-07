@@ -1,0 +1,74 @@
+{
+  "schema": "paperwood.approval.hsk02.v1",
+  "lesson": 2,
+  "visualApproval": "Owner 2026-12-08: Chốt asset",
+  "scope": "Approved props and revised characters; modular no-sign storefront; rig derivatives candidates",
+  "privateArchive": {
+    "path": "/Paperwood/hsk02-approved-art-rig-v1.zip",
+    "sha256": "f2901df474e8f9e16772498c83686eb043d1c9c8aeddeb8dd7064122550276f8",
+    "size": 19085557,
+    "readbackVerified": true,
+    "crcVerified": true,
+    "sourceHashesVerified": 6,
+    "spriteHashesVerified": 54
+  },
+  "privateSources": {
+    "props": "fc67f9759b4516751e80f9ec9279145c877b27099567476a03ac711ca1fbe4bf",
+    "characters": "aa4c586da5977b7ef48b3ca5fd44e11603018d29b8e3bf024c5d35c557379d30",
+    "storefront": "0709e17a9d6ec6a7b9b7f4d46847ebbbb153e0795ab88fa7f1c4010d6fb47a63"
+  },
+  "counts": {
+    "assetGroups": 28,
+    "sprites": 54,
+    "motionStateGroups": 12,
+    "variables": 14
+  },
+  "publicPreview": {
+    "path": "docs/assets/hsk02-preview.js",
+    "gitBlob": "e9549ae76f089b1e1255c499ff5b4412b45dcd2d",
+    "sha256": "c9fb9fbbcb629aab55e5815f7d73f4eaab5ef7742a0111adf7b1d93915dee2e4"
+  },
+  "runtime": {
+    "path": "docs/assets/hsk02-runtime.js",
+    "gitBlob": "826faf79bbf71d550ad8a3d00267fc566eec8409",
+    "sha256": "e735f0171c33fa80d762ff406e93c80e0e07a68b6d7d2daacef9da9d96f5a67d"
+  },
+  "qa": {
+    "localChromiumHarness": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "groups": 12,
+        "errors": 0,
+        "overflow": false,
+        "brightnessAndPoseControls": true
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 3,
+        "groups": 12,
+        "errors": 0,
+        "overflow": false,
+        "brightnessAndPoseControls": true
+      }
+    ],
+    "notVerified": [
+      "actual iPhone Safari",
+      "gameplay scene integration",
+      "owner motion approval",
+      "complete skeletal motion"
+    ]
+  },
+  "limitations": [
+    "Pose swaps not full-body rigs",
+    "Door/curtain projection previews",
+    "Ink pad lid not independent",
+    "Private original detail exceeds preview"
+  ]
+}
