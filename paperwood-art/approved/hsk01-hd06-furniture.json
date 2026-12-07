@@ -1,0 +1,60 @@
+{
+  "batch": "HSK01 HD-06",
+  "approval": "owner visual approved 2026-12-08",
+  "privateArchive": "/Paperwood/hsk01-hd06-furniture-approved.zip",
+  "archiveSha256": "e3e45ec5c49350dfc016eac65289e42ff5b34e1e661144cc3c9a41b83ab9b63b",
+  "sourceSha256": "3c67ea434c4edf4517daa13095ae4ecd609dd43e07e4c12348d16fa18c9b8d75",
+  "sourceSize": [
+    2172,
+    724
+  ],
+  "assets": [
+    {
+      "id": "hsk01-shelf",
+      "nativeSize": [
+        486,
+        698
+      ],
+      "previewSize": [
+        418,
+        600
+      ],
+      "sha256": "d1df0cc3dc262c8ecb5ce9f024f04823aafffb20f16b09bb94cb19141eab3daf",
+      "previewSha256": "8896d513d460bc6018a814ee5604211fd2052ec23abbb47e04a7a93bb5c0e3eb"
+    },
+    {
+      "id": "hsk01-desk-b",
+      "nativeSize": [
+        619,
+        520
+      ],
+      "previewSize": [
+        600,
+        504
+      ],
+      "sha256": "d2a5d9c78d319a49b9bc8268caedc84d70b8572ccd715d10ea5575200f053d90",
+      "previewSha256": "d34cd6e1547353627787cc799838010b4f6de2c7e837b4d0b80a2abf46db2b8d"
+    },
+    {
+      "id": "hsk01-chair-b",
+      "nativeSize": [
+        368,
+        574
+      ],
+      "previewSize": [
+        368,
+        574
+      ],
+      "sha256": "7ade94629d955b19e12cdbff262d4add79460b184bfcc360945c4627a7a63042",
+      "previewSha256": "7a320224af3d6f2560e3ddb71d58141110e6e60b68b48d668c2594547bd42178"
+    }
+  ],
+  "qa": {
+    "readback": "verified",
+    "alpha": "verified",
+    "visual": "owner approved",
+    "integratedMotion": "pending",
+    "live": "pending"
+  },
+  "integration": "6577c9261de218351eb01e6224e658de9c14407d"
+}
