@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "1.6.0"
+  version: "1.7.0"
   status: pilot
 ---
 
@@ -136,3 +136,7 @@ The original owner-supplied Lão Lý expression sheet is a mandatory visual refe
 ## Storefront layer independence (v1.6, owner feedback 2026-12-08)
 A storefront composition is never a single production sprite. Before generating, inventory bare structure and independent roof/frame/interior, signboard, doors, curtain/rod, lamp body/light effect, plants/pots/soil/foliage, steps, merchandise and foreground occluders. Generate the undecorated backing with complete surfaces behind movable objects. Each lamp, pot and curtain must be independently removable, replaceable and animatable; no baked duplicate, holes, ghost pixels or clipped edges. Separate curtain panels and fixed rod; separate lamp body from emissive effect; retain stationary pot/rim and root-pivoted foliage. Preserve approved artwork, use existing modular masters where suitable, and separately review any reconstructed backing and new layers. A composition sheet is visual reference only until registered cutouts and hide/show QA pass.
 HSK02: owner approved storefront/prop artwork, explicitly rejected the character sheet and required independent lamp, potted plant and curtain layers. The approved original composition sheet is archived privately at /Paperwood/hsk02-approved-props-source.png, SHA-256 fc67f9759b4516751e80f9ec9279145c877b27099567476a03ac711ca1fbe4bf, 1774 × 887 RGBA; read-back matches. Do not overwrite it. Approval is visual only; separated layer candidate and character replacement remain unapproved. Reuse approved HSK01 character identities/poses when possible rather than regenerating generic students.
+
+
+## Storefront semantic storytelling (v1.7, owner direction 2026-12-08)
+Storefronts do not require a signboard. Convey lesson theme through visible merchandise, tools, furnishings, characters and meaningful activity; the scene should communicate its purpose without a label. Do not bake blank signboards, plaques or sign mounts into architecture by default. Signs are optional independent props only when context warrants them. Keep lesson titles and instructional text in functional UI, not in artwork. For HSK02, communicate self-introduction and names through name cards, registration materials, card storage and interpersonal interactions. Remove the built-in facade plaque in the next candidate without changing other approved props or character approval status.
