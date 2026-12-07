@@ -35,3 +35,6 @@ E. QA: separate machine checks and human visual checks. Actual rendered captures
 F. Handoff: source, processed assets, manifest, preview, test log and limitations. No production writes or learner-data changes; follow app release rules. Public demos are distinct from production and private master references.
 
 Use pinned upstream versions only after license and runtime verification. No upstream tools are installed or validated by this document.
+
+## Locked rendering rule (owner decision, 2026-12-07)
+Do not mix simplistic SVG/vector artwork with textured papercraft in a scene. Use approved raster artwork for architecture, floors, furniture, props, characters and environmental illustration; use code for positioning, projection, lighting, masking, hit-testing and motion. Canvas 2D is the v07 scene runtime. SVG is not an acceptable substitute for visible game artwork; debug overlays and functional UI are not artwork. Preserve the permanent Pages URL; review actual rendered composition before visual approval. The v07 pilot includes unmodified MIT Papercraft paperkit-2d.js and paper-motion.js under docs/vendor/papercraft; use their real APIs rather than merely citing them. Paper Fox is a technique reference, not an installed runtime. Never imply other upstream tools have been executed if not tested.
