@@ -1,0 +1,58 @@
+{
+  "batch": "03",
+  "status": "owner-approved",
+  "approved_date": "2026-12-07",
+  "source": "paperwood-batch-03-candidate.zip",
+  "verification": {
+    "visual_owner_approval": true,
+    "rgba_alpha_range": [
+      0,
+      254
+    ],
+    "floor_seamless": "unverified",
+    "scene_integration": "unverified",
+    "batch_02_direct_comparison": "unverified"
+  },
+  "assets": [
+    {
+      "id": "beam-001",
+      "size": [
+        616,
+        77
+      ],
+      "sha256": "8103885fec706fecc939f7cfeae66a1a53a142b1bd32dbecb0cfbd4c77c4416f"
+    },
+    {
+      "id": "column-001",
+      "size": [
+        75,
+        494
+      ],
+      "sha256": "aad58ad7ff6f7faff550ddbbc48f59c2042ab2b5e14d1540ecfa07619f77c0be"
+    },
+    {
+      "id": "floor-001",
+      "size": [
+        669,
+        397
+      ],
+      "sha256": "d78d54b3f535711f8c036cdb14438bf5ca53c00fd95da2b9d0862ea2f8c5a4d8"
+    },
+    {
+      "id": "partition-001",
+      "size": [
+        562,
+        469
+      ],
+      "sha256": "ed418b55277b6caba6eba95db8315c5fbabc3bf36005b85427c3b7249eb5851c"
+    },
+    {
+      "id": "wall-001",
+      "size": [
+        696,
+        447
+      ],
+      "sha256": "6a58b1c7c39da3f240b845ba12b63262d05d4fa8f85510c9a3849f3fc7e33d5e"
+    }
+  ]
+}
