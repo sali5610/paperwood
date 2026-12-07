@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.1.0"
+  version: "2.2.0"
   status: pilot
 ---
 
@@ -206,3 +206,9 @@ Storefronts do not require a signboard. Convey lesson theme through visible merc
 - HSK02 archived art remains immutable and historical. Its teacher, boy, girl and girl-gesture entries have older costume geometry and are not interchangeable with current HD art. Asset Lab maps those four legacy IDs to the three canonical groups when HD parts are available; otherwise retains the old groups. Existing HSK02 props, storefront and independent object rigs remain unchanged. Do not discard private historical masters or silently mark them rejected.
 - New lesson-2 action clips are named pose sequences over the already-approved HD images: teacher ask-name; boy introduce, mistaken greeting, apologize, meet; girl introduce, correct name, accept apology, meet. They are semantic pose-swap clips, not new hand/chest poses or continuous skeletal animation. Real dedicated self-introduction, surprised recognition and reassurance poses may be authored only as matching extensions of the same canonical character and separately reviewed. Both lesson filters use the same stable IDs; combination exports include action IDs and alias mappings.
 - Asset Lab index update committed; original private archives unchanged. Integrated browser/live and physical device verification remain pending. Never infer deployment success or new visual approval from a commit.
+
+
+## HSK01 HD prop replacement and motion registration (owner approval 2026-12-08)
+- Owner approved classroom furniture and study prop source sheets (both 1448 × 1086 RGBA). Locked originals, 23 native cutouts/layers, manifest, extraction source and initial five-motion renderer archived privately in /Paperwood/hsk01-hd-props-approved.zip, SHA-256 b67e8de6fc8d957791cf3b82ede104bf7184486f0a0a42ab934c3257e6d0c305; read-back CRC and all 29 listed file hashes verified. Existing source approvals remain immutable. Keep 14 upgraded object IDs and 3 character IDs, retain other variants and HSK02 shared actions. Native board 737×368, desk 346×365, chair 247×402, open book 417×247; not all assets meet high-DPR target. Web previews lossless up to 600px.
+- HD wrist motion on teacher/boy/girl uses same registered body/hand images in inspector/export and animation. Open book top leaf projects about spine over original blank page; globe limited in-plane rotation on stationary stand; neither is full physical 3D simulation. Local Chromium harness rendered 15 frames from these 5 motions at 1440×900 DPR1 and 390×844 DPR3, no page errors or horizontal overflow. Integrated runtime additionally reconnects old separate chalk to new board, shared books to new teacher desk, and shelf references to new HD book filenames; these additional paths and full integrated browser regression still need visual QA. Preserve HSK02 semantic pose clips. Do not animate backpack flap, ink lid, tied brushes/scrolls or stacked book covers until complete hidden surfaces and independent parts are authored; approved current static images are not a validated opening rig. No new duplicate generic architecture.
+- Integration commit 98587984921566935188feb094ebd74f3cbb6d67 on main; verify live Pages independently. Keep permanent URL. Never report live deployment or complete animation without actual evidence.
