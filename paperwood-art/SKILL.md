@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   status: pilot
 ---
 
@@ -81,3 +81,8 @@ An object with an opening, rim, interior, contents or overlapping movable parts 
 - Foliage is strictly leaf/stem pixels, NOT a crop that carries any soil, rim or ceramic. For potted-plant-001 derive material-aware root segmentation from immutable master; reconstruct the hidden soil from adjacent original raster samples; split fixed pot into rear/soil and foreground rim. Root stays pinned; foliage flexes above it. Remove obsolete faulty foliage and pot layers from inspector, imports and runtime; inspect derived sprites individually at both master and web-preview resolution.
 - Inspector/export and motion must consume exactly the same registered derived rasters, not different hidden masks. Keep real alpha, canvas dimensions, shared anchors and draw order. Any front/back vessel split is visible in the inspector. A new derived layer never overwrites the master.
 - Rig v4 includes independent book leaf, scallion stalk and chopped pieces, and coordinated teapot/cup pour stream and fill. These are functional demo motions, not certified final game mechanics. Review source layer isolation, neutral/open/closed and motion frames; run mobile QA with actual rendered screenshots and report device coverage accurately. Do not infer owner approval of animation from approval of artwork.
+
+## Recovery and completeness gate v1.1 (2026-12-08)
+- Asset Lab must include all established batches 01–05, including one roof and six architecture/furniture objects from Batch 02. Missing original masters must be searched for first and checksum-verified; if unavailable, generate separately versioned replacements using Batch 05 visual direction. Owner authorizes restoration, not automatic approval of new art. Label recovered derivatives or newly generated replacements accurately; preserve immutable previous approval records and never replace an approved SHA with unreviewed bytes.
+- Keep full-resolution raster recovery assets and manifest archived privately (Paperwood/paperwood-restored-01-02.zip in Library). The public permanent Asset Lab contains preview derivatives. Older imported packs must merge missing restored assets without overriding existing originals, and must identify preview-only parts. Verify all five batch tabs are populated and existing animation remains functional before deployment.
+- Restored Batch 01/02 candidate manifest: references/recovery-01-02-20261208.json. The previously approved roof master was not recovered; a smaller historical roof reference differs from the approved SHA. Current replacement art is pending owner visual review and composition QA.

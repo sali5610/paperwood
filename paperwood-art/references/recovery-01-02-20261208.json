@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-08",
+  "status": "restored-candidate",
+  "approved": false,
+  "source": "Generated isolated seven-prop sheet, using approved Batch 05 style as direction",
+  "archive": "Paperwood/paperwood-restored-01-02.zip",
+  "originalRoof": {
+    "approvedSha": "c1ce19e1994d8915e555cc8f55ad69b0d80861f175df49305e4cb60b3749346b",
+    "recoveredReferenceSha": "5f1b46178c266e2ba0bdde813b74841cfd8be8670e93c7e417a9b72cb15d7487",
+    "recoveredReferenceDimensions": [
+      1200,
+      360
+    ],
+    "exactMasterRecovered": false
+  },
+  "assets": [
+    {
+      "batch": "01",
+      "id": "roof-001",
+      "dimensions": [
+        1358,
+        233
+      ],
+      "sha256": "d4f1b5faea2a99e105fddeed080508e27fc355abcdc7660ec5bfa0cb73751994",
+      "alphaRange": [
+        0,
+        254
+      ]
+    },
+    {
+      "batch": "02",
+      "id": "doorframe-001",
+      "dimensions": [
+        366,
+        412
+      ],
+      "sha256": "69d377b696e29a7dfefe25e80995d07a87f34bcf66d36dedb294220d2506c64f",
+      "alphaRange": [
+        0,
+        254
+      ]
+    },
+    {
+      "batch": "02",
+      "id": "window-001",
+      "dimensions": [
+        467,
+        319
+      ],
+      "sha256": "c52805c871ef49001160058a7082b01846e5587b6f49caa23c0709f9d0fb278f",
+      "alphaRange": [
+        0,
+        254
+      ]
+    },
+    {
+      "batch": "02",
+      "id": "shelf-001",
+      "dimensions": [
+        379,
+        404
+      ],
+      "sha256": "c3a1500d826ad9a75ff72875735dbdd6522259258e021a23f0a3fc1331301b4e",
+      "alphaRange": [
+        0,
+        254
+      ]
+    },
+    {
+      "batch": "02",
+      "id": "counter-001",
+      "dimensions": [
+        591,
+        275
+      ],
+      "sha256": "693e0c2deb14d36d4ccbbd8cae03a0d698c79d6f9630ce072790ecdc8f090b3f",
+      "alphaRange": [
+        0,
+        254
+      ]
+    },
+    {
+      "batch": "02",
+      "id": "table-001",
+      "dimensions": [
+        490,
+        275
+      ],
+      "sha256": "feafaf3a878d29574929f5d1088b22072fa3d7d7bf31273730cbbb93d390b078",
+      "alphaRange": [
+        0,
+        254
+      ]
+    },
+    {
+      "batch": "02",
+      "id": "chair-001",
+      "dimensions": [
+        206,
+        309
+      ],
+      "sha256": "f08f02195993778a7001f0b2f56170b62401dc8c9501c97600e3cd7c10c00266",
+      "alphaRange": [
+        0,
+        254
+      ]
+    }
+  ],
+  "qa": "Local Chromium mobile: 29 groups, 62 PNG/layers, tabs 1/6/5/6/11, roof/window decode, existing plant animation. No actual iPhone or scene QA."
+}
