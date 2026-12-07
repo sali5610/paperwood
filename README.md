@@ -12,3 +12,6 @@ Always publish the latest review build directly to `docs/index.html` on `main` a
 
 ## Mandatory art workflow v0.2
 Start at [paperwood-art/SKILL.md](paperwood-art/SKILL.md) and [workflow-v02.md](paperwood-art/references/workflow-v02.md). A new scene must pass canonical art, technical asset, static composition, motion and real browser review before replacing the stable demo. Current v09 is experimental; rejected concepts are not references. Run `python paperwood-art/scripts/preflight.py ASSET.png RECORD.json --release` with Pillow installed. This validates technical and recorded review prerequisites, not artistic quality itself.
+
+## Canonical private master archive (v1.3)
+Before artwork work in any session, read the master retrieval gate in [SKILL.md](paperwood-art/SKILL.md) and [Batch 05 approval record](paperwood-art/approved/props.batch-05.json). The owner-approved Batch 05 original source, contact sheet and 12 original-resolution sprites are persisted in the owner's private ChatGPT Library under /Paperwood (batch-05-original-source.png, batch-05-style-reference.png, batch-05-approved-master.zip). Verify and inspect them before generating. Public previews are not masters. Asset Lab remains https://sali5610.github.io/paperwood/assets/ .

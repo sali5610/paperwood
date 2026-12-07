@@ -2,7 +2,7 @@
   "batch": "05",
   "status": "owner-approved",
   "preferred_visual_reference": true,
-  "archive": "paperwood-batch-05-candidate.zip",
+  "archive": "batch-05-approved-master.zip",
   "archive_sha256": "b01d994e684d49c92535701de68bcbd30cf1a34aaad1dce00c2de67e3d7170e5",
   "png_count": 12,
   "assets": [
@@ -24,5 +24,19 @@
     "Intact-to-chopped registered sprites",
     "Production occlusion and exact registration",
     "Game scene and real iPhone QA"
-  ]
+  ],
+  "archive_original_filename": "paperwood-batch-05-candidate.zip",
+  "private_library": {
+    "directory": "/Paperwood",
+    "archive": "/Paperwood/batch-05-approved-master.zip",
+    "source": "/Paperwood/batch-05-original-source.png",
+    "visual_reference": "/Paperwood/batch-05-style-reference.png",
+    "source_dimensions": [
+      1536,
+      1024
+    ],
+    "source_sha256": "309f1311ad4e53ea1d3b23649fd029f5adc8642e44b3952220732aa915e6ff97",
+    "visual_reference_sha256": "aa7d5dd58a80a98efadec5cce7cf5e951a93c04711d418de70a76581c9ca1cc2",
+    "verified": "2026-12-08: materialized all three files back from Library and verified SHA-256. Archive CRC and all 12 RGBA sprite dimensions, alpha ranges and per-file SHA-256 match original manifest."
+  }
 }

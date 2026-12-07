@@ -2,11 +2,13 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
   status: pilot
 ---
 
 # Paperwood Art
+
+**First action in every new session:** follow the Mandatory cross-chat master retrieval section (v1.3) below. Inspect the actual Batch 05 original source and archive in private Library before creating art.
 
 ## Mandatory workflow v0.2
 Read [workflow-v02.md](references/workflow-v02.md) FIRST. It supersedes conflicting earlier guidance. Freeze canonical reference context, approve one isolated roof specimen before scaling, run `scripts/preflight.py` with a real review record, then compose static scene, then animate, then release. Do not reuse rejected generated scenes or screenshot context. Fail closed when evidence or approval is missing. Current demo v09 remains experimental; no new release until gates pass.
@@ -89,3 +91,11 @@ An object with an opening, rim, interior, contents or overlapping movable parts 
 
 ## Approved restoration baseline v1.2 (2026-12-08)
 Batch 01 and 02 restored assets (roof, doorframe, window, shelf, counter, table, chair) are now owner-approved visual masters for new work. Their immutable checksums are recorded in references/recovery-01-02-20261208.json; archive the full-resolution PNGs privately without byte changes. Preserve the older approved roof record and any earlier masters as historical versions; the restored sprites have different bytes, and the original roof was not recovered. Use restored approved assets for the default library, with Batch 05 remaining the preferred art-direction reference. Visual approval does not certify scene attachment, scale, occlusion or integration. Maintain the single permanent Asset Lab URL.
+
+## Mandatory cross-chat master retrieval (v1.3, owner direction 2026-12-08)
+Batch 05 is the immutable, owner-approved visual reference. Its original full-resolution bytes are now archived in the owner's private ChatGPT Library, NOT in GitHub Pages and NOT just in a chat attachment. Read this section before any Paperwood generation, restoration, animation or integration work, including in a new chat. Do not rely on a memory summary or the 144-pixel web previews.
+1. Search the personal Library (exact filenames below, library surface) and materialize the archive and original source; inspect the actual source and selected original sprites visually. If raw bytes are inaccessible, disclose the blocker; do not claim to have inspected them, silently substitute another style or generate replacements unless owner authorizes it.
+2. Verify batch-05-approved-master.zip SHA-256 b01d994e684d49c92535701de68bcbd30cf1a34aaad1dce00c2de67e3d7170e5; verify archive CRC and each original sprite against its internal manifest. The internal original manifest retains the historical candidate label; current visual approval is recorded in approved/props.batch-05.json. Do not rewrite the original archive or upscale the web previews.
+3. Use /Paperwood/batch-05-original-source.png (1536 × 1024 RGBA; SHA-256 309f1311ad4e53ea1d3b23649fd029f5adc8642e44b3952220732aa915e6ff97) and /Paperwood/batch-05-style-reference.png (1440 × 1080 contact sheet) for visual matching. Use the 12 individual original-resolution PNGs in the archive for production and derivatives. Batch 05 artwork remains the preferred geometry-first style; older approved assets remain valid without redraw.
+4. Other approved archives in the same private Library directory: paperwood-restored-01-02.zip (owner-approved replacements), batch-03-approved-master.zip (SHA-256 2f0dbc9feee37ebe4474d002dd1383a15970f1bcecd0de394831bac2ef0e448e), batch-04-approved-motion-v2.zip (SHA-256 95c51cfafc2c6f21044a6704d990d1c98842d880f44dd283ef432961e12d55cd). Preserve all original bytes.
+5. For future approved batches: upload immutable archive + original source + contact sheet to private Library, materialize a read-back copy, verify checksum, update the GitHub manifest and master index. Never mark a batch archived merely because a temporary sandbox file or checksum exists. Never publish private full-resolution master art in the public repo. Keep the existing single Asset Lab URL.
