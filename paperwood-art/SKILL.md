@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "0.2.0"
+  version: "0.5.0"
   status: pilot
 ---
 
@@ -41,3 +41,15 @@ Use pinned upstream versions only after license and runtime verification. No ups
 
 ## Locked rendering rule (owner decision, 2026-12-07)
 Do not mix simplistic SVG/vector artwork with textured papercraft in a scene. Use approved raster artwork for architecture, floors, furniture, props, characters and environmental illustration; use code for positioning, projection, lighting, masking, hit-testing and motion. Canvas 2D is the v07 scene runtime. SVG is not an acceptable substitute for visible game artwork; debug overlays and functional UI are not artwork. Preserve the permanent Pages URL; review actual rendered composition before visual approval. The v07 pilot includes unmodified MIT Papercraft paperkit-2d.js and paper-motion.js under docs/vendor/papercraft; use their real APIs rather than merely citing them. Paper Fox is a technique reference, not an installed runtime. Never imply other upstream tools have been executed if not tested.
+
+
+## Asset library baseline v0.5 (owner-approved 2026-12-07)
+The following owner-approved specimens are the cumulative visual baseline. They supersede any earlier art-direction wording suggesting sculpted thickness, 3D depth, brightly contrasting trim, or decorative inlays. Do not recreate approved masters.
+- Batch 01: roof-001, 2172 × 724 RGBA, immutable master.
+- Batch 02 V3: doorframe without door leaf, window, empty shelf, empty counter, table, chair; approved, retain IDs and original bytes.
+- Batch 03: wall-001, floor-001, column-001, beam-001, partition-001; approved candidate pack by owner. See approved/architecture.batch-03.json for identity and verification scope. Approval is visual, not evidence of seamless tiling or scene integration.
+- Material-coherent colors: wood stays muted natural brown, stone warm gray, plaster warm ivory. Introduce tonal variation WITHIN the material, not yellow/gold corner plates, colored inlays, arbitrary decorative patches or multicolored trim. Vary large and small geometric cut-paper shapes intentionally; avoid uniformly rectangular toy forms, repetitive triangular facets, cute proportions, exaggerated ornament and generic low-poly.
+- Floor: flat top-down 2D surface; irregular but functional stone or plank geometry; no extruded slab, bevel, side face, recessed 3D grout, cast shadow, forced perspective or decorative gold pieces. Tileability is a separate technical gate; do not mark it passed until tested.
+- Architecture and furnishings: credible ordinary Chinese vernacular proportions, simple functional construction, selected curves permitted, matte paper texture. Paper contrast comes from deliberately arranged shapes and restrained tonal variation, not photorealistic lighting, torn texture alone or volume shading.
+- Future batches: inspect actual approved reference PNGs when available; if absent, explicitly label reference matching unverified and candidate-only. Do not claim a new master or replace prior approvals. Generate coherent batches rather than one-off images; each prop must be separate with real alpha, usable silhouette, no shared background, no baked text, no detached decoration. Verify alpha, crop, dimensions, IDs and provenance; keep visual review distinct from integration QA.
+- Archive each owner-approved batch without altering PNG bytes; update this skill and its approval manifest after every new owner decision. Private master PNGs remain outside the public repository. No app deploy implied by asset approval.
