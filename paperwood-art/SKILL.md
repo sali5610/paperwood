@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.3.1"
+  version: "2.4.0"
   status: pilot
 ---
 
@@ -238,3 +238,7 @@ Owner reported a five-legged calico cat in Wave and Cheer. The defect was baked 
 ## Independent sprite ownership gate (v2.3.1, owner feedback 2026-12-08)
 - HSK02 ledger and ledger-pen had mutual foreign fragments because crop rectangles overlap by 9px and relative-area cleanup retained other objects. Use full-source connected-component ownership or an explicit reviewed object mask BEFORE bounding and padding; overlapping bounding rectangles are not masks. Preserve intentional disconnected parts with a reviewed allowlist, never discard them indiscriminately by largest-component filtering. Inspect all derived sprites on contrasting backgrounds at native and preview sizes, including every border, and cross-check against source for missing tips, limbs, shadows and internal holes. Fail closed on unexplained foreign components or clipping. Keep source unchanged.
 - Corrected hsk02-registration-ledger (368×259 native / 260×183 preview) and hsk02-ledger-pen (52×210 native / 52×210 preview), from the original initial-props-only-source; one intended connected component each at alpha>8, 4px transparent padding; original master archive unchanged. Private derivative patch /Paperwood/hsk02-cutout-fix.zip SHA256 0ffad3c7165314d565920aee9525ce249cfdb6af5e22635a906103babecc70b3; contains native PNGs, preview WebPs, source bounds, QA, and before/after. Public patch script docs/assets/hsk02-cutout-fix.js applies the same corrected preview to gallery and cached preview packs by stable ID without replacing private imported masters. Remaining HSK02 assets require individual visual and mask audit; physical-device/live verification pending.
+
+
+## General trees batch 01 (v2.4, owner approval 2026-12-08)
+- Approved general-tree-001 broadleaf, 002 weeping willow, 003 asymmetric pine, 004 flowering peach. Four native RGBA crops 664×571, 610×565, 651×554, 640×553. Preserve source /Paperwood/general-tree-batch-01-original.png SHA256 3bfa7ecc839bf5763874ddfc5b50b10b2bff8a32a739860e26d0c6478a27853c; archive /Paperwood/general-tree-batch-01-approved.zip SHA256 5af63820ca896d026441941fb5705862bcad8fa18c35b628c9c655b845cf4935. Read-back source, archive, four sprite SHA256 and ZIP CRC verified. Native previews lossless WebP, root pivots calculated from contact pixels, zero opaque pixels on crop edges; light-background source reviewed. Static sprites only; no rig claim. For wind, preserve fixed root/trunk and separate branch/foliage groups with shared registration and correct occlusion; author season changes as separate reviewable states, not global recolor. General trees use decor/tree and contextual reuse for lessons 2,8,9,12,15, not vocabulary coverage. Browser and assembled-scene QA pending. Next family columns.
