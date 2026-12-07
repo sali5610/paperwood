@@ -1,0 +1,110 @@
+{
+  "batch": "HSK01 HD-05",
+  "approval": "owner visual approved 2026-12-08",
+  "source": {
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "73fdd8d00742285da438731354c8026d7072f1afd15706db27d615cacd5b8e60"
+  },
+  "privateArchive": {
+    "path": "/Paperwood/hsk01-hd05-architecture-approved.zip",
+    "sha256": "19eff3653fe701f06f534960c58399541e2d6c7d822de17b88091cce909a16f2",
+    "readbackCRCVerified": true
+  },
+  "assets": [
+    {
+      "id": "hsk01-sign",
+      "nativeSize": [
+        552,
+        326
+      ],
+      "previewSize": [
+        552,
+        326
+      ],
+      "sha256": "6b32869a0d73e833574fdba3b73d36247d33642eeb5ec0c4a78568f2d9307b5e",
+      "preview_sha256": "4e895d3c5a95d2f048de154958cc1245947aa19f16ea0bd5f959722f87bf0bc2",
+      "motion": "pending"
+    },
+    {
+      "id": "hsk01-frame",
+      "nativeSize": [
+        628,
+        519
+      ],
+      "previewSize": [
+        600,
+        496
+      ],
+      "sha256": "98379cd658c6b66471c8a2a24e57325ea025dcd52b665382ffdf23d370223ac5",
+      "preview_sha256": "e391d7bd4210673ef6cf37eed7e00d635ad68f7d862955f2b71f9e2ad2380471",
+      "motion": "pending"
+    },
+    {
+      "id": "hsk01-door-left",
+      "nativeSize": [
+        188,
+        414
+      ],
+      "previewSize": [
+        188,
+        414
+      ],
+      "sha256": "5d176341edfa895e837e0b0b526b7317be9204d4744bb2eb9f4b61b608a2b9a1",
+      "preview_sha256": "5dd6ad9360516bffec3ebcb691fdaa550e38a54c2a629098adbaf54b64ec2c98",
+      "motion": "pending"
+    },
+    {
+      "id": "hsk01-door-right",
+      "nativeSize": [
+        191,
+        414
+      ],
+      "previewSize": [
+        191,
+        414
+      ],
+      "sha256": "5dd0a0475b12da7758da104f4987c3506c4c9a7a3690e26260d02847253ef66f",
+      "preview_sha256": "71e5bde48af36237811ddc8a40300a0dfa110fc3dde7b53d1ce83a5d68862c86",
+      "motion": "pending"
+    },
+    {
+      "id": "hsk01-awning",
+      "nativeSize": [
+        531,
+        242
+      ],
+      "previewSize": [
+        531,
+        242
+      ],
+      "sha256": "75499d4d63dbf30e9dfbbcf19def76708526957a63c14f0e45fc7697af4aa193",
+      "preview_sha256": "2c32b08cda5c6c54b05ad574273751c7d7af891938588b5ea4f2450c842d7620",
+      "motion": "pending"
+    },
+    {
+      "id": "hsk01-window",
+      "nativeSize": [
+        313,
+        329
+      ],
+      "previewSize": [
+        313,
+        329
+      ],
+      "sha256": "5e37a8d87eb39110a160c059ab992a001bf744dd62984d06e5515253080f70d9",
+      "preview_sha256": "7fa9148bba7716c98d3c95b3400dfbe3a76e64b6d84e23ae276e31e951b17f2b",
+      "motion": "pending"
+    }
+  ],
+  "integrationCommit": "3dda40fcae78a821434c712e4a0a434c9f221700",
+  "qa": {
+    "alpha": "six independent components, 4px padding; light/dark contact sheet visually inspected",
+    "archive": "readback verified",
+    "live": "pending",
+    "rig": "pending",
+    "browser": "pending"
+  }
+}
