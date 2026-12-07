@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "0.5.0"
+  version: "0.6.0"
   status: pilot
 ---
 
@@ -53,3 +53,7 @@ The following owner-approved specimens are the cumulative visual baseline. They 
 - Architecture and furnishings: credible ordinary Chinese vernacular proportions, simple functional construction, selected curves permitted, matte paper texture. Paper contrast comes from deliberately arranged shapes and restrained tonal variation, not photorealistic lighting, torn texture alone or volume shading.
 - Future batches: inspect actual approved reference PNGs when available; if absent, explicitly label reference matching unverified and candidate-only. Do not claim a new master or replace prior approvals. Generate coherent batches rather than one-off images; each prop must be separate with real alpha, usable silhouette, no shared background, no baked text, no detached decoration. Verify alpha, crop, dimensions, IDs and provenance; keep visual review distinct from integration QA.
 - Archive each owner-approved batch without altering PNG bytes; update this skill and its approval manifest after every new owner decision. Private master PNGs remain outside the public repository. No app deploy implied by asset approval.
+
+
+## Animation-ready asset contract (v0.6, owner direction 2026-12-07)
+Every new interactive prop batch must include a state inventory and motion strategy before generating images. Distinguish semantic state changes (closed/open, empty/full, unlit/lit, dry/watered) from continuous movement (tilt, sway, bounce, lift). Use one canonical raster geometry and separate movable paper layers, masks and occlusion layers where practical; use Canvas 2D transforms, interpolation and opacity for movement instead of independently regenerating each animation frame. Keep material palette, camera, silhouette, base position and scale registered across states. Produce alternate raster states only for genuine shape/content changes; mark any silhouette drift as candidate and fix before final approval. Do not swap subtly different generated bodies in a continuous animation. State manifests must identify original master, state IDs, source and dimensions, layer stacking, normalized pivot/anchor, transitions, required effects, and verification status. Retain original PNG bytes until explicit approval of replacement. Preview interactions with real raster assets; include reduced-motion behavior, visual seam and occlusion checks, stable ground contacts, and desktop/mobile viewport testing. Do not equate state swaps with full rigging. Batch 04 motion candidate includes book closed/open, pot closed/open/pour (body/lid), cup empty/half/full (liquid), basket empty/full, lantern off/on/sway, plant idle/sway/watering (foliage/pot/drops). It is not yet owner-approved; missing exact registrations, page-turn/stream/content layering and device/game-scene testing are explicitly tracked.
