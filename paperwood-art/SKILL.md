@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.3.0"
+  version: "2.3.1"
   status: pilot
 ---
 
@@ -233,3 +233,8 @@ Owner reported a five-legged calico cat in Wave and Cheer. The defect was baked 
 ## General windows batch 01 (v2.3, owner approval 2026-12-08)
 - Four approved variants general-window-001 square open lattice, 002 tall double paper, 003 wide three lattice, 004 round open lattice. Native crops 532×501, 397×592, 694×441, 455×469. Private source /Paperwood/general-window-batch-01-original.png SHA256 13a57357be3ee63badd88fd609a4b9b8fc61dbe289c185e5f9108db25f87d55b; archive /Paperwood/general-window-batch-01-approved.zip SHA256 ad9417fb2d1227aa1ab04c6b2a3103307819804f70b8fd2912d443d53edb2d50. Read-back archive CRC, source and four sprite hashes verified. Three open lattice variants retain real transparent openings; tall paper window deliberately opaque. Four native lossless public preview derivatives registered as architecture/window with reuseOf window-001. Separate window sash rig and attachment/browser/live QA pending.
 - Next family trees: four distinct organic silhouettes, deliberate broad angular leaf clusters and branching, restrained material palette, no pot or baked ground shadow; root and crown registration planned for sway. Preserve all prior approvals.
+
+
+## Independent sprite ownership gate (v2.3.1, owner feedback 2026-12-08)
+- HSK02 ledger and ledger-pen had mutual foreign fragments because crop rectangles overlap by 9px and relative-area cleanup retained other objects. Use full-source connected-component ownership or an explicit reviewed object mask BEFORE bounding and padding; overlapping bounding rectangles are not masks. Preserve intentional disconnected parts with a reviewed allowlist, never discard them indiscriminately by largest-component filtering. Inspect all derived sprites on contrasting backgrounds at native and preview sizes, including every border, and cross-check against source for missing tips, limbs, shadows and internal holes. Fail closed on unexplained foreign components or clipping. Keep source unchanged.
+- Corrected hsk02-registration-ledger (368×259 native / 260×183 preview) and hsk02-ledger-pen (52×210 native / 52×210 preview), from the original initial-props-only-source; one intended connected component each at alpha>8, 4px transparent padding; original master archive unchanged. Private derivative patch /Paperwood/hsk02-cutout-fix.zip SHA256 0ffad3c7165314d565920aee9525ce249cfdb6af5e22635a906103babecc70b3; contains native PNGs, preview WebPs, source bounds, QA, and before/after. Public patch script docs/assets/hsk02-cutout-fix.js applies the same corrected preview to gallery and cached preview packs by stable ID without replacing private imported masters. Remaining HSK02 assets require individual visual and mask audit; physical-device/live verification pending.
