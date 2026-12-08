@@ -1,7 +1,7 @@
 # Paperwood — mandatory project instructions
 
 ## Session start (EVERY task, including approvals, fixes, Next and deployment)
-- Read this root AGENTS.md from the current GitHub default branch, then README.md, paperwood-art/SKILL.md, paperwood-art/references/workflow-v02.md, relevant approval manifests and actual catalog/runtime files. GitHub is the persistent source of truth; never rely only on chat memory or an old handoff. Inspect latest main and relevant release state before changing anything.
+- Read this root AGENTS.md from the current GitHub default branch, then WORK_STATUS.md, README.md, paperwood-art/SKILL.md, paperwood-art/references/workflow-v02.md, relevant approval manifests and actual catalog/runtime files. GitHub is the persistent source of truth; never rely only on chat memory or an old handoff. Inspect latest main and relevant release state before changing anything.
 - For artwork generation, retrieve and visually inspect the actual private Library/Paperwood Batch 05 archive, original source and style reference, plus Lão Lý original character reference, using the skill's checksum gates. No substitute references or redraw of approved masters. For non-art documentation changes, no image generation or private master access is necessary.
 - Follow latest explicit owner decisions and this file for Asset Lab release scope; preserve existing art direction, IDs, states, layers, pivots, topic and lesson mappings, and all approved batches.
 
