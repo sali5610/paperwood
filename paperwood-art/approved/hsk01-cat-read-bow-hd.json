@@ -1,0 +1,88 @@
+{
+  "approval": "owner visual approval of Read and Bow only",
+  "source": {
+    "file": "original.png",
+    "size": [
+      1774,
+      887
+    ],
+    "sha256": "d8f6609182c5ca85b38e06f7ca0e3a60e6ab502af3e5cbc76d8e852b325aa2b1"
+  },
+  "assets": [
+    {
+      "state": "read",
+      "id": "hsk01-cat-001",
+      "file": "hsk01-hd-cat-read.png",
+      "sourceBounds": [
+        100,
+        16,
+        673,
+        844
+      ],
+      "nativeSize": [
+        681,
+        852
+      ],
+      "previewSize": [
+        480,
+        600
+      ],
+      "sha256": "bc73b31413acd675606c316c88ae9c18f8e6576eb16ad54ec2f854a4628b39c6",
+      "previewSha256": "39fedee8783e9b975af2f8cffdb097ffcd2608c3cfe84ec9ff80b55ccc92ccb4",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "displayHeight": 218,
+      "stateType": "static approved pose",
+      "layer": "whole pose, no independent joint",
+      "alphaClearBorder": true
+    },
+    {
+      "state": "bow",
+      "id": "hsk01-cat-001",
+      "file": "hsk01-hd-cat-bow.png",
+      "sourceBounds": [
+        973,
+        113,
+        615,
+        758
+      ],
+      "nativeSize": [
+        623,
+        766
+      ],
+      "previewSize": [
+        488,
+        600
+      ],
+      "sha256": "20f5cdaffb00840091cdc94096cc8514cd0350540d6475971dea57bf099dd2cb",
+      "previewSha256": "19e556c316e47a4442e653bb0199edbead1130dcae48e12b5d014da92684bc70",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "displayHeight": 203,
+      "stateType": "static approved pose",
+      "layer": "whole pose, no independent joint",
+      "alphaClearBorder": true
+    }
+  ],
+  "limitations": [
+    "Read book and hands overlap; full pose only. No independent hand/book rig or bow interpolation.",
+    "Idle remains old approved low-resolution pose; use of Sit as Idle proposed but not explicitly confirmed.",
+    "Wave/Cheer remain candidate-only; four existing approved activities unchanged.",
+    "Display heights chosen to retain former playback scale rather than infer body scale from source resolution."
+  ],
+  "privateArchive": {
+    "path": "/Paperwood/hsk01-cat-read-bow-approved.zip",
+    "sha256": "9ca7ed3db1b639f249e9a5360b6c297c7bb442dba4107ca229cf12b2af021b09",
+    "readback": "archive CRC, exact original and 4 derivative SHA256 verified"
+  },
+  "integrationCommit": "061934c3cd2bf4e92020c88f1727e1e9e7248981",
+  "qa": {
+    "alpha": "2 owned components, transparent 4px padding, light/dark native review",
+    "browser": "Isolated Chromium fixture: 3 poses including existing idle x 2 viewports (1440x900 DPR1 and 390x844 DPR3); display height, natural dimensions, image identity and no overflow/errors passed. Not integrated full catalog or activity rig.",
+    "live": "DNS failure; unverified"
+  }
+}
