@@ -1,5 +1,10 @@
 # Paperwood — latest handoff
 
+## Furniture depth-layer requirement (owner decision 2026-12-09)
+- Skill v2.7.11, commit 9fcef9af04add6f2cae3430cf1a5a060324a2dcc: mandatory registered near/far, surface and occluder layers for all furniture including rigid/static assets, retroactive to existing catalog. Prioritize HSK03D.2 desk/seat collision, then audit all general/HSK tables, desks, chairs, stools, benches, shelves and counters and analogous interiors. Approved masters stay immutable; static visual approval does not certify scene-readiness. No rectangular scene clipping as a substitute.
+- Documentation only in this task. Actual asset inventory, extraction, concealed-surface authoring, inspector/export integration, desktop/mobile scene QA and publication remain pending; no new artwork or live release claimed. Existing scene V3 candidate requires independent review under the new gate.
+- Next: audit catalog, produce registered derivatives and render empty/standing/seated/under/on-surface cases before promoting each asset. Preserve canonical Asset Lab URL and all existing batches.
+
 Updated: 2026-12-08. Read AGENTS.md first, then the current skill and relevant manifests.
 
 ## Latest work package: mandatory approval-to-deploy rules
