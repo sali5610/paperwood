@@ -181,17 +181,17 @@ function pwMergeHD(assets){
   const i=next.findIndex(x=>x.id===id);if(i>=0)next[i]=ai;else next.push(ai);
  }
  for(const [key,id] of Object.entries(ids)){
-  const parts=hd[key];if(!parts?.length)continue;
+  const parts=(hd[key]||[]).filter(p=>key!=='cat'||!p.anatomyCandidate);if(!parts.length)continue;
   const previous=next.find(a=>a.id===id);
-  const a={...previous,id,batch:'HSK-01',name:previous?.name||names[key],material:'Giấy cắt hình học',topic:'characters',parts,approval:key==='cat'?'Ứng viên sửa anatomy · Chào/Vui; 3 pose còn lại đã duyệt':'Đã duyệt visual · phiên bản HD',pivot:[.5,1],motion:'hsk-hd-pose',demoFiles:parts.map(p=>p.file),rigVersion:3,hskRig:null,limit:key==='cat'?'NPC riêng; Chào/Vui đã sửa chi thừa, chờ duyệt; motion chuyển pose, chưa rig độc lập.':'Master mới đã duyệt; preview lossless; motion chuyển pose, rig cổ tay cũ không tương thích và được tạm ẩn.'};
+  const a={...previous,id,batch:'HSK-01',name:previous?.name||names[key],material:'Giấy cắt hình học',topic:'characters',parts,approval:key==='cat'?'3 pose cũ đã duyệt · Chào/Vui chờ duyệt':'Đã duyệt visual · phiên bản HD',pivot:[.5,1],motion:'hsk-hd-pose',demoFiles:parts.map(p=>p.file),rigVersion:3,hskRig:null,limit:key==='cat'?'NPC riêng; Chào/Vui chưa duyệt, không nạp vào catalog hoặc playback. Ba pose cũ cần nâng độ phân giải; chưa rig độc lập.':'Master mới đã duyệt; preview lossless; motion chuyển pose, rig cổ tay cũ không tương thích và được tạm ẩn.'};
   if(key==='cat'){
    const activities=['sit','lie','stretch','play'].map(k=>window.PW_CAT_ACTIVITIES?.[k]).filter(v=>v&&v.parts?.length&&v.rig);
    if(activities.length===4){
     a.parts=[...parts,...activities.map(v=>v.parts[0]),...activities.flatMap(v=>v.parts.slice(1))];
     a.actions=activities.map(v=>({id:'cat-'+v.state,label:v.parts[0].name,files:Object.values(v.rig.files),catActivity:v.state}));
     a.rig={schema:'paperwood-cat-activity-v1',states:Object.fromEntries(activities.map(v=>[v.state,v.rig])),transition:'pose-cut; no full-body interpolation',occlusion:'tail/body/paw/ball/fx',ground:'registered groundY'};
-    a.approval='Ngồi / Nằm / Duỗi / Chơi đã duyệt · Chào/Vui là ứng viên sửa anatomy';
-    a.limit='4 pose mới đã duyệt; chuyển động đuôi, bàn chân và bóng dùng layer riêng. Chưa rig toàn thân/chuyển pose liên tục.';
+    a.approval='7 pose đã duyệt · Chào/Vui chưa duyệt, tạm ẩn';
+    a.limit='4 pose hoạt động đã duyệt; chuyển động đuôi, bàn chân và bóng dùng layer riêng. Ba pose cũ cần nâng độ phân giải. Chào/Vui chưa duyệt, không nạp. Chưa rig toàn thân/chuyển pose liên tục.';
    }
   }
   const i=next.findIndex(x=>x.id===id);if(i>=0)next[i]=a;else next.push(a);
@@ -216,7 +216,7 @@ function hskDraw(g,im,x,t,reduce){
  if(x.motion==='hsk-flag-wave')return window.PW_HSK03Draw?.(g,im,x,t,reduce)??false;
  if(x.activeAction?.catActivity)return window.PW_CAT_ACTIVITY?.draw(g,im,x.rig?.states?.[x.activeAction.catActivity],t,reduce)??false;
  if(x.motion.startsWith('hsk-hd-')&&x.motion!=='hsk-hd-pose'&&window.PW_HSK01_HD_PROPS_RIG)return PW_HSK01_HD_PROPS_RIG.draw(g,im,x,t,reduce);
- if(x.motion==='hsk-hd-pose'){const poseParts=x.demoFiles.map(f=>x.parts.find(p=>p.file===f));const frames=poseParts.map(p=>im[p.file]);if(frames.some(i=>!i))return false;const seq=[0,1,1,0,2,0,3,0,...(frames.length>4?[4,0]:[])];const clip=x.activeAction,clipSeq=clip?.files.map(f=>poseParts.findIndex(p=>p.file===f));const k=reduce?(clipSeq?.[1]??0):clipSeq?.length?clipSeq[Math.floor(t/clip.hold)%clipSeq.length]:seq[Math.floor(t/.85)%seq.length];const i=frames[k],native=poseParts[k].nativeSize||[i.width,i.height],base=poseParts[0].nativeSize||[frames[0].width,frames[0].height];const h=(x.id==='hsk01-cat-001'?215:250)*native[1]/base[1],w=h*i.width/i.height;g.drawImage(i,240-w/2,304-h,w,h);return true;}
+ if(x.motion==='hsk-hd-pose'){const poseParts=(x.demoFiles||[]).map(f=>x.parts.find(p=>p.file===f));if(!poseParts.length||poseParts.some(p=>!p||p.anatomyCandidate||!im[p.file]))return false;const frames=poseParts.map(p=>im[p.file]);const seq=[0,1,1,0,2,0,3,0,...(frames.length>4?[4,0]:[])].filter(i=>i<frames.length);const clip=x.activeAction,clipSeq=clip?.files?.map(f=>poseParts.findIndex(p=>p.file===f));if(clipSeq?.some(i=>i<0))return false;const hold=Number.isFinite(clip?.hold)&&clip.hold>0?clip.hold:.85;const k=reduce?(clipSeq?.[1]??clipSeq?.[0]??0):clipSeq?.length?clipSeq[Math.floor(Math.max(0,t)/hold)%clipSeq.length]:seq[Math.floor(Math.max(0,t)/.85)%seq.length];const i=frames[k],native=poseParts[k].nativeSize||[i.width,i.height],base=poseParts[0].nativeSize||[frames[0].width,frames[0].height];const h=(x.id==='hsk01-cat-001'?215:250)*native[1]/base[1],w=h*i.width/i.height;g.drawImage(i,240-w/2,304-h,w,h);return true;}
  if(x.rigVersion===2&&x.motion!=='hsk-pose'&&window.PW_HSK_RIG_V2)return PW_HSK_RIG_V2.draw(g,im,x,t,reduce);
  const files=x.demoFiles,imgs=files.map(f=>im[f]);if(imgs.some(i=>!i))return false;
  const mode=x.motion;g.save();
