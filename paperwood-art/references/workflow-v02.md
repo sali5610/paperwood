@@ -1,6 +1,6 @@
 # Paperwood production v0.2 — canonical-first, asset-first
 
-Supersedes conflicting earlier production instructions. Current root demo v09 is a retained experimental baseline, not an approved art master. v10 and subsequent realistic roof atlas / generated full-screen mockups are rejected. Do not import them, recrop them or use them as image-generation references.
+Historical scene-pilot workflow. For current Asset Lab publication and session entry, root AGENTS.md and the skill's later approval-to-preview release loop (v1.13) take precedence. Current root demo v09 is a retained experimental baseline, not an approved art master. v10 and subsequent realistic roof atlas / generated full-screen mockups are rejected. Do not import them, recrop them or use them as image-generation references.
 
 ## 0. Freeze reference context
 Open actual private Lao Ly master and paper-material reference. Architecture photos are structural inspiration only. Select a fresh isolated asset brief, with no screenshot, full scene, rejected atlas, UI reference or previous failed generation as visual conditioning. Use a clean image-generation context if possible; if the tool cannot isolate references, stop rather than repeatedly generate the wrong artifact. Record reference hashes and source provenance. Existing user-approved character designs remain locked. Do not publish private references.
@@ -23,7 +23,9 @@ Compose approved raster resources only using Canvas 2D; Papercraft for paper/mot
 ## 6. Motion gate
 Only after static scene approval: independent lantern/foliage pivots, character poses or real separated rig, foot lock and interactions. Test reduced motion, restart, frame continuity, hit targets and real device/browser where available. Do not call raster warp a walk cycle. Capture actual motion GIF/MP4.
 
-## 7. Release gate
+## 7. Historical scene-pilot release gate
+This section applies to full scene pilots, not individual approved Asset Lab previews. For current Asset Lab, follow root AGENTS.md and update docs/assets/index.html at https://sali5610.github.io/paperwood/assets/ only; static approved previews need not wait for complete scene/rig approval.
+
 Require approved asset hashes, static scene review, real browser evidence and motion check for changed motion, then update docs/index.html on main. One stable GitHub Pages URL. Archive old versions; no Vercel. Verify live version before claiming live. If any gate blocked, keep current demo and report exactly which gate failed. No production Hanzi/Li changes.
 
 ## Pilot record
