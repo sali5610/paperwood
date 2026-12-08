@@ -2,11 +2,15 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.46"
+  version: "2.7.47"
   status: pilot
 ---
 
 # Paperwood Art
+
+## Hẻm Hanzi retrofit Batch 3 — scene-first correction (owner accepted 2026-12-09)
+- Reject the assembled asset-first alley candidate as a visual failure: disconnected sticker-like buildings, repeated vegetation and inadequate continuous terrain/occlusion. Retain all approved master assets unchanged. Owner accepted scene-first layered environment art instead: design coherent terrain, stone paths, steps, retaining walls, courtyards and distinct open-front architecture together as bespoke static environment artwork. Reuse approved props only where perspective and contact fit. Author independent complete moving/stateful elements; maintain separate NPCs, lamps, interaction targets, real dynamic UI/progress and foreground occlusion. Never flatten dynamic content into scenery.
+- Preserve the approved mobile vertical scroll, alternating left/right/left lesson houses, shallow camera, pass-through gate and unstudied/no-NPC/unlit state. No invented currency, horizontal panorama, baked UI or text. Review clean scene art and layer boundaries before integration. Two new image generation attempts returned horizontal UI mockups, not usable clean environment art; rejected, not approved, no scene replacement or deployment. Batch 3 remains open. Do not repeat the asset-first approach or treat a concept as rigged scene art.
 
 ## Seam and subtle papercraft shadows (owner decision 2026-12-09)
 - Architecture joins must overlap on actual alpha silhouettes and share ground datum; no bright slit or shadow used to disguise a structural gap. Adjust registration/planar wall span, preserve immutable masters and clear passage.
