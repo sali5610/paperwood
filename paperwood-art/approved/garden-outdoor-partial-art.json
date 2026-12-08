@@ -1,0 +1,19 @@
+{
+  "batch": "Garden & Outdoor",
+  "approval": "Owner approved all 15 non-bridge items in latest sheet; bridge rejected",
+  "private_archive": "/Paperwood/garden-outdoor-art-approved-partial.zip",
+  "sha256": "ff339d6c36e19756b6c421dc4a0facb34eb3c0ff1e861030330b7c1046ca2b49",
+  "readback": "exact SHA256 and ZIP CRC verified",
+  "excluded": [
+    "general-bridge-001"
+  ],
+  "status": "art approved only; sprite extraction candidate; not released",
+  "pending": [
+    "stable ID reconciliation",
+    "native alpha and visual QA",
+    "well mechanical layers and vegetation rigs",
+    "placement and applicable runtime QA",
+    "approved-scope release and live verification"
+  ],
+  "feedback": "Bridge railings must attach independently to front and rear edges of walkable deck, with front railing occluding deck and visible open entry at both ends. Check real alpha through rail gaps and arch. Do not redraw approved other objects."
+}
