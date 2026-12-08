@@ -224,3 +224,7 @@ Canonical URL: https://sali5610.github.io/paperwood/assets/
 
 ## HSK01 Rig Final 06 — consolidated candidate
 - Eight source-derived clips: cap lift, bag flap, page lift/return, ribbon tails and four local rigid neck tilts. 18 exact visible partitions, 12 inferred hidden rasters, unchanged masters. Private /Paperwood/hsk01-rig-final-06-candidate.zip SHA256 fb7464ba7047126aad9e9194f7ed1fd8286cee8d1862e860303e0440d720f7f4 readback CRC/53 hashes verified. 144 isolated Chromium frames, 8 scene hide/restore cases, reset and reduced-motion sample passed; actual classroom fixture inspected. Await owner review of motion and inferred surfaces, no public release. Actual shoulder/elbow/full body, continuous cat motion, complete concealed geometry, integrated site/scene/device/live QA remain incomplete, DNS blocked. Permanent URL unchanged.
+
+
+## HSK01 Rig Final 06 — approved and integrated
+- Eight approved actions; 30 registered public preview parts, immutable native sources and candidate runtime. Approved archive dd7b4b7a0d8111836b7bdf6afbe553ee2c2beb3c2a4640b9ed89dbff938c99c5 readback CRC, 29 release hashes and embedded candidate verified. Integration f5c2f0108d65e61e7dfa643e8f448051a196e034; manifest approved/hsk01-rig-final-06.json. 96 isolated desktop/mobile adapter samples passed, existing actions retained, corrected default book route. Integrated whole-site/scene/device QA untested; live DNS blocked. Next shoulder/elbow articulation, continuous cat transition and full regression. Permanent URL unchanged.
