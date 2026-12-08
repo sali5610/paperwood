@@ -2,11 +2,15 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.41"
+  version: "2.7.42"
   status: pilot
 ---
 
 # Paperwood Art
+
+## Mandatory full-component motion gate (owner defect correction 2026-12-09)
+- Never create a moving component by simply cropping its visible pixels from a composite if any part is occluded. Author the full object, including concealed underside, interior, back, support surface, attachments and independent moving components. A front/rear mask is valid only when derived from genuinely complete geometry; it cannot stand in for missing artwork. Whole-object rigid pickup is permitted for an independently complete sprite. Keep approved composite master immutable; reauthored variants require genuine visual review.
+- Before release, isolate each movable layer and inspect its complete silhouette; remove contents, covers and stacked objects fully; verify exposed support surfaces, cavities, seams and mechanical endpoints at actual rendered intermediate and extremal states. Neutral pixel parity, alpha clipping, numerical tests and export parity cannot certify visual completeness. Explicitly quarantine incomplete actions rather than display broken animation as approved. Apply retroactively to motion assets as audited, including Market & Home 22 guarded actions; do not infer other batches have passed. Details and remaining work in WORK_STATUS.md.
 
 ## Hẻm Hanzi retrofit Batch 1 — approved camera reference (2026-12-09)
 - Owner rejected the first excessive three-quarter view and approved the revised nearly frontal classroom scene. Immutable private reference: /Paperwood/hem-hanzi-batch-01-camera-approved.png, 941×1671, 2,681,995 bytes, SHA-256 6ca60183c4befa5c1c6fe7fb03425a75a8c574cea705f3d67872e5bc17e9c202 (original and Library readback identical).
