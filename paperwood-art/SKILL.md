@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.34"
+  version: "2.7.35"
   status: pilot
 ---
 
@@ -10,6 +10,12 @@ metadata:
 
 **Delivery-first entry (2026-12-09):** Root AGENTS.md is the operational authority. Read once per session/batch; consult only relevant skill sections and status deltas, not the entire history. Directly inspect canonical private reference files for new artwork sessions. Reuse loaded references and exact-version QA evidence. Produce the assigned batch first; scope QA to changes. General, HSK rig and spatial streams have separate ownership; shared release is serialized. Public live verification failures block affected release certification, not independent private production. This entry and root AGENTS.md supersede older repetitive read/audit and unrelated blocking rules throughout this historical skill. Preserve all art, approval, master integrity and applicable QA requirements.
 
+
+## SP02 furniture local-plane registration (2026-12-09)
+- Preserve all approved V2–V4 masters and actual semantic layer registration. Match native archive hashes separately from published preview hashes; a resized or differently encoded preview is not byte-equivalent without evidence.
+- Mark visible support polygons conservatively in each native raster, including individual shelf strips. A bottom silhouette probe is not a measured ground footprint; a seat polygon is not an approved seated rig or calibrated hand contact. Keep unknown height, physical clearance and shared camera compatibility explicit. Do not enable automatic placement from local polygons alone.
+- Baked-in teacher desk accessories, card displays and static easels are not modular supports. Guard unlayered counter/stool interactions. Preserve side/endview work furniture as scene-specific until physically calibrated; evaluate laptop contact and typing forearms together, never shift one independently to satisfy a guide.
+- Inspect shared registered native layer draw lists on desktop/mobile and export without diagnostic overlays. SP02 partial evidence in WORK_STATUS.md commit 910834a9679beae8197932025377f18ac3a09b4d; no production-ready or live approval claim.
 
 ## SP01 spatial registration (2026-12-09)
 - Owner accepted SP00 larger-prop composition as the visual layout baseline; preserve relative prop/furniture sizes and anchor/footprint metadata across scene zoom. Do not shrink the props merely to make a room fit. For front facade assemblies, match roof bearing, beam and column head, ground and door threshold; use wall-owned apertures behind actual windows/frames, and project only genuinely planar floor material. Treat side-profile roofs, oblique doors and owner-rig-only leaves as guarded until matching view or rig registration is provided; never stretch or mirror to fit. Steps remain static fit until traversal geometry is evidenced. No master redraw. Full SP01 private registration/QA evidence and limitations recorded in WORK_STATUS.md commit 6f8ac6a19eedb83d6eed801843d81d5155046b10.
