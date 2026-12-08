@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.32"
+  version: "2.7.33"
   status: pilot
 ---
 
@@ -10,6 +10,10 @@ metadata:
 
 **Delivery-first entry (2026-12-09):** Root AGENTS.md is the operational authority. Read once per session/batch; consult only relevant skill sections and status deltas, not the entire history. Directly inspect canonical private reference files for new artwork sessions. Reuse loaded references and exact-version QA evidence. Produce the assigned batch first; scope QA to changes. General, HSK rig and spatial streams have separate ownership; shared release is serialized. Public live verification failures block affected release certification, not independent private production. This entry and root AGENTS.md supersede older repetitive read/audit and unrelated blocking rules throughout this historical skill. Preserve all art, approval, master integrity and applicable QA requirements.
 
+
+## Composition density and prop scale (owner feedback 2026-12-09)
+- A technically valid placement is not sufficient if props appear miniature, sparsely scattered or leave excessive dead space. Review actual rendered composition at game size. Increase nominal prop dimensions within plausible physical ranges, keep a consistent size per asset across compatible surfaces, and cluster related objects with purposeful negative space. Prefer appropriately sized and semantically relevant props over arbitrary repetition or stretching; furniture silhouettes and master artwork remain unchanged.
+- Recalculate footprints, body envelopes, heights, anchor positions and clearances whenever nominal size changes. Keep uniform raster scale, same camera, existing occlusion and shared inspector/export draw list. Do not force a large object into an unverified shelf depth, hide collisions or fill every surface indiscriminately. Review density together with viewpoint, contact and readability; no mandatory fill percentage.
 
 ## Work-package execution rule (owner decision 2026-12-09)
 - Each "Next" means execute one entire agreed major work package (or complete the already-open package) in the current turn, not just one internal step. Preserve SP00–SP07; do not create SP00.1/SP00.2-style user-facing sub-batches or artificial approval checkpoints. Audit, implementation, fixes, retries, QA and documentation are internal steps; finish all feasible work together.
