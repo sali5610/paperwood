@@ -18,3 +18,7 @@ Canonical URL: https://sali5610.github.io/paperwood/assets/
 
 ## HSK03A/B approved preview release
 - Scope: 9 groups (4 nationality props, 5 communication props), 31 preview entries including 22 layers. Three flags have independent pinned-edge wave preview; stand is static. Archives and individual hashes checked; no new master changes. Local Chromium motion harness rendered on desktop/mobile viewports, no JS errors or horizontal overflow; integrated site and physical device not tested. Pages live unavailable from container (DNS). Release commit contains catalog and runtime; verify Pages build and live independently. Next HSK03C.
+
+
+## HSK03B layer defect repair v2
+- Owner screenshot: horizontal banding on open album backing. Replaced repeated edge texture with contiguous clean source-derived paper; fixed two photo corners and the empty concealed closed-album page block. Four registered layer derivatives only; master untouched. Private delta archive verified (SHA256 2a5571bb94c2ed486035cfa32111b315f28886cf4c489a5009c4d87548bd525b). Local desktop/mobile Chromium inspector harness: correct layer/export bytes, cached preview upgrade and private preservation pass; full integrated page/live/device unverified. Patch public preview on existing main/Pages URL. No animation change. Next: verify live and continue authorized asset scope.
