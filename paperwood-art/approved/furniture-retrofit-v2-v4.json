@@ -1,0 +1,1130 @@
+{
+  "status": "owner approved V2–V4 in current chat",
+  "archives": {
+    "2": "9acdb71784fa1665a19d540eea78b2780d23463d1539294237f00498b2ff3022",
+    "3": "195083b06965a9c39311928169ae8c3328cf37cdf4ebfe35ffc0c4bfe4bc742b",
+    "4": "d3f1ce1db3e9d6f4d6bbf6f307e5bc9656e1542826d226eec799bbfd941e0021"
+  },
+  "assets": [
+    {
+      "id": "chair-001",
+      "masterSha256": "f08f02195993778a7001f0b2f56170b62401dc8c9501c97600e3cd7c10c00266",
+      "nativeSize": [
+        206,
+        309
+      ],
+      "parts": [
+        {
+          "file": "chair-001--backrest.webp",
+          "previewSha256": "d627947193e553b36e35fc1301304cfd951ab7a1825d9e6738ce763815c7b0c2",
+          "size": [
+            206,
+            309
+          ]
+        },
+        {
+          "file": "chair-001--rear-leg-left.webp",
+          "previewSha256": "7fec8d1a15b4918bb77fd9592b096e253fe79460e09d6140c70366e298f1f4c1",
+          "size": [
+            206,
+            309
+          ]
+        },
+        {
+          "file": "chair-001--rear-leg-right.webp",
+          "previewSha256": "5ee075c5c23983a900775ca2c77c19fa7a95da028cd58567aa17097ffff08114",
+          "size": [
+            206,
+            309
+          ]
+        },
+        {
+          "file": "chair-001--crossbar.webp",
+          "previewSha256": "5e92f1906f4e936592da8c76611229dbcc46d019497fbf079f24fb970e1722be",
+          "size": [
+            206,
+            309
+          ]
+        },
+        {
+          "file": "chair-001--front-leg-left.webp",
+          "previewSha256": "2dda305fdfca462378b3b3cf23461b4ea33ac00a98494a0ae7c539570cb4afbe",
+          "size": [
+            206,
+            309
+          ]
+        },
+        {
+          "file": "chair-001--front-leg-right.webp",
+          "previewSha256": "3a93973735014f7acd6f8bf77a0a20ab7eb75e061eb130d60bf36dd64f09761c",
+          "size": [
+            206,
+            309
+          ]
+        },
+        {
+          "file": "chair-001--seat.webp",
+          "previewSha256": "3aaa935c74f055be96cdee1bd14bbf9e050a74e914cc558189a96fb464294891",
+          "size": [
+            206,
+            309
+          ]
+        },
+        {
+          "file": "chair-001--seat-front-edge.webp",
+          "previewSha256": "b3dbec4b17298b5c2e0bb8176da49798a8a3c23fb60150492bc5ce12660e51b0",
+          "size": [
+            206,
+            309
+          ]
+        }
+      ],
+      "masterPreviewSha256": "fd219e54edfc5e61417960c86117369072a36cb08a4bb010987c2805d4482e00"
+    },
+    {
+      "id": "table-001",
+      "masterSha256": "feafaf3a878d29574929f5d1088b22072fa3d7d7bf31273730cbbb93d390b078",
+      "nativeSize": [
+        490,
+        275
+      ],
+      "parts": [
+        {
+          "file": "table-001--rear-leg-left.webp",
+          "previewSha256": "185641e8a7e217372ad67f720e0a8be029c94a977f6b737fd66aa2156d3e4572",
+          "size": [
+            490,
+            275
+          ]
+        },
+        {
+          "file": "table-001--rear-leg-right.webp",
+          "previewSha256": "308b58b6be756b5793a3440e6ac245be140ae7f8286dc7812003f403fe92d67b",
+          "size": [
+            490,
+            275
+          ]
+        },
+        {
+          "file": "table-001--crossbar.webp",
+          "previewSha256": "774dedfd9c284365ce8c2c7861ec449a0dbbe530f0a5d997fa07f144758cedb9",
+          "size": [
+            490,
+            275
+          ]
+        },
+        {
+          "file": "table-001--front-leg-left.webp",
+          "previewSha256": "39a4a001557390b17ca7e386b1d478f7163deaaf9108852fe02058c39feaadca",
+          "size": [
+            490,
+            275
+          ]
+        },
+        {
+          "file": "table-001--front-leg-right.webp",
+          "previewSha256": "78922a3e9e8cc8ddb59ae77cd3f930bf7a01ece6b908b24763d957e3fccb88a0",
+          "size": [
+            490,
+            275
+          ]
+        },
+        {
+          "file": "table-001--apron.webp",
+          "previewSha256": "0f6399ddd401ff7d64c8305c373b9df4e26a68e34eb2bb54aca45694e7aa80ba",
+          "size": [
+            490,
+            275
+          ]
+        },
+        {
+          "file": "table-001--tabletop.webp",
+          "previewSha256": "94996f30df747d279aba738921b4888049865e05e0f91dea18a1e1446a53d4ea",
+          "size": [
+            490,
+            275
+          ]
+        },
+        {
+          "file": "table-001--tabletop-front-edge.webp",
+          "previewSha256": "c15d29ac74d74305956f5b1784e2c007bf5cedb7bd84d6529be9683625ca3f28",
+          "size": [
+            490,
+            275
+          ]
+        }
+      ],
+      "masterPreviewSha256": "57cfcdc79a8c7830ddb4425cbe9e0e81e26769669211cf1576edd5bdaafb1aa2"
+    },
+    {
+      "id": "counter-001",
+      "masterSha256": "693e0c2deb14d36d4ccbbd8cae03a0d698c79d6f9630ce072790ecdc8f090b3f",
+      "nativeSize": [
+        591,
+        275
+      ],
+      "parts": [
+        {
+          "file": "counter-001--front-panel.webp",
+          "previewSha256": "494dc0f5bee814f321f9f15987ed51ee010a27fb2e492a0393d28fd318edf1e7",
+          "size": [
+            591,
+            275
+          ]
+        },
+        {
+          "file": "counter-001--left-post.webp",
+          "previewSha256": "fa6a8a227b11c85ca1eea78797777a424732b552ea68eb5dd3fc206f3ac59028",
+          "size": [
+            591,
+            275
+          ]
+        },
+        {
+          "file": "counter-001--right-post.webp",
+          "previewSha256": "2f628afdeb165df78247acf574ddac13e5a66a7b37880b907c922018618d9169",
+          "size": [
+            591,
+            275
+          ]
+        },
+        {
+          "file": "counter-001--bottom-rail.webp",
+          "previewSha256": "987c9456f8643d470b388b0c4ac2619fc92e817e639903bf684a4eba4f99bb1d",
+          "size": [
+            591,
+            275
+          ]
+        },
+        {
+          "file": "counter-001--apron.webp",
+          "previewSha256": "dc15e422e72522d2b0e5446d04f5f87b8f39b2d82bbf544a8bedbaeb780cc433",
+          "size": [
+            591,
+            275
+          ]
+        },
+        {
+          "file": "counter-001--countertop.webp",
+          "previewSha256": "022229e6778e047a9de004906f178ab9e4578fbfb53b80d68e2a7dfa65ce04b2",
+          "size": [
+            591,
+            275
+          ]
+        },
+        {
+          "file": "counter-001--countertop-front-edge.webp",
+          "previewSha256": "7d6833ddb8c288a4129ab42649747a06a5a04b6fb517a816f8b2f66cac4a94aa",
+          "size": [
+            591,
+            275
+          ]
+        }
+      ],
+      "masterPreviewSha256": "8060f9994a84c08d7f5c2667cc6105d3511aa9d136c1a2a2361d9043acf1851b"
+    },
+    {
+      "id": "shelf-001",
+      "masterSha256": "c3a1500d826ad9a75ff72875735dbdd6522259258e021a23f0a3fc1331301b4e",
+      "nativeSize": [
+        379,
+        404
+      ],
+      "parts": [
+        {
+          "file": "shelf-001--back-panel.webp",
+          "previewSha256": "7d3fd4070bb4fb9a8b1a71d80cc389b7a831dad0c213dbbb6589f215705c8361",
+          "size": [
+            379,
+            404
+          ]
+        },
+        {
+          "file": "shelf-001--shelf-1.webp",
+          "previewSha256": "335c8689b3890d37ecfb034050728d725ed9d68c7727716f50d22234411b81fe",
+          "size": [
+            379,
+            404
+          ]
+        },
+        {
+          "file": "shelf-001--shelf-1-front-edge.webp",
+          "previewSha256": "0c51d5fc800f2cbfe1fc63d045516b7721b38ec08a08d55f24c1beb8887d3f30",
+          "size": [
+            379,
+            404
+          ]
+        },
+        {
+          "file": "shelf-001--shelf-2.webp",
+          "previewSha256": "ceae6aead6b23351e752480bdebbe2b04750403a4fcd2df29489e4a6f4eaceb9",
+          "size": [
+            379,
+            404
+          ]
+        },
+        {
+          "file": "shelf-001--shelf-2-front-edge.webp",
+          "previewSha256": "f0cd561ff16e11976765a2ba2c2b3279e99f70569c9c90afefd8b03a238073f4",
+          "size": [
+            379,
+            404
+          ]
+        },
+        {
+          "file": "shelf-001--shelf-3.webp",
+          "previewSha256": "b78beb532a1031034cd8b677c75283ae6f986fd0307df7fc8914e7456fcffc99",
+          "size": [
+            379,
+            404
+          ]
+        },
+        {
+          "file": "shelf-001--shelf-3-front-edge.webp",
+          "previewSha256": "c7ab4c2353d286735a7f679f031a1a3be1f95d81aedb7563ccfad4305da26b8a",
+          "size": [
+            379,
+            404
+          ]
+        },
+        {
+          "file": "shelf-001--shelf-4.webp",
+          "previewSha256": "7e589f6c20432f9be6f5ee962123f915c97456e2ad6f22259696147b7b15f99c",
+          "size": [
+            379,
+            404
+          ]
+        },
+        {
+          "file": "shelf-001--shelf-4-front-edge.webp",
+          "previewSha256": "fdbc720a737342fabec0f728b13137085c6b93149f5306692a90a074241433c6",
+          "size": [
+            379,
+            404
+          ]
+        },
+        {
+          "file": "shelf-001--left-upright.webp",
+          "previewSha256": "c3ef6f8b2df92a9440cc6e343faa7e8e93ff1ba72a7df3a7f77cbc6f32155f4f",
+          "size": [
+            379,
+            404
+          ]
+        },
+        {
+          "file": "shelf-001--right-upright.webp",
+          "previewSha256": "7c125a161a45a894a0d863ad0047c349534bc57edd268037f456d45a054fd82f",
+          "size": [
+            379,
+            404
+          ]
+        },
+        {
+          "file": "shelf-001--top-cap.webp",
+          "previewSha256": "e5c7db5c107d8da07e8d65e726f1d9aa43ced7abab5b415c6ad6c5969e77c3a5",
+          "size": [
+            379,
+            404
+          ]
+        }
+      ],
+      "masterPreviewSha256": "129866f54c70624e546ee96903b579875b076050f3b18dff085439c390c35968"
+    },
+    {
+      "id": "hsk01-chair-b",
+      "masterSha256": "7ade94629d955b19e12cdbff262d4add79460b184bfcc360945c4627a7a63042",
+      "nativeSize": [
+        368,
+        574
+      ],
+      "parts": [
+        {
+          "file": "hsk01-chair-b--backrest.webp",
+          "previewSha256": "c9662be789e8405be9c52e3ca970eef58376021ceffc3af55f203f9c47071cf5",
+          "size": [
+            368,
+            574
+          ]
+        },
+        {
+          "file": "hsk01-chair-b--rear-leg-left.webp",
+          "previewSha256": "77790b2e6cb605133ec4d07abb053dd8df2942af9cb54f9597d9986b0b51f455",
+          "size": [
+            368,
+            574
+          ]
+        },
+        {
+          "file": "hsk01-chair-b--rear-leg-right.webp",
+          "previewSha256": "0c732856bdf1f39f3fd88fb7a835dc70facdb8517717eca60d99648193bfabd3",
+          "size": [
+            368,
+            574
+          ]
+        },
+        {
+          "file": "hsk01-chair-b--crossbar.webp",
+          "previewSha256": "3d3258ef18ea036777f81e0fbab221f7bfaa8d746c340c46b22e6d0eff1ff1c1",
+          "size": [
+            368,
+            574
+          ]
+        },
+        {
+          "file": "hsk01-chair-b--front-leg-left.webp",
+          "previewSha256": "6509938e5460595c0a776a17c686f430a66a7b6c526c63e3261fa92951dbb57d",
+          "size": [
+            368,
+            574
+          ]
+        },
+        {
+          "file": "hsk01-chair-b--front-leg-right.webp",
+          "previewSha256": "c69bd0eda2b6457da3129889790e32a7fe0a89e4e84ec9c218a1cb0ca456c9fe",
+          "size": [
+            368,
+            574
+          ]
+        },
+        {
+          "file": "hsk01-chair-b--seat.webp",
+          "previewSha256": "b0dc8ef15245ad251bee073ca29c560ca6b7a20d241d7cdb5b49cd969837a0bb",
+          "size": [
+            368,
+            574
+          ]
+        },
+        {
+          "file": "hsk01-chair-b--seat-front-edge.webp",
+          "previewSha256": "0a95ef8fc176a69d89b20a1afe06d31a9e8b514249d837caf623c3789f984ddf",
+          "size": [
+            368,
+            574
+          ]
+        }
+      ],
+      "masterPreviewSha256": "47169417d124659000ccf30bf3c1a061d0bc33fd3595eece0ac333c3e3d48290"
+    },
+    {
+      "id": "hsk01-desk-b",
+      "masterSha256": "d2a5d9c78d319a49b9bc8268caedc84d70b8572ccd715d10ea5575200f053d90",
+      "nativeSize": [
+        619,
+        520
+      ],
+      "parts": [
+        {
+          "file": "hsk01-desk-b--rear-leg-left.webp",
+          "previewSha256": "1319288061ac81a04a7db9acd48a3518f4b37887940a0f89f1e5afc8ca166ee1",
+          "size": [
+            600,
+            504
+          ]
+        },
+        {
+          "file": "hsk01-desk-b--rear-leg-right.webp",
+          "previewSha256": "8657f87dee9c6878c526a3f7d5108f17f5d2ad39fc3ec739218fdd454f5d06fb",
+          "size": [
+            600,
+            504
+          ]
+        },
+        {
+          "file": "hsk01-desk-b--crossbar.webp",
+          "previewSha256": "8798c050a7e9d47b6db81ad8b946cc34af66a19cf726545aac4a8a8aa9ff9a58",
+          "size": [
+            600,
+            504
+          ]
+        },
+        {
+          "file": "hsk01-desk-b--front-leg-left.webp",
+          "previewSha256": "ec54796e9294c1168d839ffcfbd4be36acf4a3eaf1d110b6a556e4afb7269a78",
+          "size": [
+            600,
+            504
+          ]
+        },
+        {
+          "file": "hsk01-desk-b--front-leg-right.webp",
+          "previewSha256": "0a676458f31f81471216d84c61e588198f0df605debb57aa29616dfd256fac00",
+          "size": [
+            600,
+            504
+          ]
+        },
+        {
+          "file": "hsk01-desk-b--apron.webp",
+          "previewSha256": "86274c0ce1988d7b3f4c038a3f0ff2f965c0ba280daa9e95ab14e3a32e083876",
+          "size": [
+            600,
+            504
+          ]
+        },
+        {
+          "file": "hsk01-desk-b--tabletop.webp",
+          "previewSha256": "a7567976eb781f4f253b686db8a67600719a59a1d90b6aff321a97636e25b80a",
+          "size": [
+            600,
+            504
+          ]
+        },
+        {
+          "file": "hsk01-desk-b--tabletop-front-edge.webp",
+          "previewSha256": "d93306e77fb04342657c19c0994c3b9bdee34ecf09f69b74ac5e49359c119fc3",
+          "size": [
+            600,
+            504
+          ]
+        }
+      ],
+      "masterPreviewSha256": "f9bc88448899d3cbdcfe24f2f8d62c75efc46283bafbcd8221736132b852254f"
+    },
+    {
+      "id": "hsk01-shelf",
+      "masterSha256": "d1df0cc3dc262c8ecb5ce9f024f04823aafffb20f16b09bb94cb19141eab3daf",
+      "nativeSize": [
+        486,
+        698
+      ],
+      "parts": [
+        {
+          "file": "hsk01-shelf--back-panel.webp",
+          "previewSha256": "39af95aa6a0063ef7b6686f980c93ff0faf9229e38ccced76482af57e14d50ec",
+          "size": [
+            418,
+            600
+          ]
+        },
+        {
+          "file": "hsk01-shelf--shelf-1.webp",
+          "previewSha256": "060bfd6184162349200a62cb8b7847b333fdc2b9c8a36f301f35c2e8f9a30770",
+          "size": [
+            418,
+            600
+          ]
+        },
+        {
+          "file": "hsk01-shelf--shelf-1-front-edge.webp",
+          "previewSha256": "c9b8783a3280cbc883ccee53b205ab3ba2214625f7a61f1241c22c4472cd19f2",
+          "size": [
+            418,
+            600
+          ]
+        },
+        {
+          "file": "hsk01-shelf--shelf-2.webp",
+          "previewSha256": "7fe095fa083b6ea436bbf16c369aaee5224de5ac47b0c6b3f5a3da3cd08233bd",
+          "size": [
+            418,
+            600
+          ]
+        },
+        {
+          "file": "hsk01-shelf--shelf-2-front-edge.webp",
+          "previewSha256": "0c5f161a11f5d8a2fc6cc37e8d12f973615c8caf1a9efb4d1a9894837383b326",
+          "size": [
+            418,
+            600
+          ]
+        },
+        {
+          "file": "hsk01-shelf--shelf-3.webp",
+          "previewSha256": "7549d6a4c9088f85763005302b362b1671c888042befa20ef8ce2c03ebe7883e",
+          "size": [
+            418,
+            600
+          ]
+        },
+        {
+          "file": "hsk01-shelf--shelf-3-front-edge.webp",
+          "previewSha256": "b8fe742b4b4b31d1a8e52eb0ef11676b05ebf098c42d51a8f593e3a5f2e5d2b7",
+          "size": [
+            418,
+            600
+          ]
+        },
+        {
+          "file": "hsk01-shelf--left-upright.webp",
+          "previewSha256": "42ab7a8ae962c5d8fec115dfd2f04a4368b54d7a79cc989a9ae6a05851cf27b5",
+          "size": [
+            418,
+            600
+          ]
+        },
+        {
+          "file": "hsk01-shelf--right-upright.webp",
+          "previewSha256": "a507b22f360ccae9f43e61735c993cc8601d0d99c2502c569f665a6cbf7cfac8",
+          "size": [
+            418,
+            600
+          ]
+        },
+        {
+          "file": "hsk01-shelf--top-cap.webp",
+          "previewSha256": "7a7bb406350a34d5c9eb4d828f6bed49bfb25da0d145395e789246ac02da5029",
+          "size": [
+            418,
+            600
+          ]
+        }
+      ],
+      "masterPreviewSha256": "9b229ea55734a77f369a647135d5a8a8e57792c39db4dd9423d67144d57a3e27"
+    },
+    {
+      "id": "hsk03-work-chair",
+      "masterSha256": "15e408fd76742079f3cdd84a025555305d1938120cb3f212c65209e62dd0918f",
+      "nativeSize": [
+        346,
+        613
+      ],
+      "parts": [
+        {
+          "file": "hsk03-work-chair--backrest.webp",
+          "previewSha256": "541a583cbf48d947a2d8c58933ec5ecd1b97ba286c6515c26850b842b34896e4",
+          "size": [
+            339,
+            600
+          ]
+        },
+        {
+          "file": "hsk03-work-chair--far-rear-leg.webp",
+          "previewSha256": "0b0735751e5c572808469185ae674f566d0459dec1c7ff6c83cb0b5b6ae9ea08",
+          "size": [
+            339,
+            600
+          ]
+        },
+        {
+          "file": "hsk03-work-chair--far-front-leg.webp",
+          "previewSha256": "61a99a322b868984cc0b50a3fc9e29e20b0f3dcfc3f177c9be2b51018d750259",
+          "size": [
+            339,
+            600
+          ]
+        },
+        {
+          "file": "hsk03-work-chair--far-crossbar.webp",
+          "previewSha256": "4004b3458bc8801ad5e57d7e430ed69bffa9093e881a7932d632fda665b69da8",
+          "size": [
+            339,
+            600
+          ]
+        },
+        {
+          "file": "hsk03-work-chair--near-rear-leg.webp",
+          "previewSha256": "21a77da85c025a65a0e8d7aaccd7eae4de68bb8bdaf231db7de30866fbb4d9ea",
+          "size": [
+            339,
+            600
+          ]
+        },
+        {
+          "file": "hsk03-work-chair--near-front-leg.webp",
+          "previewSha256": "8696a92d9f3d966c2f74de38f91af6a527e356fcbf6304ce9a03937e36371238",
+          "size": [
+            339,
+            600
+          ]
+        },
+        {
+          "file": "hsk03-work-chair--near-crossbar.webp",
+          "previewSha256": "c99ebd9c1d615cd07c4cc6d23e32a00122559948ab1674f8b52defb56b8922bf",
+          "size": [
+            339,
+            600
+          ]
+        },
+        {
+          "file": "hsk03-work-chair--seat.webp",
+          "previewSha256": "13a299eaf7800380fdeca1a3daa44b8644b2f16c2c1dfebad978d486017258a3",
+          "size": [
+            339,
+            600
+          ]
+        },
+        {
+          "file": "hsk03-work-chair--seat-front-edge.webp",
+          "previewSha256": "89f9a9899d5e2c9790cdc117b301d8e5c7ae4205e0435a64737dea24ab9dd891",
+          "size": [
+            339,
+            600
+          ]
+        }
+      ],
+      "masterPreviewSha256": "63935c2c3472cb92eee8fbf487873616a90b1bb0adbd47206f0ab11b560b75b5"
+    },
+    {
+      "id": "hsk03-work-desk",
+      "masterSha256": "9e88522bf54261d55a7bcab550947e23bc10e5d905499d89a011ba6a51231996",
+      "nativeSize": [
+        802,
+        535
+      ],
+      "parts": [
+        {
+          "file": "hsk03-work-desk--rear-leg-left.webp",
+          "previewSha256": "7ee3aa90570049a8bf2913acea08e4d136d28670b41539a851db01d2cfe330da",
+          "size": [
+            600,
+            400
+          ]
+        },
+        {
+          "file": "hsk03-work-desk--rear-leg-right.webp",
+          "previewSha256": "f99f3132d758b2dd9b9e221b348215a4ba3a4f276c1e475f8bf363cb178879a1",
+          "size": [
+            600,
+            400
+          ]
+        },
+        {
+          "file": "hsk03-work-desk--left-brace.webp",
+          "previewSha256": "44d3596ae11e5dca99fa47f52ee00156f52c3986df05ccbbf9db70ce559e8c6f",
+          "size": [
+            600,
+            400
+          ]
+        },
+        {
+          "file": "hsk03-work-desk--right-brace.webp",
+          "previewSha256": "d0fd19abd6109789bcbf29a53c92d0161f2740338efa9f0e76f54584253fb99a",
+          "size": [
+            600,
+            400
+          ]
+        },
+        {
+          "file": "hsk03-work-desk--front-leg-left.webp",
+          "previewSha256": "f7dbccb6adec44548bbf9c9cdc4945d9975776400ded2eda328b5d22f1eda8eb",
+          "size": [
+            600,
+            400
+          ]
+        },
+        {
+          "file": "hsk03-work-desk--front-leg-right.webp",
+          "previewSha256": "e73cde984612260bb12f77703f01b7731fe7a6de9463cb347bd0221291361687",
+          "size": [
+            600,
+            400
+          ]
+        },
+        {
+          "file": "hsk03-work-desk--apron.webp",
+          "previewSha256": "8c33115862a806b27b3156e50e1e0fcaceddfdb5a1131f3a29def4a92ac43092",
+          "size": [
+            600,
+            400
+          ]
+        },
+        {
+          "file": "hsk03-work-desk--tabletop.webp",
+          "previewSha256": "171db330f68b168e7ff592942be209c89336eb72579a7fa098433f29ff109133",
+          "size": [
+            600,
+            400
+          ]
+        },
+        {
+          "file": "hsk03-work-desk--tabletop-front-edge.webp",
+          "previewSha256": "a4e7131f8412deea28ced1635141c2cb598c2692be88efb5ae93c3ed69a931cd",
+          "size": [
+            600,
+            400
+          ]
+        }
+      ],
+      "masterPreviewSha256": "1c015a7639ce2b2bd262e94ef52aec6d14983c10cae6accfac56c857d601f220"
+    },
+    {
+      "id": "hsk01-chair-a",
+      "masterSha256": "58a540b36b985410753c4d5d95e2f8f2a96a704d278879833da92ae5960059e7",
+      "nativeSize": [
+        62,
+        113
+      ],
+      "parts": [
+        {
+          "file": "hsk01-chair-a--backrest.webp",
+          "previewSha256": "264c51399b671dda7f3d3199821fc7dd60652644ec9706a927e3ec3fd36271f1",
+          "size": [
+            62,
+            113
+          ]
+        },
+        {
+          "file": "hsk01-chair-a--rear-leg-left.webp",
+          "previewSha256": "8bc6228777b73b2cd043a70b6af54ff0c244f3d82572d32dd166090ca12dc236",
+          "size": [
+            62,
+            113
+          ]
+        },
+        {
+          "file": "hsk01-chair-a--rear-leg-right.webp",
+          "previewSha256": "4369e6a68d685407d692d39432f895c1d4bf1cb0ef04ae3e46b7ae6a25b9d61d",
+          "size": [
+            62,
+            113
+          ]
+        },
+        {
+          "file": "hsk01-chair-a--crossbar.webp",
+          "previewSha256": "87c1d099aa2fc81223d97e723c35942b234199c3e4a608413e01e852aac9ad64",
+          "size": [
+            62,
+            113
+          ]
+        },
+        {
+          "file": "hsk01-chair-a--front-leg-left.webp",
+          "previewSha256": "91bd4cd7296a735171abea127fdbc7c8bf51c3ada52ab568a766215f03da2897",
+          "size": [
+            62,
+            113
+          ]
+        },
+        {
+          "file": "hsk01-chair-a--front-leg-right.webp",
+          "previewSha256": "fa37f8a320d31f7fc58e14ea7508067012a895bc4c3c277ec732f8935f4c4b2c",
+          "size": [
+            62,
+            113
+          ]
+        },
+        {
+          "file": "hsk01-chair-a--seat.webp",
+          "previewSha256": "53ac7885a0037c9b4b643575442ed5a6fae40f373e8a71968c8a4314a3f80d0e",
+          "size": [
+            62,
+            113
+          ]
+        },
+        {
+          "file": "hsk01-chair-a--seat-front-edge.webp",
+          "previewSha256": "a291b788105663650f6d589b8567317cd23c47081ba2eecc11970af947218d07",
+          "size": [
+            62,
+            113
+          ]
+        }
+      ],
+      "masterPreviewSha256": "e7cf31641e9595af990e87b8948482505f6622d01e752effbc927b66ee7d2411"
+    },
+    {
+      "id": "hsk01-desk-a",
+      "masterSha256": "ae0679a6a633e464a89a9ca788c2cb1d0f8937fcf5386792bed6c62d885818be",
+      "nativeSize": [
+        81,
+        105
+      ],
+      "parts": [
+        {
+          "file": "hsk01-desk-a--rear-leg-left.webp",
+          "previewSha256": "ef0b58b0af842f84de32862c934082b6b6c92512b29ad84e839c509b9570c812",
+          "size": [
+            81,
+            105
+          ]
+        },
+        {
+          "file": "hsk01-desk-a--rear-leg-right.webp",
+          "previewSha256": "a4a56c941260534152bb3ae2fc0009d261f5dec25f8869ec42b98b2db27322e8",
+          "size": [
+            81,
+            105
+          ]
+        },
+        {
+          "file": "hsk01-desk-a--crossbar.webp",
+          "previewSha256": "9b6601e15620b62afd39570cc9fd639f7119986d380646de2c34b19ebdcde4f4",
+          "size": [
+            81,
+            105
+          ]
+        },
+        {
+          "file": "hsk01-desk-a--front-leg-left.webp",
+          "previewSha256": "e812037121587036baff9923b88979effd62696b9c1102cae540228df6d3c77d",
+          "size": [
+            81,
+            105
+          ]
+        },
+        {
+          "file": "hsk01-desk-a--front-leg-right.webp",
+          "previewSha256": "16438a866f370a6f63efd7179b19943ce83e7e1da1fc5f1d7a31f1244819a69b",
+          "size": [
+            81,
+            105
+          ]
+        },
+        {
+          "file": "hsk01-desk-a--apron.webp",
+          "previewSha256": "d93562dbaa2231374aefe8ea9bf76451f53135e3490a9d16d06a940fba201f9b",
+          "size": [
+            81,
+            105
+          ]
+        },
+        {
+          "file": "hsk01-desk-a--tabletop.webp",
+          "previewSha256": "436c32f3f2a9e6e0eaacda30fedf36359a096ddae30babbf93b9c80ffbc782a4",
+          "size": [
+            81,
+            105
+          ]
+        },
+        {
+          "file": "hsk01-desk-a--tabletop-front-edge.webp",
+          "previewSha256": "70f44d02d5b60ccad42b87efbd3e9edea94a592fa15c464c5d4bd44e580ecb9d",
+          "size": [
+            81,
+            105
+          ]
+        }
+      ],
+      "masterPreviewSha256": "2bf893ca3271e332ed2512bd7898969394527f1666ffe341ada87570e053b9fd"
+    },
+    {
+      "id": "hsk01-teacher-desk-clean-candidate",
+      "masterSha256": "240ed188f558bf534068a8801bef701729a7a08e9ae7eb9f8d144a06c728b95d",
+      "nativeSize": [
+        950,
+        475
+      ],
+      "parts": [
+        {
+          "file": "hsk01-teacher-desk-clean-candidate--rear-leg-left.webp",
+          "previewSha256": "9f4a371b9b677586dbb2f18510618f8040d13c422dac8bf4e534b071788590bc",
+          "size": [
+            600,
+            300
+          ]
+        },
+        {
+          "file": "hsk01-teacher-desk-clean-candidate--rear-leg-right.webp",
+          "previewSha256": "9efe10108d0be08176a71db59a31068e0855cf93f249111c1487192a583d949e",
+          "size": [
+            600,
+            300
+          ]
+        },
+        {
+          "file": "hsk01-teacher-desk-clean-candidate--modesty-panel.webp",
+          "previewSha256": "4275f955283799abe856cb1628905d7d0e03ed8a9d84d9eb3e8dd26d25b1eaac",
+          "size": [
+            600,
+            300
+          ]
+        },
+        {
+          "file": "hsk01-teacher-desk-clean-candidate--apron.webp",
+          "previewSha256": "9c9ec7c2bf12a678714704adc294bc620b038539afebc4cbfdb94fe51b99ab95",
+          "size": [
+            600,
+            300
+          ]
+        },
+        {
+          "file": "hsk01-teacher-desk-clean-candidate--front-leg-left.webp",
+          "previewSha256": "d20af9379c0a4d35061899faa4837387a979c685bdc626edf408ab2a7924557f",
+          "size": [
+            600,
+            300
+          ]
+        },
+        {
+          "file": "hsk01-teacher-desk-clean-candidate--front-leg-right.webp",
+          "previewSha256": "128e43a58a658013c2916608c7ea4c8b5b7732739db96847c0ef92935f470c62",
+          "size": [
+            600,
+            300
+          ]
+        },
+        {
+          "file": "hsk01-teacher-desk-clean-candidate--tabletop.webp",
+          "previewSha256": "2e1f0dc0d3e4d165fc67ea3e7e7c20e1b488436037e0594762d1de3e96ba2369",
+          "size": [
+            600,
+            300
+          ]
+        },
+        {
+          "file": "hsk01-teacher-desk-clean-candidate--tabletop-front-edge.webp",
+          "previewSha256": "437fdfa256cdf6b10490e67742537b800acd7502fa750cbcd10fb00ecd51f8a7",
+          "size": [
+            600,
+            300
+          ]
+        }
+      ],
+      "masterPreviewSha256": "da3a6358229cd201c4f0376167df45b4128b3be77dac6975423fc37d756210f6"
+    },
+    {
+      "id": "hsk03-work-chair-side-candidate",
+      "masterSha256": "1b6b38bccb15bd67983b6fa693ef6bfa205ffdbcf2c198b21b1aa835718b5a3f",
+      "nativeSize": [
+        350,
+        548
+      ],
+      "parts": [
+        {
+          "file": "hsk03-work-chair-side-candidate--far-rear-upright.webp",
+          "previewSha256": "5e56e2beffba2c3b274b14cd7e1f18bb7864292fcfa4291e0cc00d482d8f4253",
+          "size": [
+            350,
+            548
+          ]
+        },
+        {
+          "file": "hsk03-work-chair-side-candidate--far-front-leg.webp",
+          "previewSha256": "aae1e51c1a635ef63e30789625ebc6ce5ce8a898f68d9aabe9143357e9e95e34",
+          "size": [
+            350,
+            548
+          ]
+        },
+        {
+          "file": "hsk03-work-chair-side-candidate--near-rear-upright.webp",
+          "previewSha256": "6ac04fe8b02856d26bd2762b69a213ddbce3d135df5d7e6605a805b88478aaab",
+          "size": [
+            350,
+            548
+          ]
+        },
+        {
+          "file": "hsk03-work-chair-side-candidate--backrest.webp",
+          "previewSha256": "56def8c22cc22b4b213b7454777e0e230d96824ca316a2a1745f5a1a23db199a",
+          "size": [
+            350,
+            548
+          ]
+        },
+        {
+          "file": "hsk03-work-chair-side-candidate--seat-apron.webp",
+          "previewSha256": "c608c861c11816ff418dcce00589a37002c9b2f2776be3149026b73acc29c9c2",
+          "size": [
+            350,
+            548
+          ]
+        },
+        {
+          "file": "hsk03-work-chair-side-candidate--seat.webp",
+          "previewSha256": "769ce6832ea0552a4c744e28fbeed1a46d17202f5ba1bbd203eb72e9bddc1877",
+          "size": [
+            350,
+            548
+          ]
+        },
+        {
+          "file": "hsk03-work-chair-side-candidate--seat-front-edge.webp",
+          "previewSha256": "c9d2edb40aef126b7d55d88723a89420e6b695b3416a2862e1e971dd399308f9",
+          "size": [
+            350,
+            548
+          ]
+        },
+        {
+          "file": "hsk03-work-chair-side-candidate--near-front-leg.webp",
+          "previewSha256": "d84e57b37cfd7645e04c42e585a16e16fab81b38dec925520cb7d88c1560b558",
+          "size": [
+            350,
+            548
+          ]
+        }
+      ],
+      "masterPreviewSha256": "2ed3a7a5e2141d2ea34d502c916b00c0f5958d86995bee6871e728655e32f434"
+    },
+    {
+      "id": "hsk03-work-desk-endview-candidate",
+      "masterSha256": "7ed83b4471810d1d718b1ba8fbd40c3da97bbe63f210e39202414f2768edc9e6",
+      "nativeSize": [
+        946,
+        997
+      ],
+      "parts": [
+        {
+          "file": "hsk03-work-desk-endview-candidate--far-leg-left.webp",
+          "previewSha256": "ee6635073d32607745694ed9d154336e588bf529d398b491fec673cbed922cf5",
+          "size": [
+            569,
+            600
+          ]
+        },
+        {
+          "file": "hsk03-work-desk-endview-candidate--far-leg-right.webp",
+          "previewSha256": "c9167f2c58732dc1cb9d8db06b24eb0ebdc3b8f73a4bf9808d3536406a72d12e",
+          "size": [
+            569,
+            600
+          ]
+        },
+        {
+          "file": "hsk03-work-desk-endview-candidate--side-apron.webp",
+          "previewSha256": "40532896e19cbd78699ffe9b4f53bee675f80ecd6607aca61f862eb45fd48c81",
+          "size": [
+            569,
+            600
+          ]
+        },
+        {
+          "file": "hsk03-work-desk-endview-candidate--near-apron.webp",
+          "previewSha256": "5f2fc5b0632d9c2bd56b6dfbb0835ccbc66965a4e5155ac6d5492cd58798deda",
+          "size": [
+            569,
+            600
+          ]
+        },
+        {
+          "file": "hsk03-work-desk-endview-candidate--near-leg-left.webp",
+          "previewSha256": "7f29fe4c9f39a7f87b660528461d5b0a316b3b19c91363997507b21266ebf16f",
+          "size": [
+            569,
+            600
+          ]
+        },
+        {
+          "file": "hsk03-work-desk-endview-candidate--near-leg-right.webp",
+          "previewSha256": "d541398ee21cf3a8c398e591c70526cd2f045abe8c6173812ea5499f02871e4d",
+          "size": [
+            569,
+            600
+          ]
+        },
+        {
+          "file": "hsk03-work-desk-endview-candidate--tabletop.webp",
+          "previewSha256": "9f750ec4428dc443a89f327c7f4270a6a74d3929b6044cf8bfe1420f17a40218",
+          "size": [
+            569,
+            600
+          ]
+        },
+        {
+          "file": "hsk03-work-desk-endview-candidate--near-edge.webp",
+          "previewSha256": "cee0f169030c862d95cebe65972e3b0d0129538492a82260b1fe692b49a0ce50",
+          "size": [
+            569,
+            600
+          ]
+        },
+        {
+          "file": "hsk03-work-desk-endview-candidate--side-edge.webp",
+          "previewSha256": "12f38865d0d2d69a05fc1b39013b1560dd117fd3d97c89eac2eb0c3e8e9ab38e",
+          "size": [
+            569,
+            600
+          ]
+        }
+      ],
+      "masterPreviewSha256": "990911170f7fc8931d60ec953a222ae9a074bdd6c9ea6f15ad4d456057c88a00"
+    }
+  ],
+  "release": {
+    "commit": "2cc054ce390001c918625fcd67e98e84e1d43075",
+    "projection": "work scene only: tabletop vertical slope .65; far legs shift 106 native px, side edge/apron shear 106/314, near geometry unchanged",
+    "qa": "isolated Chromium release runtime 6/6 cases 18/18 toggle/export checks; earlier candidate 36/36 and 338/338; integrated full browser and live not verified",
+    "limitations": "inferred hidden surfaces; physical device and camera/physical model not certified. Historical baked teacher desk preserved; clean separate approved replacement for scene. Existing masters remain unchanged."
+  }
+}
