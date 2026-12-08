@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.22"
+  version: "2.7.23"
   status: pilot
 ---
 
@@ -472,7 +472,7 @@ When the owner reports low-resolution previews but accepts artwork, restore appr
 
 
 ## Asset Lab scope-first navigation (owner feedback 2026-12-09)
-- Separate General asset from HSK lesson-owned assets at the primary navigation level. Use stable HSK ID/batch ownership, not broad reuse/core relevance mappings, for default lesson galleries. Shared assets remain in General and can be opened explicitly through inspector references; do not duplicate master records or flood a lesson with reusable props. Preserve existing relevance metadata for scene planning/export. Empty lessons must show an explicit not-yet-produced message, not fill with unrelated assets.
+- Owner correction (2026-12-09, supersedes lesson ownership isolation): General Asset Library is the single shared, expandable catalog for every approved asset, including assets introduced by HSK lessons. Group by semantic topic/object family regardless of origin. Lesson filters reference stable IDs and existing curated core/reuse/declared lesson mappings plus assets introduced in that lesson. Show all related assets, newly added and reused separately; lesson origin is provenance, never an exclusive storage or visibility boundary. Reuse an existing ID when appropriate; do not duplicate masters, assets, or layers per lesson. Keep unrelated assets outside the lesson filter; a lesson with no mapped assets must say so. General always includes all approved catalog entries. Preserve inspector, combination, export and motion data.
 - General opens with count-bearing topic cards, then object families (e.g. roof, door, window, wall, floor, column, beam, partition, stair, railing; separate greenery, lighting and exterior). Only show individual assets after choosing a group/family or explicitly searching/filtering. Scope search, counts and review next/previous to current gallery. Combination remains an explicit cross-scope selection. Keep the permanent URL, IDs, artwork, runtime and user notes unchanged.
 - Navigation commit 0b0b57a74798e4c75c7bfda265dbfe4d5bd634c4; actual inline JS syntax and seven synthetic DOM regression cases passed. Full integrated browser desktop/mobile and live Pages verification remain unverified; do not report visual QA or deployment PASS.
 
