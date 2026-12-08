@@ -192,3 +192,7 @@ Canonical URL: https://sali5610.github.io/paperwood/assets/
 
 ## HSK01 Rig Final 05 — consolidated candidate
 - 52 archive representatives (104 desktop/mobile decodes), four architecture/shelf motion candidates (136 sampled frames), combined approved four-NPC adapter regression (48 frames). Current HD teacher desk empty; old baked reference superseded. Exact private archive /Paperwood/hsk01-rig-final-05-candidate.zip SHA256 12b347aedc4e76c4a1349ebfda0f6d39307f69860b3ee5799368bc6694e35c98 readback CRC and 24 layer/runtime hashes verified. Await owner consolidated motion review, no public candidate change. True joints/hidden surfaces, physical door mechanics, scene fit, full integrated inspector/export/device/live QA remain incomplete (DNS/web blocked). No complete HSK01 certification. Permanent URL unchanged.
+
+
+## HSK01 Rig Final 05 — approved and integrated
+- Four exact owner-approved assembly clips, 16 public registered preview parts, old masters/actions retained. Private approved archive b6271db6b236de31ef2888168d1cd609aa75bb4b8d2accd795ad261216ddef68 readback CRC, 17 release hashes and original candidate verified. Integration 5553a39a28e4a772a7aad53d7ce5e61436076d71, manifest approved/hsk01-rig-final-05.json. 48 isolated adapter checks passed across two viewports; full integrated site, scene, physical device untested, live DNS blocked. Next consolidated concealed surfaces, genuine joints, cat continuous transitions and full regression. Permanent URL unchanged.
