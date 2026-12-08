@@ -1,0 +1,72 @@
+{
+  "batch": "HSK03C.2",
+  "approval": "owner approved visual",
+  "source": "/Paperwood/hsk03c2-original-source.png",
+  "sourceSha256": "757e48cb740b14dffbafd77a6b6e8728794a0a57ac56725c60be1d7e1fd5ed9b",
+  "archive": "/Paperwood/hsk03c2-approved.zip",
+  "archiveSha256": "dfe05cb4039e0370115fad5d0d94de131498b55878608dd1f0416cd9e01129d4",
+  "assets": [
+    {
+      "id": "hsk03-chen-girlfriend",
+      "pose": "portrait-idle",
+      "native": [
+        296,
+        965
+      ],
+      "preview": [
+        236,
+        768
+      ],
+      "pivot": [
+        0.54392,
+        0.99585
+      ],
+      "sha256": "432079e9551231e95a8ecc75cca33ed6a0d8c15d466ef28bc8b5d8686cdd0fae",
+      "previewSha256": "7e2fca37bc99ff9bd236ba81a17f1503cc73da716075cca48e8f61143b263b65"
+    },
+    {
+      "id": "hsk03-wang-yi-xue",
+      "pose": "standing-idle",
+      "native": [
+        293,
+        1000
+      ],
+      "preview": [
+        225,
+        768
+      ],
+      "pivot": [
+        0.57338,
+        0.996
+      ],
+      "sha256": "929181d452261b2f42c294886cc1e19bce326fa61ac33923ea2cfe34fc46875f",
+      "previewSha256": "4982b69fcd98809da32e81954889267891833c28dfed4731125fb6d11c37d25e"
+    },
+    {
+      "id": "hsk03-wang-yi-fei",
+      "pose": "work-idle",
+      "native": [
+        276,
+        973
+      ],
+      "preview": [
+        218,
+        768
+      ],
+      "pivot": [
+        0.50362,
+        0.99486
+      ],
+      "sha256": "b7ffd98d31f8d06d7596b81988c40a1b2a27ae594b0cade723006d16b79de20f",
+      "previewSha256": "5c29974ce2d73cb585b83c1bf67e27b324adfd7efcd224b5ca1a4139b87cbc54"
+    }
+  ],
+  "qa": {
+    "archive": "PASS read-back CRC, source and six PNG/WebP hashes",
+    "alpha": "PASS connected component ownership, transparent borders",
+    "visual": "light/dark cutouts inspected",
+    "browser": "isolated Chromium harness 1440x900 DPR1 and 390x844 DPR3, six cases correct image dimensions/no horizontal overflow/no page errors",
+    "rig": "NOT TESTED static poses only",
+    "live": "BLOCKED DNS"
+  }
+}
