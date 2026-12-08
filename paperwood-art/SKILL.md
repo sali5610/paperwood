@@ -2,11 +2,16 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.40"
+  version: "2.7.41"
   status: pilot
 ---
 
 # Paperwood Art
+
+## Hẻm Hanzi retrofit Batch 1 — approved camera reference (2026-12-09)
+- Owner rejected the first excessive three-quarter view and approved the revised nearly frontal classroom scene. Immutable private reference: /Paperwood/hem-hanzi-batch-01-camera-approved.png, 941×1671, 2,681,995 bytes, SHA-256 6ca60183c4befa5c1c6fe7fb03425a75a8c574cea705f3d67872e5bc17e9c202 (original and Library readback identical).
+- Preserve the restrained side reveal, clear front opening, consistent roof/wall/support axes and readable NPC interaction. 8–12° was the proposed target, not a measured camera calibration. This approval covers the visual camera/composition direction only; depicted characters, labels, progress, individual raster assets and layer rigs are not approved replacements. Visual Goal V1 and latest unstudied/open-path state rules remain authoritative.
+- Four owner-requested batches: 1 camera scene (approved); 2 missing compatible architectural views (candidate art, keep all frontal masters); 3 assembled lessons 1–3 plus pass-through gate; 4 layers/state/animation and actual-render QA. Do not publish or claim scene-ready assets from the camera concept alone.
 
 ## Hẻm Hanzi — canonical mobile alley visual goal (owner approved 2026-12-09)
 - Exact private reference: /Paperwood/hem-hanzi-alley-visual-goal-v1.png (941×1672, 2,894,953 bytes, SHA-256 0d52a689c442d62a93e722b85e815ec25d780e6f297b99170fe9cc594b56c28b; Library readback byte hash verified). Retrieve and inspect this exact image before Hẻm Hanzi alley composition work. Approval is of composition/visual goal, not every depicted asset, label, state, or final runtime.
