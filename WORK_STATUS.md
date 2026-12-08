@@ -14,3 +14,7 @@ Updated: 2026-12-08. Read AGENTS.md first, then the current skill and relevant m
 ## Next task
 Before any new generation, reconcile approved assets against the actual catalog and canonical live page. In particular, the skill records HSK03A/HSK03B approved previews and multiple earlier integrated releases with live/QA verification pending. Verify current state before assuming any remains missing; complete authorized release debt without redrawing masters. Continue only the agreed art scope after reconciliation.
 Canonical URL: https://sali5610.github.io/paperwood/assets/
+
+
+## HSK03A/B approved preview release
+- Scope: 9 groups (4 nationality props, 5 communication props), 31 preview entries including 22 layers. Three flags have independent pinned-edge wave preview; stand is static. Archives and individual hashes checked; no new master changes. Local Chromium motion harness rendered on desktop/mobile viewports, no JS errors or horizontal overflow; integrated site and physical device not tested. Pages live unavailable from container (DNS). Release commit contains catalog and runtime; verify Pages build and live independently. Next HSK03C.
