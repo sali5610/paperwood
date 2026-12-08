@@ -1,0 +1,284 @@
+{
+  "batch": "general-awnings-01",
+  "status": "owner-approved-visual",
+  "source": "general-awnings-batch-01-original.png",
+  "source_sha256": "8b1973cba342934a5f67062520d0443bc93494622b3f2326fbe8b6635f49d260",
+  "source_dimensions": [
+    1774,
+    887
+  ],
+  "assets": [
+    {
+      "id": "general-awning-001",
+      "name": "Mái hiên vải sọc",
+      "parts": [
+        {
+          "role": "master",
+          "file": "general-awning-001.png",
+          "native_dimensions": [
+            755,
+            325
+          ],
+          "preview_dimensions": [
+            755,
+            325
+          ],
+          "native_sha256": "eb521e5544337b55af742ff4d746551df26236c29fbf1cd229109e93a4c0acd7",
+          "preview_sha256": "81f36d2f9c5680aaf33b40c10bb41a34b64dc21516f205d2501cf19e0bb910c5",
+          "source_bbox": [
+            64,
+            73,
+            819,
+            398
+          ],
+          "pivot": [
+            0.5,
+            0.018461538461538463
+          ],
+          "proposed_attachments": {
+            "top": [
+              0.5,
+              0.018461538461538463
+            ],
+            "mountLeft": [
+              0.007947019867549669,
+              0.018461538461538463
+            ],
+            "mountRight": [
+              0.9920529801324504,
+              0.018461538461538463
+            ]
+          }
+        }
+      ],
+      "state": "static"
+    },
+    {
+      "id": "general-awning-002",
+      "name": "Mái bạt thu gọn",
+      "parts": [
+        {
+          "role": "extended",
+          "file": "general-awning-002-extended.png",
+          "native_dimensions": [
+            815,
+            287
+          ],
+          "preview_dimensions": [
+            768,
+            270
+          ],
+          "native_sha256": "1c418266f69346d1265b7ebcee44a1979701ae66615bea70649f5b0049a2c75c",
+          "preview_sha256": "e883e1bc2b840df83e0ff55907c300bab947219ab8ef14823b844b2b45eeec76",
+          "source_bbox": [
+            891,
+            26,
+            1706,
+            313
+          ],
+          "pivot": [
+            0.5,
+            0.020905923344947737
+          ],
+          "proposed_attachments": {
+            "top": [
+              0.5,
+              0.020905923344947737
+            ],
+            "mountLeft": [
+              0.007361963190184049,
+              0.020905923344947737
+            ],
+            "mountRight": [
+              0.992638036809816,
+              0.020905923344947737
+            ]
+          }
+        },
+        {
+          "role": "retracted",
+          "file": "general-awning-002-retracted.png",
+          "native_dimensions": [
+            747,
+            119
+          ],
+          "preview_dimensions": [
+            747,
+            119
+          ],
+          "native_sha256": "12d4763771f7da413edb4a8ccc06108f99bb382a19914b6bffc29b2fe3084fb3",
+          "preview_sha256": "cb06ae59739561f671352436bb3099d3aad064d0be246fbacd1305b75fb72dd6",
+          "source_bbox": [
+            927,
+            322,
+            1674,
+            441
+          ],
+          "pivot": [
+            0.5,
+            0.05042016806722689
+          ],
+          "proposed_attachments": {
+            "top": [
+              0.5,
+              0.05042016806722689
+            ],
+            "mountLeft": [
+              0.008032128514056224,
+              0.05042016806722689
+            ],
+            "mountRight": [
+              0.9919678714859438,
+              0.05042016806722689
+            ]
+          }
+        }
+      ],
+      "state": "visual states; registration and motion pending"
+    },
+    {
+      "id": "general-awning-003",
+      "name": "Rèm tre cuốn",
+      "parts": [
+        {
+          "role": "lowered",
+          "file": "general-awning-003-lowered.png",
+          "native_dimensions": [
+            394,
+            384
+          ],
+          "preview_dimensions": [
+            394,
+            384
+          ],
+          "native_sha256": "b56c6aaf8fa92e6787a007d00a164068a6214d4aa4d02d637088731a07fe42e9",
+          "preview_sha256": "b51905ffd4d4665d62c406db0920a3635c5f4158778b7fffb87345534b3f062a",
+          "source_bbox": [
+            63,
+            476,
+            457,
+            860
+          ],
+          "pivot": [
+            0.5,
+            0.015625
+          ],
+          "proposed_attachments": {
+            "top": [
+              0.5,
+              0.015625
+            ],
+            "mountLeft": [
+              0.015228426395939087,
+              0.015625
+            ],
+            "mountRight": [
+              0.9847715736040609,
+              0.015625
+            ]
+          }
+        },
+        {
+          "role": "rolled",
+          "file": "general-awning-003-rolled.png",
+          "native_dimensions": [
+            360,
+            230
+          ],
+          "preview_dimensions": [
+            360,
+            230
+          ],
+          "native_sha256": "99dc29acae203895acc951c9c68c8521399ce3d2242bb695d526a41061a9edf9",
+          "preview_sha256": "7260faa330e1ead2d4bf8ee2f73a2efbeea8a21a7beee52b40272cbc3acac87b",
+          "source_bbox": [
+            480,
+            476,
+            840,
+            706
+          ],
+          "pivot": [
+            0.5,
+            0.02608695652173913
+          ],
+          "proposed_attachments": {
+            "top": [
+              0.5,
+              0.02608695652173913
+            ],
+            "mountLeft": [
+              0.016666666666666666,
+              0.02608695652173913
+            ],
+            "mountRight": [
+              0.9833333333333333,
+              0.02608695652173913
+            ]
+          }
+        }
+      ],
+      "state": "visual states; registration and motion pending"
+    },
+    {
+      "id": "general-awning-004",
+      "name": "Mái che tre cố định",
+      "parts": [
+        {
+          "role": "master",
+          "file": "general-awning-004.png",
+          "native_dimensions": [
+            864,
+            313
+          ],
+          "preview_dimensions": [
+            768,
+            278
+          ],
+          "native_sha256": "04e69af9e7dc2d7640a9ff5fd03a653a18ff629ee421a2ddefe9392bd6e9cf00",
+          "preview_sha256": "ac0882b5b46d37e210cc9f7991ffd5af03f4a3e745cd18c91698d09c0d189673",
+          "source_bbox": [
+            878,
+            485,
+            1742,
+            798
+          ],
+          "pivot": [
+            0.5,
+            0.019169329073482427
+          ],
+          "proposed_attachments": {
+            "top": [
+              0.5,
+              0.019169329073482427
+            ],
+            "mountLeft": [
+              0.006944444444444444,
+              0.019169329073482427
+            ],
+            "mountRight": [
+              0.9930555555555556,
+              0.019169329073482427
+            ]
+          }
+        }
+      ],
+      "state": "static"
+    }
+  ],
+  "limitations": [
+    "Open and closed images are independently authored states, not a registered continuous rig.",
+    "Rigid supports, movable fabric, rollers, ropes and hidden surfaces need authored separation before motion.",
+    "No scene-fit or integrated browser/device QA."
+  ],
+  "archive": "/Paperwood/general-awnings-batch-01-approved.zip",
+  "archive_sha256": "33c054aa0e90beb1e3a09b51f50eeb8fffdab4a69137c2b4d746ed545b8f4486",
+  "private_readback": "Exact source/archive/manifest bytes and twelve PNG/WebP hashes verified; ZIP CRC passed",
+  "qa": {
+    "alpha": "six independent main opaque components, transparent borders; light/dark visual inspection",
+    "chromium": "isolated preview desktop 1440x900 DPR1 and mobile 390x844 DPR3, six parts decoded each, no overflow/errors",
+    "motion": "not tested; independent visual states, no registered rig",
+    "scene": "not tested",
+    "live": "DNS blocked"
+  },
+  "catalog_commit": "ff1a1b21d93a416835f1679c6d901f2930854f18"
+}
