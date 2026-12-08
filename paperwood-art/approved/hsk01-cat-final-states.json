@@ -1,0 +1,83 @@
+{
+  "id": "hsk01-cat-001",
+  "approval": "owner approved Idle reuse and Wave/Cheer V2 on 2026-12-09",
+  "sourceArchives": {
+    "hsk01-cat-activities-approved.zip": "decf183a5b84f7649966cdf600dc0ef42186cbdef53e3e500e6fce263d090adc",
+    "hsk01-cat-anatomy-v2-candidate.zip": "636de1df41957b1914afa0eb97c3dce4f15d958650434675e1ba56c64e6927ee",
+    "hsk01-cat-read-bow-approved.zip": "9ca7ed3db1b639f249e9a5360b6c297c7bb442dba4107ca229cf12b2af021b09"
+  },
+  "states": {
+    "idle": {
+      "aliasOf": "sit",
+      "nativeSize": [
+        933,
+        1364
+      ],
+      "masterSha256": "39fb3effa4242993d3c22cba14c692a5b8b4670ba8ac3b0e14c1c3a598930ac9",
+      "previewSha256": "12deb02bfc2c1a74dc9414e34c3620f12d803d66bf64002d1a92f6f57e2651e2",
+      "previewSize": [
+        410,
+        600
+      ],
+      "displayHeight": 225.58461538461538,
+      "groundRatio": 0.9765395894428152,
+      "note": "Reuse exact Sit sprite and existing layer archive; no new master."
+    },
+    "wave": {
+      "nativeSize": [
+        602,
+        801
+      ],
+      "masterSha256": "eeeb9d8d7a46bacc2e13d187790388ba7fd6e0d7421c7c1502d195a0ca915249",
+      "previewSha256": "12f358d0cce7f211cc2826e77529871a551150bda399de1f7a34525bd0afc644",
+      "previewSize": [
+        452,
+        600
+      ],
+      "displayHeight": 225,
+      "groundRatio": 0.995,
+      "limbs": {
+        "fore": 2,
+        "hind": 2,
+        "raised": 1,
+        "ground": 3
+      }
+    },
+    "cheer": {
+      "nativeSize": [
+        592,
+        798
+      ],
+      "masterSha256": "26de6ff932d54a0795f3fc1c20b103b775b204ed619bc0bffda2daa05e8ad12b",
+      "previewSha256": "9004635f6f61c5b0fd4eaeae80aac7102238e5e3abe59245e3b8f4a51ba9481f",
+      "previewSize": [
+        447,
+        600
+      ],
+      "displayHeight": 230,
+      "groundRatio": 0.9933333333333333,
+      "limbs": {
+        "fore": 2,
+        "hind": 2,
+        "raised": 1,
+        "ground": 3
+      }
+    }
+  },
+  "limitations": [
+    "Pose cuts only, no continuous skeletal interpolation.",
+    "Wave/Cheer native silhouettes touch top crop edge; exact approved bytes retained; public preview adds transparent padding without inventing missing artwork.",
+    "Logical height from prior registered proportions; not validated in game scene."
+  ],
+  "privateArchive": {
+    "path": "/Paperwood/hsk01-cat-final-states-approved.zip",
+    "sha256": "13fd9cbda16a1ac9b79239243e79ab2542b498ac653ead63cf8e6b5f69677a4b",
+    "readback": "byte equality, CRC, Wave/Cheer master/preview hashes verified"
+  },
+  "integrationCommit": "6773cd21798eeabe9072b9a95331374db9502bc5",
+  "qa": {
+    "browser": "Isolated actual-raster Chromium fixture: five poses x desktop 1440x900 DPR1 and mobile 390x844 DPR3; 10 renders passed logical dimensions and source parity, no page errors/overflow. Not full catalog or continuous motion.",
+    "idleAlias": "existing Sit preview identical bytes",
+    "live": "DNS resolution failed, unverified"
+  }
+}
