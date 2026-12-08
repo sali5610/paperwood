@@ -26,3 +26,7 @@ Canonical URL: https://sali5610.github.io/paperwood/assets/
 
 ## HSK03C.1 approved international friends
 - Two new distinct NPC identities approved, locked and read-back verified; private archive d8ed04bc27a3110fadde506c8625ccd11ece2f03551d9cfc493fd349eaed5931. Public static previews integrated by ID, lesson 3. Isolated desktop/mobile Chromium preview test passed; complete integrated and physical device QA not run, live verification blocked by DNS. No new rig or pose generation in approval task. Next HSK03C.2.
+
+
+## HSK01 HD-08 approved speech bubbles
+- Three approved skins archived privately and verified: /Paperwood/hsk01-hd08-approved.zip; exact source, native cutouts, preview derivatives and manifest. Integrated static previews at 2ec3c623b18a48ed9253768ee7f1ff78585c773c; manifest approved/hsk01-hd08-bubbles.json. No master redraw or consumer app changes. Light/dark static image QA passed; integrated browser, text layout, motion, physical device and live verification pending (DNS). Next HD09 then Rig Final. Permanent URL unchanged.
