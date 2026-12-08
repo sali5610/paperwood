@@ -1,0 +1,142 @@
+{
+  "batch": "HSK01 HD-08",
+  "approval": "owner visual approved",
+  "source": {
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "bc36e6bcaea1732936415d81088a4e40c5a671005eca61c980b4808c6611759a"
+  },
+  "assets": [
+    {
+      "id": "hsk01-bubble-round",
+      "name": "Bong bóng tròn",
+      "nativeSize": [
+        696,
+        496
+      ],
+      "previewSize": [
+        600,
+        428
+      ],
+      "sourceBounds": [
+        23,
+        40,
+        688,
+        488
+      ],
+      "sha256": "290e8ef4c8c3f12fe117230fe03611c280c6055b89bfc3b4931dad4f6919e553",
+      "previewSha256": "b67f0b0594e9dfadc2c3ff2b1baab02920e24606113622b262748b493fd365f6",
+      "pivot": [
+        0.07,
+        0.98
+      ],
+      "layer": "body",
+      "state": [
+        "hidden",
+        "visible"
+      ],
+      "motion": "UI opacity/scale; not integrated",
+      "textArea": [
+        0.18,
+        0.2,
+        0.64,
+        0.51
+      ],
+      "alphaBorderClear": true
+    },
+    {
+      "id": "hsk01-bubble-angle",
+      "name": "Bong bóng góc",
+      "nativeSize": [
+        790,
+        516
+      ],
+      "previewSize": [
+        600,
+        392
+      ],
+      "sourceBounds": [
+        734,
+        54,
+        782,
+        508
+      ],
+      "sha256": "e4e4a5bf21bd97f473a3a3c048d2a345c22d5359c0a986ae95ae4e5336f94c1e",
+      "previewSha256": "dadd42877b8cc2ef8445a951482fe9d66581ecb2dd718d071d7b8c63cd089c83",
+      "pivot": [
+        0.31,
+        0.98
+      ],
+      "layer": "body",
+      "state": [
+        "hidden",
+        "visible"
+      ],
+      "motion": "UI opacity/scale; not integrated",
+      "textArea": [
+        0.18,
+        0.2,
+        0.64,
+        0.51
+      ],
+      "alphaBorderClear": true
+    },
+    {
+      "id": "hsk01-bubble-cloud",
+      "name": "Bong bóng suy nghĩ",
+      "nativeSize": [
+        862,
+        499
+      ],
+      "previewSize": [
+        600,
+        347
+      ],
+      "sourceBounds": [
+        296,
+        520,
+        854,
+        491
+      ],
+      "sha256": "947f9245dca625f25b6728e8cb50aa673c820594f54fe44cd548edd045ba7dd2",
+      "previewSha256": "80104028138725cf971ca5791ac3b023e9a43dae4139ecb6294deace9f1b5c44",
+      "pivot": [
+        0.5,
+        0.98
+      ],
+      "layer": "body",
+      "state": [
+        "hidden",
+        "visible"
+      ],
+      "motion": "UI opacity/scale; not integrated",
+      "textArea": [
+        0.18,
+        0.2,
+        0.64,
+        0.51
+      ],
+      "alphaBorderClear": true
+    }
+  ],
+  "limitations": [
+    "Thought bubble has no trail dots in approved source; not added.",
+    "Tail anchors and text safe area are proposed; dynamic text and motion integration pending.",
+    "Removed detached alpha residue, retained source pixels within each component."
+  ],
+  "privateArchive": {
+    "path": "/Paperwood/hsk01-hd08-approved.zip",
+    "sha256": "4b143f0bf3584eb39b62a978dbdfada2d8db7b36ae02f1f796d259f4a74900cf",
+    "readbackCRCVerified": true
+  },
+  "integrationCommit": "2ec3c623b18a48ed9253768ee7f1ff78585c773c",
+  "qa": {
+    "alpha": "3 separate components, 4px clear padding, light/dark contact sheets inspected",
+    "archive": "CRC and source plus six hashes verified",
+    "browser": "not tested",
+    "live": "DNS unavailable from container",
+    "motion": "pending"
+  }
+}
