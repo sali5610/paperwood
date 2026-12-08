@@ -1,0 +1,271 @@
+{
+  "status": "owner-approved motion 2026-12-09",
+  "duration": 1.8,
+  "characters": [
+    {
+      "key": "boy",
+      "id": "hsk01-boy",
+      "label": "Học sinh nam",
+      "source": "boy-wave.png",
+      "sourceSha256": "c4391802d30d6d17900e445ac2ec6fbb9f076c242fd4f364205e18c39eba2ed2",
+      "sourceSize": [
+        337,
+        790
+      ],
+      "canvas": [
+        401,
+        854
+      ],
+      "cuff": 282,
+      "wrist": 227,
+      "side": 1,
+      "range": [
+        1,
+        9
+      ],
+      "integerCombos": 57,
+      "neutralExact": true,
+      "layers": [
+        {
+          "role": "body",
+          "file": "boy-body.png",
+          "sha256": "f7179a84b9c70b1b54a35f6682ed172332ecb59fe89260ee69d1a14a3a121fe2",
+          "preview": "boy-body.webp",
+          "previewSha256": "7ce46866019d8b699e741b1920dff251a1a457f453bb0eeae9d743033b1fb3a2",
+          "previewSize": [
+            361,
+            768
+          ]
+        },
+        {
+          "role": "forearm",
+          "file": "boy-forearm.png",
+          "sha256": "b9b4c8ad51a0b475d5880b675164f4d531e35637453d7a687f4b50b54fb06a22",
+          "preview": "boy-forearm.webp",
+          "previewSha256": "b1a504b8bc33445b783297e1903cc9b48a79459a3b1378e2bb94f9ac803dc09f",
+          "previewSize": [
+            361,
+            768
+          ]
+        },
+        {
+          "role": "hand",
+          "file": "boy-hand.png",
+          "sha256": "8440531f540954b47f719ab30c2b09b6e26cdb7a79364b3ecb30bf3234baf029",
+          "preview": "boy-hand.webp",
+          "previewSha256": "80b819b5e714ce886d3b060d50dd489ec721367e74c0c21eb3e36ebb382754bc",
+          "previewSize": [
+            361,
+            768
+          ]
+        }
+      ],
+      "limitations": "Visible wrist/forearm only; stationary head, torso, shoulder, sleeve below cuff and holding arm. No hidden surface or full-body IK."
+    },
+    {
+      "key": "girl",
+      "id": "hsk01-girl",
+      "label": "Học sinh nữ",
+      "source": "girl-wave.png",
+      "sourceSha256": "2b75ddaa3a772a265337818c9670bcd48a9c7836723841e8c1354ffff96b8dc0",
+      "sourceSize": [
+        238,
+        561
+      ],
+      "canvas": [
+        302,
+        625
+      ],
+      "cuff": 232,
+      "wrist": 207,
+      "side": 1,
+      "range": [
+        2,
+        9
+      ],
+      "integerCombos": 95,
+      "neutralExact": true,
+      "layers": [
+        {
+          "role": "body",
+          "file": "girl-body.png",
+          "sha256": "a9469d7b480eb39801a7b55cb23757ee976920c101f504a795776be7a8dfc657",
+          "preview": "girl-body.webp",
+          "previewSha256": "9e6583887d7f1cf00c8aaf55b1777c4674d9339aedf5f15c9148f71c87eb83af",
+          "previewSize": [
+            302,
+            625
+          ]
+        },
+        {
+          "role": "forearm",
+          "file": "girl-forearm.png",
+          "sha256": "37f99c0d36ec1132eff36c204e96f3370fd1523d5b06fd1f9f3bcb78eb090157",
+          "preview": "girl-forearm.webp",
+          "previewSha256": "a3206c59373673fee4d9dc386d0108f04b26282c878c96ed710f3cb68d458dfb",
+          "previewSize": [
+            302,
+            625
+          ]
+        },
+        {
+          "role": "hand",
+          "file": "girl-hand.png",
+          "sha256": "446ae1c9ae936cc6ce5ecbe03236dbe3616875e45bf7fa243c2b4a97c92f2f80",
+          "preview": "girl-hand.webp",
+          "previewSha256": "24dd0817164cbc5c2902d8e80844a5af8b629517120dde986c09d8f106a8c349",
+          "previewSize": [
+            302,
+            625
+          ]
+        }
+      ],
+      "limitations": "Visible wrist/forearm only; stationary head, torso, shoulder, sleeve below cuff and holding arm. No hidden surface or full-body IK."
+    },
+    {
+      "key": "ai",
+      "id": "hsk01-ai",
+      "label": "Tiểu Ngữ",
+      "source": "ai-wave.png",
+      "sourceSha256": "72229e67abb26c3b5ac57a26ddb19884d9ca830bb4babd064f03e921087e5926",
+      "sourceSize": [
+        435,
+        1017
+      ],
+      "canvas": [
+        499,
+        1081
+      ],
+      "cuff": 270,
+      "wrist": 256,
+      "side": -1,
+      "range": [
+        4,
+        9
+      ],
+      "integerCombos": 171,
+      "neutralExact": true,
+      "layers": [
+        {
+          "role": "body",
+          "file": "ai-body.png",
+          "sha256": "f0a0df9167eeb7b381476e7827515c935563a0bcdbf07881d2c4d1f80860b62c",
+          "preview": "ai-body.webp",
+          "previewSha256": "6feabc2130b8f3f6829158d7d77f01f54a1f0cca4d0c6fcd58961cfc60ebacd9",
+          "previewSize": [
+            355,
+            768
+          ]
+        },
+        {
+          "role": "forearm",
+          "file": "ai-forearm.png",
+          "sha256": "e037ec6de2febd5e1cf3c40e3f665accc4b66b30403f3ae7db1a31ea67367fdf",
+          "preview": "ai-forearm.webp",
+          "previewSha256": "0f0decbc509b7b23f0e682e6914901461be20fe301f2904c2360d2e064d0d260",
+          "previewSize": [
+            355,
+            768
+          ]
+        },
+        {
+          "role": "hand",
+          "file": "ai-hand.png",
+          "sha256": "7341c5e7bb1e944d21b13ab4a23b6e2ac295e25aab16c2c3e0a2f1ffa51a82f0",
+          "preview": "ai-hand.webp",
+          "previewSha256": "3ff6afcad075032b9d2bfd14b7457be137234abaa1252b739fd86782f370a914",
+          "previewSize": [
+            355,
+            768
+          ]
+        }
+      ],
+      "limitations": "Visible wrist/forearm only; stationary head, torso, shoulder, sleeve below cuff and holding arm. No hidden surface or full-body IK."
+    }
+  ],
+  "qa": {
+    "browser": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "checks": 72,
+        "changed": [
+          true,
+          true,
+          true
+        ],
+        "overflow": false,
+        "pageErrors": []
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 3,
+        "checks": 72,
+        "changed": [
+          true,
+          true,
+          true
+        ],
+        "overflow": false,
+        "pageErrors": []
+      }
+    ],
+    "totalRenderedFrames": 144,
+    "integerCombinations": 323,
+    "scope": "isolated native layer harness; not public integrated catalog or physical device"
+  },
+  "runtimeSha256": "4993f832122e4619d6b05e7574939da692b5a180bda83e04e0e218f86f1c987c",
+  "releaseQa": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "frames": 18,
+      "mergeIdempotent": true,
+      "oldActionsPreserved": true,
+      "fixedBody": true,
+      "reset": true,
+      "reducedMotion": true,
+      "noErrors": true,
+      "noOverflow": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 3,
+      "frames": 18,
+      "mergeIdempotent": true,
+      "oldActionsPreserved": true,
+      "fixedBody": true,
+      "reset": true,
+      "reducedMotion": true,
+      "noErrors": true,
+      "noOverflow": true
+    }
+  ],
+  "integrationCommit": "e0aa16519956c0eb44121afb1097ab6f0e4feb8a",
+  "live": "DNS blocked; not verified",
+  "releaseQaScope": "isolated adapter fixture, not integrated catalog",
+  "releaseHashes": {
+    "npc-wave-boy-data.js": "066ff8fad744e4a5dcb3004f5ac8ab0d44b0cf4c9d1dfb50f90d6490d8b803c3",
+    "npc-wave-girl-data.js": "35645885051fd8c530ea1700cf9dcbd06268fc9c3cfe325a67894afdd168232d",
+    "npc-wave-runtime.js": "4993f832122e4619d6b05e7574939da692b5a180bda83e04e0e218f86f1c987c",
+    "npc-wave-ai-data.js": "2313021e36b9ef13bc73bb043d80839047538d2150b4a60ccde3cc2b3a5b9569",
+    "npc-wave-release.js": "0f99eb4699791b016e0007277a382bc12b9b1f701221e4aedd151827f7f4bd05"
+  },
+  "approvedArchive": {
+    "path": "/Paperwood/hsk01-npc-wave-rig-batch-approved.zip",
+    "sha256": "5ca14093c10007730b38af4ca9b7194137e6a1c33784d6bdd8bd06f2f7be3af0",
+    "readback": "exact SHA256, ZIP CRC verified"
+  }
+}
