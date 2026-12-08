@@ -1,0 +1,331 @@
+{
+  "batch": "general-lanterns-01",
+  "status": "owner-approved-visual",
+  "source": "general-lanterns-batch-01-original.png",
+  "source_sha256": "fe984795453e9aeb874dae37ee881a4a2a74a472000d27933dfab9732e22af81",
+  "source_dimensions": [
+    1024,
+    1536
+  ],
+  "assets": [
+    {
+      "id": "general-lantern-001",
+      "name": "Đèn giấy treo khung gỗ",
+      "parts": [
+        {
+          "role": "master",
+          "file": "general-lantern-001.png",
+          "native_dimensions": [
+            293,
+            701
+          ],
+          "preview_dimensions": [
+            293,
+            701
+          ],
+          "native_sha256": "2a2b95f906e81a7b6b2efd2a09aab872cf2c3f2a07cfd7f0d573e8d1d0411cc8",
+          "preview_sha256": "07a0a40b22988b0876f6ac29b0e4140ad55e37df2b90f2a9e2da8620217848f8",
+          "source_bbox": [
+            115,
+            20,
+            408,
+            721
+          ],
+          "pivot": [
+            0.5051194539249146,
+            0.09272467902995721
+          ]
+        },
+        {
+          "role": "fixed-hook",
+          "file": "general-lantern-001-fixed-hook.png",
+          "native_dimensions": [
+            293,
+            701
+          ],
+          "preview_dimensions": [
+            293,
+            701
+          ],
+          "native_sha256": "44aa336476b2accd63c3f94fc204efbc3e89d2602cdf76e0039ae5e0a193b2d4",
+          "preview_sha256": "1c88cf61d5185092dccaec6bef63dab0cc085f2c458a2427c8d740aa31efd256",
+          "source_bbox": [
+            115,
+            20,
+            408,
+            721
+          ],
+          "pivot": [
+            0.5051194539249146,
+            0.09272467902995721
+          ]
+        },
+        {
+          "role": "hanging-body-and-rope",
+          "file": "general-lantern-001-hanging-body-and-rope.png",
+          "native_dimensions": [
+            293,
+            701
+          ],
+          "preview_dimensions": [
+            293,
+            701
+          ],
+          "native_sha256": "b8ffedcc08a47915869647832e2b7f807de860f3f5950117e351b2cb1d0c84f1",
+          "preview_sha256": "2b57e7cdd3e04849c5b43e9ea6406a8a35a4ba881220eb662ac85f79a5776fdc",
+          "source_bbox": [
+            115,
+            20,
+            408,
+            721
+          ],
+          "pivot": [
+            0.5051194539249146,
+            0.09272467902995721
+          ]
+        },
+        {
+          "role": "lower-tassel",
+          "file": "general-lantern-001-lower-tassel.png",
+          "native_dimensions": [
+            293,
+            701
+          ],
+          "preview_dimensions": [
+            293,
+            701
+          ],
+          "native_sha256": "1a57ca0985be5e437d969904cf5aa107f67642800e947d904a6d688eb8a4f894",
+          "preview_sha256": "cb3ea7df6ce70d645e695dabbc3313d6765c521dde44a96db617e999e8f74b09",
+          "source_bbox": [
+            115,
+            20,
+            408,
+            721
+          ],
+          "pivot": [
+            0.5051194539249146,
+            0.09272467902995721
+          ]
+        }
+      ],
+      "pivot": [
+        0.5051194539249146,
+        0.09272467902995721
+      ],
+      "attachments": {
+        "swing": [
+          0.5051194539249146,
+          0.09272467902995721
+        ],
+        "tassel": [
+          0.5187713310580204,
+          0.8202567760342369
+        ]
+      },
+      "internal_openings": 2,
+      "clear_eroded_opening_cores": 2,
+      "narrow_openings_without_core": 0,
+      "state": "off / visible-layer candidate; motion pending"
+    },
+    {
+      "id": "general-lantern-002",
+      "name": "Đèn tường giá gỗ",
+      "parts": [
+        {
+          "role": "master",
+          "file": "general-lantern-002.png",
+          "native_dimensions": [
+            412,
+            577
+          ],
+          "preview_dimensions": [
+            412,
+            577
+          ],
+          "native_sha256": "c937ddfad5f1255e06a2fff734d7adfe9cdb97a41527aec5b70b578b0c9abc6e",
+          "preview_sha256": "ae16e5b752b9d4b8386c4e8cd2fef6e90a0fe983ec962e13333a1b004f99d15c",
+          "source_bbox": [
+            531,
+            90,
+            943,
+            667
+          ],
+          "pivot": [
+            0.3131067961165049,
+            0.24263431542461006
+          ]
+        },
+        {
+          "role": "fixed-bracket",
+          "file": "general-lantern-002-fixed-bracket.png",
+          "native_dimensions": [
+            412,
+            577
+          ],
+          "preview_dimensions": [
+            412,
+            577
+          ],
+          "native_sha256": "1b7fadf4c3fee73415fbdc7c48c14cee575b3146f0dd565c31640a0b5fd3f13a",
+          "preview_sha256": "fdc1b9afce57ad491ab46750e4d7dc6d77e8ba3f7aca20b5cf07c8c6f1cdb16c",
+          "source_bbox": [
+            531,
+            90,
+            943,
+            667
+          ],
+          "pivot": [
+            0.3131067961165049,
+            0.24263431542461006
+          ]
+        },
+        {
+          "role": "hanging-body-and-link",
+          "file": "general-lantern-002-hanging-body-and-link.png",
+          "native_dimensions": [
+            412,
+            577
+          ],
+          "preview_dimensions": [
+            412,
+            577
+          ],
+          "native_sha256": "9835dfd3a8a85ae6f7e87d8365a09dcf024d77cbfa97e7f528314fdfec6953dd",
+          "preview_sha256": "b43eedecec800710c1c6b530a63e0d1ac9eb16664346ebf1c6cf7ab0e4141d2c",
+          "source_bbox": [
+            531,
+            90,
+            943,
+            667
+          ],
+          "pivot": [
+            0.3131067961165049,
+            0.24263431542461006
+          ]
+        }
+      ],
+      "pivot": [
+        0.3131067961165049,
+        0.24263431542461006
+      ],
+      "attachments": {
+        "swing": [
+          0.3131067961165049,
+          0.24263431542461006
+        ]
+      },
+      "internal_openings": 2,
+      "clear_eroded_opening_cores": 1,
+      "narrow_openings_without_core": 1,
+      "state": "off / visible-layer candidate; motion pending"
+    },
+    {
+      "id": "general-lantern-003",
+      "name": "Đèn đứng thân gỗ",
+      "parts": [
+        {
+          "role": "master",
+          "file": "general-lantern-003.png",
+          "native_dimensions": [
+            308,
+            769
+          ],
+          "preview_dimensions": [
+            308,
+            768
+          ],
+          "native_sha256": "05bad327631dbeaa7adf4bd2425c0d20369339d60d45519b901b3166ddcf1679",
+          "preview_sha256": "40a54d367fb5689b51bdc5cfd2c296212e447884e412c84f07e74c1bace5a1f3",
+          "source_bbox": [
+            95,
+            758,
+            403,
+            1527
+          ],
+          "pivot": [
+            0.5,
+            0.9921976592977894
+          ]
+        }
+      ],
+      "pivot": [
+        0.5,
+        0.9921976592977894
+      ],
+      "attachments": {
+        "bottom": [
+          0.5,
+          0.9921976592977894
+        ]
+      },
+      "internal_openings": 0,
+      "clear_eroded_opening_cores": 0,
+      "narrow_openings_without_core": 0,
+      "state": "off / static"
+    },
+    {
+      "id": "general-lantern-004",
+      "name": "Đèn đá sân vườn",
+      "parts": [
+        {
+          "role": "master",
+          "file": "general-lantern-004.png",
+          "native_dimensions": [
+            396,
+            688
+          ],
+          "preview_dimensions": [
+            396,
+            688
+          ],
+          "native_sha256": "1e21f00d9594f1917f52e7a6704101201b0b074062bd216448ba02ae424c59fa",
+          "preview_sha256": "44595276e28f54f78c8c7398784e704e7df58db500c9f8f6ceebc2d1c4efb43e",
+          "source_bbox": [
+            531,
+            827,
+            927,
+            1515
+          ],
+          "pivot": [
+            0.5,
+            0.9912790697674418
+          ]
+        }
+      ],
+      "pivot": [
+        0.5,
+        0.9912790697674418
+      ],
+      "attachments": {
+        "bottom": [
+          0.5,
+          0.9912790697674418
+        ]
+      },
+      "internal_openings": 3,
+      "clear_eroded_opening_cores": 3,
+      "narrow_openings_without_core": 0,
+      "state": "off / static"
+    }
+  ],
+  "rules": [
+    "No baked external glow or cast/contact shadow. Scene controls emitted light and occlusion."
+  ],
+  "limitations": [
+    "Visible-pixel layer partitions are not complete concealed geometry or a finished rig.",
+    "No light-on state, emissive mask, motion or scene fit tested."
+  ],
+  "archive": "/Paperwood/general-lanterns-batch-01-approved.zip",
+  "archive_sha256": "dfe40c1922d5bf13791eada58bb86265dc35916da17fd94e8e466d9bab567652",
+  "private_readback": "Exact source/archive/manifest byte equality, ZIP CRC and eighteen PNG/WebP hashes verified",
+  "qa": {
+    "alpha": "four independent main opaque components; six eroded opening cores fully transparent, one narrow opening without core; light/dark visual inspection",
+    "reassembly": "five visible partitions reconstruct neutral master pixels exactly",
+    "chromium": "isolated desktop 1440x900 DPR1 and mobile 390x844 DPR3, nine parts decoded per viewport, no errors or overflow",
+    "motion": "not tested",
+    "scene": "not tested",
+    "live": "DNS resolution failed"
+  },
+  "catalog_commit": "195e72bbfb876a4640d5686c8b999346e5f6d676"
+}
