@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.28"
+  version: "2.7.29"
   status: pilot
 ---
 
@@ -10,6 +10,11 @@ metadata:
 
 **First action in every task:** read the current root [AGENTS.md](../AGENTS.md) and [WORK_STATUS.md](../WORK_STATUS.md) from GitHub. For artwork tasks, follow the Mandatory cross-chat master retrieval section (v1.3) below. Inspect the actual Batch 05 original source/archive and Lão Lý character reference in private Library before creating art. See the v1.4 character reference gate below.
 
+
+## Work-package execution rule (owner decision 2026-12-09)
+- Each "Next" means execute one entire agreed major work package (or complete the already-open package) in the current turn, not just one internal step. Preserve SP00–SP07; do not create SP00.1/SP00.2-style user-facing sub-batches or artificial approval checkpoints. Audit, implementation, fixes, retries, QA and documentation are internal steps; finish all feasible work together.
+- Group related root-cause fixes and review evidence. Stop only for actual visual approval of new art, a genuine access/technical/tool limit, or a dependency that cannot be safely resolved. Continue all independent feasible scope before stopping; state exact remaining blockers and evidence, not a disguised new batch. Do not require another "Next" for routine internal QA or a repeat of already authorized work. No invented completion, quality compromise, automatic approval or publication of candidates.
+- If an entire major package cannot be completed because of a real blocker, retain its existing ID and status (PARTIAL/BLOCKED), record remaining acceptance gates and preserve evidence for resumption. Do not count it as complete or silently skip dependencies. Apply this rule to every Paperwood work package, not only spatial retrofit. Existing owner approval-to-release and private master protection rules remain binding.
 
 ## SP00 candidate foundation evidence (2026-12-09)
 - Retrieved and visually inspected exact private Batch05 original source, style sheet and canonical Lao Ly reference; archive/source/style/reference SHA256 matched existing approval records, Batch05 archive CRC passed. Furniture V2 and V3 archives matched recorded hashes; table-001 and shelf-001 master hashes matched owner-approved furniture manifest. No new artwork or master mutation.
