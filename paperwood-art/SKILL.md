@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.4"
+  version: "2.7.5"
   status: pilot
 ---
 
@@ -378,3 +378,7 @@ Preserve the exact approved work-package sequence: HD-03 Tiểu Ngữ (hsk01-ai)
 
 ## Resolution-only repair HD10 (owner direction 2026-12-09)
 When the owner reports low-resolution previews but accepts artwork, restore approved native source derivatives without redrawing, inventing detail, changing silhouette, palette, state, rig logic, pivot or UI layout. Preserve existing stage display size separately from native pixel dimensions. Apply higher-resolution inputs before existing registered layer derivation, not after; inspector, export and motion must use the same inputs. Native 19×24 and 20×24 water drops have no higher-resolution source; do not falsely claim recovered detail. HD10 covers only the 14 requested groups and 21 existing source parts; see approved/hd10-resolution-only.json. Integrated browser, actual iPhone and live Pages verification remain pending.
+
+
+## General Railings & Fences 01 (owner visual approval 2026-12-09)
+- Four rigid modules general-railing-001 wood, 002 stone lattice, general-fence-001 woven bamboo, 002 wooden picket fence. Exact approved 1774×887 RGBA source /Paperwood/general-railings-batch-01-original.png SHA256 c74e18b89ee88282634ad4e29f8f3308c204ea353cfe3b5650011cdb708e7e94; private /Paperwood/general-railings-batch-01-approved.zip SHA256 0c238ac29a6bee898228112c60f26851ca2fa024031a1dfcf911db2c9451bc75. Read-back source/archive/manifest, CRC and all eight native PNG/WebP hashes passed. Native crops 768×378, 801×378, 761×340, 782×337; lossless previews capped at 768px. One connected opaque-core component each, 55 enclosed opening cores fully alpha zero (10, 9, 26, 10); inspected light/dark backgrounds. Preserve approved shallow-depth style, actual material joints and transparent openings. Static modules with proposed ground/side attachment anchors, no fabricated motion; repeated-post seam, join geometry and scene occlusion not verified. Isolated Chromium desktop 1440×900 DPR1 and mobile 390×844 DPR3: 4/4 previews each decoded with no page errors or horizontal overflow. Catalog integrated at 006f27f9e63cdb697eccacd7d43aa898a4a1e7db; integrated browser, physical device and live Pages verification pending (DNS). Manifest approved/general-railings-01.json. Permanent URL unchanged. Suggested next family General Gates & Archways, avoiding existing door/partition duplication.
