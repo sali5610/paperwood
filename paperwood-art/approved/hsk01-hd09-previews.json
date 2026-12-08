@@ -1,0 +1,226 @@
+{
+  "batch": "HSK01 HD-09",
+  "policy": "No master or silhouette changes; only approved archive-derived previews",
+  "assets": [
+    {
+      "id": "roof-001",
+      "archive": "paperwood-restored-01-02.zip",
+      "member": "paperwood-restored-01-02/roof-001.png",
+      "masterSha256": "d4f1b5faea2a99e105fddeed080508e27fc355abcdc7660ec5bfa0cb73751994",
+      "nativeSize": [
+        1358,
+        233
+      ],
+      "oldPreviewSize": [
+        300,
+        51
+      ],
+      "previewSize": [
+        1200,
+        206
+      ],
+      "previewSha256": "196c4e29a52ab4220eada624483c238e4a04f73e238ba58757d2d4cf1ea227c7",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "pixelRatio": 16.16,
+      "opaquePixelMatch": true,
+      "approval": "owner-approved restoration"
+    },
+    {
+      "id": "wall-001",
+      "archive": "batch-03-approved-master.zip",
+      "member": "wall-001.png",
+      "masterSha256": "6a58b1c7c39da3f240b845ba12b63262d05d4fa8f85510c9a3849f3fc7e33d5e",
+      "nativeSize": [
+        696,
+        447
+      ],
+      "oldPreviewSize": [
+        144,
+        92
+      ],
+      "previewSize": [
+        696,
+        447
+      ],
+      "previewSha256": "87e020cd0c935836ab38b77fa860fd7a4aab820132e5cd8e6591c4f63ca28274",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "pixelRatio": 23.48,
+      "opaquePixelMatch": true,
+      "approval": "owner-approved Batch 03"
+    },
+    {
+      "id": "floor-001",
+      "archive": "batch-03-approved-master.zip",
+      "member": "floor-001.png",
+      "masterSha256": "d78d54b3f535711f8c036cdb14438bf5ca53c00fd95da2b9d0862ea2f8c5a4d8",
+      "nativeSize": [
+        669,
+        397
+      ],
+      "oldPreviewSize": [
+        144,
+        85
+      ],
+      "previewSize": [
+        669,
+        397
+      ],
+      "previewSha256": "0071e690022a993e53063772fcd3eecdaac2e0ae9717e744f6550e1794c4281f",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "pixelRatio": 21.7,
+      "opaquePixelMatch": true,
+      "approval": "owner-approved Batch 03"
+    },
+    {
+      "id": "doorframe-001",
+      "archive": "paperwood-restored-01-02.zip",
+      "member": "paperwood-restored-01-02/doorframe-001.png",
+      "masterSha256": "69d377b696e29a7dfefe25e80995d07a87f34bcf66d36dedb294220d2506c64f",
+      "nativeSize": [
+        366,
+        412
+      ],
+      "oldPreviewSize": [
+        231,
+        260
+      ],
+      "previewSize": [
+        366,
+        412
+      ],
+      "previewSha256": "609cf336e865ba3ab96c1492585adc72dd86f4e438cc638b5d84bdd7a2cb5013",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "pixelRatio": 2.51,
+      "opaquePixelMatch": true,
+      "approval": "owner-approved restoration"
+    },
+    {
+      "id": "window-001",
+      "archive": "paperwood-restored-01-02.zip",
+      "member": "paperwood-restored-01-02/window-001.png",
+      "masterSha256": "c52805c871ef49001160058a7082b01846e5587b6f49caa23c0709f9d0fb278f",
+      "nativeSize": [
+        467,
+        319
+      ],
+      "oldPreviewSize": [
+        300,
+        205
+      ],
+      "previewSize": [
+        467,
+        319
+      ],
+      "previewSha256": "2abdd183e69bb1b0a6f5d82b73be1421aa7404fe18d5426d097e1d0fab9ea606",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "pixelRatio": 2.42,
+      "opaquePixelMatch": true,
+      "approval": "owner-approved restoration"
+    },
+    {
+      "id": "table-001",
+      "archive": "paperwood-restored-01-02.zip",
+      "member": "paperwood-restored-01-02/table-001.png",
+      "masterSha256": "feafaf3a878d29574929f5d1088b22072fa3d7d7bf31273730cbbb93d390b078",
+      "nativeSize": [
+        490,
+        275
+      ],
+      "oldPreviewSize": [
+        300,
+        168
+      ],
+      "previewSize": [
+        490,
+        275
+      ],
+      "previewSha256": "83a9539e335833203bb2e27eb7cc5f8f6f75cf202382d4789a7a4fc95e2c2a58",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "pixelRatio": 2.67,
+      "opaquePixelMatch": true,
+      "approval": "owner-approved restoration"
+    },
+    {
+      "id": "chair-001",
+      "archive": "paperwood-restored-01-02.zip",
+      "member": "paperwood-restored-01-02/chair-001.png",
+      "masterSha256": "f08f02195993778a7001f0b2f56170b62401dc8c9501c97600e3cd7c10c00266",
+      "nativeSize": [
+        206,
+        309
+      ],
+      "oldPreviewSize": [
+        173,
+        260
+      ],
+      "previewSize": [
+        206,
+        309
+      ],
+      "previewSha256": "f1e42c269fa911a16a73d1219bd188cb068063474602fcd3c57da0bdb6e78de7",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "pixelRatio": 1.42,
+      "opaquePixelMatch": true,
+      "approval": "owner-approved restoration"
+    },
+    {
+      "id": "shelf-001",
+      "archive": "paperwood-restored-01-02.zip",
+      "member": "paperwood-restored-01-02/shelf-001.png",
+      "masterSha256": "c3a1500d826ad9a75ff72875735dbdd6522259258e021a23f0a3fc1331301b4e",
+      "nativeSize": [
+        379,
+        404
+      ],
+      "oldPreviewSize": [
+        244,
+        260
+      ],
+      "previewSize": [
+        379,
+        404
+      ],
+      "previewSha256": "129866f54c70624e546ee96903b579875b076050f3b18dff085439c390c35968",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "pixelRatio": 2.41,
+      "opaquePixelMatch": true,
+      "approval": "owner-approved restoration"
+    }
+  ],
+  "privateDerivativeArchive": {
+    "path": "/Paperwood/hd09-preview-derivatives.zip",
+    "sha256": "ecf8ec24e9eb68966d9168048699df049f2f3434c78616d753f40640e44e4510",
+    "readback": "pending"
+  },
+  "qa": {
+    "source": "8/8 source SHA256 matched owner-approved manifests; CRC verified; decoded lossless WebP alpha and visible pixels identical to prepared raster",
+    "visual": "light/dark contact sheets inspected",
+    "harness": "Chromium 1440x900 DPR1 and 390x844 DPR3; 16 image renders, source dimensions, cached/private merge, inspector/export src parity, no JS errors or horizontal overflow; isolated fixture only",
+    "live": "DNS unavailable",
+    "integrated": "pending"
+  }
+}
