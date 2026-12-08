@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.27"
+  version: "2.7.28"
   status: pilot
 ---
 
@@ -10,6 +10,12 @@ metadata:
 
 **First action in every task:** read the current root [AGENTS.md](../AGENTS.md) and [WORK_STATUS.md](../WORK_STATUS.md) from GitHub. For artwork tasks, follow the Mandatory cross-chat master retrieval section (v1.3) below. Inspect the actual Batch 05 original source/archive and Lão Lý character reference in private Library before creating art. See the v1.4 character reference gate below.
 
+
+## SP00 candidate foundation evidence (2026-12-09)
+- Retrieved and visually inspected exact private Batch05 original source, style sheet and canonical Lao Ly reference; archive/source/style/reference SHA256 matched existing approval records, Batch05 archive CRC passed. Furniture V2 and V3 archives matched recorded hashes; table-001 and shelf-001 master hashes matched owner-approved furniture manifest. No new artwork or master mutation.
+- Actual raster comparison shows inconsistent elevation already exists in approved art: manually estimated visible outer rim ratios bowl ~0.25, steamer ~0.24, wok visually deeper ~0.37; book and cutting board are elevated/near overhead orientations, not automatically compatible with shallow table. The table top is trapezoidal, while shelf front edges conceal usable support depth. Do not claim an exact shared physical camera from these observations. P01-candidate target depth/width 0.25 (orthographic equivalent ~14.48 degrees), only a provisional calibration for one conservative inset rectangular tabletop surface in native table pixel units. Real world dimensions, camera axis tolerances and other supports remain uncalibrated. Shelf is explicitly unavailable for automatic placement until its usable plane is authored/registered.
+- Private /Paperwood/sp00-foundation-candidate.zip SHA256 243e45998b70c15c343bf84025beb1557f4e0948a816188ccaa07ba091ca113b, Library readback identical, CRC all ten files. Includes actual master-based fixture, measurement sheet, manifest of eight inspected masters, JS placement resolver, build script, desktop/mobile screenshots and QA record. Resolver prototype rejects missing/incompatible view, unsupported surface, wrong contact, footprint outside, height clearance and occupied rectangle; returns contact-relative uniform-scale draw coordinates. 9 Node assertions passed including simple draw-list order; actual Canvas fixture does not yet use full shared layer draw list. Three provisional props (bowl, steamer, cup) on table; sampled front/back movement and rejected unclassified book tested in actual Chromium 1440x900 DPR1 and 390x844 DPR3; no errors or overflow in those cases. Actual desktop clean and mobile overlay inspected. Sizes/anchors are manually estimated, no world metric certification or physical iPhone test. No inspector/export parity or full layered scene claim.
+- Source inventory paperwood-art/references/sp00-source-inventory.json (commit 6c7c76f0a05289a72ef2486961d893d18be532ea) records 204 script references and 77 distinct IDs explicitly mentioned in topic/lesson mappings (15 lessons, 11 topics); NOT full merged runtime catalog or all approvals. Both curl DNS and independent web open of permanent Asset Lab failed again. SP00 remains PARTIAL/BLOCKED on runtime inventory/live reconciliation; no public fixture/runtime or candidate art publication. Next continue SP00: execute actual merged catalog when available, reconcile all approval manifests and asset state/layer hashes, extend support registration and shared draw-list fixture, calibrate physical scale and multiple furniture/prop views, then SP01. No automatic mass generation or promotion of candidate view parameters.
 
 ## Spatial consistency & large-batch retrofit (owner decision 2026-12-09, v2.7.27)
 
