@@ -1,0 +1,1076 @@
+{
+  "status": "source-reference inventory, NOT runtime merged catalog or approval reconciliation",
+  "indexBlob": "2c4e00102c4f99832547b5edb2d6f54c11f81ef7",
+  "scripts": [
+    "furniture-release-data-00.js",
+    "furniture-release-data-01.js",
+    "furniture-release-data-02.js",
+    "furniture-release-data-03.js",
+    "furniture-release-data-04.js",
+    "furniture-release-data-05.js",
+    "furniture-release-data-06.js",
+    "furniture-release-data-07.js",
+    "furniture-release-data-08.js",
+    "furniture-release-data-09.js",
+    "furniture-release-data-10.js",
+    "furniture-release-data-11.js",
+    "furniture-release-data-12.js",
+    "furniture-release-data-13.js",
+    "furniture-release-scene-00.js",
+    "furniture-release-scene-01.js",
+    "furniture-release-scene-02.js",
+    "furniture-release-scene-03.js",
+    "furniture-release-scene-04.js",
+    "furniture-release-scene-05.js",
+    "furniture-release-scene-06.js",
+    "furniture-release-scene-07.js",
+    "furniture-release-runtime.js",
+    "general-roofs-1.js?v=c5d3369",
+    "general-roofs-2.js?v=c5d3369",
+    "general-roofs-3.js?v=c5d3369",
+    "general-doors-1.js",
+    "general-doors-2.js",
+    "general-doors-3.js",
+    "general-doors-4.js",
+    "general-windows-1.js",
+    "general-windows-2.js",
+    "general-windows-3.js",
+    "general-windows-4.js",
+    "general-trees-1.js",
+    "general-trees-2.js",
+    "general-trees-3.js",
+    "general-trees-4.js",
+    "general-columns-1.js",
+    "general-columns-2.js",
+    "general-columns-3.js",
+    "general-columns-4.js",
+    "general-walls-1.js",
+    "general-walls-2.js",
+    "general-walls-3.js",
+    "general-walls-4.js",
+    "general-floors-1.js",
+    "general-floors-2.js",
+    "general-floors-3.js",
+    "general-floors-4.js",
+    "general-beams-1.js",
+    "general-beams-2.js",
+    "general-beams-3.js",
+    "general-beams-4.js",
+    "general-partitions-1.js",
+    "general-partitions-2.js",
+    "general-partitions-3.js",
+    "general-partitions-4.js",
+    "general-stairs-1.js",
+    "general-stairs-2.js",
+    "general-stairs-3.js",
+    "general-stairs-4.js",
+    "general-railings-1.js",
+    "general-railings-2.js",
+    "general-railings-3.js",
+    "general-railings-4.js",
+    "general-gates-1.js",
+    "general-gates-2.js",
+    "general-gates-3.js",
+    "general-gates-4.js",
+    "general-signs-1.js",
+    "general-signs-2.js",
+    "general-signs-3.js",
+    "general-signs-4.js",
+    "general-awnings-1.js",
+    "general-awnings-2.js",
+    "general-awnings-3.js",
+    "general-awnings-4.js",
+    "general-lanterns-1.js",
+    "general-lanterns-2.js",
+    "general-lanterns-3.js",
+    "general-lanterns-4.js",
+    "general-planters-1.js",
+    "general-planters-2.js",
+    "general-planters-3.js",
+    "general-planters-4.js",
+    "lantern-rig-data.js",
+    "lantern-rig-runtime.js",
+    "general-rig-v2.js",
+    "hsk01-preview.js",
+    "hsk01-rig-v2-data.js",
+    "hsk01-rig-v2-runtime.js?v=hd06",
+    "hsk02-preview.js",
+    "hsk03-data-0.js",
+    "hsk03-data-1.js",
+    "hsk03-data-2.js",
+    "hsk03-data-3.js",
+    "hsk03-data-4.js",
+    "hsk03-data-5.js",
+    "hsk03-data-6.js",
+    "hsk03-data-7.js",
+    "hsk03-data-8.js",
+    "hsk03-runtime.js",
+    "hsk03c1-0.js",
+    "hsk03c1-1.js",
+    "hsk03c2-0.js",
+    "hsk03c2-1.js",
+    "hsk03c2-2.js",
+    "hsk03c3-0.js",
+    "hsk03c3-1.js",
+    "hsk03c3-2.js",
+    "hsk03c3-runtime.js",
+    "hsk03c4-0.js",
+    "hsk03c4-1.js",
+    "hsk03c4-runtime.js",
+    "hsk03d1-0.js",
+    "hsk03d1-1.js",
+    "hsk03d1-2.js",
+    "hsk03b-fix-v2-0.js",
+    "hsk03b-fix-v2-1.js",
+    "hsk03b-fix-v2-runtime.js",
+    "hsk02-cutout-fix.js?v=2",
+    "hsk02-runtime.js",
+    "hsk01-hd-teacher.js",
+    "hsk01-hd-boy.js",
+    "hsk01-hd-girl.js",
+    "hsk01-hd-ai.js",
+    "hsk01-hd04-heads-0.js",
+    "hsk01-hd04-heads-1.js",
+    "hsk01-hd04-heads-2.js",
+    "hsk01-hd04-hands.js",
+    "hsk01-hd05-architecture-0.js",
+    "hsk01-hd05-architecture-1.js",
+    "hsk01-hd05-architecture-2.js",
+    "hsk01-hd06-shelf.js",
+    "hsk01-hd06-desk-b.js",
+    "hsk01-hd06-chair-b.js",
+    "hd07-lantern.js",
+    "hd07-plant.js",
+    "hd07-branch.js",
+    "hd07-scroll.js",
+    "hd07-clock.js",
+    "hd07-runtime.js",
+    "hd09-roof-001.js",
+    "hd09-wall-001.js",
+    "hd09-floor-001.js",
+    "hd09-doorframe-001.js",
+    "hd09-window-001.js",
+    "hd09-table-001.js",
+    "hd09-chair-001.js",
+    "hd09-shelf-001.js",
+    "hd09-runtime.js",
+    "hd10-data-0.js?v=hd10",
+    "hd10-data-1.js?v=hd10",
+    "hd10-data-2.js?v=hd10",
+    "hd10-data-3.js?v=hd10",
+    "hd10-data-4.js?v=hd10",
+    "basket-hd.js?v=1",
+    "basket-pencil-repair.js?v=1",
+    "hd08-round.js",
+    "hd08-angle.js",
+    "hd08-cloud.js",
+    "rig-final-dialogue.js",
+    "teacher-wave-parts.js",
+    "teacher-wave-runtime.js",
+    "teacher-wave-release.js",
+    "npc-wave-boy-data.js",
+    "npc-wave-girl-data.js",
+    "npc-wave-ai-data.js",
+    "npc-wave-runtime.js",
+    "npc-wave-release.js",
+    "rig05-data-door.js",
+    "rig05-data-sign.js",
+    "rig05-data-awning.js",
+    "rig05-data-shelf.js",
+    "rig05-runtime.js",
+    "rig05-release.js",
+    "rig06-data-ink.js",
+    "rig06-data-backpack.js",
+    "rig06-data-book.js",
+    "rig06-data-scrolls.js",
+    "rig06-data-teacher.js",
+    "rig06-data-boy.js",
+    "rig06-data-girl.js",
+    "rig06-data-ai.js",
+    "rig06-runtime.js",
+    "rig06-release.js",
+    "hsk01-hd-cat.js?v=anatomy2",
+    "cat-hd-read.js",
+    "cat-hd-bow.js",
+    "cat-final-wave.js",
+    "cat-final-cheer.js",
+    "cat-activity-sit.js?v=1",
+    "cat-activity-lie.js?v=1",
+    "cat-activity-stretch.js?v=1",
+    "cat-activity-play.js?v=1",
+    "cat-activity-runtime.js?v=1",
+    "hsk01-hd-props-0.js?v=hd4",
+    "hsk01-hd-props-1.js?v=hd4",
+    "hsk01-hd-props-2.js?v=hd4",
+    "hsk01-hd-props-3.js?v=hd4",
+    "hsk01-hd-props-4.js?v=hd4",
+    "hsk01-hd-props-5.js?v=hd4",
+    "hsk01-hd-props-runtime.js?v=hd4"
+  ],
+  "ids": [
+    {
+      "id": "basket-001",
+      "sourceReferences": [
+        "topic:decor",
+        "lesson:5:reuse",
+        "lesson:6:core",
+        "lesson:7:reuse",
+        "lesson:10:core",
+        "lesson:11:reuse",
+        "lesson:13:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "beam-001",
+      "sourceReferences": [
+        "topic:architecture"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "book-stack-001",
+      "sourceReferences": [
+        "topic:school",
+        "lesson:8:core",
+        "lesson:9:core",
+        "lesson:11:core",
+        "lesson:14:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "bowl-001",
+      "sourceReferences": [
+        "topic:kitchen",
+        "lesson:5:core",
+        "lesson:6:core",
+        "lesson:9:reuse",
+        "lesson:13:core",
+        "lesson:15:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "carrot-001",
+      "sourceReferences": [
+        "topic:food",
+        "lesson:5:core",
+        "lesson:6:reuse",
+        "lesson:7:core",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "chair-001",
+      "sourceReferences": [
+        "topic:furniture",
+        "lesson:1:reuse",
+        "lesson:2:reuse",
+        "lesson:3:reuse",
+        "lesson:4:reuse",
+        "lesson:6:reuse",
+        "lesson:7:reuse",
+        "lesson:9:core",
+        "lesson:11:reuse",
+        "lesson:12:reuse",
+        "lesson:13:reuse",
+        "lesson:14:reuse",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "cleaver-001",
+      "sourceReferences": [
+        "topic:kitchen",
+        "lesson:5:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "column-001",
+      "sourceReferences": [
+        "topic:architecture"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "counter-001",
+      "sourceReferences": [
+        "topic:furniture",
+        "lesson:5:reuse",
+        "lesson:6:core",
+        "lesson:7:reuse",
+        "lesson:10:core",
+        "lesson:11:reuse",
+        "lesson:13:reuse",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "cutting-board-001",
+      "sourceReferences": [
+        "topic:kitchen",
+        "lesson:5:core",
+        "lesson:9:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "doorframe-001",
+      "sourceReferences": [
+        "topic:architecture",
+        "lesson:1:reuse",
+        "lesson:8:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "floor-001",
+      "sourceReferences": [
+        "topic:architecture",
+        "lesson:1:reuse",
+        "lesson:2:reuse",
+        "lesson:3:reuse",
+        "lesson:4:reuse",
+        "lesson:5:reuse",
+        "lesson:6:reuse",
+        "lesson:8:reuse",
+        "lesson:10:reuse",
+        "lesson:12:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "general-tree-001",
+      "sourceReferences": [
+        "lesson:2:reuse",
+        "lesson:8:reuse",
+        "lesson:9:reuse",
+        "lesson:12:reuse",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "general-tree-002",
+      "sourceReferences": [
+        "lesson:2:reuse",
+        "lesson:8:reuse",
+        "lesson:9:reuse",
+        "lesson:12:reuse",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "general-tree-003",
+      "sourceReferences": [
+        "lesson:2:reuse",
+        "lesson:8:reuse",
+        "lesson:9:reuse",
+        "lesson:12:reuse",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "general-tree-004",
+      "sourceReferences": [
+        "lesson:2:reuse",
+        "lesson:8:reuse",
+        "lesson:9:reuse",
+        "lesson:12:reuse",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "greens-001",
+      "sourceReferences": [
+        "topic:food",
+        "lesson:5:core",
+        "lesson:6:reuse",
+        "lesson:7:core",
+        "lesson:9:reuse",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-ai",
+      "sourceReferences": [
+        "topic:characters",
+        "lesson:1:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-awning",
+      "sourceReferences": [
+        "topic:architecture",
+        "lesson:1:reuse",
+        "lesson:10:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-backpack",
+      "sourceReferences": [
+        "topic:school",
+        "lesson:1:reuse",
+        "lesson:2:reuse",
+        "lesson:3:reuse",
+        "lesson:9:core",
+        "lesson:11:reuse",
+        "lesson:14:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-book-open",
+      "sourceReferences": [
+        "topic:school",
+        "lesson:1:reuse",
+        "lesson:8:core",
+        "lesson:9:core",
+        "lesson:11:core",
+        "lesson:14:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-books",
+      "sourceReferences": [
+        "topic:school",
+        "lesson:1:reuse",
+        "lesson:8:core",
+        "lesson:9:core",
+        "lesson:11:core",
+        "lesson:14:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-boy",
+      "sourceReferences": [
+        "topic:characters",
+        "lesson:1:core",
+        "lesson:2:core",
+        "lesson:3:core",
+        "lesson:4:reuse",
+        "lesson:6:reuse",
+        "lesson:7:reuse",
+        "lesson:8:reuse",
+        "lesson:9:reuse",
+        "lesson:11:reuse",
+        "lesson:14:core",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-boy-smile",
+      "sourceReferences": [
+        "topic:expressions",
+        "lesson:1:core",
+        "lesson:2:core",
+        "lesson:3:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-boy-surprise",
+      "sourceReferences": [
+        "topic:expressions",
+        "lesson:1:reuse",
+        "lesson:2:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-branch",
+      "sourceReferences": [
+        "topic:decor",
+        "lesson:1:reuse",
+        "lesson:2:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-bubble-angle",
+      "sourceReferences": [
+        "topic:effects",
+        "lesson:1:core",
+        "lesson:2:core",
+        "lesson:3:core",
+        "lesson:4:reuse",
+        "lesson:6:reuse",
+        "lesson:10:reuse",
+        "lesson:13:reuse",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-bubble-cloud",
+      "sourceReferences": [
+        "topic:effects",
+        "lesson:1:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-bubble-round",
+      "sourceReferences": [
+        "topic:effects",
+        "lesson:1:core",
+        "lesson:2:core",
+        "lesson:3:core",
+        "lesson:4:reuse",
+        "lesson:5:reuse",
+        "lesson:6:reuse",
+        "lesson:7:reuse",
+        "lesson:8:reuse",
+        "lesson:9:reuse",
+        "lesson:10:reuse",
+        "lesson:11:reuse",
+        "lesson:12:reuse",
+        "lesson:13:reuse",
+        "lesson:14:reuse",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-cat-001",
+      "sourceReferences": [
+        "topic:characters",
+        "lesson:1:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-chair-a",
+      "sourceReferences": [
+        "topic:furniture",
+        "lesson:1:reuse",
+        "lesson:2:reuse",
+        "lesson:3:reuse",
+        "lesson:7:reuse",
+        "lesson:8:reuse",
+        "lesson:9:core",
+        "lesson:11:reuse",
+        "lesson:14:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-chair-b",
+      "sourceReferences": [
+        "topic:furniture",
+        "lesson:1:reuse",
+        "lesson:2:reuse",
+        "lesson:9:core",
+        "lesson:14:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-chalkboard",
+      "sourceReferences": [
+        "topic:school",
+        "lesson:1:reuse",
+        "lesson:2:reuse",
+        "lesson:7:reuse",
+        "lesson:8:reuse",
+        "lesson:9:reuse",
+        "lesson:11:reuse",
+        "lesson:14:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-clock",
+      "sourceReferences": [
+        "topic:decor",
+        "lesson:1:reuse",
+        "lesson:4:reuse",
+        "lesson:5:reuse",
+        "lesson:7:core",
+        "lesson:11:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-desk-a",
+      "sourceReferences": [
+        "topic:furniture",
+        "lesson:1:reuse",
+        "lesson:2:reuse",
+        "lesson:3:reuse",
+        "lesson:7:reuse",
+        "lesson:8:reuse",
+        "lesson:9:reuse",
+        "lesson:11:reuse",
+        "lesson:14:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-desk-b",
+      "sourceReferences": [
+        "topic:furniture",
+        "lesson:1:reuse",
+        "lesson:2:reuse",
+        "lesson:9:reuse",
+        "lesson:14:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-door-left",
+      "sourceReferences": [
+        "topic:architecture",
+        "lesson:1:reuse",
+        "lesson:2:reuse",
+        "lesson:8:reuse",
+        "lesson:10:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-door-right",
+      "sourceReferences": [
+        "topic:architecture",
+        "lesson:1:reuse",
+        "lesson:2:reuse",
+        "lesson:8:reuse",
+        "lesson:10:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-easel",
+      "sourceReferences": [
+        "topic:school",
+        "lesson:1:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-frame",
+      "sourceReferences": [
+        "topic:architecture",
+        "lesson:1:reuse",
+        "lesson:2:reuse",
+        "lesson:8:reuse",
+        "lesson:10:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-girl",
+      "sourceReferences": [
+        "topic:characters",
+        "lesson:1:core",
+        "lesson:2:core",
+        "lesson:3:core",
+        "lesson:4:reuse",
+        "lesson:6:reuse",
+        "lesson:7:reuse",
+        "lesson:8:reuse",
+        "lesson:9:reuse",
+        "lesson:11:reuse",
+        "lesson:14:core",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-girl-smile",
+      "sourceReferences": [
+        "topic:expressions",
+        "lesson:1:core",
+        "lesson:2:core",
+        "lesson:3:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-girl-surprise",
+      "sourceReferences": [
+        "topic:expressions",
+        "lesson:1:reuse",
+        "lesson:2:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-globe",
+      "sourceReferences": [
+        "topic:school",
+        "lesson:1:reuse",
+        "lesson:3:core",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-ink",
+      "sourceReferences": [
+        "topic:school",
+        "lesson:1:reuse",
+        "lesson:14:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-lantern",
+      "sourceReferences": [
+        "topic:decor",
+        "lesson:1:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-notebook",
+      "sourceReferences": [
+        "topic:school",
+        "lesson:1:reuse",
+        "lesson:9:core",
+        "lesson:11:core",
+        "lesson:14:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-noticeboard",
+      "sourceReferences": [
+        "topic:school",
+        "lesson:1:reuse",
+        "lesson:2:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-pencils",
+      "sourceReferences": [
+        "topic:school",
+        "lesson:1:reuse",
+        "lesson:11:core",
+        "lesson:14:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-plant",
+      "sourceReferences": [
+        "topic:decor",
+        "lesson:1:reuse",
+        "lesson:2:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-scroll",
+      "sourceReferences": [
+        "topic:decor",
+        "lesson:1:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-scrolls",
+      "sourceReferences": [
+        "topic:school",
+        "lesson:1:reuse",
+        "lesson:14:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-shelf",
+      "sourceReferences": [
+        "topic:furniture",
+        "lesson:1:reuse",
+        "lesson:8:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-sign",
+      "sourceReferences": [
+        "topic:decor",
+        "lesson:1:reuse",
+        "lesson:6:reuse",
+        "lesson:7:reuse",
+        "lesson:8:reuse",
+        "lesson:10:reuse",
+        "lesson:11:reuse",
+        "lesson:13:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-teacher",
+      "sourceReferences": [
+        "topic:characters",
+        "lesson:1:core",
+        "lesson:2:core",
+        "lesson:3:core",
+        "lesson:7:reuse",
+        "lesson:9:reuse",
+        "lesson:11:reuse",
+        "lesson:14:core",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-teacher-desk",
+      "sourceReferences": [
+        "topic:furniture",
+        "lesson:1:reuse",
+        "lesson:2:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-teacher-smile",
+      "sourceReferences": [
+        "topic:expressions",
+        "lesson:1:core",
+        "lesson:2:core",
+        "lesson:3:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-teacher-surprise",
+      "sourceReferences": [
+        "topic:expressions",
+        "lesson:1:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-thanks",
+      "sourceReferences": [
+        "topic:expressions",
+        "lesson:1:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-wave",
+      "sourceReferences": [
+        "topic:expressions",
+        "lesson:1:core",
+        "lesson:2:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "hsk01-window",
+      "sourceReferences": [
+        "topic:architecture",
+        "lesson:1:reuse",
+        "lesson:2:reuse",
+        "lesson:12:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "lantern-001",
+      "sourceReferences": [
+        "topic:decor"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "mushroom-001",
+      "sourceReferences": [
+        "topic:food",
+        "lesson:5:core",
+        "lesson:6:reuse",
+        "lesson:7:core",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "partition-001",
+      "sourceReferences": [
+        "topic:architecture"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "potted-plant-001",
+      "sourceReferences": [
+        "topic:decor",
+        "lesson:2:reuse",
+        "lesson:4:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "roof-001",
+      "sourceReferences": [
+        "topic:architecture",
+        "lesson:1:reuse",
+        "lesson:8:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "scallion-001",
+      "sourceReferences": [
+        "topic:food",
+        "lesson:5:core",
+        "lesson:6:reuse",
+        "lesson:7:core",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "shelf-001",
+      "sourceReferences": [
+        "topic:furniture",
+        "lesson:1:reuse",
+        "lesson:4:reuse",
+        "lesson:5:reuse",
+        "lesson:6:core",
+        "lesson:7:reuse",
+        "lesson:8:reuse",
+        "lesson:9:reuse",
+        "lesson:10:core",
+        "lesson:11:reuse",
+        "lesson:13:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "spatula-001",
+      "sourceReferences": [
+        "topic:kitchen",
+        "lesson:5:core",
+        "lesson:9:reuse",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "steam-001",
+      "sourceReferences": [
+        "topic:effects",
+        "lesson:5:core",
+        "lesson:12:core",
+        "lesson:13:core",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "steamer-001",
+      "sourceReferences": [
+        "topic:kitchen",
+        "lesson:5:core",
+        "lesson:6:core",
+        "lesson:9:reuse",
+        "lesson:13:core",
+        "lesson:15:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "table-001",
+      "sourceReferences": [
+        "topic:furniture",
+        "lesson:1:reuse",
+        "lesson:2:reuse",
+        "lesson:3:reuse",
+        "lesson:4:reuse",
+        "lesson:5:reuse",
+        "lesson:6:reuse",
+        "lesson:7:reuse",
+        "lesson:8:core",
+        "lesson:9:reuse",
+        "lesson:11:reuse",
+        "lesson:12:reuse",
+        "lesson:13:reuse",
+        "lesson:14:reuse",
+        "lesson:15:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "teacup-001",
+      "sourceReferences": [
+        "topic:tea",
+        "lesson:10:core",
+        "lesson:12:core",
+        "lesson:13:core",
+        "lesson:15:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "teapot-001",
+      "sourceReferences": [
+        "topic:tea",
+        "lesson:12:reuse",
+        "lesson:13:core",
+        "lesson:15:core"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "wall-001",
+      "sourceReferences": [
+        "topic:architecture",
+        "lesson:1:reuse",
+        "lesson:2:reuse",
+        "lesson:3:reuse",
+        "lesson:4:reuse",
+        "lesson:5:reuse",
+        "lesson:6:reuse",
+        "lesson:8:reuse",
+        "lesson:10:reuse",
+        "lesson:12:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "window-001",
+      "sourceReferences": [
+        "topic:architecture",
+        "lesson:1:reuse",
+        "lesson:4:reuse",
+        "lesson:5:reuse",
+        "lesson:8:reuse",
+        "lesson:12:reuse"
+      ],
+      "spatialStatus": "unverified"
+    },
+    {
+      "id": "wok-001",
+      "sourceReferences": [
+        "topic:kitchen",
+        "lesson:5:core",
+        "lesson:9:reuse",
+        "lesson:15:core"
+      ],
+      "spatialStatus": "unverified"
+    }
+  ],
+  "limitations": [
+    "IDs from explicit topic/lesson mappings only; external JS adds or replaces groups; aliases may not survive merge.",
+    "No live catalog access; must run full actual catalog in browser before certifying coverage."
+  ]
+}
