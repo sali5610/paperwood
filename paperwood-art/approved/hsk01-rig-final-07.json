@@ -1,0 +1,56 @@
+{
+  "batch": "Rig Final 07",
+  "status": "owner approved",
+  "approval": "2026-12-09: Duyệt",
+  "candidate_sha256": "f101218171aac958970fa7f600b22ab52ebda4b41a801c46cfde7925cf6d40fd",
+  "candidate_file_hashes": 92,
+  "release_preview_git_blobs": {
+    "rig07-data-boy.js": "95f1f15bce988b6ca55f881f6c5ab8ce29ddd9d2",
+    "rig07-data-cat-001.js": "4bfe0490a25667a9a5514074bb31cc7d6527bf95",
+    "rig07-release.js": "deb1a97a92949bc5987cdbe5c344b75d6efe04ba",
+    "rig07-runtime.js": "2658f9bde5ec05f90e07c336062bad2940ec649a",
+    "rig07-data-girl.js": "0c9974b6371ea1747d5ed6d46d44e2c1292fd2a9",
+    "rig07-data-ai.js": "0d6e1fdf2a53f22028a1792c41d6603e61d8eaf7",
+    "rig07-data-teacher.js": "6648296ea31af3bc19eda14523acd041244e529e"
+  },
+  "release_files": {
+    "release-390-0.png": "bdc43b980c6a674e9824cfd55566913b224d3a1fd1e9b9dc80df22f5c33a4157",
+    "rig07-data-boy.js": "88b5fa407e7bc43d144223b5f806462b45348320e9ffe78dd8c82af995d696c8",
+    "test.py": "a5ec957324febf60ce311188f01754cebbf49d36d873627a96489e09589aacfb",
+    "rig07-data-cat-001.js": "ace6212103996b13a2022c1c0db1d277ecacae4a10dd13452a990e2a497f8507",
+    "release-1440-2.png": "bd0c6412aae273b76d840a28f208e11e516eacbba63cc7941f116b9885863608",
+    "rig07-release.js": "879b6458291ee6ff2571488f57290d767ad17bac83636a3e5c84a7afdb546e72",
+    "release-390-3.png": "f995d3c74dd3b5274b356ba4c862cefcba6b31a5699531470bb618e9d72b2d8f",
+    "rig07-runtime.js": "2ef57980412d08a43a8b9df7c993d3f3c5fa4751cba4c029de8d31a7309624f0",
+    "release-390-4.png": "9e01d86190910c08016f42ae0e3700087711f26e494e53d49db2099d79bcd3a6",
+    "release-390-2.png": "0de926c6ce74ff06cc66daab12439c43ddc71e4f67810149f301abfac488b82c",
+    "release-qa.json": "0e8d873e3f2e6da851cec75285eb192751d29729d039358e37d5909d99ba9382",
+    "rig07-data-girl.js": "cfa4b558737f50f6c92b0ec90e9690dd037b604694b3a52c4d7b21988bc9918d",
+    "release-390-1.png": "d037c3475f07a0d073bd57d0e3ba9fe82d90fab0c44227813ba96cf2bc03c4ea",
+    "release-1440-1.png": "14d6626189af11fd0912c946c20c06ed3031b9118bc0c2e3d6641bc303366fd3",
+    "release-1440-4.png": "6a3bf3c2de1ec827c9fb44e027a1d18e5eb03eb69704b3115929a9c95730aec5",
+    "rig07-data-ai.js": "f3fbb429a81d0086ca3d7596f842a23e0509725b6670c615a916bb9c3e0021b1",
+    "rig07-data-teacher.js": "286ee7fb38ce81bc91e6f541a1aeae8fb94ae1a3358b90caf479bd7564d290f7",
+    "release-1440-3.png": "a8d7f330a62af073012817a373b9951dd76f43c81e27194e6d3eadb43c0b092e",
+    "release-1440-0.png": "04a3010c76e132b59c8bbb0fcde73670b5961b72f629b5b38b350e89b1ce716b"
+  },
+  "qa": {
+    "isolated_chromium_samples": 50,
+    "layer_toggle_reset_cases": 10,
+    "integrated_site": "not tested",
+    "physical_device": "not tested",
+    "live": "DNS blocked",
+    "correction": "Supplementary rerun selected cat slider by actual position (index 2), all 50 observations passed; corrected test and QA retained privately, original approved archive unchanged."
+  },
+  "scope": [
+    "hsk01-teacher",
+    "hsk01-boy",
+    "hsk01-girl",
+    "hsk01-ai",
+    "hsk01-cat-001"
+  ],
+  "limitations": "Small-angle NPC shoulder/elbow; cat common-body seated-to-sphinx IK, not locomotion. Old masters and actions unchanged.",
+  "integration_commit": "9bc228727adedc530eb24195490a8beed6a629de",
+  "approved_archive_sha256": "29c5e8cfa0f68aa14731c9745aac90b81023abb8b2c1967d1481d37b010287f2",
+  "publication": "main committed; Pages run not yet confirmed; independent live verification blocked"
+}
