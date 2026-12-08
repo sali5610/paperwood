@@ -21,6 +21,8 @@ function merge(assets, preview=true){
   const item={...base,parts:[...previous.filter(p=>!String(p.rigKey||'').startsWith(prefix)),...parts],furnitureRig:{schema:'paperwood-furniture-v1',masterSha256:g.masterSha256,nativeSize:g.nativeSize,drawOrder:parts.map(p=>p.file),layerIds:parts.map(p=>p.layerId),canvas:'registered full canvas',static:true,hiddenGeometry:'inferred from source raster',projection:'scene-specific, master unchanged'},limit:(base.limit||'').replace(/ · Furniture V2–V4:.*$/,'')+' · Furniture V2–V4: layer đã duyệt; dùng Lắp lớp để kiểm tra che khuất, xuất PNG. Vùng khuất suy dựng; chưa xác nhận phối cảnh vật lý/thiết bị thật.'};
   if(i>=0)next[i]=item;else next.push(item);
  }
+ const legacy=next.findIndex(x=>x.id==='hsk01-teacher-desk');
+ if(legacy>=0&&next.some(x=>x.id===teacher)){const x=next[legacy];next[legacy]={...x,furnitureReplacement:teacher,limit:(x.limit||'').replace(/ · Bản ghép lịch sử:.*$/,'')+' · Bản ghép lịch sử: bàn, ghế, phụ kiện dính raster. Không dùng để lắp cảnh; dùng bàn giáo viên trống đã duyệt.'};}
  return next;
 }
 function rowsFor(asset,x=0,y=0,w=asset.furnitureRig.nativeSize[0],project=false){return asset.furnitureRig.drawOrder.map(f=>{const p=asset.parts.find(v=>v.file===f);if(!p)throw Error('Thiếu layer '+f);return {p,x,y,w,project:project?p.layerId:null};});}
