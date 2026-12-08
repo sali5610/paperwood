@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.0"
+  version: "2.7.1"
   status: pilot
 ---
 
@@ -329,3 +329,7 @@ Preserve the exact approved work-package sequence: HD-03 Tiểu Ngữ (hsk01-ai)
 ## HSK03C.1 international friends (owner visual approval 2026-12-08)
 - Owner explicitly permits introducing new NPCs when a distinct narrative/learning role warrants one. Reuse stable identities where appropriate; new characters receive distinct IDs, not recolors or nationality stereotypes. This extends the prior cross-lesson continuity rule, not a license to replace existing masters.
 - Approved two full-body poses: hsk03-bai-jia-yue (talk gesture, blue shirt) and hsk03-chen-tian-zhong (listen idle, olive shirt). Source 1536×1024 RGBA SHA256 0f2c0899cf0ed99acc58578f81c9cfeaca4d4a76c504482a2559e0d3de3f52b3; private /Paperwood/hsk03c1-original-source.png; archive /Paperwood/hsk03c1-approved.zip SHA256 d8ed04bc27a3110fadde506c8625ccd11ece2f03551d9cfc493fd349eaed5931. Read-back CRC, source and four PNG/WebP hashes verified. Native crops 391×976 and 356×997, one owned alpha component each, transparent margins, light/dark visual review. Public lossless previews 308×768 and 274×768; lesson 3, characters, international exchange and classroom. Local isolated Chromium preview harness 1440×900 DPR1 and 390×844 DPR3 rendered both previews at correct natural dimensions without page errors or horizontal overflow. Static poses only: raised arm and pocket hands remain part of the artwork, no articulated rig claimed. Full Asset Lab/browser and live verification pending (DNS). See approved/hsk03c1.json. Next HSK03C.2 girlfriend and sisters; preserve these exact identities.
+
+
+## HD-08 speech bubbles (owner visual approval 2026-12-08)
+- Approved three HD static paper dialogue skins: hsk01-bubble-round, hsk01-bubble-angle, hsk01-bubble-cloud. Preserve exact original 1536×1024 RGBA source SHA256 bc36e6bcaea1732936415d81088a4e40c5a671005eca61c980b4808c6611759a. Private /Paperwood/hsk01-hd08-approved.zip SHA256 4b143f0bf3584eb39b62a978dbdfada2d8db7b36ae02f1f796d259f4a74900cf; readback CRC and source plus six PNG/WebP hashes verified. Native sizes 696×496, 790×516, 862×499; lossless 600px web derivatives. Three independent alpha components, 4px clear padding, inspected on light/dark backgrounds. Remove detached low-alpha residues without redrawing. Preserve approved cloud without invented trail dots. Text is dynamic, not baked; proposed anchors and safe text rectangle documented; one rigid body per bubble, no fabricated rig layers. Existing masters retained privately. Static integration by stable ID at 2ec3c623b18a48ed9253768ee7f1ff78585c773c; no other batch changed. Manifest approved/hsk01-hd08-bubbles.json. Motion, dynamic text layout, integrated browser/physical device and live verification pending; container cannot resolve Pages host. Next HD09 shared preview quality then Rig Final. Cat HD03 outstanding states remain tracked.
