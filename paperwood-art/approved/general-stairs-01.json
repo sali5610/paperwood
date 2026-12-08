@@ -1,0 +1,258 @@
+{
+  "batch": "general-stairs-01",
+  "status": "owner-approved-visual",
+  "source": "general-stairs-batch-01-original.png",
+  "source_sha256": "2ec919524d355968861fdc7d64898791eca9998b425f0461045f930d1559efbc",
+  "source_dimensions": [
+    1774,
+    887
+  ],
+  "approval_scope": "four rigid modules, exact final approved source",
+  "assets": [
+    {
+      "id": "general-step-001",
+      "name": "Bậc cửa đá thấp",
+      "native_dimensions": [
+        588,
+        150
+      ],
+      "preview_dimensions": [
+        588,
+        150
+      ],
+      "native_sha256": "c19185a73423b845622c4f33f3704d4fa580e9b7707dbdaada6edd9892f25ea0",
+      "preview_sha256": "8b8947d482e6af03875794882ad77062d3726507cbe9443c175c9de14e135171",
+      "source_bbox": [
+        71,
+        236,
+        659,
+        386
+      ],
+      "pivot": [
+        0.5,
+        0.96
+      ],
+      "attachments": {
+        "bottom": [
+          0.5,
+          0.96
+        ],
+        "landing": [
+          0.5,
+          0.31333333333333335
+        ],
+        "left": [
+          0.01020408163265306,
+          0.5
+        ],
+        "right": [
+          0.9897959183673469,
+          0.5
+        ]
+      },
+      "proposed_tread_anchors": [
+        [
+          0.5,
+          0.31333333333333335
+        ]
+      ],
+      "state": "static",
+      "layers": [
+        "master"
+      ]
+    },
+    {
+      "id": "general-step-002",
+      "name": "Tam cấp đá xám",
+      "native_dimensions": [
+        972,
+        341
+      ],
+      "preview_dimensions": [
+        768,
+        269
+      ],
+      "native_sha256": "a57fda4705d0243fbdebf1c7f9aacbe89673987d173b198bd5a7dbd22519f950",
+      "preview_sha256": "e95eaf16c988cd10f17f7dc3cc25661372669f2a61cde78a709fd89da4b92a44",
+      "source_bbox": [
+        703,
+        47,
+        1675,
+        388
+      ],
+      "pivot": [
+        0.5,
+        0.9824046920821115
+      ],
+      "attachments": {
+        "bottom": [
+          0.5,
+          0.9824046920821115
+        ],
+        "landing": [
+          0.5,
+          0.1906158357771261
+        ],
+        "left": [
+          0.006172839506172839,
+          0.5
+        ],
+        "right": [
+          0.9938271604938271,
+          0.5
+        ]
+      },
+      "proposed_tread_anchors": [
+        [
+          0.5,
+          0.1906158357771261
+        ],
+        [
+          0.5,
+          0.45454545454545453
+        ],
+        [
+          0.5,
+          0.7067448680351907
+        ]
+      ],
+      "state": "static",
+      "layers": [
+        "master"
+      ]
+    },
+    {
+      "id": "general-step-003",
+      "name": "Cầu thang gỗ ngắn",
+      "native_dimensions": [
+        555,
+        409
+      ],
+      "preview_dimensions": [
+        555,
+        409
+      ],
+      "native_sha256": "e8b9c94b4203e0907f13a879c8a5d63a30d19202dab47fb9b3e962fe4135573b",
+      "preview_sha256": "ed4758b69c1715f03c6c6b6c4690cb079eadb5aee879ac39beb93b90ec74100d",
+      "source_bbox": [
+        73,
+        439,
+        628,
+        848
+      ],
+      "pivot": [
+        0.5,
+        0.9853300733496333
+      ],
+      "attachments": {
+        "bottom": [
+          0.5,
+          0.9853300733496333
+        ],
+        "landing": [
+          0.5,
+          0.1198044009779951
+        ],
+        "left": [
+          0.010810810810810811,
+          0.5
+        ],
+        "right": [
+          0.9891891891891892,
+          0.5
+        ]
+      },
+      "proposed_tread_anchors": [
+        [
+          0.5,
+          0.1198044009779951
+        ],
+        [
+          0.5,
+          0.33007334963325186
+        ],
+        [
+          0.5,
+          0.5378973105134475
+        ],
+        [
+          0.5,
+          0.7530562347188264
+        ]
+      ],
+      "state": "static",
+      "layers": [
+        "master"
+      ]
+    },
+    {
+      "id": "general-step-004",
+      "name": "Bục nâng nền xây gạch",
+      "native_dimensions": [
+        1048,
+        309
+      ],
+      "preview_dimensions": [
+        768,
+        226
+      ],
+      "native_sha256": "36d0bc0c00246776f1b524f02d6d0595819afca889518d1661a1e58257b2da48",
+      "preview_sha256": "95bd7e8b138e1b09f78b4c1922af42bb1222a10ad74ed658347970ecaa3136ad",
+      "source_bbox": [
+        649,
+        533,
+        1697,
+        842
+      ],
+      "pivot": [
+        0.5,
+        0.9805825242718447
+      ],
+      "attachments": {
+        "bottom": [
+          0.5,
+          0.9805825242718447
+        ],
+        "landing": [
+          0.5,
+          0.11326860841423948
+        ],
+        "left": [
+          0.0057251908396946565,
+          0.5
+        ],
+        "right": [
+          0.9942748091603053,
+          0.5
+        ]
+      },
+      "proposed_tread_anchors": [
+        [
+          0.5,
+          0.11326860841423948
+        ]
+      ],
+      "state": "static",
+      "layers": [
+        "master"
+      ]
+    }
+  ],
+  "limitations": [
+    "Shallow frontal perspective; no volume shading or bevels as art direction",
+    "Proposed anchors and step surfaces; walking, collision and occlusion not validated",
+    "No moving parts",
+    "Full integrated browser and physical device QA pending"
+  ],
+  "archive": "/Paperwood/general-stairs-batch-01-approved.zip",
+  "archive_sha256": "3457b316d9f700333d7b6ca79f162a679898dc8e72235f36b392a83889a1a136",
+  "private_readback": "Exact source, archive, manifest and eight sprite hashes verified, CRC passed",
+  "qa": {
+    "alpha": "four isolated main components, transparent borders, light/dark review",
+    "chromium": "isolated desktop 1440x900 DPR1 and mobile 390x844 DPR3 preview passed four images each; no errors or overflow",
+    "scene": "not tested",
+    "physical_device": "not tested",
+    "live": "DNS resolution failed"
+  },
+  "catalog_commit": "5e9708e5ec4421ec91cef4a69f2758405ae13740"
+}
