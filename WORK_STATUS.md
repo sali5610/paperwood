@@ -54,3 +54,7 @@ Canonical URL: https://sali5610.github.io/paperwood/assets/
 
 ## HSK01 Rig Final phases 1–2
 - Phase 1 dialogue motion and cat candidate/frame guard integrated at 8cb1f8a6e895c1c1c7b1a8fb0d1804ecbd8e641c and c9a6b4c723199a2d02be3652a74f6b529ac8164d. Phase 2 owner-approved cat Read/Bow HD, private archive and source/derivatives readback verified. Integrated exactly two new pose previews at 061934c3cd2bf4e92020c88f1727e1e9e7248981; logical scale fix and six isolated Chromium renders passed. Manifest approved/hsk01-cat-read-bow-hd.json. Wave/Cheer not approved; Idle still old; four prior activity masters/layers unchanged. No articulated rig claim. Full catalog and physical device/live QA pending (DNS). Next remaining cat states and articulated NPC rig; complete 52-group regression remains open. Permanent URL unchanged.
+
+
+## HSK03C.4 approved photo-view and seated typing
+- Two pose states appended to existing NPCs, private master archive a0d149dad5fdf58dfaeeed58d661acade9b1dcb1cad257ba0bf5fc9d406bc6d7 readback verified. Light/dark alpha QA and four isolated Chromium desktop/mobile renders passed. Proposed point/seat/keyboard anchors, not scene-tested. Integration fafbbfcf276b7b696bedcfd1443d7dafc6db2839; full catalog, device and live verification pending. No rig claim. Next HSK03D modular scene; reuse approved assets. Permanent URL unchanged.
