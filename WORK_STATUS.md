@@ -80,3 +80,7 @@ Canonical URL: https://sali5610.github.io/paperwood/assets/
 
 ## HSK01 Rig Final phase 3 — approved remaining cat states
 - Nine visual states approved, eight distinct masters. Idle aliases Sit HD; Wave/Cheer V2 exact PNGs locked privately and archive readback verified. Existing Read/Bow and activity layers preserved. Integrated 6773cd21798eeabe9072b9a95331374db9502bc5. Manifest approved/hsk01-cat-final-states.json. Ten isolated desktop/mobile actual-raster renders passed; no new articulated rig claim. Full site/live/physical device QA pending DNS. Next human NPC articulation and remaining full regression. Permanent URL unchanged.
+
+
+## HSK01 Rig Final phase 4A — teacher wave rig candidate
+- Five source-derived registered layers from exact approved Wave master, native neutral pixel reconstruction verified. Private /Paperwood/hsk01-teacher-wave-rig-candidate.zip SHA256 35a97987d837aee08ab80fceeacc82e3a3127bb27ec4294f9c3fa74769947836 readback CRC/source/layers/runtime verified. 48 isolated Chromium frames and 91 integer slope combinations passed specified alpha/foot/border/collision checks. Cuff-anchored wrist/forearm deformation candidate, no actual full shoulder/elbow/neck articulation or hidden book/holding hand. Await owner motion approval; no public artwork/runtime changes. Full catalog/physical device and live DNS verification pending. Next integrate accepted clip then author genuine joint layers. Permanent URL unchanged.
