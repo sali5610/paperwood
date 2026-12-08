@@ -34,3 +34,7 @@ Canonical URL: https://sali5610.github.io/paperwood/assets/
 
 ## HSK03C.2 approved girlfriend and sisters
 - Three static NPCs, exact master source and archive saved privately and readback verified. Archive SHA256 dfe05cb4039e0370115fad5d0d94de131498b55878608dd1f0416cd9e01129d4. Preview integration 45f47a3447638680c09b2cfd4234bfafdf5a76e8, lesson 3, 768px lossless derivatives; independent alpha and light/dark review plus six isolated desktop/mobile renders passed. Full catalog/browser and live/physical device QA pending (DNS); no animation claim. Next HSK03C.3 activity poses, then HSK03D modular scene. Permanent URL unchanged.
+
+
+## HSK01 HD-09 shared preview upgrade
+- Eight approved-source previews upgraded, master SHA256 checked 8/8; private derivatives archive readback verified. Manifest approved/hsk01-hd09-previews.json. Data PR #1 merged; auto-load index integration 7c7fbce4dd60d07baeec5cf3db487fccaaaaf6eb. Skill v2.7.2. No redraw or changes to original archive, layer, pivot, motion, lesson IDs or consumer app. Isolated Chromium 16 renders at desktop/mobile DPR3 passed; full integration/browser/device/live verification pending, DNS unavailable. Next Rig Final and complete lesson audit, including outstanding HD03 cat states. Permanent Asset Lab URL unchanged.
