@@ -9,6 +9,11 @@
 
 # Paperwood — latest handoff
 
+## SP03 larger composition — owner size feedback (2026-12-09)
+- Enlarged nominal widths again from density candidate: globe 30→40, books 32→42, frame 28→40, caddy 16→24, ink 22→32, cards 30→38, scrolls 32→40, basket 46→51, flag stand 16→18.6 cm; wall scroll and clock enlarged too. Same camera, uniform scale, identical 85 embedded raster payloads. Repositioned contact footprints, removed three placements from the table/shelf combination where larger props would no longer fit. Nominal support/clearance only, not physical calibration; no new art or approval. 
+- Five actual Chromium fixtures per viewport 1440 DPR1 and 390 DPR3: 72 accepted placements, 116 expected negative checks, 198 hide/restore cycles, ten PNG export byte comparisons, no page errors or overflow. Desktop hero/counter and mobile hero inspected. Private /Paperwood/sp03-larger-density-candidate.zip SHA256 68ab6fd01423369896a0afe5e8039323fc7daf7768b1187b856d6439f4e511ed, CRC and Library readback exact. Existing v2.7.38 density rule applies; pending SP03 gates unchanged, no deployment.
+
+
 ## SP03 density correction — repeated owner feedback (2026-12-09)
 - Owner explicitly requires larger props, intentional visual overlap and compact inhabited compositions rather than evenly spaced display rows. Corrected same SP03 five fixtures: books 24→32 cm, globe 24→30, frame 20→28, basket 36→46, scrolls 24→32, flag stand 10→16; all affected widths, footprints, height envelopes and consistent per-asset scale recalculated. Nominal dimensions only. Shelf/table staggered in depth and tightly framed; static scene-specific wall clock/scroll fill upper area, not certified wall/hook registration. Unusable shallow shelf stays a separate guard fixture, not hero composition.
 - Candidate resolver separates 2D silhouette overlap from nominal base footprint collision (removed over-conservative symmetric body-envelope rejection for these fixtures only). Pixel mask tests show actual overlap of flags, card tray/caddy, basket/globe and other layered props. Physical solid-body clearance remains unverified; no global runtime relaxation. Verified 38 unchanged master bytes against original SP03 archive and identical 85 embedded raster payloads. Reference montage and canonical hashes rechecked.
