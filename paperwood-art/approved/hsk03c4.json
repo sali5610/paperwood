@@ -1,0 +1,71 @@
+{
+  "batch": "HSK03C.4",
+  "approval": "owner approved visual",
+  "source": "/Paperwood/hsk03c4-original-source.png",
+  "sourceSha256": "8fe6e43fe612777ac46328f90051ab386d203c8ba105e1d8aa5aef60b547516d",
+  "archive": "/Paperwood/hsk03c4-approved.zip",
+  "archiveSha256": "a0d149dad5fdf58dfaeeed58d661acade9b1dcb1cad257ba0bf5fc9d406bc6d7",
+  "assets": [
+    {
+      "id": "hsk03-bai-jia-yue",
+      "pose": "view-photo",
+      "native": [
+        402,
+        1009
+      ],
+      "preview": [
+        306,
+        768
+      ],
+      "pivot": [
+        0.35945,
+        0.99504
+      ],
+      "anchors": {
+        "pointTip": [
+          0.98507,
+          0.49058
+        ]
+      },
+      "sha256": "22000b6bf1a97f39db8408982d400a5899a31f7dc8194b647ff313f1d5ad5180",
+      "previewSha256": "f6d8ccae7b0ae498d0e4ac68289463475c9c1a6f8c7e07220415310f962d5af0"
+    },
+    {
+      "id": "hsk03-wang-yi-fei",
+      "pose": "typing-seated",
+      "native": [
+        480,
+        884
+      ],
+      "preview": [
+        417,
+        768
+      ],
+      "pivot": [
+        0.72604,
+        0.99321
+      ],
+      "anchors": {
+        "seat": [
+          0.24583,
+          0.64593
+        ],
+        "keyboard": [
+          0.64583,
+          0.47172
+        ]
+      },
+      "sha256": "0e37dd540ab3690400c22d059ee9f56651f15785cf17287b82429e9fcaa9a847",
+      "previewSha256": "831972843aa48605ed6c15532f44702df5a0cbaa92f118f9a513f092fcf8c957"
+    }
+  ],
+  "qa": {
+    "archive": "PASS readback CRC source and four PNG/WebP hashes",
+    "alpha": "PASS independent connected components and transparent borders",
+    "visual": "light/dark cutouts inspected",
+    "browser": "four isolated Chromium renders desktop 1440x900 DPR1 and mobile 390x844 DPR3, merge idempotent/base preserved, inspector/export src parity, no page errors or horizontal overflow",
+    "rig": "NOT TESTED static poses, proposed point/seat/keyboard anchors only",
+    "live": "NOT VERIFIED"
+  },
+  "integration": "fafbbfcf276b7b696bedcfd1443d7dafc6db2839"
+}
