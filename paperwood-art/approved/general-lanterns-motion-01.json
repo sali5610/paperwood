@@ -1,0 +1,39 @@
+{
+  "batch": "general-lanterns-01",
+  "status": "owner-approved-motion",
+  "approval": "2026-12-09, explicit approval of candidate GIF and motion",
+  "approvedArchive": "/Paperwood/general-lanterns-rig-approved.zip",
+  "archiveSha256": "9ee79ba11cd469f6e82e92d94e1f08e0d92c0226746bd4c5f633ca444f528cfd",
+  "readback": "byte-identical SHA256; ZIP CRC passed",
+  "sourceManifest": "general-lanterns-01.json",
+  "catalogCommit": "54e7e7016df4a8317f5ec70eb5041401bb75339a",
+  "files": [
+    "docs/assets/lantern-rig-data.js",
+    "docs/assets/lantern-rig-runtime.js"
+  ],
+  "scope": [
+    "general-lantern-001",
+    "general-lantern-002",
+    "general-lantern-003",
+    "general-lantern-004"
+  ],
+  "motion": {
+    "swingDegrees": 3.5,
+    "relativeTasselDegrees": 4,
+    "periodSeconds": 3.4,
+    "standingLamps": "static; light toggle only"
+  },
+  "qa": {
+    "localFixture": "actual Chromium 1440x900 DPR1 and 390x844 DPR3, 21 sampled frames each, 168 sprite observations, neutral alpha/opaque RGB equal to catalog previews, connected-component and clipping checks, emission alpha preserved for paper lamps, shared src parity, idempotent unique merge and controls, no overflow/errors",
+    "readback": "both JS files equal transferred text; index auto-load, merge and dispatch verified; earlier catalog entries retained",
+    "adaptation": "003 existing 308x768 preview is one pixel shorter than native master; resized mask to preview dimensions; unchanged master. Incompatible imported geometry remains outside rig merge.",
+    "integratedSite": "not browser tested",
+    "scene": "receiver lighting and occlusion not tested",
+    "physicalDevice": "not tested",
+    "live": "DNS resolution failed"
+  },
+  "limitations": [
+    "Not complete concealed joint geometry; small source-derived overlap rasters tested within approved swing range.",
+    "No scene-level cast light or shadow baked into sprites."
+  ]
+}
