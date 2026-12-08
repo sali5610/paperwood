@@ -1,0 +1,54 @@
+{
+  "batch": "HSK03C.1",
+  "approval": "owner approved visual",
+  "source": "/Paperwood/hsk03c1-original-source.png",
+  "sourceSha256": "0f2c0899cf0ed99acc58578f81c9cfeaca4d4a76c504482a2559e0d3de3f52b3",
+  "archive": "/Paperwood/hsk03c1-approved.zip",
+  "archiveSha256": "d8ed04bc27a3110fadde506c8625ccd11ece2f03551d9cfc493fd349eaed5931",
+  "assets": [
+    {
+      "id": "hsk03-bai-jia-yue",
+      "pose": "talk-gesture",
+      "native": [
+        391,
+        976
+      ],
+      "preview": [
+        308,
+        768
+      ],
+      "pivot": [
+        0.37212,
+        0.99488
+      ],
+      "sha256": "edadb177e5d8fd3e226e2ed9458c88ccabd74df5274027dfb1925995e7ae88e8",
+      "previewSha256": "5bde80e3a63fc1674dfe9727cd44d2738d90939c738d69b014fb3e4ed347732f"
+    },
+    {
+      "id": "hsk03-chen-tian-zhong",
+      "pose": "listen-idle",
+      "native": [
+        356,
+        997
+      ],
+      "preview": [
+        274,
+        768
+      ],
+      "pivot": [
+        0.47191,
+        0.99298
+      ],
+      "sha256": "0ff56f8bf8706f09bfae5c40a2bc11aba0ed77ec38447f774beb4f9f7d87895f",
+      "previewSha256": "be0a8561a289cbf5d7c9ca4139f19d2dec7337e255a1d371130c5cc26bb06e24"
+    }
+  ],
+  "qa": {
+    "archive": "PASS read-back SHA256, CRC and sprite/preview hashes",
+    "alpha": "PASS independent connected ownership and transparent edges",
+    "visual": "light and dark cutouts inspected",
+    "browser": "isolated Chromium preview harness desktop and mobile, 2 assets each, correct decoded dimensions, no overflow or page errors",
+    "rig": "NOT TESTED, static poses only",
+    "live": "BLOCKED DNS"
+  }
+}
