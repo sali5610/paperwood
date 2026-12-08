@@ -1,0 +1,254 @@
+{
+  "status": "owner approved visual and effects reference; registered demo implementation, integrated QA pending",
+  "source_sha256": "6623077d2095074b0e2da88c24c6a2e2bbd48566acc08961226c299f138809d0",
+  "assets": [
+    {
+      "id": "hsk01-lantern",
+      "size": [
+        277,
+        691
+      ],
+      "sourceBounds": [
+        56,
+        16,
+        277,
+        691
+      ],
+      "alphaBorderClear": true,
+      "layers": [
+        {
+          "name": "body",
+          "sha256": "f4650bf732ee550abd4b659c22e51cc0a2eb9367a8c497261a2c6c880a193c49"
+        },
+        {
+          "name": "tassel",
+          "sha256": "a9d93c5f5cd48a400c9c6b4b3cbf88facc21173723d50b1a15d2981cab2c68a8"
+        },
+        {
+          "name": "glow",
+          "sha256": "15b898196ce265f130c67594bf4380d460dac79cea2cd407df74fc910dbceb45"
+        }
+      ],
+      "sha256": "c89cb2193bc37f8f6829e09fdfa5920a733df206210a3c642c87cc83694daf2b",
+      "previewSize": [
+        192,
+        480
+      ],
+      "previewSha256": "208a2f87a29bac53b448c27f639afe47f45dcb555e248f8446c98734cd866c92",
+      "pivot": [
+        0.5,
+        0
+      ],
+      "drawOrder": [
+        "body",
+        "tassel",
+        "glow"
+      ],
+      "state": "off/on"
+    },
+    {
+      "id": "hsk01-plant",
+      "size": [
+        433,
+        549
+      ],
+      "sourceBounds": [
+        359,
+        102,
+        433,
+        549
+      ],
+      "alphaBorderClear": true,
+      "layers": [
+        {
+          "name": "rear",
+          "sha256": "8290412c201416717b86e5563399e8deb9c2dadae069c3ccd0ef0e794fe8b58c"
+        },
+        {
+          "name": "foliage",
+          "sha256": "c74ee0ad7e8944dd5131c9290a1cf898c485c859addd2d84f24f06337929834a"
+        },
+        {
+          "name": "lip",
+          "sha256": "f5589ac781ad5795913bde94ab8452aad8eeccadecffcbbd75698550d160f1c2"
+        }
+      ],
+      "sha256": "81fb1e9b6664cced23d0311ae79255aa5ca69254fc61700c1d3de1e2fc825359",
+      "previewSize": [
+        379,
+        480
+      ],
+      "previewSha256": "7558cadf544cd2f5f753f92c28899d16cacce7599935d7e375ac0f578a4e8274",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "drawOrder": [
+        "rear",
+        "foliage",
+        "lip"
+      ],
+      "state": "wind"
+    },
+    {
+      "id": "hsk01-branch",
+      "size": [
+        540,
+        611
+      ],
+      "sourceBounds": [
+        763,
+        53,
+        540,
+        611
+      ],
+      "alphaBorderClear": true,
+      "layers": [
+        {
+          "name": "branch",
+          "sha256": "b57777bd81f8b227a244cd5fb67837126eb9aedc423da3caa03cb21a8f811d10"
+        },
+        {
+          "name": "petal",
+          "sha256": "4dd186c01946af01e21558f2af5739087e8a5b0769f8ffd94abbf6b673e26415"
+        }
+      ],
+      "sha256": "b57777bd81f8b227a244cd5fb67837126eb9aedc423da3caa03cb21a8f811d10",
+      "previewSize": [
+        424,
+        480
+      ],
+      "previewSha256": "6cf26971959dc8a0bd29cadda8180bc23d87871638e8f854336ca9841e831bb9",
+      "pivot": [
+        0.01,
+        0.99
+      ],
+      "drawOrder": [
+        "branch",
+        "petal"
+      ],
+      "state": "wind/petal emission"
+    },
+    {
+      "id": "hsk01-scroll",
+      "size": [
+        329,
+        627
+      ],
+      "sourceBounds": [
+        1367,
+        16,
+        329,
+        627
+      ],
+      "alphaBorderClear": true,
+      "layers": [
+        {
+          "name": "top",
+          "sha256": "168a025c677f5f2ddaba040b789dffaa2f3684c2778b0bf81e8739c2b305801d"
+        },
+        {
+          "name": "paper",
+          "sha256": "bd8d176e7910a8481e4bee4d0236cdf4dc9a2245e8d10d8661c65bc0e2ab666b"
+        },
+        {
+          "name": "bottom",
+          "sha256": "94e67e9a22b43980ad793fdca84364ca9fc118c53a6a635de28df7677ec742d6"
+        }
+      ],
+      "sha256": "74ad860f46a698a14b75c56c36f62bb7649775b4352357d67b9e65c56da60ba7",
+      "previewSize": [
+        252,
+        480
+      ],
+      "previewSha256": "36c8321db98c923f55dc1f92b72d13926b9f9e1f91afc4212b91c49395acbf49",
+      "pivot": [
+        0.5,
+        0
+      ],
+      "drawOrder": [
+        "top",
+        "paper",
+        "bottom"
+      ],
+      "state": "open/closed"
+    },
+    {
+      "id": "hsk01-clock",
+      "size": [
+        413,
+        420
+      ],
+      "sourceBounds": [
+        1737,
+        164,
+        413,
+        420
+      ],
+      "alphaBorderClear": true,
+      "layers": [
+        {
+          "name": "dial",
+          "sha256": "a70d4238b6937d59224497e3605150d72986ba1d1db08e6a7b89930116b35991"
+        },
+        {
+          "name": "hour",
+          "sha256": "772a5bbf65ef1b12f5edd48556f1c26d046af867ad89d9b6249d6258c8a5f8d3"
+        },
+        {
+          "name": "minute",
+          "sha256": "c522d2fad151b44232aeb039a262944c3339e6cdb36f25bb1dd774e15b2a11b2"
+        },
+        {
+          "name": "hub",
+          "sha256": "c448879006d9943bd163e76110ac64dea00aea27cc827ade92a2441b6c7ca5eb"
+        }
+      ],
+      "sha256": "f5077f261abad7f98de5937610c298b244ec35897e643d89e3dad1bc700c7fca",
+      "previewSize": [
+        413,
+        420
+      ],
+      "previewSha256": "f3dd22e001ec7fdad75267119a903d3041a0f28bd128933973b5821bd42ac105",
+      "pivot": [
+        0.5,
+        0
+      ],
+      "drawOrder": [
+        "dial",
+        "hour",
+        "minute",
+        "hub"
+      ],
+      "state": "demo hour/minute"
+    }
+  ],
+  "limitations": [
+    "Lantern lit state is a masked warm overlay; no exterior light simulation.",
+    "Petals are ambient particles emitted near blossoms, not destructive flower depletion.",
+    "Plant wind only; no watering per owner.",
+    "Clock demo advances one hour per loop; no real-time synchronization per owner.",
+    "Scroll uses clipped paper reveal, not cylinder simulation."
+  ],
+  "approved_effect_reference_sha256": "d213edfb47288c66f6ea38721da88f48e56cee95697395b83328603c3c44a05a",
+  "sourceSize": [
+    2172,
+    724
+  ],
+  "qa": {
+    "localChromium": "5 assets × 5 samples × 2 viewports, 0 errors/overflow",
+    "viewports": [
+      "1440×900 DPR1",
+      "390×844 DPR3"
+    ],
+    "visualReviewed": [
+      "desktop frame 1",
+      "mobile frame 2"
+    ],
+    "live": "pending",
+    "physicalDevice": "pending"
+  },
+  "archive": "/Paperwood/hsk01-hd07-approved.zip",
+  "archiveSha256": "b98e035fa407c343fb4dbc9b33a154fbccf86d73975b4ad33989367b1c2a271f",
+  "integration": "7032e2b26baed0f49f4805cc5261d8d9e6507633"
+}
