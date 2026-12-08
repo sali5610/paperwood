@@ -1,0 +1,209 @@
+{
+  "batch": "general-railings-01",
+  "status": "owner-approved-visual",
+  "source": "general-railings-batch-01-original.png",
+  "source_sha256": "c74e18b89ee88282634ad4e29f8f3308c204ea353cfe3b5650011cdb708e7e94",
+  "source_dimensions": [
+    1774,
+    887
+  ],
+  "approval_scope": "four static railing and fence modules; exact approved source preserved",
+  "assets": [
+    {
+      "id": "general-railing-001",
+      "name": "Lan can gỗ",
+      "native_dimensions": [
+        768,
+        378
+      ],
+      "preview_dimensions": [
+        768,
+        378
+      ],
+      "native_sha256": "ad357aef37cfedbc787a2feab0ab5918dbc03e31eff5c203a89fd9561ddedd27",
+      "preview_sha256": "05a1452464fbae444870b00698df8bb2380108429713f14aa2a67207883f40c0",
+      "source_bbox": [
+        70,
+        80,
+        838,
+        458
+      ],
+      "pivot": [
+        0.5,
+        0.9841269841269841
+      ],
+      "attachments": {
+        "bottom": [
+          0.5,
+          0.9841269841269841
+        ],
+        "left": [
+          0.0078125,
+          0.9841269841269841
+        ],
+        "right": [
+          0.9921875,
+          0.9841269841269841
+        ]
+      },
+      "state": "static",
+      "layers": [
+        "master"
+      ],
+      "internal_openings": 10,
+      "clear_eroded_opening_cores": 10,
+      "narrow_openings_without_core": 0
+    },
+    {
+      "id": "general-railing-002",
+      "name": "Lan can đá hoa văn",
+      "native_dimensions": [
+        801,
+        378
+      ],
+      "preview_dimensions": [
+        768,
+        362
+      ],
+      "native_sha256": "6c151bc0f5cea5acf8445743f2c8875b828b8f2728bd61676f525aaddef586e8",
+      "preview_sha256": "684e3659c65388047f063cf4dc0ddae035b6c69c54df06261e1568ce66e8d7a2",
+      "source_bbox": [
+        928,
+        80,
+        1729,
+        458
+      ],
+      "pivot": [
+        0.5,
+        0.9841269841269841
+      ],
+      "attachments": {
+        "bottom": [
+          0.5,
+          0.9841269841269841
+        ],
+        "left": [
+          0.00749063670411985,
+          0.9841269841269841
+        ],
+        "right": [
+          0.9925093632958801,
+          0.9841269841269841
+        ]
+      },
+      "state": "static",
+      "layers": [
+        "master"
+      ],
+      "internal_openings": 9,
+      "clear_eroded_opening_cores": 9,
+      "narrow_openings_without_core": 0
+    },
+    {
+      "id": "general-fence-001",
+      "name": "Hàng rào tre đan",
+      "native_dimensions": [
+        761,
+        340
+      ],
+      "preview_dimensions": [
+        761,
+        340
+      ],
+      "native_sha256": "10fcde1d9a5cf4ea812f33833f86d39c9ebb268990f66cf8e77da4aba1b61f50",
+      "preview_sha256": "9b2e662ba9fa8a26143cf3c032287e707a091e12bc3ef048f9aa6695233d8b30",
+      "source_bbox": [
+        77,
+        512,
+        838,
+        852
+      ],
+      "pivot": [
+        0.5,
+        0.9823529411764705
+      ],
+      "attachments": {
+        "bottom": [
+          0.5,
+          0.9823529411764705
+        ],
+        "left": [
+          0.00788436268068331,
+          0.9823529411764705
+        ],
+        "right": [
+          0.9921156373193167,
+          0.9823529411764705
+        ]
+      },
+      "state": "static",
+      "layers": [
+        "master"
+      ],
+      "internal_openings": 26,
+      "clear_eroded_opening_cores": 26,
+      "narrow_openings_without_core": 0
+    },
+    {
+      "id": "general-fence-002",
+      "name": "Hàng rào gỗ sân vườn",
+      "native_dimensions": [
+        782,
+        337
+      ],
+      "preview_dimensions": [
+        768,
+        331
+      ],
+      "native_sha256": "a9d396fda6bd276622c36579017523363cd80ee2a5fb8bd2eb008819daa1f998",
+      "preview_sha256": "3d8e7c5df673279be87a24a7da47cba07f3c89247f11ea494949ff95b274a75b",
+      "source_bbox": [
+        934,
+        515,
+        1716,
+        852
+      ],
+      "pivot": [
+        0.5,
+        0.9821958456973294
+      ],
+      "attachments": {
+        "bottom": [
+          0.5,
+          0.9821958456973294
+        ],
+        "left": [
+          0.0076726342710997444,
+          0.9821958456973294
+        ],
+        "right": [
+          0.9923273657289002,
+          0.9821958456973294
+        ]
+      },
+      "state": "static",
+      "layers": [
+        "master"
+      ],
+      "internal_openings": 10,
+      "clear_eroded_opening_cores": 10,
+      "narrow_openings_without_core": 0
+    }
+  ],
+  "limitations": [
+    "End anchors are proposed; repeated joints and scene occlusion not yet validated",
+    "Static rigid assets; no fabricated motion",
+    "Integrated browser and physical device QA pending"
+  ],
+  "archive": "/Paperwood/general-railings-batch-01-approved.zip",
+  "archive_sha256": "0c238ac29a6bee898228112c60f26851ca2fa024031a1dfcf911db2c9451bc75",
+  "private_readback": "Exact source/archive/manifest and eight sprite hashes verified; ZIP CRC passed",
+  "qa": {
+    "alpha": "55 opening cores fully transparent; light/dark sheets inspected",
+    "chromium": "isolated preview desktop 1440x900 DPR1 and mobile 390x844 DPR3, 4/4 decoded each without errors or overflow",
+    "scene": "not tested",
+    "physical_device": "not tested",
+    "live": "DNS resolution failed"
+  },
+  "catalog_commit": "006f27f9e63cdb697eccacd7d43aa898a4a1e7db"
+}
