@@ -1,0 +1,56 @@
+{
+  "approval": "Owner approved both exact candidates on 2026-12-09",
+  "scope": [
+    "basket-001",
+    "hsk01-pencils"
+  ],
+  "basketMasterUnchanged": true,
+  "candidateArchiveSha256": "500dadb9ad97a0b08b037de22e1936f96e6c1de55100fc0f42c4079c4285d43b",
+  "parts": {
+    "parcels": {
+      "file": "basket-001-parcels.png",
+      "nativeSize": [
+        734,
+        510
+      ],
+      "nativeSha256": "9e6e66f33337f3d7ad0b966c8f15dc15d0021244686a05c35f42fbf41316af67",
+      "previewSize": [
+        600,
+        417
+      ],
+      "previewSha256": "f874ca880cb5f169ad8c4282906d330e98e59216ba2817c45efde9b195e28860",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    "pencils": {
+      "file": "hsk01-hd-pencils-master.png",
+      "nativeSize": [
+        312,
+        905
+      ],
+      "nativeSha256": "fcb84bd25e08347ec7b889d2686e70ad21a3076aecae667b51c239bb01dff94a",
+      "previewSize": [
+        265,
+        768
+      ],
+      "previewSha256": "d974b06a86d0f2b45402f6078413d35de2e412c3cddd3ac4f53de65d80b51fdc",
+      "alphaRange": [
+        0,
+        255
+      ]
+    }
+  },
+  "privateArchive": {
+    "path": "/Paperwood/basket-pencil-repair-approved.zip",
+    "sha256": "36f006f1999b50d164aaed6a22dc6d1a7acac54429265e69d1bd632dbb0cedcf",
+    "readback": "SHA256 and ZIP CRC verified"
+  },
+  "integrationCommit": "b715fdcb912196addad62e346fcfeaf4757a9a2d",
+  "qa": {
+    "browser": "Isolated Chromium fixture, desktop DPR1 and mobile DPR3, 21 actual motion frames each, no border clipping, correct decoded dimensions, no JS errors or overflow. Desktop sample visually checked.",
+    "integration": "Full site and physical device not tested.",
+    "live": "Pending verification"
+  }
+}
