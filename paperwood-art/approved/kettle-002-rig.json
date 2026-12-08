@@ -1,0 +1,45 @@
+{
+  "id": "general-market-home-kettle-002",
+  "source_sha256": "c8cfd43b256e8ff076376169e89de1d53d9fdcd4b06c304d56aaee1a00a140cd",
+  "approval": "Owner approved artwork and motion 2026-12-09",
+  "private_archive": "/Paperwood/paperwood-kettle-002-approved-art-rig-candidate.zip",
+  "archive_sha256": "6b529e52ce557aec23f278ec8f2fb67bf3224a8926646906c7fd01f35ad2eea9",
+  "public_parts": [
+    {
+      "file": "general-market-home-kettle-002-master.webp",
+      "name": "Master preview",
+      "w": 480,
+      "h": 439,
+      "nativeW": 881,
+      "nativeH": 805,
+      "previewOnly": true,
+      "kettleRole": "master",
+      "sha256": "ffa432ff4128eb430d1d35e205182c92b8e8d5b7106efb0c91844e6c675dec56"
+    },
+    {
+      "file": "general-market-home-kettle-002-body.webp",
+      "name": "Thân ấm",
+      "w": 600,
+      "h": 548,
+      "nativeW": 881,
+      "nativeH": 805,
+      "previewOnly": true,
+      "kettleRole": "body",
+      "sha256": "7eeff44488b9bc1a5c00de5a9c22fc8257778af315bdb187b40938946f8cdf1f"
+    },
+    {
+      "file": "general-market-home-kettle-002-lid.webp",
+      "name": "Nắp ấm",
+      "w": 360,
+      "h": 201,
+      "nativeW": 460,
+      "nativeH": 257,
+      "previewOnly": true,
+      "kettleRole": "lid",
+      "sha256": "0ee7471ca0a175c8741c2e1aace5f24156406cccbad2d99f66d9bed6a251f0fb"
+    }
+  ],
+  "limits": "Mở/đóng nắp theo đường chiếu 2D; chưa có rót nước, tay nhân vật hoặc va chạm 3D.",
+  "releaseCommit": "a4953d011727a0625fc063c377cfc857da064780",
+  "qa": "Isolated exact release adapter: Chromium desktop/mobile, 14 renders, 28 layer restore checks, two exact PNG downloads; no errors/overflow. All 5 repo component sources exact readback. Integrated live not verified."
+}
