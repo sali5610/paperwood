@@ -2,13 +2,13 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.5.1"
+  version: "2.5.2"
   status: pilot
 ---
 
 # Paperwood Art
 
-**First action in every new session:** follow the Mandatory cross-chat master retrieval section (v1.3) below. Inspect the actual Batch 05 original source/archive and Lão Lý character reference in private Library before creating art. See the v1.4 character reference gate below.
+**First action in every task:** read the current root [AGENTS.md](../AGENTS.md) and [WORK_STATUS.md](../WORK_STATUS.md) from GitHub. For artwork tasks, follow the Mandatory cross-chat master retrieval section (v1.3) below. Inspect the actual Batch 05 original source/archive and Lão Lý character reference in private Library before creating art. See the v1.4 character reference gate below.
 
 ## Mandatory high-quality artwork gate (v1.5, owner direction 2026-12-08)
 
@@ -64,7 +64,7 @@ The following owner-approved specimens are the cumulative visual baseline. They 
 - Floor: flat top-down 2D surface; irregular but functional stone or plank geometry; no extruded slab, bevel, side face, recessed 3D grout, cast shadow, forced perspective or decorative gold pieces. Tileability is a separate technical gate; do not mark it passed until tested.
 - Architecture and furnishings: credible ordinary Chinese vernacular proportions, simple functional construction, selected curves permitted, matte paper texture. Paper contrast comes from deliberately arranged shapes and restrained tonal variation, not photorealistic lighting, torn texture alone or volume shading.
 - Future batches: inspect actual approved reference PNGs when available; if absent, explicitly label reference matching unverified and candidate-only. Do not claim a new master or replace prior approvals. Generate coherent batches rather than one-off images; each prop must be separate with real alpha, usable silhouette, no shared background, no baked text, no detached decoration. Verify alpha, crop, dimensions, IDs and provenance; keep visual review distinct from integration QA.
-- Archive each owner-approved batch without altering PNG bytes; update this skill and its approval manifest after every new owner decision. Private master PNGs remain outside the public repository. No app deploy implied by asset approval.
+- Archive each owner-approved batch without altering PNG bytes; update this skill and its approval manifest after every new owner decision. Private master PNGs remain outside the public repository. Asset approval authorizes same-task public preview deployment to Paperwood Asset Lab only (see v1.13 and root AGENTS.md); no consumer-app production deploy implied.
 
 
 ## Animation-ready asset contract (v0.6, owner direction 2026-12-07)
