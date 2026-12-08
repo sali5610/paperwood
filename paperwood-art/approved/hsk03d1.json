@@ -1,0 +1,77 @@
+{
+  "batch": "HSK03D.1",
+  "approval": "owner approved visual",
+  "source": "/Paperwood/hsk03d1-original-source.png",
+  "sourceSha256": "cb3224494d84e220ab7cd68ad646e7cad333ec540ae09ba28fe568f4b3a8ec8a",
+  "archive": "/Paperwood/hsk03d1-approved.zip",
+  "archiveSha256": "e7ebc3595196265201887eb1a8a3a93489f3fface7eda423779f9877f03587bb",
+  "assets": [
+    {
+      "id": "hsk03-work-chair",
+      "native": [
+        346,
+        613
+      ]
+    },
+    {
+      "id": "hsk03-work-desk",
+      "native": [
+        802,
+        535
+      ]
+    },
+    {
+      "id": "hsk03-laptop",
+      "parts": [
+        {
+          "state": "open",
+          "native": [
+            497,
+            344
+          ]
+        },
+        {
+          "state": "closed",
+          "native": [
+            512,
+            135
+          ]
+        },
+        {
+          "state": "keyboard-base",
+          "native": [
+            497,
+            344
+          ],
+          "scope": "visible pixel partition only"
+        },
+        {
+          "state": "display-frame",
+          "native": [
+            497,
+            344
+          ],
+          "scope": "visible pixel partition only"
+        },
+        {
+          "state": "screen-insert",
+          "native": [
+            497,
+            344
+          ],
+          "scope": "visible pixel partition only"
+        }
+      ]
+    }
+  ],
+  "qa": {
+    "archive": "PASS source, archive, CRC and 14 image hashes; per-image hashes in private manifest",
+    "alpha": "4 independent components, transparent padding, low-alpha residue cleaned",
+    "layers": "exact RGBA reconstruction of open master; visible layer pixels only",
+    "browser": "14 isolated Chromium renders (7 parts x desktop/mobile DPR3), decode, src parity, no overflow or JS errors",
+    "scene": "NOT TESTED",
+    "rig": "NOT TESTED; open/closed perspective differs; no hidden hinge surfaces authored",
+    "live": "BLOCKED DNS"
+  },
+  "integration": "bee4c74c4a83040c1082f2d1a54dca33645245c0"
+}
