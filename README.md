@@ -4,11 +4,13 @@ Shared geometric papercraft art system for Hẻm Hanzi, Li and future apps.
 
 Public demo builds are separated from master assets. Do not publish private source images, credentials or user data. Production apps are unaffected.
 
-Status: experimental. Art quality and runtime compatibility are not yet approved.
+Status: individual asset approvals and technical readiness are tracked separately in approval manifests and the skill. Historical scene pilots remain experimental.
+
+## Mandatory session entrypoint
+Read [AGENTS.md](AGENTS.md) at the beginning of EVERY task, then the current skill, relevant manifests and [WORK_STATUS.md](WORK_STATUS.md). Owner approval authorizes same-task publication of the exact approved scope; no second deploy request.
 
 ## Permanent demo URL
-
-Always publish the latest review build directly to `docs/index.html` on `main` at https://sali5610.github.io/paperwood/. Preserve versioned HTML files and link them from `docs/archive.html` for comparison. Do not make the owner open a new URL or select a version to see the latest build. GitHub Pages only; do not use Vercel or change hosting. Verify the published version before claiming it is live.
+The sole active Asset Lab review URL is https://sali5610.github.io/paperwood/assets/ . Publish approved public preview derivatives directly via the existing GitHub Pages pipeline and update docs/assets/index.html in place on main. Retain historical demo files without offering alternate review URLs. Keep private masters private; no required import. Verify the published version before claiming it is live.
 
 ## Mandatory art workflow v0.2
 Start at [paperwood-art/SKILL.md](paperwood-art/SKILL.md) and [workflow-v02.md](paperwood-art/references/workflow-v02.md). A new scene must pass canonical art, technical asset, static composition, motion and real browser review before replacing the stable demo. Current v09 is experimental; rejected concepts are not references. Run `python paperwood-art/scripts/preflight.py ASSET.png RECORD.json --release` with Pillow installed. This validates technical and recorded review prerequisites, not artistic quality itself.
