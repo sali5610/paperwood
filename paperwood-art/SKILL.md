@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.29"
+  version: "2.7.30"
   status: pilot
 ---
 
@@ -67,6 +67,10 @@ The owner approved the perspective/surface workflow proposal after observing inc
 - Reuse approved raster material before authoring overlapping new families. Crop transparent outer padding only in explicitly versioned derivative tiles; preserve native source hashes. Alternating reflected joins may eliminate pixel discontinuities but introduce visible symmetry and doubled pattern widths. Never label this an authored seamless texture or physically correct tiling. Review 2D repeats and actual scenes at mobile scale.
 - Repeat rigid fences/railings by registered span and terminal post crops, sharing exactly one post at a junction rather than overlapping complete masters. Exact one-span reconstruction and boundary pixel parity are technical checks, not proof of compatible corner modules or all camera orientations. Keep independent end caps and stable original master IDs.
 - Match step and platform landing anchors and keep the entry path clear of railing, props and plants. Test actual near/far layering and parent visibility. Static composition is not collision/navmesh, physical depth or game-ready certification. Outdoor 04 is a source-derived private candidate only; no new artwork before the live reconciliation gate passes.
+
+
+## Deployed-build recovery QA (2026-12-09)
+- If public HTTP is blocked locally, inspect the actual GitHub Pages workflow and deploy job logs, retrieve its exact Pages build artifact, verify its digest against Actions metadata, and replay the complete published catalog scripts in an actual browser. Do not confuse successful Pages deployment and local artifact replay with independent public HTTP verification. Record each separately. Reconcile stable IDs, all decoded dimensions and archive byte/pixel provenance before declaring coverage; derived lossless WebP and approved downsampled previews can differ in file bytes without artwork replacement. Never promote unapproved candidate assets on the basis of this audit.
 
 ## Mandatory high-quality artwork gate (v1.5, owner direction 2026-12-08)
 
