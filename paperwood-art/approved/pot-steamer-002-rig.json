@@ -1,0 +1,87 @@
+{
+  "approval": "Owner approved artwork and both motion reviews",
+  "private_archive": "/Paperwood/paperwood-pot-steamer-002-approved-art-rig-candidate.zip",
+  "archive_sha256": "0d623a02b3c2d882dca7ff5a7e3b90bd93f5ecfe3f867f4aed69c01c52240eec",
+  "source_sha256": "62f17e1fa1358697d1c45c323166d40fd6fb3dfae98c19ef2a15936a3ddcc538",
+  "variants": {
+    "pot": "general-market-home-clay-pot-002",
+    "steamer": "general-market-home-steamer-002"
+  },
+  "parts": [
+    {
+      "file": "general-market-home-clay-pot-002-master.webp",
+      "name": "Master preview",
+      "w": 480,
+      "h": 318,
+      "nativeW": 799,
+      "nativeH": 529,
+      "previewOnly": true,
+      "psRole": "master",
+      "psKind": "pot",
+      "sha256": "b70d61c287d1c39776ea707277f2a089e06a5d0a98f469d6160dfd4009477a05"
+    },
+    {
+      "file": "general-market-home-clay-pot-002-body.webp",
+      "name": "Thân nồi",
+      "w": 420,
+      "h": 218,
+      "nativeW": 799,
+      "nativeH": 414,
+      "previewOnly": true,
+      "psRole": "body",
+      "psKind": "pot",
+      "sha256": "5298e53808c6fbc38080150584fd028ec3e4d2084a9787bb819fd8ee787cb551"
+    },
+    {
+      "file": "general-market-home-clay-pot-002-lid.webp",
+      "name": "Nắp",
+      "w": 420,
+      "h": 218,
+      "nativeW": 540,
+      "nativeH": 280,
+      "previewOnly": true,
+      "psRole": "lid",
+      "psKind": "pot",
+      "sha256": "7cbe6e0ba2c02c88ab62ef9434e236c06cdbd3c1c29d3bee8827aa2bd8139f3b"
+    },
+    {
+      "file": "general-market-home-steamer-002-master.webp",
+      "name": "Master preview",
+      "w": 339,
+      "h": 480,
+      "nativeW": 655,
+      "nativeH": 927,
+      "previewOnly": true,
+      "psRole": "master",
+      "psKind": "steamer",
+      "sha256": "eb3e27743c4e057b959423a64588ec98cd04ecde627e4ece09c24a7d13fb47aa"
+    },
+    {
+      "file": "general-market-home-steamer-002-tier.webp",
+      "name": "Tầng xửng",
+      "w": 420,
+      "h": 251,
+      "nativeW": 655,
+      "nativeH": 392,
+      "previewOnly": true,
+      "psRole": "tier",
+      "psKind": "steamer",
+      "sha256": "8aa5fe8e93dff668190a87c4a60bf8c012640234d7795d4800fa607e967c2277"
+    },
+    {
+      "file": "general-market-home-steamer-002-lid.webp",
+      "name": "Nắp",
+      "w": 420,
+      "h": 225,
+      "nativeW": 655,
+      "nativeH": 351,
+      "previewOnly": true,
+      "psRole": "lid",
+      "psKind": "steamer",
+      "sha256": "1134461f970f95ab6afa2e2b7c82b4a0588bbce9121748e1b4ebe555786442e7"
+    }
+  ],
+  "limits": "No pouring, steam, contents, character grip/IK, physical 3D collision or scene compatibility certification. Original 001 masters untouched.",
+  "releaseCommit": "eee9edea4f6c1311060a82e3e75bb80720c89c2f",
+  "qa": "34 render samples, 108 layer restores, four exact downloads in isolated Chromium desktop/mobile; all 8 repo JS components exact readback; no integrated live certification."
+}
