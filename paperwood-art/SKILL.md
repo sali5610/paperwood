@@ -2,11 +2,14 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.35"
+  version: "2.7.36"
   status: pilot
 ---
 
 # Paperwood Art
+
+## General Market & Home 01 (owner visual approval)
+- Owner may approve a broad sheet as variants despite original narrow brief; preserve exact selected artwork, never overwrite prior IDs. Treat native filled containers and assembled furniture as static compositions until genuinely authored separable layers and occlusion exist. Approval manifest: `approved/general-market-home-01.json`; QA and release boundaries in WORK_STATUS.md.
 
 **Delivery-first entry (2026-12-09):** Root AGENTS.md is the operational authority. Read once per session/batch; consult only relevant skill sections and status deltas, not the entire history. Directly inspect canonical private reference files for new artwork sessions. Reuse loaded references and exact-version QA evidence. Produce the assigned batch first; scope QA to changes. General, HSK rig and spatial streams have separate ownership; shared release is serialized. Public live verification failures block affected release certification, not independent private production. This entry and root AGENTS.md supersede older repetitive read/audit and unrelated blocking rules throughout this historical skill. Preserve all art, approval, master integrity and applicable QA requirements.
 

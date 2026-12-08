@@ -1,0 +1,940 @@
+{
+  "batch": "general-market-home-01",
+  "status": "owner-approved-visual",
+  "source": "original-source.png",
+  "source_sha256": "ab8aae3b1ac8888933989305a7a6ae2c08343ddb245cf0d359c749c02574f767",
+  "source_dimensions": [
+    1536,
+    1024
+  ],
+  "assets": [
+    {
+      "id": "general-market-home-kettle-001",
+      "name": "Ấm nước",
+      "topic": "kitchen",
+      "native_dimensions": [
+        220,
+        236
+      ],
+      "source_bbox": [
+        27,
+        24,
+        235,
+        248
+      ],
+      "sha256": "df6a0bd932f5ef81836f85597f8392f76faca97ebd4305697daeaccc9d2c2ec4",
+      "preview_sha256": "aaebc29913b0ccf26de6c929d5768404633ac55d27536aed9e69f585f6c0a0cb",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-cup-001",
+      "name": "Chén trà",
+      "topic": "tea",
+      "native_dimensions": [
+        96,
+        89
+      ],
+      "source_bbox": [
+        235,
+        170,
+        319,
+        247
+      ],
+      "sha256": "98e8c6f236531de6641ee21ec472b898576d1d9aa69bb7f5a053ed5c9a8a84aa",
+      "preview_sha256": "a30eb8310729c53941b5342499814fe52823510f53ad5cfc41f9040d0efb64ca",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-clay-pot-001",
+      "name": "Nồi đất có nắp",
+      "topic": "kitchen",
+      "native_dimensions": [
+        260,
+        182
+      ],
+      "source_bbox": [
+        331,
+        69,
+        579,
+        239
+      ],
+      "sha256": "4053f9fd7bcc67714901725f34ddc4f0c1a6ab2a33ee8bbbf62d339b001cae45",
+      "preview_sha256": "8aa6adfd373de965ad5be19bdebd2a689c70b9f7572ae03addfac1e7f4218626",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-wok-001",
+      "name": "Chảo có cán",
+      "topic": "kitchen",
+      "native_dimensions": [
+        341,
+        204
+      ],
+      "source_bbox": [
+        590,
+        40,
+        919,
+        232
+      ],
+      "sha256": "a46b8cd5a7cc944c03cd992fa303cd60158689b10bac054b971b4773ad12d801",
+      "preview_sha256": "c3b5ba0258009b87d5add1d3002f6d4362433135afc156d55fdee5ce7a1f0ebf",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-steamer-001",
+      "name": "Xửng tre ba tầng",
+      "topic": "kitchen",
+      "native_dimensions": [
+        200,
+        196
+      ],
+      "source_bbox": [
+        895,
+        57,
+        1083,
+        241
+      ],
+      "sha256": "6afc6459db875c0e414f5c3b0278facfd91e057faff1b570a8043035ccfc1cde",
+      "preview_sha256": "4c6529477dc8d431af83e7e2e79a3fe18820c3e96be3ad5b33f5c99ff127ae72",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-colander-001",
+      "name": "Rổ tre sâu",
+      "topic": "kitchen",
+      "native_dimensions": [
+        207,
+        145
+      ],
+      "source_bbox": [
+        1093,
+        107,
+        1288,
+        240
+      ],
+      "sha256": "bf7f01a1633ad87320b92bd03d5fe27001b275025673797a2099602c3b64a251",
+      "preview_sha256": "3a82306d82d730fd365b4288f9aa3ee7201f732dd54fd8be3c0a5f8b5fef4489",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-tray-001",
+      "name": "Mẹt tre",
+      "topic": "kitchen",
+      "native_dimensions": [
+        234,
+        153
+      ],
+      "source_bbox": [
+        1296,
+        102,
+        1518,
+        243
+      ],
+      "sha256": "3568718b8960e5de0daaff3d3a5335400dbade57e0e614a8986a9a8f8af77ca9",
+      "preview_sha256": "d83ed3068fdd2b78f2a3b380d9b08110087a1ab0819ec4a585d2ade58e4c8e56",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-board-001",
+      "name": "Thớt có cán",
+      "topic": "kitchen",
+      "native_dimensions": [
+        186,
+        245
+      ],
+      "source_bbox": [
+        17,
+        261,
+        191,
+        494
+      ],
+      "sha256": "1c69264bf0d68b07034720c6d2df28d1ad4626c899c7ec197856bb05367f969f",
+      "preview_sha256": "55312b001de4929119e63d21929f1865f21d83693fa420bead08f3205e54ea9b",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-cleaver-001",
+      "name": "Dao bản rộng",
+      "topic": "kitchen",
+      "native_dimensions": [
+        147,
+        238
+      ],
+      "source_bbox": [
+        193,
+        266,
+        328,
+        492
+      ],
+      "sha256": "13051618c6f8eeaf907ce55dbf3bbee209a7c0655a6b257acca28854c82b112c",
+      "preview_sha256": "5faa6f38f88dc6716bd89e65e6e3b10917ce0ecc0f14d950ccb0cec235308916",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-skimmer-001",
+      "name": "Vợt vớt",
+      "topic": "kitchen",
+      "native_dimensions": [
+        111,
+        251
+      ],
+      "source_bbox": [
+        318,
+        251,
+        417,
+        490
+      ],
+      "sha256": "65ff5356e19e97a4ad33d6183b113b5e1558cd7e69efdf8ffe676ed6abbf9db0",
+      "preview_sha256": "fa28452835e119e15487d2e927a4b77bfe5d8f698d713a4029247c059cde2cc2",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-ladle-001",
+      "name": "Muôi múc",
+      "topic": "kitchen",
+      "native_dimensions": [
+        103,
+        251
+      ],
+      "source_bbox": [
+        419,
+        250,
+        510,
+        489
+      ],
+      "sha256": "b40a2a715456e412d9bf064c58348f5d6a3e14e362b5a16ab20c809d1bdf5d10",
+      "preview_sha256": "0ed418c5cab278e6489f7c9dfcc4b186f6affc15a61a9ed4392b16fee725a916",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-spatula-001",
+      "name": "Xẻng nấu ăn",
+      "topic": "kitchen",
+      "native_dimensions": [
+        95,
+        248
+      ],
+      "source_bbox": [
+        513,
+        253,
+        596,
+        489
+      ],
+      "sha256": "e72a7442e688444a27b50ee0eee8be90c031a9c91788b05dcc8b2417dd3c9de5",
+      "preview_sha256": "f49e71f99100bc38a3124faae01ccd7ae65ece357cecd33ba6a30aec732522b1",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-bowls-001",
+      "name": "Chồng bát",
+      "topic": "kitchen",
+      "native_dimensions": [
+        184,
+        186
+      ],
+      "source_bbox": [
+        602,
+        307,
+        774,
+        481
+      ],
+      "sha256": "b83538e8dee72555e53a94e75235afef55bfda1e47cec6b5f019925d68d2e40e",
+      "preview_sha256": "4b9ce7518d724e99bf22ada157306e27850d2be82a3e9d77efccdefb777cba3d",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-jar-small-001",
+      "name": "Hũ gốm nhỏ",
+      "topic": "kitchen",
+      "native_dimensions": [
+        139,
+        186
+      ],
+      "source_bbox": [
+        778,
+        312,
+        905,
+        486
+      ],
+      "sha256": "5b6e47db8eb0b4ec16011ce05cc82ef3bff6146c878d04ff623062ca85d74f48",
+      "preview_sha256": "cc1936aa76564d6158f6af0c70acd7f836582e1b5757ad60c107d29c1b368714",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-jar-large-001",
+      "name": "Hũ gốm lớn",
+      "topic": "kitchen",
+      "native_dimensions": [
+        212,
+        235
+      ],
+      "source_bbox": [
+        904,
+        263,
+        1104,
+        486
+      ],
+      "sha256": "5558c048bc1736be160846fb0a73b63d9cd1a7eb91d849364b8353124a2443d3",
+      "preview_sha256": "35de2cdc6d798cfa30fb3a31619f843ed03329a3c1e1a8417f6c06b9ef91beba",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-sauce-bottle-001",
+      "name": "Chai nước tương",
+      "topic": "kitchen",
+      "native_dimensions": [
+        88,
+        227
+      ],
+      "source_bbox": [
+        1114,
+        273,
+        1190,
+        488
+      ],
+      "sha256": "caead3137f1a6e2f97d1b24898bca4e65c2242e0b71821b4de513017f06a6b1f",
+      "preview_sha256": "f2e72f2f00b6d9ad3657625a6a316c12c7ededa946386047a14cf06f5cd1c6af",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-oil-bottle-001",
+      "name": "Chai dầu",
+      "topic": "kitchen",
+      "native_dimensions": [
+        93,
+        210
+      ],
+      "source_bbox": [
+        1197,
+        290,
+        1278,
+        488
+      ],
+      "sha256": "83a8728d273db2288d0822ce8a429c9c26a49d2d955f06d820418369b55d960b",
+      "preview_sha256": "3504d015812ca9419b4521a4b1b21afcabe707f4047f46d7f2edd04698d464b1",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-seasoning-light-001",
+      "name": "Hũ gia vị sáng",
+      "topic": "kitchen",
+      "native_dimensions": [
+        133,
+        146
+      ],
+      "source_bbox": [
+        1286,
+        350,
+        1407,
+        484
+      ],
+      "sha256": "28a3da37818d5446544691a7588c327a3e1a6dabcbb841f30a1702ca03607a18",
+      "preview_sha256": "0b51f2a9e904b8e87c7cfc0b9b451f27c3c0557927afa3e5fd7125d6fce0bdea",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-seasoning-dark-001",
+      "name": "Hũ gia vị nâu",
+      "topic": "kitchen",
+      "native_dimensions": [
+        119,
+        148
+      ],
+      "source_bbox": [
+        1407,
+        349,
+        1514,
+        485
+      ],
+      "sha256": "fc7554d69a2a1816ac46f28aa7632346e991bfbb323f0501ed4c523b2380fe46",
+      "preview_sha256": "43a684635bd95cfc64287684336b59f09900f44c53fe13612261a10c750ae725",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-garlic-001",
+      "name": "Chùm tỏi",
+      "topic": "food",
+      "native_dimensions": [
+        108,
+        233
+      ],
+      "source_bbox": [
+        30,
+        503,
+        126,
+        724
+      ],
+      "sha256": "75ef340ae47013b4c639f3e27faeb2b15a98489756dc58ffc41587b25f5902e4",
+      "preview_sha256": "d42ad4c28275c537500a721a44aecb56a3d71bfa7e78836fe0ee5e68c9551fe8",
+      "pivot": [
+        0.5,
+        0.025
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-chili-001",
+      "name": "Chùm ớt",
+      "topic": "food",
+      "native_dimensions": [
+        106,
+        247
+      ],
+      "source_bbox": [
+        126,
+        503,
+        220,
+        738
+      ],
+      "sha256": "bfe84c972f819f237bb89a66a12693be5b0dac062c1133595223408e683e8318",
+      "preview_sha256": "2c2ce139ec85c421a10e911d0830ccfeab1b11eb7732e5095654bc390e2c3658",
+      "pivot": [
+        0.5,
+        0.025
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-mushrooms-001",
+      "name": "Chùm nấm",
+      "topic": "food",
+      "native_dimensions": [
+        98,
+        234
+      ],
+      "source_bbox": [
+        221,
+        503,
+        307,
+        725
+      ],
+      "sha256": "6a17ed68ed6df00bab09fff6c55b29da410b334c56eb03dcf2226348481cd739",
+      "preview_sha256": "c09839e20318c04198a07d8a0eeb66c8395cb82f1e85564000686ca0fdd0fb4e",
+      "pivot": [
+        0.5,
+        0.025
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-corn-001",
+      "name": "Chùm bắp",
+      "topic": "food",
+      "native_dimensions": [
+        118,
+        238
+      ],
+      "source_bbox": [
+        312,
+        503,
+        418,
+        729
+      ],
+      "sha256": "133615b4fc97935fc6e59cc6eeeee78826e6d777cbfa059e5e95c189fb4aa17e",
+      "preview_sha256": "de7d36293ae2885391fa013c08e4c0822247ed967150c70c43e6f5e2f13c3bdd",
+      "pivot": [
+        0.5,
+        0.025
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-apple-basket-001",
+      "name": "Giỏ táo",
+      "topic": "food",
+      "native_dimensions": [
+        216,
+        185
+      ],
+      "source_bbox": [
+        424,
+        543,
+        628,
+        716
+      ],
+      "sha256": "add96feb55bd085f2714ccc0762f23aa04db01d74b4681ade3a7b2b906863112",
+      "preview_sha256": "c3871691d61559ca572671b9f9692f3821bf2b0b554bc2da5b1aec68185e9d76",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-greens-basket-001",
+      "name": "Giỏ rau",
+      "topic": "food",
+      "native_dimensions": [
+        230,
+        219
+      ],
+      "source_bbox": [
+        624,
+        516,
+        842,
+        723
+      ],
+      "sha256": "9213306dd7e407e4c4644e4a4fd0aaeb064d42cfca2e71a33dc6c2140a0a7483",
+      "preview_sha256": "5e103ebf0a95893e9119f6f7a7301d330d0facb128ba51636d3c894066812774",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-supply-crate-001",
+      "name": "Thùng đồ vải và giấy",
+      "topic": "decor",
+      "native_dimensions": [
+        301,
+        215
+      ],
+      "source_bbox": [
+        859,
+        515,
+        1148,
+        718
+      ],
+      "sha256": "f4a89b682b559aa9e8e36365fad47789cd6979a9f623c2dfdb7203ae60d4125a",
+      "preview_sha256": "4b66c820e8fffec95fee70ec910ec61eac39c1b38d55d834ebef05df04bb537b",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-lantern-square-001",
+      "name": "Đèn lồng vuông",
+      "topic": "decor",
+      "native_dimensions": [
+        163,
+        233
+      ],
+      "source_bbox": [
+        1179,
+        505,
+        1330,
+        726
+      ],
+      "sha256": "b1fc5081988ad518f85120142ae3d156de1001cb48a946a3e20ec89d7bfff6a3",
+      "preview_sha256": "034c9a99f0d386a4045570e79e28a1262e4dcafbbc1ba74472462a940792686b",
+      "pivot": [
+        0.5,
+        0.025
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-lantern-round-001",
+      "name": "Đèn lồng tròn",
+      "topic": "decor",
+      "native_dimensions": [
+        168,
+        252
+      ],
+      "source_bbox": [
+        1359,
+        502,
+        1515,
+        742
+      ],
+      "sha256": "bcdc6ed4f54b66d2bcffda414773daa3a2738586b8877e206bee5cec2506363a",
+      "preview_sha256": "89d907675d385f337263284b85f43defc2bf0767ee98763b39caace36059adc7",
+      "pivot": [
+        0.5,
+        0.025
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-table-001",
+      "name": "Bàn gỗ",
+      "topic": "furniture",
+      "native_dimensions": [
+        335,
+        235
+      ],
+      "source_bbox": [
+        14,
+        776,
+        337,
+        999
+      ],
+      "sha256": "34a5487daa2d1248f8687e239c66ea232b17f59960e67ed854d2bb1b066827ac",
+      "preview_sha256": "9d03294e5e5b2f0219b154c591beecaf606cae8a721bd036427f192823e80843",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-stool-001",
+      "name": "Ghế đẩu thấp",
+      "topic": "furniture",
+      "native_dimensions": [
+        144,
+        167
+      ],
+      "source_bbox": [
+        330,
+        845,
+        462,
+        1000
+      ],
+      "sha256": "8ff7e8bad033572196b71746ce30b5a10b2751b538f276ec914e25692d7741ad",
+      "preview_sha256": "283ce0a896a0f36ab7e368b1bb5d64a982565c5303d5049ca231f8116b964563",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-step-ladder-001",
+      "name": "Ghế thang",
+      "topic": "furniture",
+      "native_dimensions": [
+        166,
+        219
+      ],
+      "source_bbox": [
+        468,
+        793,
+        622,
+        1000
+      ],
+      "sha256": "a09b9dc3597dd0f1f1abeed128060c739e37fcaed67b7c9be855014f25bbde8c",
+      "preview_sha256": "b537cea57627f1c4502da7e20687885efdee65c64d11522d33c544da3828e8d6",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-shelf-display-001",
+      "name": "Kệ trưng đồ",
+      "topic": "furniture",
+      "native_dimensions": [
+        262,
+        272
+      ],
+      "source_bbox": [
+        621,
+        740,
+        871,
+        1000
+      ],
+      "sha256": "99e17d1b3a94fc97c8ad1c4359a8310d756d442f452fcb831c6289b1645814de",
+      "preview_sha256": "7ebfcc11f637e1a1c664e521fda60869b5ec5460a5d327dc56f4635baa2e0a7d",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-lattice-window-001",
+      "name": "Cửa sổ song",
+      "topic": "architecture",
+      "native_dimensions": [
+        192,
+        258
+      ],
+      "source_bbox": [
+        889,
+        749,
+        1069,
+        995
+      ],
+      "sha256": "efc1cc71281663ff47a5f197b59e480c40ba73dccdddc20d2d5791b9c0ecec09",
+      "preview_sha256": "eb511670ff85b96ec0ace170a59b3202498e736ce31c8b924c9fd253b0c40357",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-awning-window-001",
+      "name": "Cửa sổ chống",
+      "topic": "architecture",
+      "native_dimensions": [
+        228,
+        223
+      ],
+      "source_bbox": [
+        1077,
+        779,
+        1293,
+        990
+      ],
+      "sha256": "6055df6c82b7362b29d5b7babe7d4d18da9e0efad4e039afb7aea873b133d756",
+      "preview_sha256": "7dfe508761962cc0c5c3098c446e9a78f95eb70a8c5bea7b5086bf9f65f3d197",
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    },
+    {
+      "id": "general-market-home-curtain-001",
+      "name": "Rèm vải",
+      "topic": "decor",
+      "native_dimensions": [
+        237,
+        237
+      ],
+      "source_bbox": [
+        1298,
+        760,
+        1523,
+        985
+      ],
+      "sha256": "331476e4cfde2b0fe911c7c9307d07a25e6ca08c27f8b17562377cd69a06727d",
+      "preview_sha256": "d3daf319671501fedb53ddc755ecbce8750cbac1ebf5b5f77f0ad8600488c77b",
+      "pivot": [
+        0.5,
+        0.025
+      ],
+      "state": "static-approved",
+      "layers": [
+        "master"
+      ],
+      "limit": "Chỉ duyệt artwork tĩnh; chưa có layer cơ khí/nội thất che khuất hoặc rig."
+    }
+  ],
+  "scope": "exact owner-selected sheet; new stable IDs; variants not replacements; composite objects static only",
+  "qa": {
+    "desktop": {
+      "decoded": 70,
+      "overflow": false,
+      "page_errors": 0
+    },
+    "mobile_emulation": {
+      "decoded": 70,
+      "overflow": false,
+      "page_errors": 0
+    },
+    "status": "isolated review; no motion, integrated site or real device verification"
+  },
+  "archive": "/Paperwood/general-market-home-01-approved.zip",
+  "archive_sha256": "3fe2145f14b5c97b2ad8a2b0cd350f760f59891fa1b50457d9f3a9733b40808b",
+  "private_source": "/Paperwood/general-market-home-01-original.png",
+  "release_limit": "Static previews only; not rig or scene certification."
+}
