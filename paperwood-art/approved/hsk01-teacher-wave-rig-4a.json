@@ -1,0 +1,236 @@
+{
+  "assetId": "hsk01-teacher",
+  "sourcePose": "wave",
+  "sourceSha256": "309f7fe78f7803f23fe02bd665090c64489a3d66137527f969fc8d9e53646e56",
+  "sourceSize": [
+    328,
+    799
+  ],
+  "canvas": [
+    376,
+    847
+  ],
+  "padding": 24,
+  "layers": [
+    {
+      "file": "teacher-wave-rig-body.png",
+      "name": "body",
+      "size": [
+        376,
+        847
+      ],
+      "sha256": "bf0fb59f2dc57dff890cb5b014873be757b8d8dfafde4f594b6f43e23cd4a4ee",
+      "bbox": [
+        24,
+        196,
+        309,
+        823
+      ],
+      "previewSize": [
+        341,
+        768
+      ],
+      "previewSha256": "335149f408160f451dd1119f00fa1bfe150453ee3e01b501946c1c5152edee1b"
+    },
+    {
+      "file": "teacher-wave-rig-head.png",
+      "name": "head",
+      "size": [
+        376,
+        847
+      ],
+      "sha256": "2ce8e205016410664b440b3149c6585f836b56f8da83afc180506d9c3c5e68ce",
+      "bbox": [
+        34,
+        24,
+        275,
+        233
+      ],
+      "previewSize": [
+        341,
+        768
+      ],
+      "previewSha256": "fd2d1bf48e02452196eb1a3ccf39413624bf50834d60f487afc54f0e1c28da98"
+    },
+    {
+      "file": "teacher-wave-rig-sleeve.png",
+      "name": "sleeve",
+      "size": [
+        376,
+        847
+      ],
+      "sha256": "df013362f252b22cd7e963b2322d9601e6bace3d16600a1de3b4428e52eb491e",
+      "bbox": [
+        263,
+        229,
+        345,
+        390
+      ],
+      "previewSize": [
+        341,
+        768
+      ],
+      "previewSha256": "c8473607945223da68597d0d3ff74b09e260a7ce30e9d483f09199e65334c3f1"
+    },
+    {
+      "file": "teacher-wave-rig-forearm.png",
+      "name": "forearm",
+      "size": [
+        376,
+        847
+      ],
+      "sha256": "52433f4647d3210e2e52bd1ed58d82c22b23df3c66f215246d212e3dc41911fa",
+      "bbox": [
+        281,
+        229,
+        321,
+        305
+      ],
+      "previewSize": [
+        341,
+        768
+      ],
+      "previewSha256": "9f02ba11b0ae358c32bc60639bbeb4ee816979577f47e737c6408d3e1cc6da2b"
+    },
+    {
+      "file": "teacher-wave-rig-hand.png",
+      "name": "hand",
+      "size": [
+        376,
+        847
+      ],
+      "sha256": "9c894fb22321fdc10f99c040a3644167b32b9d0f2e68a1dd5d2173cee37a9b75",
+      "bbox": [
+        260,
+        141,
+        352,
+        229
+      ],
+      "previewSize": [
+        341,
+        768
+      ],
+      "previewSha256": "26033ddfb98d6bdbe25e5c024ae4fa01bfd302c8d24e5b7c980c3455949ef8db"
+    }
+  ],
+  "neutralExactVisibleRGBA": true,
+  "proposedAnchors": {
+    "wrist": [
+      302,
+      229
+    ],
+    "cuff": [
+      299,
+      264
+    ],
+    "neck": [
+      175,
+      207
+    ]
+  },
+  "status": "owner-approved motion 2026-12-09",
+  "limitations": [
+    "Visible-only cuts; concealed torso/shoulder, arm under sleeve, hidden book and fingers not authored.",
+    "Head/torso are stationary in this demo; shoulder/upper sleeve fixed.",
+    "Cuff-anchored continuous arm mesh; forearm and wrist controls are local bend approximations, not full-body IK."
+  ],
+  "controls": {
+    "forearm": [
+      -2,
+      4
+    ],
+    "wrist": [
+      -3,
+      9
+    ],
+    "unit": "bend slope degrees (not rigid joint rotation)"
+  },
+  "durationSec": 1.8,
+  "qa": {
+    "tests": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "frames": 24,
+        "neutralAlphaOpaqueExact": true,
+        "fixedBodyRows264PlusExact": true,
+        "edgeClipping": false,
+        "manualReset": true,
+        "reducedMotionSample": true,
+        "pageErrors": []
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 3,
+        "frames": 24,
+        "neutralAlphaOpaqueExact": true,
+        "fixedBodyRows264PlusExact": true,
+        "edgeClipping": false,
+        "manualReset": true,
+        "reducedMotionSample": true,
+        "pageErrors": []
+      }
+    ],
+    "scope": "isolated candidate browser harness; no integrated Asset Lab, no physical iPhone or live verification",
+    "discreteRange": {
+      "combos": 91,
+      "overlapAlphaGT8": 0,
+      "disconnectedComponentsGT20Pixels": 0,
+      "method": "source alpha raster shift, 91 integer control combinations"
+    }
+  },
+  "runtimeSha256": "bdf13230842f732e93812422456b63f63fcb3535afbe3aa034167c7a3eceb78a",
+  "publicDerivative": "341×768 nearest-neighbor sampling on identical registration grid; lossless WebP; restored to canonical grid for exact approved runtime, no full native masters public",
+  "privateArchive": {
+    "path": "/Paperwood/hsk01-teacher-wave-rig-candidate.zip",
+    "sha256": "35a97987d837aee08ab80fceeacc82e3a3127bb27ec4294f9c3fa74769947836",
+    "readbackVerified": true
+  },
+  "releaseQa": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "manualFrames": 6,
+      "mergeIdempotent": true,
+      "oldActionsPreserved": true,
+      "lowerBodyFixed": true,
+      "noClip": true,
+      "resetReducedMotion": true,
+      "leaveCancels": true,
+      "noErrors": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 3,
+      "manualFrames": 6,
+      "mergeIdempotent": true,
+      "oldActionsPreserved": true,
+      "lowerBodyFixed": true,
+      "noClip": true,
+      "resetReducedMotion": true,
+      "leaveCancels": true,
+      "noErrors": true
+    }
+  ],
+  "releaseRuntimeSha256": "a06c13b58d2fec4fd0b7d43d0a8aad656af77afaf7d3dfa126da705d3f135726",
+  "approvedArchive": {
+    "path": "/Paperwood/hsk01-teacher-wave-rig-approved.zip",
+    "sha256": "eb69301f8dc5d867cf59e7ba75363ededd599a5c861e73ebbf8c0dfc9548a929",
+    "readback": "CRC clean; 13 hashes matched (source, 5 native layers, 5 WebP derivatives and 2 runtime files)"
+  },
+  "integrationCommit": "97405ec854318c3ad4ba35ffd0157f687d7743ce",
+  "live": "DNS blocked; not verified",
+  "releaseQaScope": "isolated adapter harness, not entire deployed catalog"
+}
