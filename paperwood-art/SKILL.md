@@ -2,11 +2,17 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.44"
+  version: "2.7.45"
   status: pilot
 ---
 
 # Paperwood Art
+
+## Seam and subtle papercraft shadows (owner decision 2026-12-09)
+- Architecture joins must overlap on actual alpha silhouettes and share ground datum; no bright slit or shadow used to disguise a structural gap. Adjust registration/planar wall span, preserve immutable masters and clear passage.
+- Use subtle flat angular paper shadows, no blur or 3D treatment: candidate baseline wall cast .10, ground cast .085, contact .15, warm brown tinted to receiver. Shadow alpha belongs to independent derived rows, clipped to visible receiving surface and linked to caster/receiver state; inspector, runtime and export share the same list. Avoid double darkening and detached shadows. Numbers are visual starting points, not physical light measurements.
+- Review actual assembled scene on desktop/mobile, not generated reference alone. Generated concepts never replace master layers. Evidence and release limits: WORK_STATUS.md commit 71ecf98afc1b192585d7d33912c194da1ac69385.
+
 
 ## Hẻm Hanzi retrofit Batch 2 — full artwork approval (2026-12-09)
 - Owner approved both roofs from the latest shallow oblique revision, after rejecting the frontal-only correction. Preserve visible left/right side reveal while flattening paper shapes; never fix perceived 3D by removing the approved camera angle. Only the two approved roof regions from the latest source replace rejected roofs; ten non-roof masters remain byte-identical to the first partial-approved archive.
