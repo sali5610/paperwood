@@ -1,0 +1,270 @@
+{
+  "scope": "Resolution-only, 14 asset groups, 21 existing source parts; approved original archive bytes unchanged. No redraw; existing rig derivation unchanged. Drops retain 19x24 and 20x24 native sizes.",
+  "archives": {
+    "batch-03-approved-master.zip": "2f0dbc9feee37ebe4474d002dd1383a15970f1bcecd0de394831bac2ef0e448e",
+    "batch-04-approved-motion-v2.zip": "95c51cfafc2c6f21044a6704d990d1c98842d880f44dd283ef432961e12d55cd",
+    "batch-05-approved-master.zip": "b01d994e684d49c92535701de68bcbd30cf1a34aaad1dce00c2de67e3d7170e5"
+  },
+  "parts": [
+    {
+      "file": "beam-001.png",
+      "archive": "batch-03-approved-master.zip",
+      "nativeSize": [
+        616,
+        77
+      ],
+      "sourceSha256": "8103885fec706fecc939f7cfeae66a1a53a142b1bd32dbecb0cfbd4c77c4416f",
+      "previewSha256": "d1e1221607cbbaa68ca1fc3bd5baf72bbd737bd6360a4df75ab14c656bb5cf52",
+      "bytes": 68846,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "column-001.png",
+      "archive": "batch-03-approved-master.zip",
+      "nativeSize": [
+        75,
+        494
+      ],
+      "sourceSha256": "aad58ad7ff6f7faff550ddbbc48f59c2042ab2b5e14d1540ecfa07619f77c0be",
+      "previewSha256": "8101d6c9599c04d02d8649ad7a45434d0ca05378e15161e16ac159959b2357ff",
+      "bytes": 50096,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "partition-001.png",
+      "archive": "batch-03-approved-master.zip",
+      "nativeSize": [
+        562,
+        469
+      ],
+      "sourceSha256": "ed418b55277b6caba6eba95db8315c5fbabc3bf36005b85427c3b7249eb5851c",
+      "previewSha256": "9b150849dccfeb357f6f2f013e547bea5d28068b5a1fc5631ec8a982d1d851c8",
+      "bytes": 338684,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "teapot-001.png",
+      "archive": "batch-04-approved-motion-v2.zip",
+      "nativeSize": [
+        487,
+        318
+      ],
+      "sourceSha256": "f295e882e8f14cb86bd29101faf9e84dc295c3c6c37cd630a5cf15fec141205d",
+      "previewSha256": "83ea0a3622ab9144e5b07e1b306e99d060cd682cb1efc53de8ce799bca801fcf",
+      "bytes": 137552,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "teapot-001-rig-body.png",
+      "archive": "batch-04-approved-motion-v2.zip",
+      "nativeSize": [
+        505,
+        275
+      ],
+      "sourceSha256": "07bf696d10d773beb588aa2bc6dc1a105747296d27c09de6cae75361834e40a3",
+      "previewSha256": "6e5895762c19da46a53c5e5b8a374b8d98bfa4ef554e4c395d03a381df063765",
+      "bytes": 155236,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "teapot-001-rig-lid.png",
+      "archive": "batch-04-approved-motion-v2.zip",
+      "nativeSize": [
+        232,
+        136
+      ],
+      "sourceSha256": "1e62a1d41b2b3601dc1c21b1a825d2cd98dbf7747304964e0ad8dddb1ac0465d",
+      "previewSha256": "a8e1bed8551b5f0f7ddb40e806a3c7497fb7170bea8f47db75efc2a83d2b02ca",
+      "bytes": 35936,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "book-stack-001.png",
+      "archive": "batch-04-approved-motion-v2.zip",
+      "nativeSize": [
+        397,
+        337
+      ],
+      "sourceSha256": "576d445b8ccb235191f36209efee4f46454da38d1e21dad5bb3638327673dfa8",
+      "previewSha256": "4e445fa4056fb9d98357c41fdc689a1f14d2f782722600249c3790b37923dc35",
+      "bytes": 158576,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "book-stack-001-open.png",
+      "archive": "batch-04-approved-motion-v2.zip",
+      "nativeSize": [
+        470,
+        342
+      ],
+      "sourceSha256": "e947a35b8e59afb30809276138d8e47d4dcea89ebb45c6f7d1ea569a926d3c83",
+      "previewSha256": "f45ea3dbf248bbc0b5748f265c25ba3782f2fcd1d893dc54e6b70c85eb25806b",
+      "bytes": 193754,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "potted-plant-001.png",
+      "archive": "batch-04-approved-motion-v2.zip",
+      "nativeSize": [
+        450,
+        457
+      ],
+      "sourceSha256": "d8516a4fd9fbc91c35f4b197fcecd805129158c0d7ef550e41e8cf9a04547277",
+      "previewSha256": "965d58261a9b7a3feb03e821ce55d0fe2caa86137b353570f50700bab14f91b1",
+      "bytes": 175258,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "potted-plant-001-watered-reference.png",
+      "archive": "batch-04-approved-motion-v2.zip",
+      "nativeSize": [
+        471,
+        516
+      ],
+      "sourceSha256": "8dd8ace3a6edd58530c65d4261f9ff44d883a6f9b6466adb43201957fbce8901",
+      "previewSha256": "0b63e32a4ecb9dcd4c9e8de390992f95299641febac45e7fba7ba81ce5671d76",
+      "bytes": 248624,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "lantern-001.png",
+      "archive": "batch-04-approved-motion-v2.zip",
+      "nativeSize": [
+        243,
+        469
+      ],
+      "sourceSha256": "ffeb9ccf4a8a98b63289c1a8be604d7ef3d86b6d5149a14332bb1730ee3d0ce5",
+      "previewSha256": "38fc9eb1528d73719692743818b3eb394513ca60238e20ed67ffce377dc637be",
+      "bytes": 114368,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "lantern-001-lit.png",
+      "archive": "batch-04-approved-motion-v2.zip",
+      "nativeSize": [
+        243,
+        469
+      ],
+      "sourceSha256": "e8dc772654adc4c180ddaff62b3a2e16d975df92519e611c052d524b344aa98f",
+      "previewSha256": "110d25ae0c99dfdcf3722eeb20a113c57392f98d77a8741b717071e05afb6aa9",
+      "bytes": 115358,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "lantern-001-lit-reference.png",
+      "archive": "batch-04-approved-motion-v2.zip",
+      "nativeSize": [
+        268,
+        506
+      ],
+      "sourceSha256": "916f3ffa412c8d04b5d355836385a736a55c7608effa7d9b77587be4b0f984e3",
+      "previewSha256": "c307c6ade15bd1534ebea70532c50b6c07a92466095719d4c00ef6d0c47128d7",
+      "bytes": 155186,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "wok-001.png",
+      "archive": "batch-05-approved-master.zip",
+      "nativeSize": [
+        573,
+        281
+      ],
+      "sourceSha256": "6976bbe6e1d946299891a0f38cef8f5e36fb941a2f648d923c61a1bc361c5203",
+      "previewSha256": "3705dece86c93c275828932d1b448a533051e483c1d21201b481e96bd90fffcf",
+      "bytes": 171096,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "cleaver-001.png",
+      "archive": "batch-05-approved-master.zip",
+      "nativeSize": [
+        468,
+        199
+      ],
+      "sourceSha256": "5da1cb5ae75e59084fdb5eeede71f5e6a013a1f08a0522615125bce523aeb5a1",
+      "previewSha256": "9ab16f4d4966b97ef09d66d76db0d0b4994b2e24f290d05bbd293dc506417ba4",
+      "bytes": 99168,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "cutting-board-001.png",
+      "archive": "batch-05-approved-master.zip",
+      "nativeSize": [
+        363,
+        425
+      ],
+      "sourceSha256": "48785bfb9bc85cf5dc03a8e026b6b7fe5a52ef91eaccdae577939b4600db01e9",
+      "previewSha256": "d1a2a85286b8fb3b1e374a4dc3862238e2eb398a9d1d77fcb86f572aa7d07640",
+      "bytes": 170722,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "bowl-001.png",
+      "archive": "batch-05-approved-master.zip",
+      "nativeSize": [
+        398,
+        278
+      ],
+      "sourceSha256": "b679ff1fd252794493c6c1fd179e6fa965cac57721f2e112dea367a737ef26ac",
+      "previewSha256": "ca14db6cf0d7adac136c027e844ab2525ccef865317453d6e089db3216899012",
+      "bytes": 120058,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "spatula-001.png",
+      "archive": "batch-05-approved-master.zip",
+      "nativeSize": [
+        409,
+        334
+      ],
+      "sourceSha256": "18b8d07395ea936afdfda22f240994a0d7786aefb31af11b868da24538394454",
+      "previewSha256": "5fe52fb479e4841961592dcece80a5e2daa9d6b08f9164c3e162692e12ec10ab",
+      "bytes": 105832,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "steamer-001-body.png",
+      "archive": "batch-05-approved-master.zip",
+      "nativeSize": [
+        433,
+        228
+      ],
+      "sourceSha256": "100f8b221563f1c39b9dace826fb773081ac55ed1ed93b7c7d56b9c918ba995e",
+      "previewSha256": "6518bc4746a9b30162af12a35285f9c680ce871ca06bb43ddbb1651313ee1266",
+      "bytes": 122388,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "steamer-001-lid.png",
+      "archive": "batch-05-approved-master.zip",
+      "nativeSize": [
+        429,
+        187
+      ],
+      "sourceSha256": "11e247e972fc4fce0ee48e8270666e09c7a91645f5213d30a385019bed5d71e4",
+      "previewSha256": "ceeb404331a891c1fb18e460edd2a3e6eaa917a393fcfce96606f1d174863cb6",
+      "bytes": 94034,
+      "visiblePixelAndAlphaMatch": true
+    },
+    {
+      "file": "steam-001.png",
+      "archive": "batch-05-approved-master.zip",
+      "nativeSize": [
+        169,
+        245
+      ],
+      "sourceSha256": "df7e22c7cd55b9cf61d828b67912b62ee2990b0ae197ea541f87f5eab67ef7df",
+      "previewSha256": "d4a93a31e9e0ea56255bd39896957ceca017ccd5576ae2607b19fcc5acbc4ca9",
+      "bytes": 37460,
+      "visiblePixelAndAlphaMatch": true
+    }
+  ],
+  "qa": {
+    "source": "All archive CRC and all 21 preview decoded visible pixels/alpha match native source. Native dimensions; no upscaling.",
+    "visual": "Light/dark contact sheets inspected; existing geometry and colors retained",
+    "browser": "Isolated Chromium harness 1440×900 DPR1 and 390×844 DPR3; 21 images, existing rig layers, 27 sampled motion frames per viewport, no JS errors or horizontal overflow",
+    "integration": "Index read-back confirmed five data scripts and resolution-only merge; full integrated browser and physical device not tested",
+    "live": "Blocked: web and container DNS/access; no matching push workflow returned"
+  },
+  "integrationCommit": "15c10caa8f47da3765da00fa5b091fdb2e88335c"
+}
