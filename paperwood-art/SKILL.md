@@ -591,3 +591,7 @@ When the owner reports low-resolution previews but accepts artwork, restore appr
 
 ## Rig Final 07 cat motion candidate
 - Separate registered head/torso/tail from approved sit and lie poses; place inferred neck underlap behind visible artwork, pin feet/ground and use native-size raster strip deformation for tail. Independent head pivot does not certify whole-body transition. Keep unmatched pose geometry discrete until hidden limbs and registered corresponding parts are authored and reviewed. V3 partial candidate evidence in WORK_STATUS.md; no new approval or release.
+
+
+## Rig Final 07 — common-body alternative (2026-12-09)
+- When discrete animal poses differ in camera/body proportions, stop source-pose interpolation. Author a separate common-camera atlas with fully available limb joint shapes; preserve approved masters and identity cues. The new cat candidate retains the exact approved sit-head visible raster, has 17 active parts, four fixed-length two-bone IK chains, alternating forepaw steps, pinned rear paw targets and independently positioned head, torso, scarf, tail, bag. Mask distal crop corners and verify all extremal rendered ground contacts, not only connected components; original sit/lie endpoints remain unchanged and separate. New common-body art requires explicit approval and does not establish complete locomotion. Inspector/export share runtime draw list. Consolidated evidence and release boundaries in WORK_STATUS.md. No public release before owner approval.
