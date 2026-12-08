@@ -1,0 +1,38 @@
+{
+  "status": "owner-approved-art-and-rig",
+  "batch": "general-household-cleaning-01",
+  "candidate_sha256": "d112df035c8537e56ad485b966cf8f650bd669a000f311c49ae39b20867ee8e4",
+  "candidate_manifest_sha256": "36337dc5b530a41ef952f62e4cdc3e2da096ff0c3f4772d22f5a02471dc167d1",
+  "source_sha256": "bf294d1bd3cd636e00effe2ad24d640832403941c1a15d5a839e5095fb77d3f2",
+  "groups": 5,
+  "actions": 6,
+  "layers": 13,
+  "source_masters": 6,
+  "public_payload_sha256": "6f773acadb8b656b80c73bbc97892feb0624888eaaae19b83f212883c253a23e",
+  "public_payload_base64_length": 1934508,
+  "public_layer_hashes": [
+    "22ba88bb441b01408a8c06d09cd2a7693aa97be8dc22e22f90983d415b1e99b3",
+    "1acd995742b71a48046ab22314e17c22b4ca549592567f6997a2386be45985ee",
+    "c9beab0f8dbacbe050f63b41817c5819b7dc36de9989db72770c4d1efbd3cb09",
+    "767f648889095695d5d1db18181fac2c756e3ce51f0490c0df1a2585f6f44f36",
+    "ed635f10056ef331210d3e2562ce5188c9440e8ac3d09e04a1fd2ac7952af050",
+    "ac406b1752f7ec80cde32de53cc38a2da746212578f40d5a1fabcaff65f88140",
+    "ec8b1b41b098e8613a42bdff6a0dd31ff1e6b11d90e7085bd406aa21dd4bc0f8",
+    "092c11749bf981b3e27d78b25bbb98d0dc164eda20e4683e6c711845293f6f79",
+    "41bf64601b84a02a01cc9b1abe849a1da153cf0c3fc8f54d3ea20c47ea595e5a",
+    "4f6aa141fa23f461ab7623d68b6e6df0dcc5d80d51862adea7ccf53b69a3138b",
+    "0307b28e34656785ac93be92f3a70c88d76c76889dd95ad9a1c569704a7f6600",
+    "e4aa37779107523b11c51fb08149b938f6b06473de84ad53204391da99fb0e7e",
+    "9a7af476f1f4d0419ba54953162fd8ec3922e46409755d08212c1c98160fe912"
+  ],
+  "limitations": "Approved sampled 2D rig only; no pouring, spills, washing interaction, character IK, shared spatial registration or physical device QA.",
+  "archive_sha256": "f34eb3f322f8f9d9df1b060c99c23b697bd00303b9ec1adcb3180b53362c0b2e",
+  "archive": "/Paperwood/general-household-cleaning-01-rig-approved.zip",
+  "release_adapter_qa": {
+    "frames": 30,
+    "toggles": 26,
+    "downloads": 10,
+    "isolated": true
+  },
+  "live": "unverified DNS blocked"
+}
