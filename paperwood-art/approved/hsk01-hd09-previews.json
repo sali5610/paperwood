@@ -214,7 +214,7 @@
   "privateDerivativeArchive": {
     "path": "/Paperwood/hd09-preview-derivatives.zip",
     "sha256": "ecf8ec24e9eb68966d9168048699df049f2f3434c78616d753f40640e44e4510",
-    "readback": "pending"
+    "readback": "CRC and all eight preview hashes verified"
   },
   "qa": {
     "source": "8/8 source SHA256 matched owner-approved manifests; CRC verified; decoded lossless WebP alpha and visible pixels identical to prepared raster",
@@ -222,5 +222,6 @@
     "harness": "Chromium 1440x900 DPR1 and 390x844 DPR3; 16 image renders, source dimensions, cached/private merge, inspector/export src parity, no JS errors or horizontal overflow; isolated fixture only",
     "live": "DNS unavailable",
     "integrated": "pending"
-  }
+  },
+  "integrationCommit": "7c7fbce4dd60d07baeec5cf3db487fccaaaaf6eb"
 }
