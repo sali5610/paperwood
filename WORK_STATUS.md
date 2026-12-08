@@ -30,3 +30,7 @@ Canonical URL: https://sali5610.github.io/paperwood/assets/
 
 ## HSK01 HD-08 approved speech bubbles
 - Three approved skins archived privately and verified: /Paperwood/hsk01-hd08-approved.zip; exact source, native cutouts, preview derivatives and manifest. Integrated static previews at 2ec3c623b18a48ed9253768ee7f1ff78585c773c; manifest approved/hsk01-hd08-bubbles.json. No master redraw or consumer app changes. Light/dark static image QA passed; integrated browser, text layout, motion, physical device and live verification pending (DNS). Next HD09 then Rig Final. Permanent URL unchanged.
+
+
+## HSK03C.2 approved girlfriend and sisters
+- Three static NPCs, exact master source and archive saved privately and readback verified. Archive SHA256 dfe05cb4039e0370115fad5d0d94de131498b55878608dd1f0416cd9e01129d4. Preview integration 45f47a3447638680c09b2cfd4234bfafdf5a76e8, lesson 3, 768px lossless derivatives; independent alpha and light/dark review plus six isolated desktop/mobile renders passed. Full catalog/browser and live/physical device QA pending (DNS); no animation claim. Next HSK03C.3 activity poses, then HSK03D modular scene. Permanent URL unchanged.
