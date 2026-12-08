@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.36"
+  version: "2.7.37"
   status: pilot
 ---
 
@@ -13,6 +13,11 @@ metadata:
 
 **Delivery-first entry (2026-12-09):** Root AGENTS.md is the operational authority. Read once per session/batch; consult only relevant skill sections and status deltas, not the entire history. Directly inspect canonical private reference files for new artwork sessions. Reuse loaded references and exact-version QA evidence. Produce the assigned batch first; scope QA to changes. General, HSK rig and spatial streams have separate ownership; shared release is serialized. Public live verification failures block affected release certification, not independent private production. This entry and root AGENTS.md supersede older repetitive read/audit and unrelated blocking rules throughout this historical skill. Preserve all art, approval, master integrity and applicable QA requirements.
 
+
+## SP03 portable prop contact roles (2026-12-09)
+- Register base, planar, hand, wear, insert, pole, wall/hook and UI separately. Never use a bottom-silhouette anchor to force elevated-view books, albums or phone art onto a shallow tabletop. Use a compatible existing variant or guard the missing view.
+- Flags and stands remain separate registered rasters; attach cloth to actual pole, preserve design, and account for asymmetric overhang in final collision/clearance. Derive projected visible height consistently with nominal width and shared camera; unknown hidden footprint remains provisional.
+- Source defects belong to owning artwork stream, not a silent spatial master edit. HSK02 ledger/ledger-pen fragment residue flagged. SP03 evidence and pending dependencies: WORK_STATUS.md commit d0b3932ef62b9ce1e05ef165bd0ebd32389151e1.
 
 ## SP02 support refinement (2026-12-09)
 - Use verified opaque semantic support-layer interiors, not silhouette bbox or front lip, for conservative local support registration. Erode edge pixels and check the complete projected footprint; a maximum-area rectangle on a raised rim is not the central tabletop. Preserve nominal approved prop sizes and explicitly reject insufficient depth/clearance rather than shrinking artwork. Record missing/empty foot parts and do not infer hidden foot geometry.
