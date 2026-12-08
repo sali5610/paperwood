@@ -1,0 +1,223 @@
+{
+  "batch": "general-partition-01",
+  "status": "owner-approved-visual",
+  "source": "general-partition-batch-01-original.png",
+  "source_sha256": "b24fffe2fc41d6d0e8fad4311e1d61f48030f2490714723a23a50a3e9245ff35",
+  "source_dimensions": [
+    2172,
+    724
+  ],
+  "approval_scope": "four static partitions; exact source preserved",
+  "assets": [
+    {
+      "id": "general-partition-001",
+      "name": "Vách gỗ thấp",
+      "native_dimensions": [
+        635,
+        364
+      ],
+      "preview_dimensions": [
+        635,
+        364
+      ],
+      "native_sha256": "c808dbc4b27d1a07a244721db63371beebe12ed22b98a1982bd18124abfab382",
+      "preview_sha256": "a21abd4a7f93ae690b102f3bacbf842d3c2d27c67210074d173628fbd7dbdbaf",
+      "source_bbox": [
+        30,
+        327,
+        665,
+        691
+      ],
+      "pivot": [
+        0.5,
+        0.9835164835164835
+      ],
+      "attachments": {
+        "bottom": [
+          0.5,
+          0.9835164835164835
+        ],
+        "left": [
+          0.009448818897637795,
+          0.5
+        ],
+        "right": [
+          0.9905511811023622,
+          0.5
+        ],
+        "top": [
+          0.5,
+          0.016483516483516484
+        ]
+      },
+      "state": "static",
+      "layers": [
+        "master"
+      ],
+      "internal_openings": 0,
+      "min_clear_opening_core": null
+    },
+    {
+      "id": "general-partition-002",
+      "name": "Vách song gỗ thoáng",
+      "native_dimensions": [
+        423,
+        667
+      ],
+      "preview_dimensions": [
+        423,
+        667
+      ],
+      "native_sha256": "fe990ec224ca1209a4308c61cbeccf893979ed71e6ca3ac729e7a44d9e4007f2",
+      "preview_sha256": "c92d0a535907b1b91a83be95f08e95072884bea93233cd2ceff6ed799de0d0fe",
+      "source_bbox": [
+        729,
+        21,
+        1152,
+        688
+      ],
+      "pivot": [
+        0.5,
+        0.9910044977511244
+      ],
+      "attachments": {
+        "bottom": [
+          0.5,
+          0.9910044977511244
+        ],
+        "left": [
+          0.014184397163120567,
+          0.5
+        ],
+        "right": [
+          0.9858156028368794,
+          0.5
+        ],
+        "top": [
+          0.5,
+          0.008995502248875561
+        ]
+      },
+      "state": "static",
+      "layers": [
+        "master"
+      ],
+      "internal_openings": 54,
+      "min_clear_opening_core": 1
+    },
+    {
+      "id": "general-partition-003",
+      "name": "Vách khung gỗ bọc giấy",
+      "native_dimensions": [
+        402,
+        667
+      ],
+      "preview_dimensions": [
+        402,
+        667
+      ],
+      "native_sha256": "942b1de9059383a40066d94b85e651ad540db80a4d41492f29a801a3e44906b9",
+      "preview_sha256": "0b62c283c4ad3e90b1398f0edf05a678e8c59cb13565c771ca907680d9955779",
+      "source_bbox": [
+        1249,
+        21,
+        1651,
+        688
+      ],
+      "pivot": [
+        0.5,
+        0.9910044977511244
+      ],
+      "attachments": {
+        "bottom": [
+          0.5,
+          0.9910044977511244
+        ],
+        "left": [
+          0.014925373134328358,
+          0.5
+        ],
+        "right": [
+          0.9850746268656716,
+          0.5
+        ],
+        "top": [
+          0.5,
+          0.008995502248875561
+        ]
+      },
+      "state": "static",
+      "layers": [
+        "master"
+      ],
+      "internal_openings": 0,
+      "min_clear_opening_core": null
+    },
+    {
+      "id": "general-partition-004",
+      "name": "Bình phong gỗ hoa văn",
+      "native_dimensions": [
+        387,
+        636
+      ],
+      "preview_dimensions": [
+        387,
+        636
+      ],
+      "native_sha256": "2271088f4c0687d6e84f3b16d613688c2852a16106edcba152fcb5056ed28f2f",
+      "preview_sha256": "2434eb2fec4d34e5476db5042ae8ab09301c6b6ef0c592c9659e087e9629c79a",
+      "source_bbox": [
+        1748,
+        56,
+        2135,
+        692
+      ],
+      "pivot": [
+        0.5,
+        0.9905660377358491
+      ],
+      "attachments": {
+        "bottom": [
+          0.5,
+          0.9905660377358491
+        ],
+        "left": [
+          0.015503875968992248,
+          0.5
+        ],
+        "right": [
+          0.9844961240310077,
+          0.5
+        ],
+        "top": [
+          0.5,
+          0.009433962264150943
+        ]
+      },
+      "state": "static",
+      "layers": [
+        "master"
+      ],
+      "internal_openings": 21,
+      "min_clear_opening_core": 1
+    }
+  ],
+  "limitations": [
+    "Proposed anchors; scene fit not tested",
+    "Paper panel is opaque illustrated paper, not simulated light transmission",
+    "No hinge movement authored; each partition is one rigid body",
+    "Full integrated browser and physical device QA pending"
+  ],
+  "archive": "/Paperwood/general-partition-batch-01-approved.zip",
+  "archive_sha256": "00e5e397f2e5d095d261221ea46ae11107b28b1d95be2c3ff432b7cc2cf24641",
+  "private_readback": "Exact source, archive, manifest and all eight PNG/WebP hashes verified; ZIP CRC passed",
+  "qa": {
+    "light_dark": "visually inspected",
+    "alpha": "54 + 21 openings, all eroded opening cores 100% zero alpha",
+    "chromium": "isolated preview desktop 1440x900 DPR1 and mobile 390x844 DPR3, all four decoded at expected dimensions; no JS errors or overflow",
+    "integrated": "not tested",
+    "physical_device": "not tested",
+    "live": "DNS resolution failed"
+  },
+  "catalog_commit": "9a61c74f62b7e51d10b001ae32b15c97e5d3bf63"
+}
