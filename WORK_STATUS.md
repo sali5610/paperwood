@@ -22,3 +22,7 @@ Canonical URL: https://sali5610.github.io/paperwood/assets/
 
 ## HSK03B layer defect repair v2
 - Owner screenshot: horizontal banding on open album backing. Replaced repeated edge texture with contiguous clean source-derived paper; fixed two photo corners and the empty concealed closed-album page block. Four registered layer derivatives only; master untouched. Private delta archive verified (SHA256 2a5571bb94c2ed486035cfa32111b315f28886cf4c489a5009c4d87548bd525b). Local desktop/mobile Chromium inspector harness: correct layer/export bytes, cached preview upgrade and private preservation pass; full integrated page/live/device unverified. Patch public preview on existing main/Pages URL. No animation change. Next: verify live and continue authorized asset scope.
+
+
+## HSK03C.1 approved international friends
+- Two new distinct NPC identities approved, locked and read-back verified; private archive d8ed04bc27a3110fadde506c8625ccd11ece2f03551d9cfc493fd349eaed5931. Public static previews integrated by ID, lesson 3. Isolated desktop/mobile Chromium preview test passed; complete integrated and physical device QA not run, live verification blocked by DNS. No new rig or pose generation in approval task. Next HSK03C.2.
