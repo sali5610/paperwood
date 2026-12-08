@@ -2,11 +2,15 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.42"
+  version: "2.7.43"
   status: pilot
 ---
 
 # Paperwood Art
+
+## Hẻm Hanzi retrofit Batch 2 — partial artwork approval (2026-12-09)
+- Owner approved ten non-roof modules from the exact first sheet; rejected both roofs because they still read as 3D. Preserve all ten original crops; do not replace them with the redrawn non-roof regions in the revised sheet. Roof correction must use flat irregular paper planes, restrained side reveal compatible with approved camera, and no volumetric rendering. Revised roof candidates still need owner approval.
+- Private `/Paperwood/hem-hanzi-batch-02-partial-approved.zip` SHA-256 `37eabbaa49239f706d35092ab6c3617ba38889d128fff2f44991ea90b851d67e`; exact source, roof revision candidate, ten extracted RGBA assets and manifest included; archive CRC and Library readback hashes verified. Source and manifest also stored separately. Art approval only; pivots, scene registration, rig and live publication remain pending. Do not mark Batch 2 complete until roof approval and applicable integration gates.
 
 ## Mandatory full-component motion gate (owner defect correction 2026-12-09)
 - Never create a moving component by simply cropping its visible pixels from a composite if any part is occluded. Author the full object, including concealed underside, interior, back, support surface, attachments and independent moving components. A front/rear mask is valid only when derived from genuinely complete geometry; it cannot stand in for missing artwork. Whole-object rigid pickup is permitted for an independently complete sprite. Keep approved composite master immutable; reauthored variants require genuine visual review.
