@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.30"
+  version: "2.7.31"
   status: pilot
 ---
 
@@ -78,6 +78,11 @@ The owner approved the perspective/surface workflow proposal after observing inc
 
 ## Deployed-build recovery QA (2026-12-09)
 - If public HTTP is blocked locally, inspect the actual GitHub Pages workflow and deploy job logs, retrieve its exact Pages build artifact, verify its digest against Actions metadata, and replay the complete published catalog scripts in an actual browser. Do not confuse successful Pages deployment and local artifact replay with independent public HTTP verification. Record each separately. Reconcile stable IDs, all decoded dimensions and archive byte/pixel provenance before declaring coverage; derived lossless WebP and approved downsampled previews can differ in file bytes without artwork replacement. Never promote unapproved candidate assets on the basis of this audit.
+
+
+## SP00 placement and provenance continuation (2026-12-09)
+- Keep exact-byte archive provenance, exact visible-RGBA native/resized equivalence, filename-only matches and unresolved parts distinct. Recovered 51 archives; matched 368/571 published part records (251 exact bytes, 117 exact visible RGBA at native/Lanczos-resized dimensions) in the Pages 476 inventory. This is provenance, not approval, and 203 parts remain unresolved under this comparison. Never call the full catalog physically calibrated.
+- Placement resolver candidate accepts registered convex support polygons with conservative body envelope collision, uniform scale and support-local depth. Use the projected center of the base footprint as contact, not necessarily the lowest opaque pixel; rechecked steamer anchor [214,168] against base ellipse/215px front extent and retained it. Candidate table and counter have separate conservative local support polygons; counter rejects the steamer as too deep. Do not guess a shelf surface that is not visible. For an unregistered surface, clear stale placements and report the rejection. Layer inspector and PNG export use the same actual draw list; diagnostic overlays are not exported. Local pixel units and manual geometry are provisional, not metric calibration or integrated Asset Lab release. SP00 remains PARTIAL/BLOCKED; see WORK_STATUS.md.
 
 ## Mandatory high-quality artwork gate (v1.5, owner direction 2026-12-08)
 
