@@ -1,0 +1,370 @@
+{
+  "batch": "Garden & Outdoor",
+  "approval": "Owner approved latest sheet; explicitly supersedes mixed-source archive",
+  "source_sha256": "4f5b31a46a4d3477516cc412a5f763fa012b04dc9d73b146220d98a5f6d56dfa",
+  "source_dimensions": [
+    1881,
+    836
+  ],
+  "extraction": "16 connected alpha components, original RGBA retained within 3px of opaque core; padded transparent border; no redraw",
+  "status": "art approved; static preview only; rig and placement pending",
+  "assets": [
+    {
+      "id": "general-bridge-001",
+      "name": "Cầu gỗ",
+      "sourceBox": [
+        150,
+        42,
+        1166,
+        329
+      ],
+      "width": 1016,
+      "height": 287,
+      "sha256": "2c861f0c98036cc4d83f1858d7eaa86f960ce2890f844241fada08863726be2f",
+      "previewSha256": "eaada2361db07d395c13f6564ca946e10c2ee2419481b402fa7e8f63375524c4",
+      "previewSize": [
+        480,
+        136
+      ],
+      "alphaBorderMax": 0,
+      "artApproval": "approved",
+      "rig": "pending",
+      "placement": "pending"
+    },
+    {
+      "id": "general-well-001",
+      "name": "Giếng đá",
+      "sourceBox": [
+        1201,
+        0,
+        1615,
+        347
+      ],
+      "width": 414,
+      "height": 347,
+      "sha256": "5b21dc85aff0fc2195518c22848918e3bccf1d81abdebeca31c7877ef8a1f773",
+      "previewSha256": "796f2791534226fe53bc9b0c93f7ebc5de5f2f399e8f732c7633621a52a94791",
+      "previewSize": [
+        414,
+        347
+      ],
+      "alphaBorderMax": 0,
+      "artApproval": "approved",
+      "rig": "pending",
+      "placement": "pending"
+    },
+    {
+      "id": "general-stone-edging-001",
+      "name": "Viền đá",
+      "sourceBox": [
+        186,
+        335,
+        893,
+        452
+      ],
+      "width": 707,
+      "height": 117,
+      "sha256": "14a3770ccbf083ea7a5685f20d9425345081aa767fe9e2a33ea6986162f3802b",
+      "previewSha256": "7f84b5c57cec63508c1519c894a73ba1b8008de65c8cd4138f09a6f4f71d4b1a",
+      "previewSize": [
+        480,
+        79
+      ],
+      "alphaBorderMax": 0,
+      "artApproval": "approved",
+      "rig": "pending",
+      "placement": "pending"
+    },
+    {
+      "id": "general-stepping-stone-001",
+      "name": "Đá bước chân 1",
+      "sourceBox": [
+        958,
+        338,
+        1158,
+        440
+      ],
+      "width": 200,
+      "height": 102,
+      "sha256": "77211bbb02fe6ebfdd4bd85efc373f77652918a75777bf8736eb6b4e0586763b",
+      "previewSha256": "845e6baf3493ff77fa77464d81a59674bfbfe81ccb5ddb06a9a9b9a06750c1e1",
+      "previewSize": [
+        200,
+        102
+      ],
+      "alphaBorderMax": 0,
+      "artApproval": "approved",
+      "rig": "pending",
+      "placement": "pending"
+    },
+    {
+      "id": "general-stepping-stone-002",
+      "name": "Đá bước chân 2",
+      "sourceBox": [
+        1179,
+        350,
+        1353,
+        440
+      ],
+      "width": 174,
+      "height": 90,
+      "sha256": "a896dc339642a2bc8c79de2fede618daec6fc593eb5f30d4b7d336134375f743",
+      "previewSha256": "c696a48d95551644d77bab994ceba39f5790d3528176168de8e466c17a49adde",
+      "previewSize": [
+        174,
+        90
+      ],
+      "alphaBorderMax": 0,
+      "artApproval": "approved",
+      "rig": "pending",
+      "placement": "pending"
+    },
+    {
+      "id": "general-stepping-stone-003",
+      "name": "Đá bước chân 3",
+      "sourceBox": [
+        1375,
+        359,
+        1507,
+        437
+      ],
+      "width": 132,
+      "height": 78,
+      "sha256": "667079092ca4e51ba5c23be664b71834db8a07b04b23e9a4b3af87260c4300ad",
+      "previewSha256": "9d9c3851d9264c40982935a78458a7aef6b6b2938aa70ce04138fa64280cc8b5",
+      "previewSize": [
+        132,
+        78
+      ],
+      "alphaBorderMax": 0,
+      "artApproval": "approved",
+      "rig": "pending",
+      "placement": "pending"
+    },
+    {
+      "id": "general-stepping-stone-004",
+      "name": "Đá bước chân 4",
+      "sourceBox": [
+        1532,
+        365,
+        1647,
+        435
+      ],
+      "width": 115,
+      "height": 70,
+      "sha256": "c2657fa672104d0eaae3cfa0b8606b023c0a8cac6237416b757b132abd46e508",
+      "previewSha256": "39a30a32cd2a81c1586ab602f9b76784238f83f3f46537fcfa37c19e2a18567f",
+      "previewSize": [
+        115,
+        70
+      ],
+      "alphaBorderMax": 0,
+      "artApproval": "approved",
+      "rig": "pending",
+      "placement": "pending"
+    },
+    {
+      "id": "general-path-straight-001",
+      "name": "Lối sỏi thẳng",
+      "sourceBox": [
+        147,
+        455,
+        727,
+        606
+      ],
+      "width": 580,
+      "height": 151,
+      "sha256": "cff04cf5df46a3895d31c876017b96bf0778568a160685865070a287c6e4e253",
+      "previewSha256": "ea722c17e3271061e5dabca13a892a76caf293688c0e117b6ecacb18bb7bea75",
+      "previewSize": [
+        480,
+        125
+      ],
+      "alphaBorderMax": 0,
+      "artApproval": "approved",
+      "rig": "pending",
+      "placement": "pending"
+    },
+    {
+      "id": "general-path-curved-001",
+      "name": "Lối sỏi cong",
+      "sourceBox": [
+        753,
+        439,
+        1121,
+        612
+      ],
+      "width": 368,
+      "height": 173,
+      "sha256": "89e23f77598462c44e9da58e65ee6bd700879ec01a2e5b7fe57f29722268426c",
+      "previewSha256": "cc1e96a4fec7b36481b838186d2fc6608494fab8d60ada8f761a0d0a392b6ee5",
+      "previewSize": [
+        368,
+        173
+      ],
+      "alphaBorderMax": 0,
+      "artApproval": "approved",
+      "rig": "pending",
+      "placement": "pending"
+    },
+    {
+      "id": "general-hedge-001",
+      "name": "Hàng cây thấp",
+      "sourceBox": [
+        1164,
+        436,
+        1706,
+        613
+      ],
+      "width": 542,
+      "height": 177,
+      "sha256": "02f87f53bcfc30056cb5eae1270151c32e5ddb8dc03ef06e87c7b5258ba61705",
+      "previewSha256": "6297567fd1f1076fc2a41288a71b62a6ee14f9f123ffbcbad2f9f9af97cdfee5",
+      "previewSize": [
+        480,
+        157
+      ],
+      "alphaBorderMax": 0,
+      "artApproval": "approved",
+      "rig": "pending",
+      "placement": "pending"
+    },
+    {
+      "id": "general-flower-shrub-001",
+      "name": "Bụi hoa kem",
+      "sourceBox": [
+        164,
+        609,
+        439,
+        829
+      ],
+      "width": 275,
+      "height": 220,
+      "sha256": "d25a81658ec0c66e2231d54a41942f5770de6a3654c6e4eba862e0915285bb92",
+      "previewSha256": "0fa3da2cbcf51c7d5bb196284e32a6d8e85d8185123ebe6594561bd53eae575e",
+      "previewSize": [
+        275,
+        220
+      ],
+      "alphaBorderMax": 0,
+      "artApproval": "approved",
+      "rig": "pending",
+      "placement": "pending"
+    },
+    {
+      "id": "general-berry-shrub-001",
+      "name": "Bụi quả đỏ",
+      "sourceBox": [
+        468,
+        614,
+        717,
+        829
+      ],
+      "width": 249,
+      "height": 215,
+      "sha256": "30b32b16ed97674e382b58ae2a677897bffb5834abf66a964704179f3339f4ac",
+      "previewSha256": "95cd0fd21aa0d693fbf2e8a53b9cff9eaf0b3f8f0e313b2469eec6aaa1cf41c8",
+      "previewSize": [
+        249,
+        215
+      ],
+      "alphaBorderMax": 0,
+      "artApproval": "approved",
+      "rig": "pending",
+      "placement": "pending"
+    },
+    {
+      "id": "general-vine-hanging-001",
+      "name": "Dây leo rủ",
+      "sourceBox": [
+        744,
+        615,
+        987,
+        833
+      ],
+      "width": 243,
+      "height": 218,
+      "sha256": "9af5ccdebb0b01375d19f0fdf44385531deafbfa6c7eb7291cc1d4991e4cd3ef",
+      "previewSha256": "20339417e15ea28c4f8e0f8ca41b0938f4623c810d101fd410961de59a9c4374",
+      "previewSize": [
+        243,
+        218
+      ],
+      "alphaBorderMax": 0,
+      "artApproval": "approved",
+      "rig": "pending",
+      "placement": "pending"
+    },
+    {
+      "id": "general-vine-climbing-001",
+      "name": "Dây leo đứng",
+      "sourceBox": [
+        1031,
+        607,
+        1188,
+        832
+      ],
+      "width": 157,
+      "height": 225,
+      "sha256": "79f9e435a4766bd363e98c9e3084e2dd5f1bbe8f48e0ac0214886357f52d72f8",
+      "previewSha256": "28e2d148de6aa296e9c68c680f9c16ef5b61f7f28f6578521c75b6acec08d30b",
+      "previewSize": [
+        157,
+        225
+      ],
+      "alphaBorderMax": 0,
+      "artApproval": "approved",
+      "rig": "pending",
+      "placement": "pending"
+    },
+    {
+      "id": "general-bamboo-001",
+      "name": "Bụi trúc",
+      "sourceBox": [
+        1237,
+        614,
+        1471,
+        829
+      ],
+      "width": 234,
+      "height": 215,
+      "sha256": "07791630710b1f1d675d59d2587ce7b3f4b0d70f520f4f0a8ac85edba2ec6329",
+      "previewSha256": "ca8b924f7692dab831ace3072f82c98040f1a616985ba8f719c478bfb45c4bd0",
+      "previewSize": [
+        234,
+        215
+      ],
+      "alphaBorderMax": 0,
+      "artApproval": "approved",
+      "rig": "pending",
+      "placement": "pending"
+    },
+    {
+      "id": "general-flowering-twig-001",
+      "name": "Cành hoa",
+      "sourceBox": [
+        1491,
+        610,
+        1698,
+        828
+      ],
+      "width": 207,
+      "height": 218,
+      "sha256": "e83ccbcbc90bbf0de4f0a70f358c99a1bee4151986db731e92ec7e44266a53e4",
+      "previewSha256": "527acb07b660a6e489a53e27ecce8711479083b937dfa37d5fc8f288c43d44b9",
+      "previewSize": [
+        207,
+        218
+      ],
+      "alphaBorderMax": 0,
+      "artApproval": "approved",
+      "rig": "pending",
+      "placement": "pending"
+    }
+  ],
+  "privateArchive": "/Paperwood/garden-outdoor-latest-sheet-approved.zip",
+  "archiveSha256": "a56a2ae3faf308bf535f1bfdeb363073d0b97dabe2f57b84d11252a0fae74664",
+  "supersedes": "garden-outdoor-partial-art.json and mixed-source archive; retain both historically",
+  "staticPreviewCommit": "017423bfa320c0284a1ac0fdb7707298b87e940c",
+  "qa": "Library readback SHA and CRC, all 16 native raster hashes and transparent borders verified; isolated actual Chromium 1440 DPR1 and 390 DPR3: 16/16 decode, no errors/overflow. Not full live or motion QA."
+}
