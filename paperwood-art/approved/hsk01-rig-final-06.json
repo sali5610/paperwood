@@ -1,0 +1,1178 @@
+{
+  "status": "owner-approved motion and inferred surfaces 2026-12-09",
+  "assets": {
+    "ink": {
+      "source": "hsk01-hd-ink-master.png",
+      "sourceSha256": "dfb596fbb61bede47b06dc2c0bafa741fa464561e9c7930320b4b1e0e2ab8d03",
+      "size": [
+        345,
+        289
+      ],
+      "neutralExactVisibleRGBA": true,
+      "layers": {
+        "bottle": {
+          "file": "ink-bottle.png",
+          "sha256": "b352e9f694994515ee8d4256f23da84c01f32eb47b927a4930840392be31dc13",
+          "size": [
+            345,
+            289
+          ],
+          "bbox": [
+            0,
+            53,
+            204,
+            237
+          ]
+        },
+        "tray": {
+          "file": "ink-tray.png",
+          "sha256": "da8fae202c916d822de1d85c9b243a189599267cef6e4f6d00afa95cf1fc0bd9",
+          "size": [
+            345,
+            289
+          ],
+          "bbox": [
+            60,
+            143,
+            345,
+            289
+          ]
+        },
+        "cap": {
+          "file": "ink-cap.png",
+          "sha256": "6554f14fc1d1ad0f2c272ab8316d7487b2e21af040769c28c6fc9344b958723f",
+          "size": [
+            345,
+            289
+          ],
+          "bbox": [
+            48,
+            0,
+            157,
+            68
+          ]
+        }
+      },
+      "inferred": {
+        "neck-mouth": {
+          "file": "ink-neck-mouth.png",
+          "sha256": "dd44ce072e7a244dcfbd2a2ac3183629caa30229821991052438f59437572d79",
+          "size": [
+            345,
+            289
+          ],
+          "bbox": [
+            60,
+            37,
+            146,
+            80
+          ]
+        }
+      },
+      "clip": "lift cap, stationary ink stone",
+      "pivot": [
+        103,
+        58
+      ],
+      "lift": 68,
+      "padding": 90
+    },
+    "backpack": {
+      "source": "hsk01-hd-backpack-master.png",
+      "sourceSha256": "b06a86ff0ac7620ae6b6efe7bbaf68a7d61ab11c21b32d273d3cda1f62a7cb4b",
+      "size": [
+        357,
+        396
+      ],
+      "neutralExactVisibleRGBA": true,
+      "layers": {
+        "body": {
+          "file": "backpack-body.png",
+          "sha256": "4d5e4102a58ba48333cf16b3f09e620450c024891905446d9fbf03db507d6fe5",
+          "size": [
+            357,
+            396
+          ],
+          "bbox": [
+            0,
+            0,
+            357,
+            396
+          ]
+        },
+        "flap-and-upper-straps": {
+          "file": "backpack-flap-and-upper-straps.png",
+          "sha256": "98a85d823cc6ca28b7eef481edf925e2b6576f37e51879374393689fcecd4eb7",
+          "size": [
+            357,
+            396
+          ],
+          "bbox": [
+            51,
+            75,
+            318,
+            223
+          ]
+        }
+      },
+      "inferred": {
+        "inferred-front-and-opening": {
+          "file": "backpack-inferred-front-and-opening.png",
+          "sha256": "f7d7b515eb403d455e4df93e3e7e5f5a581c47cb0185e3d370714d11af2bd970",
+          "size": [
+            357,
+            396
+          ],
+          "bbox": [
+            51,
+            75,
+            318,
+            223
+          ]
+        }
+      },
+      "clip": "front-face flap projection, 0–65 degrees; straps remain on flap",
+      "pivot": [
+        178,
+        76
+      ],
+      "maxAngle": 65,
+      "padding": 24
+    },
+    "book": {
+      "source": "hsk01-hd-book-open-master.png",
+      "sourceSha256": "4621fa0b55ddf57bc054beb7135d6bea44d8c64581055dcdc06d27edf5b09bdd",
+      "size": [
+        417,
+        247
+      ],
+      "neutralExactVisibleRGBA": true,
+      "layers": {
+        "binding-and-left-pages": {
+          "file": "book-binding-and-left-pages.png",
+          "sha256": "9405ccd17c08c6dc34c7ecf52277bcd19c7331f8cc0a9a84565fb705b17f9dda",
+          "size": [
+            417,
+            247
+          ],
+          "bbox": [
+            0,
+            0,
+            417,
+            247
+          ]
+        },
+        "turning-right-page": {
+          "file": "book-turning-right-page.png",
+          "sha256": "1336e2c3ee0765d0c01937e79e9acabf8f4f0318cb06065c5353e081bacc73bc",
+          "size": [
+            417,
+            247
+          ],
+          "bbox": [
+            208,
+            4,
+            376,
+            208
+          ]
+        }
+      },
+      "inferred": {
+        "inferred-next-right-sheet": {
+          "file": "book-inferred-next-right-sheet.png",
+          "sha256": "c63d831fc0480c1009dbcdcad43e4946ddb30d19e0d9140c7a7038ff97c8a221",
+          "size": [
+            417,
+            247
+          ],
+          "bbox": [
+            208,
+            4,
+            376,
+            208
+          ]
+        }
+      },
+      "clip": "lift and return one page, no claim of complete page turn",
+      "pivot": [
+        208,
+        0
+      ],
+      "maxAngle": 82,
+      "padding": 22
+    },
+    "scrolls": {
+      "source": "hsk01-hd-scrolls-master.png",
+      "sourceSha256": "0b30c28593ffa38577db271cf0fe50e5d71accc9f6ab11d3b8ce63743da1bce2",
+      "size": [
+        374,
+        288
+      ],
+      "neutralExactVisibleRGBA": true,
+      "layers": {
+        "rolls-and-tied-knot": {
+          "file": "scrolls-rolls-and-tied-knot.png",
+          "sha256": "273a5a43d6542d778464c0557192b3eea7ffae0b2fd3fbdeceb8799cf635f256",
+          "size": [
+            374,
+            288
+          ],
+          "bbox": [
+            0,
+            0,
+            374,
+            288
+          ]
+        },
+        "ribbon-left": {
+          "file": "scrolls-ribbon-left.png",
+          "sha256": "b3caf6e757d24e2babaaad9b1551d71e3bde14fe68002d41c4d1863db72447ba",
+          "size": [
+            374,
+            288
+          ],
+          "bbox": [
+            178,
+            143,
+            225,
+            262
+          ]
+        },
+        "ribbon-right": {
+          "file": "scrolls-ribbon-right.png",
+          "sha256": "35dfb17fee4f697d0759e15617d5c4ee3de11eaf46992672b3dd32410e035db9",
+          "size": [
+            374,
+            288
+          ],
+          "bbox": [
+            225,
+            145,
+            279,
+            241
+          ]
+        }
+      },
+      "inferred": {
+        "inferred-paper-behind-tails": {
+          "file": "scrolls-inferred-paper-behind-tails.png",
+          "sha256": "7bbae912d8a3c626d50555d8ff6442df429817cead27df62dc5966229d801768",
+          "size": [
+            374,
+            288
+          ],
+          "bbox": [
+            178,
+            143,
+            277,
+            248
+          ]
+        }
+      },
+      "clip": "loose ribbon tips sway, knot/rolls fixed; not untying or unrolling",
+      "pivots": [
+        [
+          210,
+          150
+        ],
+        [
+          232,
+          150
+        ]
+      ],
+      "range": [
+        -5,
+        5
+      ],
+      "padding": 28
+    },
+    "teacher": {
+      "source": "teacher-joint-source.png",
+      "sourceSha256": "afb03c04b3d0d2d658ee73fbf43c6f0449d01abda7c43270a9a1312c622df091",
+      "size": [
+        296,
+        799
+      ],
+      "neutralExactVisibleRGBA": true,
+      "layers": {
+        "body-and-rear-hair": {
+          "file": "teacher-body-and-rear-hair.png",
+          "sha256": "34c8bc5450456d7a436d039f5dc62eac069536dd237c524e6a9c8f6189662713",
+          "size": [
+            296,
+            799
+          ],
+          "bbox": [
+            0,
+            183,
+            296,
+            799
+          ]
+        },
+        "head": {
+          "file": "teacher-head.png",
+          "sha256": "458cafdeb4e477de90713a91c909c6001537066710875dea25506c6eab8bfa06",
+          "size": [
+            296,
+            799
+          ],
+          "bbox": [
+            13,
+            0,
+            259,
+            208
+          ]
+        }
+      },
+      "inferred": {
+        "body-underlap": {
+          "file": "teacher-body-underlap.png",
+          "sha256": "d18bccbdf88243d5d5b233ff3f0c1912bcfcc318366b6c1fd64a3a3746153885",
+          "size": [
+            296,
+            799
+          ],
+          "bbox": [
+            77,
+            187,
+            179,
+            207
+          ]
+        },
+        "head-underlap": {
+          "file": "teacher-head-underlap.png",
+          "sha256": "bc613e60c352d4d814253ff673e6acb06fdded0149f8a6798a8cd86041417e1d",
+          "size": [
+            296,
+            799
+          ],
+          "bbox": [
+            81,
+            192,
+            182,
+            207
+          ]
+        }
+      },
+      "clip": "rigid neck pivot tilt only; fixed lower body and hair behind shoulders",
+      "pivot": [
+        154,
+        190
+      ],
+      "range": [
+        -2,
+        2
+      ],
+      "padding": 28
+    },
+    "boy": {
+      "source": "boy-joint-source.png",
+      "sourceSha256": "0a5358d4dad94c141b5f221d1be70d710e5be3cb92c40109cb09aeae01cf9a44",
+      "size": [
+        272,
+        788
+      ],
+      "neutralExactVisibleRGBA": true,
+      "layers": {
+        "body-and-rear-hair": {
+          "file": "boy-body-and-rear-hair.png",
+          "sha256": "6374a10db408124c3e26e7b38ceb538a68a4074808fb67ea534bd8e3ed96fd32",
+          "size": [
+            272,
+            788
+          ],
+          "bbox": [
+            0,
+            198,
+            272,
+            788
+          ]
+        },
+        "head": {
+          "file": "boy-head.png",
+          "sha256": "be7118596808f1f71c39a340620c4cd5105c2955f7a2a0687695e0d2b2578fae",
+          "size": [
+            272,
+            788
+          ],
+          "bbox": [
+            28,
+            0,
+            258,
+            210
+          ]
+        }
+      },
+      "inferred": {
+        "body-underlap": {
+          "file": "boy-body-underlap.png",
+          "sha256": "88da7aa9a6e932a165a302e7dadab0a5ec985c62f12d38edce0316daeb3a2a1a",
+          "size": [
+            272,
+            788
+          ],
+          "bbox": [
+            130,
+            194,
+            180,
+            210
+          ]
+        },
+        "head-underlap": {
+          "file": "boy-head-underlap.png",
+          "sha256": "10b3445d45698339f2d1c72c43ff8e9cd80eefaa248fcf79da7798a7d4ec7c75",
+          "size": [
+            272,
+            788
+          ],
+          "bbox": [
+            129,
+            199,
+            181,
+            214
+          ]
+        }
+      },
+      "clip": "rigid neck pivot tilt only; fixed lower body and hair behind shoulders",
+      "pivot": [
+        154,
+        204
+      ],
+      "range": [
+        -2,
+        2
+      ],
+      "padding": 28
+    },
+    "girl": {
+      "source": "girl-joint-source.png",
+      "sourceSha256": "3d19cce152671173803df244c62d8afe36080457464031e1fa11593e77ac50a3",
+      "size": [
+        226,
+        558
+      ],
+      "neutralExactVisibleRGBA": true,
+      "layers": {
+        "body-and-rear-hair": {
+          "file": "girl-body-and-rear-hair.png",
+          "sha256": "62cd54c97da53b2bcac72ca087073b99c00ce925c65c52f93fb31a945b0c4edd",
+          "size": [
+            226,
+            558
+          ],
+          "bbox": [
+            10,
+            138,
+            226,
+            558
+          ]
+        },
+        "head": {
+          "file": "girl-head.png",
+          "sha256": "92ad09bb9f9ef9652ffe675bec55485ce354e3b72c67b55924198f624d176619",
+          "size": [
+            226,
+            558
+          ],
+          "bbox": [
+            0,
+            0,
+            194,
+            155
+          ]
+        }
+      },
+      "inferred": {
+        "body-underlap": {
+          "file": "girl-body-underlap.png",
+          "sha256": "8da3a17c30b570c9e94b8d67a01706805d4b7df4e21730e5c65c5821f9910647",
+          "size": [
+            226,
+            558
+          ],
+          "bbox": [
+            27,
+            133,
+            174,
+            155
+          ]
+        },
+        "head-underlap": {
+          "file": "girl-head-underlap.png",
+          "sha256": "b2666e44a375aa6e66e173502fb0952fadb761e415ed02bc3e0f0d2276117697",
+          "size": [
+            226,
+            558
+          ],
+          "bbox": [
+            28,
+            138,
+            175,
+            159
+          ]
+        }
+      },
+      "clip": "rigid neck pivot tilt only; fixed lower body and hair behind shoulders",
+      "pivot": [
+        145,
+        150
+      ],
+      "range": [
+        -2,
+        2
+      ],
+      "padding": 28
+    },
+    "ai": {
+      "source": "ai-joint-source.png",
+      "sourceSha256": "2410e5604f4f619b8a3a9c8f03f56414f77c5391139cdba9961e90c5577ee1f1",
+      "size": [
+        403,
+        1011
+      ],
+      "neutralExactVisibleRGBA": true,
+      "layers": {
+        "body-and-rear-hair": {
+          "file": "ai-body-and-rear-hair.png",
+          "sha256": "9bd427e6519ffbbf14c080027e84042f0485df91646a31ddf7d9ea4312f7fd3b",
+          "size": [
+            403,
+            1011
+          ],
+          "bbox": [
+            0,
+            164,
+            403,
+            1011
+          ]
+        },
+        "head": {
+          "file": "ai-head.png",
+          "sha256": "d893ad15277483ab091176fcee14f2aea948988d1028b1890026084146fd8d92",
+          "size": [
+            403,
+            1011
+          ],
+          "bbox": [
+            89,
+            0,
+            317,
+            222
+          ]
+        }
+      },
+      "inferred": {
+        "body-underlap": {
+          "file": "ai-body-underlap.png",
+          "sha256": "709156e0375c2f9bb44e2a4827f28adeb1e0d407cadd75e2d94f3a4763146122",
+          "size": [
+            403,
+            1011
+          ],
+          "bbox": [
+            93,
+            159,
+            272,
+            222
+          ]
+        },
+        "head-underlap": {
+          "file": "ai-head-underlap.png",
+          "sha256": "71c23f48eed5244ef364ba68edf7e2333e884840ac2ef93e6cdd07d50563e836",
+          "size": [
+            403,
+            1011
+          ],
+          "bbox": [
+            95,
+            164,
+            273,
+            226
+          ]
+        }
+      },
+      "clip": "rigid neck pivot tilt only; fixed lower body and hair behind shoulders",
+      "pivot": [
+        228,
+        217
+      ],
+      "range": [
+        -2,
+        2
+      ],
+      "padding": 28
+    }
+  },
+  "limitations": [
+    "Inferred hidden surfaces are texture-sampled raster proposals, not original unseen source artwork.",
+    "Head clips are rigid local neck tilts only; no shoulder/elbow/walk cycle.",
+    "No continuous cat body interpolation from unmatched poses."
+  ],
+  "scope": "8 source-derived motion candidates, HSK01; no public release; no full-body rig claim",
+  "sourceArchives": {
+    "hsk01-hd-characters-approved.zip": "464d7dff166d1faec9056c99960e4ef85c09b6e78b22b2ec3fe4f32a1369b184",
+    "hsk01-hd03-ai-approved.zip": "cd1e09ba063860fbb09919d7ecd628ce2c1c102ad2962d54edaf6fcb5e40a649",
+    "hsk01-hd-props-approved.zip": "b67e8de6fc8d957791cf3b82ede104bf7184486f0a0a42ab934c3257e6d0c305"
+  },
+  "references": {
+    "batch-05-approved-master.zip": "b01d994e684d49c92535701de68bcbd30cf1a34aaad1dce00c2de67e3d7170e5",
+    "batch-05-original-source.png": "309f1311ad4e53ea1d3b23649fd029f5adc8642e44b3952220732aa915e6ff97",
+    "batch-05-style-reference.png": "aa7d5dd58a80a98efadec5cce7cf5e951a93c04711d418de70a76581c9ca1cc2",
+    "lao-ly-character-reference-original.jpeg": "bc2c0657696809699fa7bed1265032825128ee2c8b12e27469351485d6b6db4a"
+  },
+  "runtimeSha256": "95bd1f3f2c3c9b6be9473cf636c6be319c6e8262b60358439621a34ba4f08ded",
+  "qaSha256": "d03d90f0f1251e138846bd2e5312d20251113ce1b59c249464f41b9e5c242dcb",
+  "qaScope": "Isolated Chromium native raster fixture, 72 sampled frames per viewport, two viewports, neutral canvas pixel delta 0, no edge pixels above alpha 8, fixed lower body for head clips, four layer hide/restore checks per viewport; not actual integrated Asset Lab or device. Reduced-motion sample checked only.",
+  "pending": [
+    "Shoulder/elbow articulation",
+    "Full hidden geometry including straps, scrolls and backs",
+    "Continuous cat transitions",
+    "Integrated inspector/export and physical device QA",
+    "Live DNS blocked"
+  ],
+  "scene": {
+    "deskSha256": "657c1825db380a36365b0ec7af1ff57213dbe2d954a16bb3c497f89fde2abe52",
+    "status": "candidate classroom placement; not scene-ready certification"
+  },
+  "integrationCommit": "f5c2f0108d65e61e7dfa643e8f448051a196e034",
+  "candidateArchiveSha256": "fb7464ba7047126aad9e9194f7ed1fd8286cee8d1862e860303e0440d720f7f4",
+  "releaseFiles": {
+    "prepare-release.py": "ce2f5cdb6ace22d7da31e98fac60e901da19c301c373d12612962f03d37e089d",
+    "release-ai-1440.png": "0fb85158991125ac57d802582336a3905a0046d7b5d54b71a1ad13b4bb134ae3",
+    "release-ai-390.png": "f3de0b06f31c033840c2f7e0a2eea746f7a826fb26f228cbd9dda7caecea9ba9",
+    "release-backpack-1440.png": "251e61be3a1bbeee63120edde82a492f1f87448d1246d41f9a2687509f6564ad",
+    "release-backpack-390.png": "7f8c32900c37997e83926ea76a654696bfa7d0331b8631488ea87e8a99550f8e",
+    "release-book-1440.png": "60f6ec4b92fb39196deea25fc6612c9bffeb7b0fc8d2d1b70cd52f251cfa50e7",
+    "release-book-390.png": "5c8fc1a885c6790c2aa0c8682b9fd90bef62ab4df898c34092109c9f7750e7fb",
+    "release-boy-1440.png": "f69e9bafc8b65a29df9d50c164b534f34963af6d2afe0863e80bf4b81908380c",
+    "release-boy-390.png": "bc685cb7e9d17770994910df789d0916e0ef97d761b66103be7927fb1b5cd72a",
+    "release-girl-1440.png": "cff99995e7e6f105f38db1c476c1b1462052233f31f2efea3fa1e667e6be522c",
+    "release-girl-390.png": "b43918247b0798d8927f9d5177991a47a9ffa8396f4afa06dacb07c91ee1fc13",
+    "release-ink-1440.png": "022f26a745cad2903a50590c0e585bf8998adc9d0d6e28af4a184aa5ec8d0a6c",
+    "release-ink-390.png": "b37fac396689813b6dd3a736e2c9171cdf5930fa061598e2d13b0839bac3c0a3",
+    "release-qa.json": "c2f96f360e2efc98994131a6b27983f4e43334a3ed43a6055d1d0eeb352a985f",
+    "release-scrolls-1440.png": "1c6caae3db45ed6e524d4ae5fa09ffb39341d9e2bc989096210e20e43afd8769",
+    "release-scrolls-390.png": "a98079f5c4bd5f661eb8b3a6543c09906a46a055a6378500adbf0ec813863454",
+    "release-teacher-1440.png": "667a164d7b27c36b3e764c89c8596b478b8fd5e9a5bcc20cf1cce8e8f97fd466",
+    "release-teacher-390.png": "4eceb6e8864455dc62fec98bf46b01f944286734a19a82129c528f45fb932d19",
+    "rig06-data-ai.js": "6507b30c03494ee4273397596e50a3be8cd41f6edaaa93c71e3c7e20ebe3a3b9",
+    "rig06-data-backpack.js": "8bbaffbf913d1f322410230415c8a2df4d11d3cfa4a6445ee6a2c4f87f89f3bc",
+    "rig06-data-book.js": "2c5065c93dbadd2e5a9c627a24da4a707a0b8deb53fbe90e85f56f630232a88f",
+    "rig06-data-boy.js": "034ff7e5b5d6316d58e48e54d6f863c7fe78f19109bc1766a5b1be448c782c40",
+    "rig06-data-girl.js": "6d8e132c6266d6bc1f198c59afee97b663b07595cfb41077790cb3504b303f9c",
+    "rig06-data-ink.js": "8c9286121b723d25c64dd3706b6ea031bf881b8a7e42d26c15c5e2c10567633d",
+    "rig06-data-scrolls.js": "dcfd9363ace7625e53c1d5fe9fc8da7ce494b61da46d49d7393e64724ae25f1d",
+    "rig06-data-teacher.js": "925841dcd4619befb7f4bf5499599fcb97835cba01459900f498e00645606322",
+    "rig06-release.js": "d62f03826afea8bb723f3aa78124c0d496e6d8f4ab14b0aa5a7ca09b52420b23",
+    "rig06-runtime.js": "95bd1f3f2c3c9b6be9473cf636c6be319c6e8262b60358439621a34ba4f08ded",
+    "test-release.py": "e43cf9d553b7b5c56f73a8f5d5388f864ab27303ab36f374f204c2ebf6bb9dba"
+  },
+  "releaseQa": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "frames": 48,
+      "merge": {
+        "idempotent": true,
+        "old": true,
+        "unique": true,
+        "sources": true
+      },
+      "reset": true,
+      "reducedMotion": true,
+      "noOverflow": true,
+      "errors": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 3,
+      "frames": 48,
+      "merge": {
+        "idempotent": true,
+        "old": true,
+        "unique": true,
+        "sources": true
+      },
+      "reset": true,
+      "reducedMotion": true,
+      "noOverflow": true,
+      "errors": []
+    }
+  ],
+  "releaseQaScope": "isolated adapter fixture; full site, physical device and live unverified",
+  "live": "DNS blocked",
+  "defaultBookMotion": "Rig 06 replaces default playback path only; old master and data preserved",
+  "publicParts": [
+    {
+      "owner": "hsk01-ink",
+      "parts": [
+        {
+          "file": "rig06-ink-bottle.png",
+          "name": "bottle",
+          "w": 345,
+          "h": 289,
+          "nativeSize": [
+            345,
+            289
+          ],
+          "previewOnly": true,
+          "rig06Key": "bottle",
+          "inferred": false,
+          "previewSha256": "b91b64acf22da33aef8fabc52700c3e51023fbaa3f67d8666c7121f90d8f8db5"
+        },
+        {
+          "file": "rig06-ink-tray.png",
+          "name": "tray",
+          "w": 345,
+          "h": 289,
+          "nativeSize": [
+            345,
+            289
+          ],
+          "previewOnly": true,
+          "rig06Key": "tray",
+          "inferred": false,
+          "previewSha256": "f4f20eb5a7d8a101be6793cff1d8ee71b6240425dbaeb9b17bafe469daf1f7d5"
+        },
+        {
+          "file": "rig06-ink-cap.png",
+          "name": "cap",
+          "w": 345,
+          "h": 289,
+          "nativeSize": [
+            345,
+            289
+          ],
+          "previewOnly": true,
+          "rig06Key": "cap",
+          "inferred": false,
+          "previewSha256": "31d695500fc9a5f3cbfd29b8c7c10ac3b49507f68725ca9c11954ffb12440b6a"
+        },
+        {
+          "file": "rig06-ink-neck-mouth.png",
+          "name": "neck-mouth · vùng khuất",
+          "w": 345,
+          "h": 289,
+          "nativeSize": [
+            345,
+            289
+          ],
+          "previewOnly": true,
+          "rig06Key": "neck-mouth",
+          "inferred": true,
+          "previewSha256": "da80d017de011ff196ed540d4efd6cde6391583d7a803c37cac01ed5fda968c0"
+        }
+      ]
+    },
+    {
+      "owner": "hsk01-backpack",
+      "parts": [
+        {
+          "file": "rig06-backpack-body.png",
+          "name": "body",
+          "w": 357,
+          "h": 396,
+          "nativeSize": [
+            357,
+            396
+          ],
+          "previewOnly": true,
+          "rig06Key": "body",
+          "inferred": false,
+          "previewSha256": "b6c7a147fac6b4a7784c981e9a73907cb40319c5e4c3c72f98adebfc40fd3fd0"
+        },
+        {
+          "file": "rig06-backpack-flap-and-upper-straps.png",
+          "name": "flap-and-upper-straps",
+          "w": 357,
+          "h": 396,
+          "nativeSize": [
+            357,
+            396
+          ],
+          "previewOnly": true,
+          "rig06Key": "flap-and-upper-straps",
+          "inferred": false,
+          "previewSha256": "c96417e847c4f07c04cbde1d4d884af65bf1b067d50fd645c63bd356ec5b9eb8"
+        },
+        {
+          "file": "rig06-backpack-inferred-front-and-opening.png",
+          "name": "inferred-front-and-opening · vùng khuất",
+          "w": 357,
+          "h": 396,
+          "nativeSize": [
+            357,
+            396
+          ],
+          "previewOnly": true,
+          "rig06Key": "inferred-front-and-opening",
+          "inferred": true,
+          "previewSha256": "a0d731eb5bac47a2b7ca5f42590a47569c46b1d59bbfc0a2cd1eba47acd5b9d4"
+        }
+      ]
+    },
+    {
+      "owner": "hsk01-book-open",
+      "parts": [
+        {
+          "file": "rig06-book-binding-and-left-pages.png",
+          "name": "binding-and-left-pages",
+          "w": 417,
+          "h": 247,
+          "nativeSize": [
+            417,
+            247
+          ],
+          "previewOnly": true,
+          "rig06Key": "binding-and-left-pages",
+          "inferred": false,
+          "previewSha256": "3cc3ad4c2e36fc3ab716a73f78e47348e13fc3cec59d6e41bf2f4a6285203040"
+        },
+        {
+          "file": "rig06-book-turning-right-page.png",
+          "name": "turning-right-page",
+          "w": 417,
+          "h": 247,
+          "nativeSize": [
+            417,
+            247
+          ],
+          "previewOnly": true,
+          "rig06Key": "turning-right-page",
+          "inferred": false,
+          "previewSha256": "3a487c5ce4b597844d29bb90fa71a5c47096b154b1327b9fc1691169777cfedc"
+        },
+        {
+          "file": "rig06-book-inferred-next-right-sheet.png",
+          "name": "inferred-next-right-sheet · vùng khuất",
+          "w": 417,
+          "h": 247,
+          "nativeSize": [
+            417,
+            247
+          ],
+          "previewOnly": true,
+          "rig06Key": "inferred-next-right-sheet",
+          "inferred": true,
+          "previewSha256": "c4473992cbd24e03d7532e4df8e6dc92f4aec23b887afb4c0b2c16d2121f59aa"
+        }
+      ]
+    },
+    {
+      "owner": "hsk01-scrolls",
+      "parts": [
+        {
+          "file": "rig06-scrolls-rolls-and-tied-knot.png",
+          "name": "rolls-and-tied-knot",
+          "w": 374,
+          "h": 288,
+          "nativeSize": [
+            374,
+            288
+          ],
+          "previewOnly": true,
+          "rig06Key": "rolls-and-tied-knot",
+          "inferred": false,
+          "previewSha256": "628b286e2d8085e4701c4c12282b453b2c2dcfd8b03a1907026c8529a3923f29"
+        },
+        {
+          "file": "rig06-scrolls-ribbon-left.png",
+          "name": "ribbon-left",
+          "w": 374,
+          "h": 288,
+          "nativeSize": [
+            374,
+            288
+          ],
+          "previewOnly": true,
+          "rig06Key": "ribbon-left",
+          "inferred": false,
+          "previewSha256": "bae006f5e47655d4707b701ca37168eeb51e840776c04c378615728aa58baec0"
+        },
+        {
+          "file": "rig06-scrolls-ribbon-right.png",
+          "name": "ribbon-right",
+          "w": 374,
+          "h": 288,
+          "nativeSize": [
+            374,
+            288
+          ],
+          "previewOnly": true,
+          "rig06Key": "ribbon-right",
+          "inferred": false,
+          "previewSha256": "1c35bd03edaaf4928fcddeaf8bc78c5414af05155c44c2262ca93171a14b08f2"
+        },
+        {
+          "file": "rig06-scrolls-inferred-paper-behind-tails.png",
+          "name": "inferred-paper-behind-tails · vùng khuất",
+          "w": 374,
+          "h": 288,
+          "nativeSize": [
+            374,
+            288
+          ],
+          "previewOnly": true,
+          "rig06Key": "inferred-paper-behind-tails",
+          "inferred": true,
+          "previewSha256": "862bb29338e1b909b6cb366c5142cf76817496d189f779e52459b10803800d70"
+        }
+      ]
+    },
+    {
+      "owner": "hsk01-teacher",
+      "parts": [
+        {
+          "file": "rig06-teacher-body-and-rear-hair.png",
+          "name": "body-and-rear-hair",
+          "w": 285,
+          "h": 768,
+          "nativeSize": [
+            296,
+            799
+          ],
+          "previewOnly": true,
+          "rig06Key": "body-and-rear-hair",
+          "inferred": false,
+          "previewSha256": "40b68d97c2303298c3c49c69b33e6bbb856b14555089aba6e46d5181d7fc51bc"
+        },
+        {
+          "file": "rig06-teacher-head.png",
+          "name": "head",
+          "w": 285,
+          "h": 768,
+          "nativeSize": [
+            296,
+            799
+          ],
+          "previewOnly": true,
+          "rig06Key": "head",
+          "inferred": false,
+          "previewSha256": "1b1b11ee5c6a5fdf560182e14b25de5d06114399192c910484ac3ae26ab50ab7"
+        },
+        {
+          "file": "rig06-teacher-body-underlap.png",
+          "name": "body-underlap · vùng khuất",
+          "w": 285,
+          "h": 768,
+          "nativeSize": [
+            296,
+            799
+          ],
+          "previewOnly": true,
+          "rig06Key": "body-underlap",
+          "inferred": true,
+          "previewSha256": "af4fc1620796dd116e7d57a46f9d5dbf270e7b555dccd451ae49b719edf96394"
+        },
+        {
+          "file": "rig06-teacher-head-underlap.png",
+          "name": "head-underlap · vùng khuất",
+          "w": 285,
+          "h": 768,
+          "nativeSize": [
+            296,
+            799
+          ],
+          "previewOnly": true,
+          "rig06Key": "head-underlap",
+          "inferred": true,
+          "previewSha256": "04129185c146535844c5de7fecd356fc0f2016c4a6ecd4ab97507a2225ca7b5b"
+        }
+      ]
+    },
+    {
+      "owner": "hsk01-boy",
+      "parts": [
+        {
+          "file": "rig06-boy-body-and-rear-hair.png",
+          "name": "body-and-rear-hair",
+          "w": 265,
+          "h": 768,
+          "nativeSize": [
+            272,
+            788
+          ],
+          "previewOnly": true,
+          "rig06Key": "body-and-rear-hair",
+          "inferred": false,
+          "previewSha256": "52d6ef4a6c8392146726df70704bf25828863c8f4fdfbf6181548e109c08c72c"
+        },
+        {
+          "file": "rig06-boy-head.png",
+          "name": "head",
+          "w": 265,
+          "h": 768,
+          "nativeSize": [
+            272,
+            788
+          ],
+          "previewOnly": true,
+          "rig06Key": "head",
+          "inferred": false,
+          "previewSha256": "6f0d9b0728456e50c4e53813157b678df4884ead608585632123c6581ac42a88"
+        },
+        {
+          "file": "rig06-boy-body-underlap.png",
+          "name": "body-underlap · vùng khuất",
+          "w": 265,
+          "h": 768,
+          "nativeSize": [
+            272,
+            788
+          ],
+          "previewOnly": true,
+          "rig06Key": "body-underlap",
+          "inferred": true,
+          "previewSha256": "243da187e1a3efa1668d658e6847c16345b28464b14881978a5be86a01ce85d7"
+        },
+        {
+          "file": "rig06-boy-head-underlap.png",
+          "name": "head-underlap · vùng khuất",
+          "w": 265,
+          "h": 768,
+          "nativeSize": [
+            272,
+            788
+          ],
+          "previewOnly": true,
+          "rig06Key": "head-underlap",
+          "inferred": true,
+          "previewSha256": "c107822963c413b169b4b9ba562242ece1344fa8537bbf4072cbad740dcc29e6"
+        }
+      ]
+    },
+    {
+      "owner": "hsk01-girl",
+      "parts": [
+        {
+          "file": "rig06-girl-body-and-rear-hair.png",
+          "name": "body-and-rear-hair",
+          "w": 226,
+          "h": 558,
+          "nativeSize": [
+            226,
+            558
+          ],
+          "previewOnly": true,
+          "rig06Key": "body-and-rear-hair",
+          "inferred": false,
+          "previewSha256": "a34ae21290897eb9c7c228f1198e48391d1510b45b741e88a79a6e0f07bdf6bb"
+        },
+        {
+          "file": "rig06-girl-head.png",
+          "name": "head",
+          "w": 226,
+          "h": 558,
+          "nativeSize": [
+            226,
+            558
+          ],
+          "previewOnly": true,
+          "rig06Key": "head",
+          "inferred": false,
+          "previewSha256": "d6c581c2194c2519a7207f6d1fedb9bd5bc0d63158a9230e4789441096769be9"
+        },
+        {
+          "file": "rig06-girl-body-underlap.png",
+          "name": "body-underlap · vùng khuất",
+          "w": 226,
+          "h": 558,
+          "nativeSize": [
+            226,
+            558
+          ],
+          "previewOnly": true,
+          "rig06Key": "body-underlap",
+          "inferred": true,
+          "previewSha256": "3b3635406bdc93c79321f2563542717f2297dfb19778de5553bce8af091b16ab"
+        },
+        {
+          "file": "rig06-girl-head-underlap.png",
+          "name": "head-underlap · vùng khuất",
+          "w": 226,
+          "h": 558,
+          "nativeSize": [
+            226,
+            558
+          ],
+          "previewOnly": true,
+          "rig06Key": "head-underlap",
+          "inferred": true,
+          "previewSha256": "7ac0f876b1747c46bcd115d2f5af78618ab38cec641db2caaca8d400160ac037"
+        }
+      ]
+    },
+    {
+      "owner": "hsk01-ai",
+      "parts": [
+        {
+          "file": "rig06-ai-body-and-rear-hair.png",
+          "name": "body-and-rear-hair",
+          "w": 306,
+          "h": 768,
+          "nativeSize": [
+            403,
+            1011
+          ],
+          "previewOnly": true,
+          "rig06Key": "body-and-rear-hair",
+          "inferred": false,
+          "previewSha256": "7c14bf608cb94cc2eb83efa96a91e97a395456110dad3d5f4f09e098502b3f90"
+        },
+        {
+          "file": "rig06-ai-head.png",
+          "name": "head",
+          "w": 306,
+          "h": 768,
+          "nativeSize": [
+            403,
+            1011
+          ],
+          "previewOnly": true,
+          "rig06Key": "head",
+          "inferred": false,
+          "previewSha256": "2fbfff5190be6cb60b7f069f4f288e83b75978b90ba9830eec89a3a69481e3a6"
+        },
+        {
+          "file": "rig06-ai-body-underlap.png",
+          "name": "body-underlap · vùng khuất",
+          "w": 306,
+          "h": 768,
+          "nativeSize": [
+            403,
+            1011
+          ],
+          "previewOnly": true,
+          "rig06Key": "body-underlap",
+          "inferred": true,
+          "previewSha256": "7f3ec73e18a5d522c031441e2af88ecbcf89ad963980b04964eddf5281a08f2b"
+        },
+        {
+          "file": "rig06-ai-head-underlap.png",
+          "name": "head-underlap · vùng khuất",
+          "w": 306,
+          "h": 768,
+          "nativeSize": [
+            403,
+            1011
+          ],
+          "previewOnly": true,
+          "rig06Key": "head-underlap",
+          "inferred": true,
+          "previewSha256": "f36ef32f2247a2b6cc8bfe7b2eda83f612f1bfa12dd88552f41c0c770f9f0c7d"
+        }
+      ]
+    }
+  ],
+  "approvedArchive": {
+    "path": "/Paperwood/hsk01-rig-final-06-approved.zip",
+    "sha256": "dd7b4b7a0d8111836b7bdf6afbe553ee2c2beb3c2a4640b9ed89dbff938c99c5",
+    "readback": "exact SHA256, ZIP CRC, all 29 release hashes and embedded candidate archive verified"
+  }
+}
