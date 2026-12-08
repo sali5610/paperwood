@@ -10,6 +10,11 @@ metadata:
 
 **First action in every task:** read the current root [AGENTS.md](../AGENTS.md) and [WORK_STATUS.md](../WORK_STATUS.md) from GitHub. For artwork tasks, follow the Mandatory cross-chat master retrieval section (v1.3) below. Inspect the actual Batch 05 original source/archive and Lão Lý character reference in private Library before creating art. See the v1.4 character reference gate below.
 
+
+## Consolidated general retrofit batches (owner direction 2026-12-09)
+- Group related pending general asset families into a single review package and shared actual-raster fixture rather than request per-object approvals. Preserve previously approved IDs/master bytes, and separate discrete state previews, provisional visible-only deformation, rigid static parts and production-ready rigs in the manifest. Do not use batch size to waive quality, scene fit, hidden geometry, or release gates.
+- General retrofit consolidated candidate: 14 groups including 13 interaction/state previews and one static trellis; gates and planters retained from previous candidate, four trees and two sign motions added; two awning/blind pairs registered as discrete state previews only. Tree upper/lower row partitions and pinned upper-assembly deformation are not independent branch/foliage rigs or season variants. Sign plaque remains rigid with pinned rope shear; banner moves below fixed tabs. Dynamic text and concealed attachment geometry remain pending. No fake continuous retract/roll by stretching rigid structures; no vine without proper artwork. Candidate is not approved or publicly integrated. See WORK_STATUS.md for evidence.
+
 ## Mandatory high-quality artwork gate (v1.5, owner direction 2026-12-08)
 
 High-quality artwork is the default for EVERY generation, including drafts, batch sheets, characters, props, environments, illustrations, states and replacement assets. A draft may have incomplete gameplay integration, but must never intentionally use inferior artwork quality to save time.
