@@ -76,3 +76,7 @@ Canonical URL: https://sali5610.github.io/paperwood/assets/
 
 ## HSK03D.1 approved work furniture and laptop
 - Three asset groups, four master states and three visible open-laptop layers; exact private archive e7ebc3595196265201887eb1a8a3a93489f3fface7eda423779f9877f03587bb, readback verified. Four alpha components; registered visible layers reconstruct open master exactly. Isolated Chromium 14 renders passed decode/src parity/overflow checks. Catalog integration bee4c74c4a83040c1082f2d1a54dca33645245c0; full site/live and device QA pending DNS. No continuous hinge rig, scene contact or occlusion claim. Next HSK03D.2 modular scene assembly using approved assets, including work pose fit and international exchange. Permanent Asset Lab URL unchanged.
+
+
+## HSK01 Rig Final phase 3 — approved remaining cat states
+- Nine visual states approved, eight distinct masters. Idle aliases Sit HD; Wave/Cheer V2 exact PNGs locked privately and archive readback verified. Existing Read/Bow and activity layers preserved. Integrated 6773cd21798eeabe9072b9a95331374db9502bc5. Manifest approved/hsk01-cat-final-states.json. Ten isolated desktop/mobile actual-raster renders passed; no new articulated rig claim. Full site/live/physical device QA pending DNS. Next human NPC articulation and remaining full regression. Permanent URL unchanged.
