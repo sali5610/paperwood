@@ -1,0 +1,197 @@
+{
+  "batch": "general-beam-01",
+  "status": "owner-approved-visual",
+  "source": "general-beam-batch-01-original.png",
+  "source_sha256": "f3be21cda26ddd99c4292ccca76abac9bdb2bbe9fee0f040a27ca2a813bb2a68",
+  "source_dimensions": [
+    1536,
+    1024
+  ],
+  "approval_scope": "latest generated sheet, four rigid beams, visual only",
+  "assets": [
+    {
+      "id": "general-beam-001",
+      "name": "Dầm gỗ ngang đơn",
+      "native_dimensions": [
+        1458,
+        99
+      ],
+      "preview_dimensions": [
+        768,
+        52
+      ],
+      "native_sha256": "76568c5251e5d6c9553d7c8a2ff6fc4b635ba1f3dfc2bca13c7221ce8f019be7",
+      "preview_sha256": "5c6e4b10dede478adf7f9cb904fa9e12965b384239a673010dc55b189fee7a22",
+      "source_bbox": [
+        39,
+        100,
+        1497,
+        199
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "attachments": {
+        "left": [
+          0.053703703703703705,
+          0.9393939393939394
+        ],
+        "right": [
+          0.9462962962962963,
+          0.9393939393939394
+        ],
+        "top": [
+          0.5,
+          0.06060606060606061
+        ]
+      },
+      "state": "static",
+      "layers": [
+        "master"
+      ]
+    },
+    {
+      "id": "general-beam-002",
+      "name": "Dầm gỗ kép",
+      "native_dimensions": [
+        1460,
+        158
+      ],
+      "preview_dimensions": [
+        768,
+        83
+      ],
+      "native_sha256": "b5c7d982679238dc9fa036973f47f5da5f0e615e32a69701fae90b927db09241",
+      "preview_sha256": "1798b724d3b27a35e14c4dcb8f241fb9fc51ebc7a21b057d74cdf4e65b266060",
+      "source_bbox": [
+        38,
+        261,
+        1498,
+        419
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "attachments": {
+        "left": [
+          0.05369863013698631,
+          0.9620253164556962
+        ],
+        "right": [
+          0.9463013698630137,
+          0.9620253164556962
+        ],
+        "top": [
+          0.5,
+          0.0379746835443038
+        ]
+      },
+      "state": "static",
+      "layers": [
+        "master"
+      ]
+    },
+    {
+      "id": "general-beam-003",
+      "name": "Dầm đỡ mái",
+      "native_dimensions": [
+        1475,
+        172
+      ],
+      "preview_dimensions": [
+        768,
+        90
+      ],
+      "native_sha256": "b607219067f7a9d494e4818d22b0c4b657b5dc7c14da7f2d7253e313ae6ac399",
+      "preview_sha256": "cec894d8d2e9fbe3ca3bff2bb25a1adfff258e61674c7eb6335452defad6693e",
+      "source_bbox": [
+        31,
+        476,
+        1506,
+        648
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "attachments": {
+        "left": [
+          0.09333559322033898,
+          0.9651162790697675
+        ],
+        "right": [
+          0.906664406779661,
+          0.9651162790697675
+        ],
+        "top": [
+          0.5,
+          0.03488372093023256
+        ]
+      },
+      "state": "static",
+      "layers": [
+        "master"
+      ]
+    },
+    {
+      "id": "general-beam-004",
+      "name": "Dầm vai đỡ cong",
+      "native_dimensions": [
+        1462,
+        205
+      ],
+      "preview_dimensions": [
+        768,
+        108
+      ],
+      "native_sha256": "5eb2b67183e6dc340e31afb95685252870ab5282740cbffc7fb2f8ba68849492",
+      "preview_sha256": "610c55a16648f918254c05e3ecf3815f649469dc535b2ffbe056c0bf176b8e4c",
+      "source_bbox": [
+        37,
+        695,
+        1499,
+        900
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "attachments": {
+        "left": [
+          0.11320109439124487,
+          0.9707317073170731
+        ],
+        "right": [
+          0.8867989056087551,
+          0.9707317073170731
+        ],
+        "top": [
+          0.5,
+          0.02926829268292683
+        ]
+      },
+      "state": "static",
+      "layers": [
+        "master"
+      ]
+    }
+  ],
+  "limitations": [
+    "Proposed attachment points; assembly fitting not validated",
+    "Static structural pieces; no motion required",
+    "Public integrated browser and live verification pending"
+  ],
+  "archive": "/Paperwood/general-beam-batch-01-approved.zip",
+  "archive_sha256": "71b65462691ab5c21c4c253bde13cbfe1643ca2d770955fd0b13f3e53cdf7626",
+  "private_readback": "Exact source, archive, manifest and all 8 PNG/WebP hashes verified, ZIP CRC passed",
+  "qa": {
+    "light_dark": "visually reviewed at native size",
+    "chromium": "isolated preview harness desktop 1440×900 DPR1, mobile 390×844 DPR3: four images decoded at expected dimensions, no page errors or horizontal overflow",
+    "integrated": "not tested",
+    "physical_device": "not tested",
+    "live": "blocked by container DNS"
+  },
+  "catalog_commit": "5688f0a0165f5c16356740ca661b83364081baca"
+}
