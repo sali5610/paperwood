@@ -154,3 +154,7 @@ Canonical URL: https://sali5610.github.io/paperwood/assets/
 
 ## HSK01 Rig Final phase 4B–4D — consolidated NPC motion candidate
 - Boy/girl/Tieu Ngu, nine source-derived visible layers, shared local-bend runtime, 323 integer combinations and 144 isolated Chromium character frames passed. Exact private candidate archive /Paperwood/hsk01-npc-wave-rig-batch-candidate.zip SHA256 67f98f7e62a3185b8eb243d391741ed4489030285dfc98039eeac726b55be182 readback CRC and 22 hashes verified. Owner requests larger consolidated batches. Await motion approval; no public changes. Full articulation/hidden surfaces, integrated regression and device/live QA pending. Next approved batch release, then remaining rig work. Sole URL unchanged.
+
+
+## HSK01 Rig Final phase 4B–4D — approved and integrated
+- Three NPC motion actions, nine layers, immutable private approved archive 5ca14093c10007730b38af4ca9b7194137e6a1c33784d6bdd8bd06f2f7be3af0 readback verified. Integration e0aa16519956c0eb44121afb1097ab6f0e4feb8a, manifest approved/hsk01-npc-wave-rig-4b4d.json. 36 isolated adapter frame checks passed, previous clips retained. Full catalog/physical device not tested, DNS live blocked. Next consolidated remaining rig and scene QA, not one asset per batch. Permanent URL unchanged.
