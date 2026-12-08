@@ -1,0 +1,73 @@
+{
+  "batch": "HSK03C.3",
+  "approval": "owner approved visual",
+  "source": "/Paperwood/hsk03c3-original-source.png",
+  "sourceSha256": "723770634e26adeeec1b97e86b59a459e9aead2e490158f29c7e17ac9aca985e",
+  "archive": "/Paperwood/hsk03c3-approved.zip",
+  "archiveSha256": "4b89d7aca69824c570c582600e89c9366bda0ee44d717d7ac634dc76379652be",
+  "assets": [
+    {
+      "id": "hsk03-chen-tian-zhong",
+      "pose": "show-phone",
+      "native": [
+        361,
+        1009
+      ],
+      "preview": [
+        275,
+        768
+      ],
+      "pivot": [
+        0.45706,
+        0.99306
+      ],
+      "sha256": "1844a3355ba29358d2f03a6774f5320daab57d02342024b70cbbbfc7eac961a9",
+      "previewSha256": "927436108635961c02e2a199f55ce2c8341d3e3a08764f9d080109cfd04f54b8"
+    },
+    {
+      "id": "hsk03-wang-yi-xue",
+      "pose": "video-call",
+      "native": [
+        341,
+        987
+      ],
+      "preview": [
+        265,
+        768
+      ],
+      "pivot": [
+        0.51466,
+        0.99493
+      ],
+      "sha256": "4da2b1491a5c4e3c6374195f2b6a5d928586a7fa0aa4ca305ac923d275d53f60",
+      "previewSha256": "9a36aa20e2fdea051cd122b2eba3e9df0886ea6f58c2996200d7e33d8587a398"
+    },
+    {
+      "id": "hsk03-wang-yi-fei",
+      "pose": "receive-call",
+      "native": [
+        338,
+        979
+      ],
+      "preview": [
+        265,
+        768
+      ],
+      "pivot": [
+        0.43047,
+        0.99285
+      ],
+      "sha256": "b15f1833ba59c3ad9b4f8e5ca1c9d83858f3b63b5c99885c7e16a05d63bbf23e",
+      "previewSha256": "bc66d9ea55ee2ad0333b931bd0755a0743e080ed7396faafad4ea6f1c212d0be"
+    }
+  ],
+  "qa": {
+    "archive": "PASS read-back source archive CRC and 6 PNG/WebP hashes",
+    "alpha": "PASS independent connected components and clear margins",
+    "visual": "dark contact sheet and enlarged hand crops inspected",
+    "browser": "isolated Chromium harness desktop 1440x900 DPR1, mobile 390x844 DPR3; 6 renders with decoded dimensions, matching inspector/export src, idempotent merge preserving all 5 base IDs/masters",
+    "rig": "BLOCKED phone partly occluded by fingers; must author hidden palm and phone surfaces, foreground finger plates; static pose only",
+    "live": "BLOCKED DNS"
+  },
+  "integration": "43b827fa63262a41accc9192f5f058b05794dff3"
+}
