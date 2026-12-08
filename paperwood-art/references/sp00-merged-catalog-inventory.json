@@ -1,0 +1,2264 @@
+{
+  "sourceCommit": "fe476c5586b1fa1f63acf20864878adc34edb97c",
+  "workflowRun": 48150644770,
+  "artifact": 16211131478,
+  "artifactSha256": "68f129188d22799b385c1dec1fe24b1f561b86af104f2a502f2b9c937f9013ad",
+  "counts": {
+    "SP01": 61,
+    "SP02": 22,
+    "SP03": 38,
+    "SP05": 34,
+    "SP04": 13,
+    "SP06": 18
+  },
+  "groupCount": 186,
+  "partCount": 571,
+  "status": "actual clean-browser repository catalog; live reconciliation blocked. Approval labels are runtime strings, not new approvals. Private evidence ledger and raster hash inventory in Library/Paperwood/sp00-spatial-foundation-review.zip.",
+  "assets": [
+    {
+      "id": "roof-001",
+      "batch": "01",
+      "parts": [
+        "roof-001.png"
+      ],
+      "approval": "Đã duyệt visual · bản phục dựng",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "doorframe-001",
+      "batch": "02",
+      "parts": [
+        "doorframe-001.png"
+      ],
+      "approval": "Đã duyệt visual · bản phục dựng",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "window-001",
+      "batch": "02",
+      "parts": [
+        "window-001.png"
+      ],
+      "approval": "Đã duyệt visual · bản phục dựng",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "shelf-001",
+      "batch": "02",
+      "parts": [
+        "shelf-001.png",
+        "shelf-001--back-panel.webp",
+        "shelf-001--shelf-1.webp",
+        "shelf-001--shelf-1-front-edge.webp",
+        "shelf-001--shelf-2.webp",
+        "shelf-001--shelf-2-front-edge.webp",
+        "shelf-001--shelf-3.webp",
+        "shelf-001--shelf-3-front-edge.webp",
+        "shelf-001--shelf-4.webp",
+        "shelf-001--shelf-4-front-edge.webp",
+        "shelf-001--left-upright.webp",
+        "shelf-001--right-upright.webp",
+        "shelf-001--top-cap.webp"
+      ],
+      "approval": "Đã duyệt visual · bản phục dựng",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "counter-001",
+      "batch": "02",
+      "parts": [
+        "counter-001.png",
+        "counter-001--front-panel.webp",
+        "counter-001--left-post.webp",
+        "counter-001--right-post.webp",
+        "counter-001--bottom-rail.webp",
+        "counter-001--apron.webp",
+        "counter-001--countertop.webp",
+        "counter-001--countertop-front-edge.webp"
+      ],
+      "approval": "Đã duyệt visual · bản phục dựng",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "table-001",
+      "batch": "02",
+      "parts": [
+        "table-001.png",
+        "table-001--rear-leg-left.webp",
+        "table-001--rear-leg-right.webp",
+        "table-001--crossbar.webp",
+        "table-001--front-leg-left.webp",
+        "table-001--front-leg-right.webp",
+        "table-001--apron.webp",
+        "table-001--tabletop.webp",
+        "table-001--tabletop-front-edge.webp"
+      ],
+      "approval": "Đã duyệt visual · bản phục dựng",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "chair-001",
+      "batch": "02",
+      "parts": [
+        "chair-001.png",
+        "chair-001--backrest.webp",
+        "chair-001--rear-leg-left.webp",
+        "chair-001--rear-leg-right.webp",
+        "chair-001--crossbar.webp",
+        "chair-001--front-leg-left.webp",
+        "chair-001--front-leg-right.webp",
+        "chair-001--seat.webp",
+        "chair-001--seat-front-edge.webp"
+      ],
+      "approval": "Đã duyệt visual · bản phục dựng",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "beam-001",
+      "batch": "03",
+      "parts": [
+        "beam-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "column-001",
+      "batch": "03",
+      "parts": [
+        "column-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "floor-001",
+      "batch": "03",
+      "parts": [
+        "floor-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "partition-001",
+      "batch": "03",
+      "parts": [
+        "partition-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "wall-001",
+      "batch": "03",
+      "parts": [
+        "wall-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "basket-001",
+      "batch": "04",
+      "parts": [
+        "basket-001.png",
+        "basket-001-full-reference.png",
+        "basket-001-rig-v4-basket-001-png-back.png",
+        "basket-001-parcels.png",
+        "basket-001-rig-v4-basket-001-png-front.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "book-stack-001",
+      "batch": "04",
+      "parts": [
+        "book-stack-001.png",
+        "book-stack-001-open.png",
+        "book-stack-001-rig-v4-page.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "lantern-001",
+      "batch": "04",
+      "parts": [
+        "lantern-001.png",
+        "lantern-001-lit-reference.png",
+        "lantern-001-lit.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "potted-plant-001",
+      "batch": "04",
+      "parts": [
+        "potted-plant-001.png",
+        "potted-plant-001-drop-1.png",
+        "potted-plant-001-drop-2.png",
+        "potted-plant-001-watered-reference.png",
+        "potted-plant-001-rig-v4-foliage.png",
+        "potted-plant-001-rig-v4-pot.png",
+        "potted-plant-001-rig-v4-potted-plant-001-png-back.png",
+        "potted-plant-001-rig-v4-potted-plant-001-png-front.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "teacup-001",
+      "batch": "04",
+      "parts": [
+        "teacup-001.png",
+        "teacup-001-full-reference.png",
+        "teacup-001-full.png",
+        "teacup-001-half.png",
+        "teacup-001-liquid-full.png",
+        "teacup-001-liquid-half.png",
+        "teacup-001-rig-v4-teacup-001-png-back.png",
+        "teacup-001-rig-v4-teacup-001-png-front.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP04",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "teapot-001",
+      "batch": "04",
+      "parts": [
+        "teapot-001.png",
+        "teapot-001-rig-body.png",
+        "teapot-001-rig-lid.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP04",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "bowl-001",
+      "batch": "05",
+      "parts": [
+        "bowl-001.png",
+        "bowl-001-rig-v4-bowl-001-png-back.png",
+        "bowl-001-rig-v4-bowl-001-png-front.png"
+      ],
+      "approval": "Đã duyệt visual · chuẩn ưu tiên",
+      "package": "SP04",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "carrot-001",
+      "batch": "05",
+      "parts": [
+        "carrot-001.png"
+      ],
+      "approval": "Đã duyệt visual · chuẩn ưu tiên",
+      "package": "SP04",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "cleaver-001",
+      "batch": "05",
+      "parts": [
+        "cleaver-001.png"
+      ],
+      "approval": "Đã duyệt visual · chuẩn ưu tiên",
+      "package": "SP04",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "cutting-board-001",
+      "batch": "05",
+      "parts": [
+        "cutting-board-001.png"
+      ],
+      "approval": "Đã duyệt visual · chuẩn ưu tiên",
+      "package": "SP04",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "greens-001",
+      "batch": "05",
+      "parts": [
+        "greens-001.png"
+      ],
+      "approval": "Đã duyệt visual · chuẩn ưu tiên",
+      "package": "SP04",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "mushroom-001",
+      "batch": "05",
+      "parts": [
+        "mushroom-001.png"
+      ],
+      "approval": "Đã duyệt visual · chuẩn ưu tiên",
+      "package": "SP04",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "scallion-001",
+      "batch": "05",
+      "parts": [
+        "scallion-001.png",
+        "scallion-001-rig-v4-scallionWhole.png",
+        "scallion-001-rig-v4-scallionPieces.png"
+      ],
+      "approval": "Đã duyệt visual · chuẩn ưu tiên",
+      "package": "SP04",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "spatula-001",
+      "batch": "05",
+      "parts": [
+        "spatula-001.png"
+      ],
+      "approval": "Đã duyệt visual · chuẩn ưu tiên",
+      "package": "SP04",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "steam-001",
+      "batch": "05",
+      "parts": [
+        "steam-001.png"
+      ],
+      "approval": "Đã duyệt visual · chuẩn ưu tiên",
+      "package": "SP04",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "steamer-001",
+      "batch": "05",
+      "parts": [
+        "steamer-001-body.png",
+        "steamer-001-lid.png",
+        "steamer-001-rig-v4-steamer-001-body-png-back.png",
+        "steamer-001-rig-v4-steamer-001-body-png-front.png"
+      ],
+      "approval": "Đã duyệt visual · chuẩn ưu tiên",
+      "package": "SP04",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "wok-001",
+      "batch": "05",
+      "parts": [
+        "wok-001.png",
+        "wok-001-rig-v4-wok-001-png-back.png",
+        "wok-001-rig-v4-wok-001-png-front.png"
+      ],
+      "approval": "Đã duyệt visual · chuẩn ưu tiên",
+      "package": "SP04",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-awning-001",
+      "batch": "general-awnings-01",
+      "parts": [
+        "general-awning-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-awning-002",
+      "batch": "general-awnings-01",
+      "parts": [
+        "general-awning-002-extended.png",
+        "general-awning-002-retracted.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-awning-003",
+      "batch": "general-awnings-01",
+      "parts": [
+        "general-awning-003-lowered.png",
+        "general-awning-003-rolled.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-awning-004",
+      "batch": "general-awnings-01",
+      "parts": [
+        "general-awning-004.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-beam-001",
+      "batch": "general-beam-01",
+      "parts": [
+        "general-beam-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-beam-002",
+      "batch": "general-beam-01",
+      "parts": [
+        "general-beam-002.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-beam-003",
+      "batch": "general-beam-01",
+      "parts": [
+        "general-beam-003.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-beam-004",
+      "batch": "general-beam-01",
+      "parts": [
+        "general-beam-004.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-column-001",
+      "batch": "general-column-01",
+      "parts": [
+        "general-column-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-column-002",
+      "batch": "general-column-01",
+      "parts": [
+        "general-column-002.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-column-003",
+      "batch": "general-column-01",
+      "parts": [
+        "general-column-003.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-column-004",
+      "batch": "general-column-01",
+      "parts": [
+        "general-column-004.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-door-001",
+      "batch": "general-door-01",
+      "parts": [
+        "general-door-001.png",
+        "general-door-001-general-rig-frame.png",
+        "general-door-001-general-rig-leaf0.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-door-002",
+      "batch": "general-door-01",
+      "parts": [
+        "general-door-002.png",
+        "general-door-002-general-rig-frame.png",
+        "general-door-002-general-rig-leaf0.png",
+        "general-door-002-general-rig-leaf1.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-door-003",
+      "batch": "general-door-01",
+      "parts": [
+        "general-door-003.png",
+        "general-door-003-general-rig-frame.png",
+        "general-door-003-general-rig-leaf0.png",
+        "general-door-003-general-rig-leaf1.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-door-004",
+      "batch": "general-door-01",
+      "parts": [
+        "general-door-004.png",
+        "general-door-004-general-rig-frame.png",
+        "general-door-004-general-rig-leaf0.png",
+        "general-door-004-general-rig-leaf1.png",
+        "general-door-004-general-rig-leaf2.png",
+        "general-door-004-general-rig-leaf3.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-floor-001",
+      "batch": "general-floor-01",
+      "parts": [
+        "general-floor-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-floor-002",
+      "batch": "general-floor-01",
+      "parts": [
+        "general-floor-002.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-floor-003",
+      "batch": "general-floor-01",
+      "parts": [
+        "general-floor-003.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-floor-004",
+      "batch": "general-floor-01",
+      "parts": [
+        "general-floor-004.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-gate-001",
+      "batch": "general-gates-01",
+      "parts": [
+        "general-gate-001-frame.png",
+        "general-gate-001-leaf-left.png",
+        "general-gate-001-leaf-right.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-gate-002",
+      "batch": "general-gates-01",
+      "parts": [
+        "general-gate-002-frame.png",
+        "general-gate-002-leaf.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-arch-001",
+      "batch": "general-gates-01",
+      "parts": [
+        "general-arch-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-arch-002",
+      "batch": "general-gates-01",
+      "parts": [
+        "general-arch-002.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-lantern-001",
+      "batch": "general-lanterns-01",
+      "parts": [
+        "general-lantern-001.png",
+        "general-lantern-001-fixed-hook.png",
+        "general-lantern-001-hanging-body-and-rope.png",
+        "general-lantern-001-lower-tassel.png",
+        "general-lantern-001-emission.png",
+        "general-lantern-001-joint-swing.png",
+        "general-lantern-001-joint-tassel.png"
+      ],
+      "approval": "Đã duyệt visual và motion",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-lantern-002",
+      "batch": "general-lanterns-01",
+      "parts": [
+        "general-lantern-002.png",
+        "general-lantern-002-fixed-bracket.png",
+        "general-lantern-002-hanging-body-and-link.png",
+        "general-lantern-002-emission.png",
+        "general-lantern-002-joint-swing.png"
+      ],
+      "approval": "Đã duyệt visual và motion",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-lantern-003",
+      "batch": "general-lanterns-01",
+      "parts": [
+        "general-lantern-003.png",
+        "general-lantern-003-emission.png"
+      ],
+      "approval": "Đã duyệt visual và motion",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-lantern-004",
+      "batch": "general-lanterns-01",
+      "parts": [
+        "general-lantern-004.png",
+        "general-lantern-004-emission.png"
+      ],
+      "approval": "Đã duyệt visual và motion",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-partition-001",
+      "batch": "general-partition-01",
+      "parts": [
+        "general-partition-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-partition-002",
+      "batch": "general-partition-01",
+      "parts": [
+        "general-partition-002.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-partition-003",
+      "batch": "general-partition-01",
+      "parts": [
+        "general-partition-003.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-partition-004",
+      "batch": "general-partition-01",
+      "parts": [
+        "general-partition-004.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-planter-001",
+      "batch": "general-planters-01",
+      "parts": [
+        "general-planter-001.png",
+        "general-planter-001-soil.png",
+        "general-planter-001-rear.png",
+        "general-planter-001-front.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-planter-002",
+      "batch": "general-planters-01",
+      "parts": [
+        "general-planter-002.png",
+        "general-planter-002-soil.png",
+        "general-planter-002-rear.png",
+        "general-planter-002-front.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-planter-003",
+      "batch": "general-planters-01",
+      "parts": [
+        "general-planter-003.png",
+        "general-planter-003-soil.png",
+        "general-planter-003-rear.png",
+        "general-planter-003-front.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-trellis-001",
+      "batch": "general-planters-01",
+      "parts": [
+        "general-trellis-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-railing-001",
+      "batch": "general-railings-01",
+      "parts": [
+        "general-railing-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-railing-002",
+      "batch": "general-railings-01",
+      "parts": [
+        "general-railing-002.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-fence-001",
+      "batch": "general-railings-01",
+      "parts": [
+        "general-fence-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-fence-002",
+      "batch": "general-railings-01",
+      "parts": [
+        "general-fence-002.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "roof-002",
+      "batch": "general-roof-01",
+      "parts": [
+        "roof-002.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "roof-003",
+      "batch": "general-roof-01",
+      "parts": [
+        "roof-003.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "roof-004",
+      "batch": "general-roof-01",
+      "parts": [
+        "roof-004.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "roof-005",
+      "batch": "general-roof-01",
+      "parts": [
+        "roof-005.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "roof-006",
+      "batch": "general-roof-01",
+      "parts": [
+        "roof-006.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "roof-007",
+      "batch": "general-roof-02",
+      "parts": [
+        "roof-007.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "roof-008",
+      "batch": "general-roof-02",
+      "parts": [
+        "roof-008.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "roof-009",
+      "batch": "general-roof-02",
+      "parts": [
+        "roof-009.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "roof-010",
+      "batch": "general-roof-02",
+      "parts": [
+        "roof-010.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-sign-001",
+      "batch": "general-signs-01",
+      "parts": [
+        "general-sign-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-sign-002",
+      "batch": "general-signs-01",
+      "parts": [
+        "general-sign-002.png",
+        "general-sign-002-fixed-bracket.png",
+        "general-sign-002-hanging-plaque-and-lower-ropes.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-sign-003",
+      "batch": "general-signs-01",
+      "parts": [
+        "general-sign-003.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-sign-004",
+      "batch": "general-signs-01",
+      "parts": [
+        "general-sign-004.png",
+        "general-sign-004-fixed-rod-and-tabs.png",
+        "general-sign-004-fabric-below-tabs.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-step-001",
+      "batch": "general-stairs-01",
+      "parts": [
+        "general-step-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-step-002",
+      "batch": "general-stairs-01",
+      "parts": [
+        "general-step-002.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-step-003",
+      "batch": "general-stairs-01",
+      "parts": [
+        "general-step-003.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-step-004",
+      "batch": "general-stairs-01",
+      "parts": [
+        "general-step-004.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-tree-001",
+      "batch": "general-tree-01",
+      "parts": [
+        "general-tree-001.png",
+        "general-tree-001-general-rig-wood.png",
+        "general-tree-001-general-rig-crown.png",
+        "general-tree-001-fall-1.png",
+        "general-tree-001-fall-2.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-tree-002",
+      "batch": "general-tree-01",
+      "parts": [
+        "general-tree-002.png",
+        "general-tree-002-general-rig-wood.png",
+        "general-tree-002-general-rig-crown.png",
+        "general-tree-002-fall-1.png",
+        "general-tree-002-fall-2.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-tree-003",
+      "batch": "general-tree-01",
+      "parts": [
+        "general-tree-003.png",
+        "general-tree-003-general-rig-wood.png",
+        "general-tree-003-general-rig-crown.png",
+        "general-tree-003-fall-1.png",
+        "general-tree-003-fall-2.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-tree-004",
+      "batch": "general-tree-01",
+      "parts": [
+        "general-tree-004.png",
+        "general-tree-004-general-rig-wood.png",
+        "general-tree-004-general-rig-crown.png",
+        "general-tree-004-fall-1.png",
+        "general-tree-004-fall-2.png",
+        "general-tree-004-fall-3.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-wall-001",
+      "batch": "general-wall-01",
+      "parts": [
+        "general-wall-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-wall-002",
+      "batch": "general-wall-01",
+      "parts": [
+        "general-wall-002.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-wall-003",
+      "batch": "general-wall-01",
+      "parts": [
+        "general-wall-003.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-wall-004",
+      "batch": "general-wall-01",
+      "parts": [
+        "general-wall-004.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-window-001",
+      "batch": "general-window-01",
+      "parts": [
+        "general-window-001.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-window-002",
+      "batch": "general-window-01",
+      "parts": [
+        "general-window-002.png",
+        "general-window-002-general-rig-frame.png",
+        "general-window-002-general-rig-leaf0.png",
+        "general-window-002-general-rig-leaf1.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-window-003",
+      "batch": "general-window-01",
+      "parts": [
+        "general-window-003.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "general-window-004",
+      "batch": "general-window-01",
+      "parts": [
+        "general-window-004.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-teacher",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-teacher-idle.png",
+        "hsk01-hd-teacher-wave.png",
+        "hsk01-hd-teacher-talk.png",
+        "hsk01-hd-teacher-bow.png",
+        "hsk01-hd-teacher-wave-body.png",
+        "hsk01-hd-teacher-wave-hand.png",
+        "teacher-wave-rig-body.png",
+        "teacher-wave-rig-head.png",
+        "teacher-wave-rig-sleeve.png",
+        "teacher-wave-rig-forearm.png",
+        "teacher-wave-rig-hand.png",
+        "rig06-teacher-body-and-rear-hair.png",
+        "rig06-teacher-head.png",
+        "rig06-teacher-body-underlap.png",
+        "rig06-teacher-head-underlap.png"
+      ],
+      "approval": "Đã duyệt visual · phiên bản HD",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-boy",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-boy-idle.png",
+        "hsk01-hd-boy-wave.png",
+        "hsk01-hd-boy-talk.png",
+        "hsk01-hd-boy-bow.png",
+        "hsk01-hd-boy-read.png",
+        "hsk01-hd-boy-wave-body.png",
+        "hsk01-hd-boy-wave-hand.png",
+        "npc-wave-rig-boy-body.png",
+        "npc-wave-rig-boy-forearm.png",
+        "npc-wave-rig-boy-hand.png",
+        "rig06-boy-body-and-rear-hair.png",
+        "rig06-boy-head.png",
+        "rig06-boy-body-underlap.png",
+        "rig06-boy-head-underlap.png"
+      ],
+      "approval": "Đã duyệt visual · phiên bản HD",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-girl",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-girl-idle.png",
+        "hsk01-hd-girl-wave.png",
+        "hsk01-hd-girl-read.png",
+        "hsk01-hd-girl-bow.png",
+        "hsk01-hd-girl-talk.png",
+        "hsk01-hd-girl-wave-body.png",
+        "hsk01-hd-girl-wave-hand.png",
+        "npc-wave-rig-girl-body.png",
+        "npc-wave-rig-girl-forearm.png",
+        "npc-wave-rig-girl-hand.png",
+        "rig06-girl-body-and-rear-hair.png",
+        "rig06-girl-head.png",
+        "rig06-girl-body-underlap.png",
+        "rig06-girl-head-underlap.png"
+      ],
+      "approval": "Đã duyệt visual · phiên bản HD",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-ai",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-ai-wave.png",
+        "hsk01-hd-ai-read.png",
+        "npc-wave-rig-ai-body.png",
+        "npc-wave-rig-ai-forearm.png",
+        "npc-wave-rig-ai-hand.png",
+        "rig06-ai-body-and-rear-hair.png",
+        "rig06-ai-head.png",
+        "rig06-ai-body-underlap.png",
+        "rig06-ai-head-underlap.png"
+      ],
+      "approval": "Đã duyệt visual · HD-03",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-sign",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-sign-hd.png",
+        "rig05-sign-fixed.png",
+        "rig05-sign-hanging.png"
+      ],
+      "approval": "Đã duyệt visual · HD-05",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-frame",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-frame-hd.png",
+        "rig05-frame.png",
+        "rig05-door-left-trim.png",
+        "rig05-door-right-trim.png",
+        "rig05-jamb-left.png",
+        "rig05-jamb-right.png"
+      ],
+      "approval": "Đã duyệt visual · HD-05",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-door-left",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-door-left-hd.png"
+      ],
+      "approval": "Đã duyệt visual · HD-05",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-door-right",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-door-right-hd.png"
+      ],
+      "approval": "Đã duyệt visual · HD-05",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-awning",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-awning-hd.png",
+        "rig05-awning-fixed.png",
+        "rig05-awning-central-valance.png"
+      ],
+      "approval": "Đã duyệt visual · HD-05",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-lantern",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-lantern-hd07.png",
+        "hsk01-lantern-hd07-body.png",
+        "hsk01-lantern-hd07-tassel.png",
+        "hsk01-lantern-hd07-glow.png"
+      ],
+      "approval": "Đã duyệt visual · HD-07",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-window",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-window-hd.png"
+      ],
+      "approval": "Đã duyệt visual · HD-05",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-easel",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-easel-master.png"
+      ],
+      "approval": "Đã duyệt visual · HD v2",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-plant",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-plant-hd07.png",
+        "hsk01-plant-hd07-rear.png",
+        "hsk01-plant-hd07-foliage.png",
+        "hsk01-plant-hd07-lip.png"
+      ],
+      "approval": "Đã duyệt visual · HD-07",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-branch",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-branch-hd07.png",
+        "hsk01-branch-hd07-branch.png",
+        "hsk01-branch-hd07-petal.png"
+      ],
+      "approval": "Đã duyệt visual · HD-07",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-chalkboard",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-chalkboard-master.png",
+        "hsk01-v2-chalkboard-piece1.png",
+        "hsk01-v2-chalkboard-piece2.png",
+        "hsk01-v2-chalkboard-piece3.png"
+      ],
+      "approval": "Đã duyệt visual · HD v2",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-teacher-desk",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-teacher-desk-master.png"
+      ],
+      "approval": "Đã duyệt visual · HD v2",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-shelf",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-shelf-hd.png",
+        "rig05-shelf-body.png",
+        "rig05-books.png",
+        "rig05-plant.png",
+        "rig05-book-open.png",
+        "rig05-shelf-1-front-edge.png",
+        "rig05-shelf-2-front-edge.png",
+        "rig05-shelf-3-front-edge.png",
+        "hsk01-shelf--back-panel.webp",
+        "hsk01-shelf--shelf-1.webp",
+        "hsk01-shelf--shelf-1-front-edge.webp",
+        "hsk01-shelf--shelf-2.webp",
+        "hsk01-shelf--shelf-2-front-edge.webp",
+        "hsk01-shelf--shelf-3.webp",
+        "hsk01-shelf--shelf-3-front-edge.webp",
+        "hsk01-shelf--left-upright.webp",
+        "hsk01-shelf--right-upright.webp",
+        "hsk01-shelf--top-cap.webp"
+      ],
+      "approval": "Đã duyệt visual · HD-06",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-noticeboard",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-noticeboard-master.png"
+      ],
+      "approval": "Đã duyệt visual · HD v2",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-desk-a",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-desk-a-master.png",
+        "hsk01-desk-a--rear-leg-left.webp",
+        "hsk01-desk-a--rear-leg-right.webp",
+        "hsk01-desk-a--crossbar.webp",
+        "hsk01-desk-a--front-leg-left.webp",
+        "hsk01-desk-a--front-leg-right.webp",
+        "hsk01-desk-a--apron.webp",
+        "hsk01-desk-a--tabletop.webp",
+        "hsk01-desk-a--tabletop-front-edge.webp"
+      ],
+      "approval": "Đã duyệt visual · HD v2",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-desk-b",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-desk-b-hd.png",
+        "hsk01-desk-b--rear-leg-left.webp",
+        "hsk01-desk-b--rear-leg-right.webp",
+        "hsk01-desk-b--crossbar.webp",
+        "hsk01-desk-b--front-leg-left.webp",
+        "hsk01-desk-b--front-leg-right.webp",
+        "hsk01-desk-b--apron.webp",
+        "hsk01-desk-b--tabletop.webp",
+        "hsk01-desk-b--tabletop-front-edge.webp"
+      ],
+      "approval": "Đã duyệt visual · HD-06",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-chair-a",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-chair-a-master.png",
+        "hsk01-chair-a--backrest.webp",
+        "hsk01-chair-a--rear-leg-left.webp",
+        "hsk01-chair-a--rear-leg-right.webp",
+        "hsk01-chair-a--crossbar.webp",
+        "hsk01-chair-a--front-leg-left.webp",
+        "hsk01-chair-a--front-leg-right.webp",
+        "hsk01-chair-a--seat.webp",
+        "hsk01-chair-a--seat-front-edge.webp"
+      ],
+      "approval": "Đã duyệt visual · HD v2",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-chair-b",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-chair-b-hd.png",
+        "hsk01-chair-b--backrest.webp",
+        "hsk01-chair-b--rear-leg-left.webp",
+        "hsk01-chair-b--rear-leg-right.webp",
+        "hsk01-chair-b--crossbar.webp",
+        "hsk01-chair-b--front-leg-left.webp",
+        "hsk01-chair-b--front-leg-right.webp",
+        "hsk01-chair-b--seat.webp",
+        "hsk01-chair-b--seat-front-edge.webp"
+      ],
+      "approval": "Đã duyệt visual · HD-06",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-scroll",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-scroll-hd07.png",
+        "hsk01-scroll-hd07-top.png",
+        "hsk01-scroll-hd07-paper.png",
+        "hsk01-scroll-hd07-bottom.png"
+      ],
+      "approval": "Đã duyệt visual · HD-07",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-clock",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-clock-hd07.png",
+        "hsk01-clock-hd07-dial.png",
+        "hsk01-clock-hd07-hour.png",
+        "hsk01-clock-hd07-minute.png",
+        "hsk01-clock-hd07-hub.png"
+      ],
+      "approval": "Đã duyệt visual · HD-07",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-globe",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-globe-master.png",
+        "hsk01-hd-globe-stand.png",
+        "hsk01-hd-globe-disc.png"
+      ],
+      "approval": "Đã duyệt visual · HD v2",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-books",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-books-master.png"
+      ],
+      "approval": "Đã duyệt visual · HD v2",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-book-open",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-book-open-master.png",
+        "hsk01-hd-book-open-page.png",
+        "rig06-book-binding-and-left-pages.png",
+        "rig06-book-turning-right-page.png",
+        "rig06-book-inferred-next-right-sheet.png"
+      ],
+      "approval": "Đã duyệt visual · HD v2",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-notebook",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-notebook-master.png"
+      ],
+      "approval": "Đã duyệt visual · HD v2",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-pencils",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-pencils-master.png"
+      ],
+      "approval": "Đã duyệt visual · sửa trục bút HD",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-backpack",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-backpack-master.png",
+        "rig06-backpack-body.png",
+        "rig06-backpack-flap-and-upper-straps.png",
+        "rig06-backpack-inferred-front-and-opening.png"
+      ],
+      "approval": "Đã duyệt visual · HD v2",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-ink",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-ink-master.png",
+        "rig06-ink-bottle.png",
+        "rig06-ink-tray.png",
+        "rig06-ink-cap.png",
+        "rig06-ink-neck-mouth.png"
+      ],
+      "approval": "Đã duyệt visual · HD v2",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-scrolls",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-scrolls-master.png",
+        "rig06-scrolls-rolls-and-tied-knot.png",
+        "rig06-scrolls-ribbon-left.png",
+        "rig06-scrolls-ribbon-right.png",
+        "rig06-scrolls-inferred-paper-behind-tails.png"
+      ],
+      "approval": "Đã duyệt visual · HD v2",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-bubble-round",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-bubble-round-hd08.webp"
+      ],
+      "approval": "Đã duyệt visual · HD-08",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-bubble-angle",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-bubble-angle-hd08.webp"
+      ],
+      "approval": "Đã duyệt visual · HD-08",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-bubble-cloud",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-bubble-cloud-hd08.webp"
+      ],
+      "approval": "Đã duyệt visual · HD-08",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-wave",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-wave-hd.png"
+      ],
+      "approval": "Đã duyệt visual · HD-04",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-thanks",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-thanks-hd.png"
+      ],
+      "approval": "Đã duyệt visual · HD-04",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-teacher-smile",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-teacher-smile-hd.png"
+      ],
+      "approval": "Đã duyệt visual · HD-04",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-teacher-surprise",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-teacher-surprise-hd.png"
+      ],
+      "approval": "Đã duyệt visual · HD-04",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-boy-smile",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-boy-smile-hd.png"
+      ],
+      "approval": "Đã duyệt visual · HD-04",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-boy-surprise",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-boy-surprise-hd.png"
+      ],
+      "approval": "Đã duyệt visual · HD-04",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-girl-smile",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-girl-smile-hd.png"
+      ],
+      "approval": "Đã duyệt visual · HD-04",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-girl-surprise",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-girl-surprise-hd.png"
+      ],
+      "approval": "Đã duyệt visual · HD-04",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-counter",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-counter.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-card-cubby",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-card-cubby.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-card-rack",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-card-rack.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-stool",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-stool.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-easel",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-easel.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-brush-caddy",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-brush-caddy.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-brush",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-brush.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-pen",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-pen.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-tag-flower",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-tag-flower.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-card-label",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-card-label.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-optional-sign",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-optional-sign.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-name-badge",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-name-badge.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-registration-ledger",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-registration-ledger.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-ledger-pen",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-ledger-pen.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-storefront",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-storefront.png"
+      ],
+      "approval": "Chốt asset · bố cục ráp cần QA",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-lantern",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-lamp-off.png",
+        "hsk02-lamp-off-back.png",
+        "hsk02-lamp-off-front.png",
+        "hsk02-lamp-light.png",
+        "hsk02-lamp-on-state.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-curtain",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-curtain-rod.png",
+        "hsk02-curtain-panel-01.png",
+        "hsk02-curtain-panel-02.png",
+        "hsk02-curtain-panel-03.png",
+        "hsk02-curtain-panel-04.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-plant-01",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-plant-01-pot.png",
+        "hsk02-plant-01-rear.png",
+        "hsk02-plant-01-foliage.png",
+        "hsk02-plant-01-front.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-plant-02",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-plant-02-pot.png",
+        "hsk02-plant-02-rear.png",
+        "hsk02-plant-02-foliage.png",
+        "hsk02-plant-02-front.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP05",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-doors",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-door-left.png",
+        "hsk02-door-right.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP01",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-cards",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-card-tray.png",
+        "hsk02-card-tray-back.png",
+        "hsk02-card-tray-front.png",
+        "hsk02-card-label.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-card-display",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-card-display.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-tag",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-tag-rect.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk02-stamp",
+      "batch": "HSK02",
+      "parts": [
+        "hsk02-seal.png",
+        "hsk02-ink-pad.png",
+        "hsk02-card-label.png"
+      ],
+      "approval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-flag-cn",
+      "batch": "HSK03A",
+      "parts": [
+        "hsk03-flag-cn.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-flag-fr",
+      "batch": "HSK03A",
+      "parts": [
+        "hsk03-flag-fr.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-flag-stand",
+      "batch": "HSK03A",
+      "parts": [
+        "hsk03-flag-stand.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-flag-th",
+      "batch": "HSK03A",
+      "parts": [
+        "hsk03-flag-th.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-phone",
+      "batch": "HSK03B",
+      "parts": [
+        "hsk03-phone.png",
+        "hsk03-phone--screen.png",
+        "hsk03-phone--bezel.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-photo-frame",
+      "batch": "HSK03B",
+      "parts": [
+        "hsk03-photo-frame.png",
+        "hsk03-photo-frame--stand.png",
+        "hsk03-photo-frame--blank-insert.png",
+        "hsk03-photo-frame--front-frame.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-photo-card",
+      "batch": "HSK03B",
+      "parts": [
+        "hsk03-photo-card.png",
+        "hsk03-photo-card--photo.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-album-open",
+      "batch": "HSK03B",
+      "parts": [
+        "hsk03-album-open.png",
+        "hsk03-album-open--cover-and-page-stack.png",
+        "hsk03-album-open--page-left.png",
+        "hsk03-album-open--page-right.png",
+        "hsk03-album-open--photo-left.png",
+        "hsk03-album-open--photo-right.png",
+        "hsk03-album-open--corner-mount-1.png",
+        "hsk03-album-open--corner-mount-2.png",
+        "hsk03-album-open--corner-mount-3.png",
+        "hsk03-album-open--corner-mount-4.png",
+        "hsk03-album-open--binding-ring-1.png",
+        "hsk03-album-open--binding-ring-2.png",
+        "hsk03-album-open--binding-ring-3.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-album-closed",
+      "batch": "HSK03B",
+      "parts": [
+        "hsk03-album-closed.png",
+        "hsk03-album-closed--spine-page-block.png",
+        "hsk03-album-closed--front-cover.png",
+        "hsk03-album-closed--label.png",
+        "hsk03-album-closed--ribbon-clasp.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-bai-jia-yue",
+      "batch": "HSK03C.1",
+      "parts": [
+        "hsk03-bai-jia-yue-talk-gesture.png",
+        "hsk03-bai-jia-yue-view-photo.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-chen-tian-zhong",
+      "batch": "HSK03C.1",
+      "parts": [
+        "hsk03-chen-tian-zhong-listen-idle.png",
+        "hsk03-chen-tian-zhong-show-phone.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-chen-girlfriend",
+      "batch": "HSK03C.2",
+      "parts": [
+        "hsk03-chen-girlfriend-portrait-idle.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-wang-yi-xue",
+      "batch": "HSK03C.2",
+      "parts": [
+        "hsk03-wang-yi-xue-standing-idle.png",
+        "hsk03-wang-yi-xue-video-call.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-wang-yi-fei",
+      "batch": "HSK03C.2",
+      "parts": [
+        "hsk03-wang-yi-fei-work-idle.png",
+        "hsk03-wang-yi-fei-receive-call.png",
+        "hsk03-wang-yi-fei-typing-seated.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-work-chair",
+      "batch": "HSK03D.1",
+      "parts": [
+        "hsk03-work-chair.png",
+        "hsk03-work-chair--backrest.webp",
+        "hsk03-work-chair--far-rear-leg.webp",
+        "hsk03-work-chair--far-front-leg.webp",
+        "hsk03-work-chair--far-crossbar.webp",
+        "hsk03-work-chair--near-rear-leg.webp",
+        "hsk03-work-chair--near-front-leg.webp",
+        "hsk03-work-chair--near-crossbar.webp",
+        "hsk03-work-chair--seat.webp",
+        "hsk03-work-chair--seat-front-edge.webp"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-work-desk",
+      "batch": "HSK03D.1",
+      "parts": [
+        "hsk03-work-desk.png",
+        "hsk03-work-desk--rear-leg-left.webp",
+        "hsk03-work-desk--rear-leg-right.webp",
+        "hsk03-work-desk--left-brace.webp",
+        "hsk03-work-desk--right-brace.webp",
+        "hsk03-work-desk--front-leg-left.webp",
+        "hsk03-work-desk--front-leg-right.webp",
+        "hsk03-work-desk--apron.webp",
+        "hsk03-work-desk--tabletop.webp",
+        "hsk03-work-desk--tabletop-front-edge.webp"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-laptop",
+      "batch": "HSK03D.1",
+      "parts": [
+        "hsk03-laptop-open.png",
+        "hsk03-laptop-closed.png",
+        "hsk03-laptop-keyboard-base.png",
+        "hsk03-laptop-display-frame.png",
+        "hsk03-laptop-screen-insert.png"
+      ],
+      "approval": "Đã duyệt visual",
+      "package": "SP03",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-cat-001",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-hd-cat-idle.png",
+        "hsk01-hd-cat-wave.png",
+        "hsk01-hd-cat-read.png",
+        "hsk01-hd-cat-cheer.png",
+        "hsk01-hd-cat-bow.png",
+        "hsk01-hd-cat-sit.png",
+        "hsk01-hd-cat-lie.png",
+        "hsk01-hd-cat-stretch.png",
+        "hsk01-hd-cat-play.png",
+        "hsk01-cat-sit-body.png",
+        "hsk01-cat-sit-tail.png",
+        "hsk01-cat-lie-body.png",
+        "hsk01-cat-lie-tail.png",
+        "hsk01-cat-stretch-body.png",
+        "hsk01-cat-stretch-tail.png",
+        "hsk01-cat-play-body.png",
+        "hsk01-cat-play-tail.png",
+        "hsk01-cat-play-ball.png",
+        "hsk01-cat-play-fx.png",
+        "hsk01-cat-play-paw.png"
+      ],
+      "approval": "9 trạng thái visual đã duyệt · Chờ dùng chung Ngồi",
+      "package": "SP06",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk01-teacher-desk-clean-candidate",
+      "batch": "HSK-01",
+      "parts": [
+        "hsk01-teacher-desk-clean-candidate--approved-preview.webp",
+        "hsk01-teacher-desk-clean-candidate--rear-leg-left.webp",
+        "hsk01-teacher-desk-clean-candidate--rear-leg-right.webp",
+        "hsk01-teacher-desk-clean-candidate--modesty-panel.webp",
+        "hsk01-teacher-desk-clean-candidate--apron.webp",
+        "hsk01-teacher-desk-clean-candidate--front-leg-left.webp",
+        "hsk01-teacher-desk-clean-candidate--front-leg-right.webp",
+        "hsk01-teacher-desk-clean-candidate--tabletop.webp",
+        "hsk01-teacher-desk-clean-candidate--tabletop-front-edge.webp"
+      ],
+      "approval": "Đã duyệt visual · Furniture V2–V4",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-work-chair-side-candidate",
+      "batch": "HSK-03",
+      "parts": [
+        "hsk03-work-chair-side-candidate--approved-preview.webp",
+        "hsk03-work-chair-side-candidate--far-rear-upright.webp",
+        "hsk03-work-chair-side-candidate--far-front-leg.webp",
+        "hsk03-work-chair-side-candidate--near-rear-upright.webp",
+        "hsk03-work-chair-side-candidate--backrest.webp",
+        "hsk03-work-chair-side-candidate--seat-apron.webp",
+        "hsk03-work-chair-side-candidate--seat.webp",
+        "hsk03-work-chair-side-candidate--seat-front-edge.webp",
+        "hsk03-work-chair-side-candidate--near-front-leg.webp"
+      ],
+      "approval": "Đã duyệt visual · Furniture V2–V4",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    },
+    {
+      "id": "hsk03-work-desk-endview-candidate",
+      "batch": "HSK-03",
+      "parts": [
+        "hsk03-work-desk-endview-candidate--approved-preview.webp",
+        "hsk03-work-desk-endview-candidate--far-leg-left.webp",
+        "hsk03-work-desk-endview-candidate--far-leg-right.webp",
+        "hsk03-work-desk-endview-candidate--side-apron.webp",
+        "hsk03-work-desk-endview-candidate--near-apron.webp",
+        "hsk03-work-desk-endview-candidate--near-leg-left.webp",
+        "hsk03-work-desk-endview-candidate--near-leg-right.webp",
+        "hsk03-work-desk-endview-candidate--tabletop.webp",
+        "hsk03-work-desk-endview-candidate--near-edge.webp",
+        "hsk03-work-desk-endview-candidate--side-edge.webp"
+      ],
+      "approval": "Đã duyệt visual · Furniture V2–V4",
+      "package": "SP02",
+      "spatialStatus": "requires package-specific review"
+    }
+  ]
+}
