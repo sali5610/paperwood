@@ -1,0 +1,319 @@
+{
+  "batch": "general-gates-01",
+  "status": "owner-approved-visual",
+  "source": "general-gates-batch-01-original.png",
+  "source_sha256": "475daae007d1b6009376180b18dea274b6428fb9af34089ec14eea378950a5cf",
+  "source_dimensions": [
+    1536,
+    1024
+  ],
+  "approval_scope": "exact last approved source, four groups and seven independently cut components",
+  "rules": [
+    "No baked external cast/contact shadow; scene combination owns shadows. Internal overlap shading is permitted only at real construction joints."
+  ],
+  "assets": [
+    {
+      "id": "general-gate-001",
+      "name": "Cổng gỗ sân nhà",
+      "parts": [
+        {
+          "role": "frame",
+          "file": "general-gate-001-frame.png",
+          "native_dimensions": [
+            486,
+            472
+          ],
+          "preview_dimensions": [
+            486,
+            472
+          ],
+          "native_sha256": "67bbed798e96a855155a992be24741cc06e6aba306c6e6c986d63d9114bb24b2",
+          "preview_sha256": "2f1b73b732634af080f0287001642f1a247884436b45deaaba7b1c505d5a5d9e",
+          "source_bbox": [
+            4,
+            17,
+            490,
+            489
+          ],
+          "pivot": [
+            0.5,
+            0.9872881355932204
+          ],
+          "attachments": {
+            "bottom": [
+              0.5,
+              0.9872881355932204
+            ]
+          },
+          "internal_openings": 0,
+          "clear_eroded_opening_cores": 0,
+          "narrow_openings_without_core": 0
+        },
+        {
+          "role": "leaf-left",
+          "file": "general-gate-001-leaf-left.png",
+          "native_dimensions": [
+            173,
+            250
+          ],
+          "preview_dimensions": [
+            173,
+            250
+          ],
+          "native_sha256": "c8b4e7abadbf7bec72ef88d97eb45ad46ab05096ea0677166ac3da3572e81a7e",
+          "preview_sha256": "b0b593d9b837501bfb4c84bdc99cfaca8650ea48a623beafef6a0439ed3ec551",
+          "source_bbox": [
+            452,
+            233,
+            625,
+            483
+          ],
+          "pivot": [
+            0.5,
+            0.976
+          ],
+          "attachments": {
+            "bottom": [
+              0.5,
+              0.976
+            ],
+            "hinge": [
+              0.03468208092485549,
+              0.5
+            ]
+          },
+          "internal_openings": 5,
+          "clear_eroded_opening_cores": 5,
+          "narrow_openings_without_core": 0
+        },
+        {
+          "role": "leaf-right",
+          "file": "general-gate-001-leaf-right.png",
+          "native_dimensions": [
+            173,
+            250
+          ],
+          "preview_dimensions": [
+            173,
+            250
+          ],
+          "native_sha256": "997c26d003968ef384672514ae9c0ee1e175afac4fbdebe17ed40e83334ab7ed",
+          "preview_sha256": "516c6dcaa9a508a72a55138a2df8acce5d6ecf33e122f075b51e5664a87b3177",
+          "source_bbox": [
+            615,
+            233,
+            788,
+            483
+          ],
+          "pivot": [
+            0.5,
+            0.976
+          ],
+          "attachments": {
+            "bottom": [
+              0.5,
+              0.976
+            ],
+            "hinge": [
+              0.9653179190751445,
+              0.5
+            ]
+          },
+          "internal_openings": 5,
+          "clear_eroded_opening_cores": 5,
+          "narrow_openings_without_core": 0
+        }
+      ],
+      "state": "separate static pieces; rig pending",
+      "pivot": [
+        0.5,
+        0.9872881355932204
+      ]
+    },
+    {
+      "id": "general-gate-002",
+      "name": "Cổng tre sân vườn",
+      "parts": [
+        {
+          "role": "frame",
+          "file": "general-gate-002-frame.png",
+          "native_dimensions": [
+            377,
+            444
+          ],
+          "preview_dimensions": [
+            377,
+            444
+          ],
+          "native_sha256": "849c5ec05d34a9315c34b21e9ed5d52a2e7aa4d062e1924606bd57ece0a61400",
+          "preview_sha256": "cc0e5d6972cf7efa992f2ebed5a983827e6d0ad064bca22418672480bb83fb2f",
+          "source_bbox": [
+            847,
+            40,
+            1224,
+            484
+          ],
+          "pivot": [
+            0.5,
+            0.9864864864864865
+          ],
+          "attachments": {
+            "bottom": [
+              0.5,
+              0.9864864864864865
+            ]
+          },
+          "internal_openings": 2,
+          "clear_eroded_opening_cores": 2,
+          "narrow_openings_without_core": 0
+        },
+        {
+          "role": "leaf",
+          "file": "general-gate-002-leaf.png",
+          "native_dimensions": [
+            245,
+            247
+          ],
+          "preview_dimensions": [
+            245,
+            247
+          ],
+          "native_sha256": "402d2c3fcee5fb32bc828d540c631a247f89370d64831cdc765e5eeead4104a4",
+          "preview_sha256": "b87343d41732e80cb5ef6b43a427d9e444bd0ef1304a8a5e4227332094f260ab",
+          "source_bbox": [
+            1239,
+            230,
+            1484,
+            477
+          ],
+          "pivot": [
+            0.5,
+            0.9757085020242915
+          ],
+          "attachments": {
+            "bottom": [
+              0.5,
+              0.9757085020242915
+            ],
+            "hinge": [
+              0.024489795918367346,
+              0.5
+            ]
+          },
+          "internal_openings": 21,
+          "clear_eroded_opening_cores": 17,
+          "narrow_openings_without_core": 4
+        }
+      ],
+      "state": "separate static pieces; rig pending",
+      "pivot": [
+        0.5,
+        0.9864864864864865
+      ]
+    },
+    {
+      "id": "general-arch-001",
+      "name": "Cổng tròn nguyệt môn",
+      "parts": [
+        {
+          "role": "master",
+          "file": "general-arch-001.png",
+          "native_dimensions": [
+            566,
+            487
+          ],
+          "preview_dimensions": [
+            566,
+            487
+          ],
+          "native_sha256": "751abe224e3639d94af11a4160b029454d6ee8b1f1a41c42039fbeb059cb330c",
+          "preview_sha256": "acb69a8649a0f0a1bc95ad538a9e719e48d46374ed574e0cb0607099933d9f92",
+          "source_bbox": [
+            116,
+            516,
+            682,
+            1003
+          ],
+          "pivot": [
+            0.5,
+            0.9876796714579056
+          ],
+          "attachments": {
+            "bottom": [
+              0.5,
+              0.9876796714579056
+            ]
+          },
+          "internal_openings": 1,
+          "clear_eroded_opening_cores": 1,
+          "narrow_openings_without_core": 0
+        }
+      ],
+      "state": "static",
+      "pivot": [
+        0.5,
+        0.9876796714579056
+      ]
+    },
+    {
+      "id": "general-arch-002",
+      "name": "Cổng mái ngói",
+      "parts": [
+        {
+          "role": "master",
+          "file": "general-arch-002.png",
+          "native_dimensions": [
+            649,
+            492
+          ],
+          "preview_dimensions": [
+            649,
+            492
+          ],
+          "native_sha256": "39c889ed2b1da610939a3435d4561df52ec2e6c24058f41781122f995551ed16",
+          "preview_sha256": "3aaa6051b3c9a05300109ddeb7a13beb339aa65a175a4aab513835113d66c551",
+          "source_bbox": [
+            806,
+            513,
+            1455,
+            1005
+          ],
+          "pivot": [
+            0.5,
+            0.9878048780487805
+          ],
+          "attachments": {
+            "bottom": [
+              0.5,
+              0.9878048780487805
+            ]
+          },
+          "internal_openings": 0,
+          "clear_eroded_opening_cores": 0,
+          "narrow_openings_without_core": 0
+        }
+      ],
+      "state": "static",
+      "pivot": [
+        0.5,
+        0.9878048780487805
+      ]
+    }
+  ],
+  "limitations": [
+    "Gate leaves separate in source, not registered to frame; wooden leaves require proportional resizing and hinge alignment; bamboo leaf fit also unverified.",
+    "No continuous motion, hidden surfaces, or collision/occlusion validation.",
+    "Integrated browser and physical device QA pending."
+  ],
+  "archive": "/Paperwood/general-gates-batch-01-approved.zip",
+  "archive_sha256": "37f297985802cb7d23b7d856f3bbf0e717e01b3b750420b956960306ec1615ca",
+  "private_readback": "Exact source/archive/manifest and fourteen PNG/WebP hashes verified; ZIP CRC passed",
+  "qa": {
+    "alpha": "seven independent components, 30 enclosed opening cores fully transparent (four narrower openings have no eroded core), light/dark visual sheets inspected; no external cast shadow",
+    "chromium": "isolated preview desktop 1440x900 DPR1 and mobile 390x844 DPR3, 7/7 decoded each without errors or overflow",
+    "scene": "not tested",
+    "physical_device": "not tested",
+    "live": "DNS resolution failed"
+  },
+  "catalog_commit": "db1eb828dc4adf676242c389846d9da6f887c0f6"
+}
