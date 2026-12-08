@@ -2,13 +2,13 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.31"
+  version: "2.7.32"
   status: pilot
 ---
 
 # Paperwood Art
 
-**First action in every task:** read the current root [AGENTS.md](../AGENTS.md) and [WORK_STATUS.md](../WORK_STATUS.md) from GitHub. For artwork tasks, follow the Mandatory cross-chat master retrieval section (v1.3) below. Inspect the actual Batch 05 original source/archive and Lão Lý character reference in private Library before creating art. See the v1.4 character reference gate below.
+**Delivery-first entry (2026-12-09):** Root AGENTS.md is the operational authority. Read once per session/batch; consult only relevant skill sections and status deltas, not the entire history. Directly inspect canonical private reference files for new artwork sessions. Reuse loaded references and exact-version QA evidence. Produce the assigned batch first; scope QA to changes. General, HSK rig and spatial streams have separate ownership; shared release is serialized. Public live verification failures block affected release certification, not independent private production. This entry and root AGENTS.md supersede older repetitive read/audit and unrelated blocking rules throughout this historical skill. Preserve all art, approval, master integrity and applicable QA requirements.
 
 
 ## Work-package execution rule (owner decision 2026-12-09)
