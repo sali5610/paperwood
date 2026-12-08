@@ -158,3 +158,7 @@ Canonical URL: https://sali5610.github.io/paperwood/assets/
 
 ## HSK01 Rig Final phase 4B–4D — approved and integrated
 - Three NPC motion actions, nine layers, immutable private approved archive 5ca14093c10007730b38af4ca9b7194137e6a1c33784d6bdd8bd06f2f7be3af0 readback verified. Integration e0aa16519956c0eb44121afb1097ab6f0e4feb8a, manifest approved/hsk01-npc-wave-rig-4b4d.json. 36 isolated adapter frame checks passed, previous clips retained. Full catalog/physical device not tested, DNS live blocked. Next consolidated remaining rig and scene QA, not one asset per batch. Permanent URL unchanged.
+
+
+## Asset Lab navigation — General vs lesson ownership (2026-12-09)
+- Owner reported scroll-heavy grouping and General reuse mixed into lesson views. Changed docs/assets/index.html at 0b0b57a74798e4c75c7bfda265dbfe4d5bd634c4: default General topic overview → object family → assets; distinct HSK lesson selector with owned-asset counts; no shared/reuse filler, honest empty lessons; scoped search and review, explicit cross-scope Combination; shared inspector reference jumps to owning scope. No image, catalog data script, master, ID or rig changes. Verified updated source readback and JS syntax, 7 synthetic DOM cases (General overview, architecture families, roof drilldown, lesson isolation, empty lesson, scoped search, mixed combination). Real integrated desktop/mobile browser QA NOT TESTED; web live access BLOCKED, Pages build not independently confirmed. Permanent URL unchanged. No consumer-app changes.
