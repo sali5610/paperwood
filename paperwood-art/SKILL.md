@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.10"
+  version: "2.7.11"
   status: pilot
 ---
 
@@ -25,6 +25,13 @@ Read [workflow-v02.md](references/workflow-v02.md) FIRST. It supersedes conflict
 
 ## First read
 Read references/art-direction.md, references/production.md, and actual project rules (AGENTS.md, design and gameplay contracts). Inspect the actual reference images, not just their names. Explicit user decisions outrank upstream tutorials and generated mockups. Read references/sources.md before importing external code or artwork. The canonical reference images are intentionally not in this public repository. Obtain the private reference bundle from the owner before producing art; never silently substitute generic style.
+
+## Mandatory furniture depth-layer contract (owner decision 2026-12-09)
+- Applies retroactively to ALL tables, desks, chairs, stools, benches and analogous interior furniture (counters, shelves, cabinets, beds, sofas); static/rigid does not exempt depth separation. Keep approved native masters immutable; create separately versioned registered raster derivatives. Flat approved art may remain a static preview but is NOT scene-ready until this gate passes.
+- Tables/desks: independent tabletop, apron/front edge, near/far legs and stretchers where present. Chairs: independent backrest, seat, near/far legs and armrests where present. Shelves/counters/cabinets and beds/sofas similarly separate rear, support/surface, foreground occluders, contents and movable components according to real geometry. Preserve alpha openings, native coordinate registration, scale, camera and stable IDs; no external baked shadow. Complete hidden surfaces whenever exposure is possible; label reconstructed pixels, require visual review of new visible artwork. Do not use scene-specific rectangular clipping, repeated whole-sprite passes or hiding collisions as substitutes for actual reusable layers.
+- Manifest must record each part ID, registered bounds/offset, parent transform, ground/seat/surface/hand anchors as applicable, facing/camera, depth role, allowed occlusion relationships, clearances, provenance and QA status. Inspector, export and renderer must load the same actual raster parts. Depth must support interleaving actor legs/body, furniture front/back, tabletop props and hands; use scene-dependent depth ordering, not a single fixed global z-index. No fake motion required for rigid furniture. If facing/perspective is incompatible, author a separately approved matching orientation instead of masking the collision.
+- Acceptance: inspect isolated layers and neutral reconstruction against approved master, transparency/seams/duplicates, then actual desktop/mobile compositions with empty furniture, character standing in front/behind, sitting/typing, legs/feet beneath, props on surfaces and moving across depth; verify real clearances, foot/seat/hand contacts, no interpenetration, no missing pixels and independent visibility/export parity. Test relevant orientations and scale; record evidence and distinguish viewport emulation from physical device QA. No scene-ready PASS without actual renders.
+- Retrofit backlog: inventory all existing furniture groups, starting table-001, chair-001, shelf-001, Batch 02 counter, HSK01 desk/chair/shelf including HD06, HSK03 work-desk/work-chair and any other catalog furniture variants; prioritize HSK03D.2 reported desk/seat collision. Retain existing approved artwork and preview IDs; do not promote unreviewed replacement art. This entry sets the requirement, not evidence of completed layer extraction or deployment.
 
 ## Non-negotiable rules
 - Never bake external cast or ground-contact shadows into isolated sprites; scene combination owns lighting and cast/contact shadows. Restrained shading at actual internal paper overlaps is permitted. Verify alpha and inspect light/dark backgrounds. Owner decision 2026-12-09.
