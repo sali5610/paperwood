@@ -2,11 +2,15 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.43"
+  version: "2.7.44"
   status: pilot
 ---
 
 # Paperwood Art
+
+## Hẻm Hanzi retrofit Batch 2 — full artwork approval (2026-12-09)
+- Owner approved both roofs from the latest shallow oblique revision, after rejecting the frontal-only correction. Preserve visible left/right side reveal while flattening paper shapes; never fix perceived 3D by removing the approved camera angle. Only the two approved roof regions from the latest source replace rejected roofs; ten non-roof masters remain byte-identical to the first partial-approved archive.
+- All 12 static RGBA assets, original two source sheets, manifest and inspected actual-raster review locked in `/Paperwood/hem-hanzi-batch-02-approved-master.zip` SHA-256 `8e8dcbb5c5e302585238e70c9e0a7deadb5d79a9d86b7d26325960c3b7d3154e`; manifest SHA-256 `b2c1ecf111ddb65e8f8e92deb9d2eb2bc82c8b855fb4d1bcae9c01d2b1d23a71`. Library readback exact and archive CRC passed. No measured scene registration, calibrated pivots, rig, or integrated browser QA. Asset Lab release pending; live DNS resolution failed. Batch 3 may use the locked static artwork; maintain scene and state requirements, do not redraw or infer runtime approval.
 
 ## Hẻm Hanzi retrofit Batch 2 — partial artwork approval (2026-12-09)
 - Owner approved ten non-roof modules from the exact first sheet; rejected both roofs because they still read as 3D. Preserve all ten original crops; do not replace them with the redrawn non-roof regions in the revised sheet. Roof correction must use flat irregular paper planes, restrained side reveal compatible with approved camera, and no volumetric rendering. Revised roof candidates still need owner approval.
