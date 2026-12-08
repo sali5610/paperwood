@@ -1,0 +1,132 @@
+# Historical source index
+
+Immutable complete pre-refactor source: [HISTORY-v2.7.47.md](HISTORY-v2.7.47.md), original Git blob `faec6000909ce958c24372babc0dfa4427f617ec`, source commit `5c8735d1783ecf9d886128334004264cbc0dd62d`. Every original section is linked below. The archive is not the default reading path; historical approvals and limitations remain binding for their exact assets, but old work status and superseded instructions do not override current AGENTS.md, current modules or WORK_STATUS.md. For a named asset search the index, then its exact approval manifest and archived section. Do not duplicate per-batch logs into the active skill.
+
+- [Hẻm Hanzi retrofit Batch 3 — scene-first correction (owner accepted 2026-12-09)](HISTORY-v2.7.47.md#L11-L14) — active module: [SPATIAL.md](SPATIAL.md)
+- [Seam and subtle papercraft shadows (owner decision 2026-12-09)](HISTORY-v2.7.47.md#L15-L21) — active module: [SPATIAL.md](SPATIAL.md)
+- [Hẻm Hanzi retrofit Batch 2 — full artwork approval (2026-12-09)](HISTORY-v2.7.47.md#L22-L25) — batch/history evidence; read when relevant
+- [Hẻm Hanzi retrofit Batch 2 — partial artwork approval (2026-12-09)](HISTORY-v2.7.47.md#L26-L29) — batch/history evidence; read when relevant
+- [Mandatory full-component motion gate (owner defect correction 2026-12-09)](HISTORY-v2.7.47.md#L30-L33) — active module: [RIGGING.md](RIGGING.md)
+- [Hẻm Hanzi retrofit Batch 1 — approved camera reference (2026-12-09)](HISTORY-v2.7.47.md#L34-L38) — active module: [HSK.md](HSK.md)
+- [Hẻm Hanzi — canonical mobile alley visual goal (owner approved 2026-12-09)](HISTORY-v2.7.47.md#L39-L45) — active module: [HSK.md](HSK.md)
+- [Household & Cleaning 01 — approved scope](HISTORY-v2.7.47.md#L46-L48) — batch/history evidence; read when relevant
+- [Market & Home 01 approved rig scope](HISTORY-v2.7.47.md#L49-L51) — batch/history evidence; read when relevant
+- [General Market & Home 01 (owner visual approval)](HISTORY-v2.7.47.md#L52-L57) — batch/history evidence; read when relevant
+- [Composition density — mandatory visual gate (repeated owner feedback, 2026-12-09)](HISTORY-v2.7.47.md#L58-L62) — active module: [SPATIAL.md](SPATIAL.md)
+- [SP03 portable prop contact roles (2026-12-09)](HISTORY-v2.7.47.md#L63-L67) — active module: [SPATIAL.md](SPATIAL.md)
+- [SP02 support refinement (2026-12-09)](HISTORY-v2.7.47.md#L68-L72) — active module: [SPATIAL.md](SPATIAL.md)
+- [SP02 furniture local-plane registration (2026-12-09)](HISTORY-v2.7.47.md#L73-L78) — active module: [SPATIAL.md](SPATIAL.md)
+- [SP01 spatial registration (2026-12-09)](HISTORY-v2.7.47.md#L79-L81) — active module: [SPATIAL.md](SPATIAL.md)
+- [Artwork approval and sheet provenance (owner decision 2026-12-09)](HISTORY-v2.7.47.md#L82-L84) — active module: [MASTER_REFERENCES.md](MASTER_REFERENCES.md)
+- [Composition density and prop scale (owner feedback 2026-12-09)](HISTORY-v2.7.47.md#L85-L88) — active module: [SPATIAL.md](SPATIAL.md)
+- [Work-package execution rule (owner decision 2026-12-09)](HISTORY-v2.7.47.md#L89-L93) — active module: [QA_RELEASE.md](QA_RELEASE.md)
+- [SP00 foundation consolidated — repository audit complete; release gates still blocked (2026-12-09)](HISTORY-v2.7.47.md#L94-L100) — batch/history evidence; read when relevant
+- [SP00 candidate foundation evidence (2026-12-09)](HISTORY-v2.7.47.md#L101-L106) — batch/history evidence; read when relevant
+- [Spatial consistency & large-batch retrofit (owner decision 2026-12-09, v2.7.27)](HISTORY-v2.7.47.md#L107-L132) — active module: [SPATIAL.md](SPATIAL.md)
+- [Consolidated general retrofit batches (owner direction 2026-12-09)](HISTORY-v2.7.47.md#L133-L137) — batch/history evidence; read when relevant
+- [Raster motion at scene scale (General Retrofit 02, 2026-12-09)](HISTORY-v2.7.47.md#L138-L142) — active module: [SPATIAL.md](SPATIAL.md)
+- [Vegetation retrofit: visible branch zones and stem attachments (2026-12-09)](HISTORY-v2.7.47.md#L143-L147) — active module: [SPATIAL.md](SPATIAL.md)
+- [Outdoor modular join contract (General Outdoor 04, 2026-12-09)](HISTORY-v2.7.47.md#L148-L153) — active module: [SPATIAL.md](SPATIAL.md)
+- [Deployed-build recovery QA (2026-12-09)](HISTORY-v2.7.47.md#L154-L157) — active module: [QA_RELEASE.md](QA_RELEASE.md)
+- [SP00 placement and provenance continuation (2026-12-09)](HISTORY-v2.7.47.md#L158-L161) — active module: [SPATIAL.md](SPATIAL.md)
+- [Mandatory high-quality artwork gate (v1.5, owner direction 2026-12-08)](HISTORY-v2.7.47.md#L162-L171) — active module: [ART_DIRECTION.md](ART_DIRECTION.md)
+- [Mandatory workflow v0.2](HISTORY-v2.7.47.md#L172-L174) — active module: [QA_RELEASE.md](QA_RELEASE.md)
+- [First read](HISTORY-v2.7.47.md#L175-L177) — active module: [QA_RELEASE.md](QA_RELEASE.md)
+- [Mandatory furniture depth-layer contract (owner decision 2026-12-09)](HISTORY-v2.7.47.md#L178-L184) — active module: [RIGGING.md](RIGGING.md)
+- [Non-negotiable rules](HISTORY-v2.7.47.md#L185-L192) — active module: [ART_DIRECTION.md](ART_DIRECTION.md)
+- [Route the task](HISTORY-v2.7.47.md#L193-L200) — active module: [QA_RELEASE.md](QA_RELEASE.md)
+- [Production gates](HISTORY-v2.7.47.md#L201-L210) — active module: [QA_RELEASE.md](QA_RELEASE.md)
+- [Locked rendering rule (owner decision, 2026-12-07)](HISTORY-v2.7.47.md#L211-L214) — active module: [ART_DIRECTION.md](ART_DIRECTION.md)
+- [Asset library baseline v0.5 (owner-approved 2026-12-07)](HISTORY-v2.7.47.md#L215-L226) — active module: [ART_DIRECTION.md](ART_DIRECTION.md)
+- [Animation-ready asset contract (v0.6, owner direction 2026-12-07)](HISTORY-v2.7.47.md#L227-L230) — active module: [RIGGING.md](RIGGING.md)
+- [Geometry-first quality gate v0.7 (owner decision, 2026-12-07)](HISTORY-v2.7.47.md#L231-L238) — active module: [ART_DIRECTION.md](ART_DIRECTION.md)
+- [Preferred visual master: Batch 05 (v0.8, owner decision)](HISTORY-v2.7.47.md#L239-L244) — active module: [ART_DIRECTION.md](ART_DIRECTION.md)
+- [Registered occlusion gate v0.9 (owner feedback 2026-12-08)](HISTORY-v2.7.47.md#L245-L247) — active module: [RIGGING.md](RIGGING.md)
+- [Rig v4: source-clean plant layers and single permanent Asset Lab URL (owner decision 2026-12-08)](HISTORY-v2.7.47.md#L248-L253) — active module: [RIGGING.md](RIGGING.md)
+- [Recovery and completeness gate v1.1 (2026-12-08)](HISTORY-v2.7.47.md#L254-L258) — active module: [MASTER_REFERENCES.md](MASTER_REFERENCES.md)
+- [Approved restoration baseline v1.2 (2026-12-08)](HISTORY-v2.7.47.md#L259-L261) — active module: [MASTER_REFERENCES.md](MASTER_REFERENCES.md)
+- [Mandatory cross-chat master retrieval (v1.3, owner direction 2026-12-08)](HISTORY-v2.7.47.md#L262-L269) — active module: [MASTER_REFERENCES.md](MASTER_REFERENCES.md)
+- [Canonical character reference: Lão Lý (v1.4, owner-provided 2026-12-08)](HISTORY-v2.7.47.md#L270-L279) — active module: [MASTER_REFERENCES.md](MASTER_REFERENCES.md)
+- [HSK lesson asset packs (owner direction 2026-12-08)](HISTORY-v2.7.47.md#L280-L285) — active module: [HSK.md](HSK.md)
+- [Topic-first Asset Lab (v1.6, owner direction 2026-12-08)](HISTORY-v2.7.47.md#L286-L292) — active module: [ASSET_LAB.md](ASSET_LAB.md)
+- [Storefront layer independence (v1.6, owner feedback 2026-12-08)](HISTORY-v2.7.47.md#L293-L297) — active module: [RIGGING.md](RIGGING.md)
+- [Storefront semantic storytelling (v1.7, owner direction 2026-12-08)](HISTORY-v2.7.47.md#L298-L301) — active module: [HSK.md](HSK.md)
+- [Review-first navigation (v1.7, owner feedback 2026-12-08)](HISTORY-v2.7.47.md#L302-L307) — active module: [ASSET_LAB.md](ASSET_LAB.md)
+- [Curriculum-linked discovery (v1.8, owner feedback 2026-12-08)](HISTORY-v2.7.47.md#L308-L314) — active module: [ASSET_LAB.md](ASSET_LAB.md)
+- [Registered HSK animation and concealed-surface gate (v1.9, owner direction 2026-12-08)](HISTORY-v2.7.47.md#L315-L323) — active module: [RIGGING.md](RIGGING.md)
+- [Native detail and Retina review gate (owner feedback 2026-12-08)](HISTORY-v2.7.47.md#L324-L330) — active module: [QA_RELEASE.md](QA_RELEASE.md)
+- [HSK-01 character replacement and shared calico NPC (owner approval 2026-12-08)](HISTORY-v2.7.47.md#L331-L336) — batch/history evidence; read when relevant
+- [General asset family batches (v1.11, owner direction 2026-12-08)](HISTORY-v2.7.47.md#L337-L342) — active module: [ART_DIRECTION.md](ART_DIRECTION.md)
+- [HSK02 approved visual and parameterized motion (v2.0, owner decision 2026-12-08)](HISTORY-v2.7.47.md#L343-L349) — batch/history evidence; read when relevant
+- [Silhouette diversity and cutout audit (v1.12, owner feedback 2026-12-08)](HISTORY-v2.7.47.md#L350-L354) — active module: [ART_DIRECTION.md](ART_DIRECTION.md)
+- [Approval-to-preview release loop (v1.13, owner direction 2026-12-08)](HISTORY-v2.7.47.md#L355-L360) — active module: [QA_RELEASE.md](QA_RELEASE.md)
+- [Cross-lesson character continuity (v2.1, owner direction 2026-12-08)](HISTORY-v2.7.47.md#L361-L367) — active module: [HSK.md](HSK.md)
+- [HSK01 HD prop replacement and motion registration (owner approval 2026-12-08)](HISTORY-v2.7.47.md#L368-L373) — batch/history evidence; read when relevant
+- [Lesson-wide asset completeness audit (owner feedback 2026-12-08)](HISTORY-v2.7.47.md#L374-L380) — active module: [HSK.md](HSK.md)
+- [Character anatomy and limb ownership gate (v2.3, 2026-12-08)](HISTORY-v2.7.47.md#L381-L384) — active module: [RIGGING.md](RIGGING.md)
+- [General doors batch 01 (v2.2, owner approval 2026-12-08)](HISTORY-v2.7.47.md#L385-L389) — batch/history evidence; read when relevant
+- [General windows batch 01 (v2.3, owner approval 2026-12-08)](HISTORY-v2.7.47.md#L390-L394) — batch/history evidence; read when relevant
+- [Independent sprite ownership gate (v2.3.1, owner feedback 2026-12-08)](HISTORY-v2.7.47.md#L395-L399) — active module: [RIGGING.md](RIGGING.md)
+- [General trees batch 01 (v2.4, owner approval 2026-12-08)](HISTORY-v2.7.47.md#L400-L403) — batch/history evidence; read when relevant
+- [HSK01 HD completion order (owner-confirmed 2026-12-08)](HISTORY-v2.7.47.md#L404-L407) — active module: [HSK.md](HSK.md)
+- [HD-03 Tiểu Ngữ approval (owner decision 2026-12-08)](HISTORY-v2.7.47.md#L408-L411) — batch/history evidence; read when relevant
+- [Cat activity extension (v2.5, owner-approved 2026-12-08)](HISTORY-v2.7.47.md#L412-L416) — batch/history evidence; read when relevant
+- [HD-04 head icons approval (owner decision 2026-12-08)](HISTORY-v2.7.47.md#L417-L420) — batch/history evidence; read when relevant
+- [HD-04 gesture approval (owner decision 2026-12-08)](HISTORY-v2.7.47.md#L421-L424) — batch/history evidence; read when relevant
+- [HD-05 architecture approval (owner decision 2026-12-08)](HISTORY-v2.7.47.md#L425-L428) — batch/history evidence; read when relevant
+- [HSK03A nationality props (owner approval 2026-12-08)](HISTORY-v2.7.47.md#L429-L432) — batch/history evidence; read when relevant
+- [HD-05 architecture and HD-06 furniture status (2026-12-08)](HISTORY-v2.7.47.md#L433-L437) — batch/history evidence; read when relevant
+- [General architecture and tree rig v1 (2026-12-08)](HISTORY-v2.7.47.md#L438-L443) — batch/history evidence; read when relevant
+- [Flat cut-paper, not folded-paper volume (owner feedback 2026-12-08)](HISTORY-v2.7.47.md#L444-L447) — active module: [ART_DIRECTION.md](ART_DIRECTION.md)
+- [HSK03B communication props (owner visual approval 2026-12-08)](HISTORY-v2.7.47.md#L448-L451) — batch/history evidence; read when relevant
+- [Subtle material segmentation (owner feedback 2026-12-08)](HISTORY-v2.7.47.md#L452-L455) — active module: [ART_DIRECTION.md](ART_DIRECTION.md)
+- [General Columns 01 (owner visual approval 2026-12-08)](HISTORY-v2.7.47.md#L456-L459) — batch/history evidence; read when relevant
+- [HSK03A/B preview release and flag motion (owner request 2026-12-08)](HISTORY-v2.7.47.md#L460-L463) — batch/history evidence; read when relevant
+- [General Walls 01 (owner visual approval 2026-12-08)](HISTORY-v2.7.47.md#L464-L467) — batch/history evidence; read when relevant
+- [HD-07 decor approval and scoped motion (owner decision 2026-12-08)](HISTORY-v2.7.47.md#L468-L472) — batch/history evidence; read when relevant
+- [HSK03B album concealed-surface repair v2 (owner defect report 2026-12-08)](HISTORY-v2.7.47.md#L473-L477) — active module: [RIGGING.md](RIGGING.md)
+- [General tree fall rig v2 (owner request 2026-12-08)](HISTORY-v2.7.47.md#L478-L481) — batch/history evidence; read when relevant
+- [General Floors 01 (owner visual approval 2026-12-08)](HISTORY-v2.7.47.md#L482-L485) — batch/history evidence; read when relevant
+- [HSK03C.1 international friends (owner visual approval 2026-12-08)](HISTORY-v2.7.47.md#L486-L490) — active module: [HSK.md](HSK.md)
+- [HD-08 speech bubbles (owner visual approval 2026-12-08)](HISTORY-v2.7.47.md#L491-L494) — batch/history evidence; read when relevant
+- [HSK03C.2 girlfriend and sisters (owner visual approval 2026-12-09)](HISTORY-v2.7.47.md#L495-L498) — batch/history evidence; read when relevant
+- [HD-09 shared preview quality (2026-12-08)](HISTORY-v2.7.47.md#L499-L503) — batch/history evidence; read when relevant
+- [General Beams 01 (owner visual approval 2026-12-09)](HISTORY-v2.7.47.md#L504-L507) — batch/history evidence; read when relevant
+- [HSK01 Rig Final phase 1 — dialogue and approved-pose guard (2026-12-09)](HISTORY-v2.7.47.md#L508-L513) — batch/history evidence; read when relevant
+- [HSK03C.3 phone interaction poses (owner visual approval 2026-12-09)](HISTORY-v2.7.47.md#L514-L517) — batch/history evidence; read when relevant
+- [General Partitions 01 (owner visual approval 2026-12-09)](HISTORY-v2.7.47.md#L518-L521) — batch/history evidence; read when relevant
+- [HSK01 Rig Final phase 2 — cat Read/Bow HD (owner approval 2026-12-09)](HISTORY-v2.7.47.md#L522-L526) — batch/history evidence; read when relevant
+- [HSK03C.4 photo-view and seated work poses (owner visual approval 2026-12-09)](HISTORY-v2.7.47.md#L527-L530) — batch/history evidence; read when relevant
+- [General Stairs & Steps 01 (owner visual approval 2026-12-09)](HISTORY-v2.7.47.md#L531-L535) — batch/history evidence; read when relevant
+- [Resolution-only repair HD10 (owner direction 2026-12-09)](HISTORY-v2.7.47.md#L536-L539) — batch/history evidence; read when relevant
+- [General Railings & Fences 01 (owner visual approval 2026-12-09)](HISTORY-v2.7.47.md#L540-L543) — batch/history evidence; read when relevant
+- [HSK03D.1 work furniture and laptop (owner visual approval 2026-12-09)](HISTORY-v2.7.47.md#L544-L547) — batch/history evidence; read when relevant
+- [HSK01 Rig Final phase 3 — cat visual state completion (owner approval 2026-12-09)](HISTORY-v2.7.47.md#L548-L551) — batch/history evidence; read when relevant
+- [HSK01 Rig Final phase 4A — teacher wave candidate (2026-12-09)](HISTORY-v2.7.47.md#L552-L557) — batch/history evidence; read when relevant
+- [HSK03D.2 modular scene fit candidate (2026-12-09)](HISTORY-v2.7.47.md#L558-L561) — batch/history evidence; read when relevant
+- [General Gates & Archways 01 (owner visual approval 2026-12-09)](HISTORY-v2.7.47.md#L562-L566) — active module: [ART_DIRECTION.md](ART_DIRECTION.md)
+- [Complete hidden geometry and rigid shaft continuity (owner feedback 2026-12-09)](HISTORY-v2.7.47.md#L567-L571) — active module: [RIGGING.md](RIGGING.md)
+- [General Signs & Signboards 01 (owner visual approval 2026-12-09)](HISTORY-v2.7.47.md#L572-L575) — batch/history evidence; read when relevant
+- [HSK03D.2 scene fit V2 — owner defect screenshots (2026-12-09)](HISTORY-v2.7.47.md#L576-L579) — batch/history evidence; read when relevant
+- [Basket and pencils approved repair (2026-12-09)](HISTORY-v2.7.47.md#L580-L583) — batch/history evidence; read when relevant
+- [General Awnings & Canopies 01 (owner visual approval 2026-12-09)](HISTORY-v2.7.47.md#L584-L587) — batch/history evidence; read when relevant
+- [General Lanterns & Exterior Lighting 01 (owner visual approval 2026-12-09)](HISTORY-v2.7.47.md#L588-L591) — batch/history evidence; read when relevant
+- [Furniture Retrofit 01 — technical candidate (2026-12-09)](HISTORY-v2.7.47.md#L592-L596) — batch/history evidence; read when relevant
+- [HSK01 Rig Final phase 4A — owner-approved teacher wave release (2026-12-09)](HISTORY-v2.7.47.md#L597-L600) — batch/history evidence; read when relevant
+- [General Lanterns motion and lighting candidate (2026-12-09)](HISTORY-v2.7.47.md#L601-L604) — batch/history evidence; read when relevant
+- [Furniture Retrofit 02 — registered underlap + shared renderer candidate (2026-12-09)](HISTORY-v2.7.47.md#L605-L610) — batch/history evidence; read when relevant
+- [General Lanterns motion approved release (2026-12-09)](HISTORY-v2.7.47.md#L611-L614) — batch/history evidence; read when relevant
+- [HSK01 Rig Final phase 4B–4D — consolidated NPC wave motion candidates (2026-12-09)](HISTORY-v2.7.47.md#L615-L618) — batch/history evidence; read when relevant
+- [HSK01 Rig Final phase 4B–4D — approved consolidated release (2026-12-09)](HISTORY-v2.7.47.md#L619-L622) — batch/history evidence; read when relevant
+- [Asset Lab scope-first navigation (owner feedback 2026-12-09)](HISTORY-v2.7.47.md#L623-L628) — active module: [ASSET_LAB.md](ASSET_LAB.md)
+- [General Planters & Garden Structures 01 (owner visual approval 2026-12-09)](HISTORY-v2.7.47.md#L629-L632) — active module: [ART_DIRECTION.md](ART_DIRECTION.md)
+- [Furniture Retrofit 03 — additional visual candidates (2026-12-09)](HISTORY-v2.7.47.md#L633-L637) — batch/history evidence; read when relevant
+- [HSK01 Rig Final 05 — consolidated architecture/occlusion and archive audit candidate (2026-12-09)](HISTORY-v2.7.47.md#L638-L642) — batch/history evidence; read when relevant
+- [Furniture Retrofit 04 — end-view desk and consolidated QA (2026-12-09)](HISTORY-v2.7.47.md#L643-L648) — batch/history evidence; read when relevant
+- [HSK01 Rig Final 05 — owner-approved release (2026-12-09)](HISTORY-v2.7.47.md#L649-L652) — batch/history evidence; read when relevant
+- [HSK01 Rig Final 06 — consolidated prop and neck rig candidate (2026-12-09)](HISTORY-v2.7.47.md#L653-L656) — batch/history evidence; read when relevant
+- [Furniture Retrofit V2–V4 owner approval and release (2026-12-09)](HISTORY-v2.7.47.md#L657-L662) — batch/history evidence; read when relevant
+- [HSK01 Rig Final 06 — owner-approved release (2026-12-09)](HISTORY-v2.7.47.md#L663-L666) — batch/history evidence; read when relevant
+- [Rig Final 07 cat motion candidate](HISTORY-v2.7.47.md#L667-L670) — batch/history evidence; read when relevant
+- [Rig Final 07 — common-body alternative (2026-12-09)](HISTORY-v2.7.47.md#L671-L674) — active module: [RIGGING.md](RIGGING.md)
+- [Rig Final 07 approved scope (2026-12-09)](HISTORY-v2.7.47.md#L675-L677) — batch/history evidence; read when relevant

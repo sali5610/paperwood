@@ -1,5 +1,9 @@
 # Paperwood — mandatory project instructions
 
+
+## Modular Paperwood skill (documentation refactor v2.8.0)
+- Canonical entrypoint remains `paperwood-art/SKILL.md`. Follow its task routing table and load only applicable active modules, current status and exact asset-specific approval/decision records. Preserve the immutable pre-refactor history; use `paperwood-art/HISTORY_INDEX.md` for targeted old approvals and decisions. Store new enduring rules in their owning module and batch evidence in existing status/approval records; do not append routine history to SKILL.md. Preserve all existing ownership, reference, QA and release gates.
+
 ## Delivery-first execution (owner decision 2026-12-09; supersedes older operational rules)
 - One Next = finish the agreed major batch, not one internal step. Keep existing batch IDs and approved scope. Start producing as soon as the relevant inputs are available. Target 80% production, 15% scoped QA/fixes, 5% context/admin; these are priorities, not measured quotas.
 - Read this file once per session/batch. Read only the current relevant work-status section, skill entry and asset-specific contracts needed for the task. Reuse already loaded context, approved reference bytes and audit evidence throughout the batch. Do not reread entire GitHub history, all manifests, README, or the historical skill for each Next/fix. Refresh only when a relevant dependency changed or before a conflicting write.
