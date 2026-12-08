@@ -2,11 +2,18 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.39"
+  version: "2.7.40"
   status: pilot
 ---
 
 # Paperwood Art
+
+## Hẻm Hanzi — canonical mobile alley visual goal (owner approved 2026-12-09)
+- Exact private reference: /Paperwood/hem-hanzi-alley-visual-goal-v1.png (941×1672, 2,894,953 bytes, SHA-256 0d52a689c442d62a93e722b85e815ec25d780e6f297b99170fe9cc594b56c28b; Library readback byte hash verified). Retrieve and inspect this exact image before Hẻm Hanzi alley composition work. Approval is of composition/visual goal, not every depicted asset, label, state, or final runtime.
+- Mobile-first narrow continuous alley, top-to-bottom scroll, three distinct open-front lesson environments alternating left/right/left and one spanning review arch, repeated for all 15 lessons (5 gates). No shrinking whole course into one viewport, horizontal rows, or gate-separated pages. iPad extends the surroundings without changing the path sequence or relative asset scale. Keep current app navigation and real progress model; no invented currency, XP, or counters.
+- Every lesson must visibly stage a relevant activity with topic-specific props and NPC interactions, not interchangeable storefronts. First three: teacher and students greeting with board/books/bags; two students introducing names with writing materials and name sign; international exchange/family with globe, accurate China/France/Thailand flags, family photo and phone. Use actual lesson data for titles and future scenes. Vary architecture, yard scale, rhythm and terrain within a consistent camera; preserve canonical Paperwood geometry-first 2D style and reuse approved assets, author missing compatible views rather than skewing or replacing masters.
+- Latest owner state rule overrides depicted locks: unstudied house remains accessible and fully furnished, no NPCs or illuminated lamps; no lock icon or closed-house treatment. Studying: NPCs appear, lamps light, actual four activity progress dots. Completed: completion mark and natural NPC activity. All states retain architecture/props/placement. Gate remains physically open and scrolling always uninterrupted, no lock icon or barrier; state changes through lamps, banners, progress/completion marks. Preserve existing gameplay prerequisites unless separately authorized to change them. Reuse shared layers, not separate redrawn full scenes.
+- This is a locked visual target only; source-level retrofit and actual mobile/iPad render/rig QA remain pending. No consumer app or public demo deployment authorized by saving the reference.
 
 ## Household & Cleaning 01 — approved scope
 - Preserve exact six masters and source-registered 13 layers. Bucket hinge centers fixed in shallow 2D projection, independent handle/fill controls; clip water to aperture behind the front rim. Broom bristle flex only below binding. Rigid pickup for dustpan/washboard. Do not imply pouring, spill effects or character washing rig. Approval manifest `approved/general-household-cleaning-01-rig.json`; evidence and limits in WORK_STATUS.md.
