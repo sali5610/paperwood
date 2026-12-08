@@ -1,0 +1,421 @@
+{
+  "batch": "general-planters-01",
+  "status": "owner-approved-visual",
+  "source": "general-planters-batch-01-original.png",
+  "source_sha256": "0240d17012a75bdac851f68a2208a32325cfddab39708b96f8fcb2d825da0eec",
+  "source_dimensions": [
+    1774,
+    887
+  ],
+  "approval_scope": "exact corrected sheet, four groups and three separate soil masters",
+  "assets": [
+    {
+      "id": "general-planter-001",
+      "name": "Chậu đất nung",
+      "parts": [
+        {
+          "role": "master",
+          "file": "general-planter-001.png",
+          "native_dimensions": [
+            373,
+            312
+          ],
+          "preview_dimensions": [
+            373,
+            312
+          ],
+          "native_sha256": "46196e4b0b11783756f6e8d9ce5098303941763bb6c8af02439af8fff29501bb",
+          "preview_sha256": "659c9ec074e144b798970c81ec8323289545e921d5979aa2d94c1d7fbb8e58d0",
+          "source_bbox": [
+            48,
+            35,
+            421,
+            347
+          ]
+        },
+        {
+          "role": "soil",
+          "file": "general-planter-001-soil.png",
+          "native_dimensions": [
+            363,
+            234
+          ],
+          "preview_dimensions": [
+            363,
+            234
+          ],
+          "native_sha256": "017178a1136bc828c0fbce998778e8918946005e4daf9024693044a5f42e9afe",
+          "preview_sha256": "e629c263e05af44e521233fc48f34de62583b7186ecda2d22118d50ff9ddb8d9",
+          "source_bbox": [
+            413,
+            93,
+            776,
+            327
+          ]
+        },
+        {
+          "role": "rear",
+          "file": "general-planter-001-rear.png",
+          "native_dimensions": [
+            373,
+            312
+          ],
+          "preview_dimensions": [
+            373,
+            312
+          ],
+          "native_sha256": "d8225459129c0ffbad151f4d3652ce6d9089430f426c03838e52d572b687dae3",
+          "preview_sha256": "423c00dd8dc833591b831b5c10c927eaea73a1b32355dbdb4ae77fb1a21622d6",
+          "source_bbox": [
+            48,
+            35,
+            421,
+            347
+          ]
+        },
+        {
+          "role": "front",
+          "file": "general-planter-001-front.png",
+          "native_dimensions": [
+            373,
+            312
+          ],
+          "preview_dimensions": [
+            373,
+            312
+          ],
+          "native_sha256": "656ec356b4dce765f3babe62605292387ea6d60cd844df0e11826d71c8025686",
+          "preview_sha256": "aa242afee2300dfc3df0de80b4adc37744941160f4e71c19365cfa8bc2954a7c",
+          "source_bbox": [
+            48,
+            35,
+            421,
+            347
+          ]
+        }
+      ],
+      "pivot": [
+        0.5,
+        0.9807692307692307
+      ],
+      "state": "static; independent fill layers",
+      "attachments": {
+        "ground": [
+          0.5,
+          0.9807692307692307
+        ],
+        "plantRoot": [
+          0.5,
+          0.20974358974358973
+        ]
+      },
+      "fill_transform": {
+        "soil_offset": [
+          52,
+          17
+        ],
+        "soil_size": [
+          268,
+          173
+        ],
+        "depth_order": [
+          "rear",
+          "soil",
+          "front"
+        ],
+        "coordinate_space": "native master pixels",
+        "status": "isolated fit"
+      }
+    },
+    {
+      "id": "general-planter-002",
+      "name": "Bồn cây gỗ",
+      "parts": [
+        {
+          "role": "master",
+          "file": "general-planter-002.png",
+          "native_dimensions": [
+            629,
+            273
+          ],
+          "preview_dimensions": [
+            629,
+            273
+          ],
+          "native_sha256": "daa93cc936cd8f350e691b03863282df482a1640fe39493c4c40698432bd81e8",
+          "preview_sha256": "ca4e05fa16be1e844654f09c8e7fbeb2694d67463eb3a87fdb8f2bafc5d29cd1",
+          "source_bbox": [
+            15,
+            361,
+            644,
+            634
+          ]
+        },
+        {
+          "role": "soil",
+          "file": "general-planter-002-soil.png",
+          "native_dimensions": [
+            523,
+            200
+          ],
+          "preview_dimensions": [
+            523,
+            200
+          ],
+          "native_sha256": "226c76562939338bad478f86fe2fd34e33f8e556b0c247371f971e79887e38a4",
+          "preview_sha256": "a17e9b333ce5b76c942bd18b620c2b67cb2f4ec6537c03466353a1cfa99b1a42",
+          "source_bbox": [
+            656,
+            397,
+            1179,
+            597
+          ]
+        },
+        {
+          "role": "rear",
+          "file": "general-planter-002-rear.png",
+          "native_dimensions": [
+            629,
+            273
+          ],
+          "preview_dimensions": [
+            629,
+            273
+          ],
+          "native_sha256": "a7b38dcde392c1afe9086119cdceee4c6abb3e150c8c48d46a6244634bc4bda3",
+          "preview_sha256": "3d72b9572e2b6d6d6f425ef8f1cbc2ecf5d0f411ab81e7a00e0ae0bb0cd3e02b",
+          "source_bbox": [
+            15,
+            361,
+            644,
+            634
+          ]
+        },
+        {
+          "role": "front",
+          "file": "general-planter-002-front.png",
+          "native_dimensions": [
+            629,
+            273
+          ],
+          "preview_dimensions": [
+            629,
+            273
+          ],
+          "native_sha256": "78d035ef8452ef4711b14275ddff3eaf19214595a854f0c6a062fca10461c125",
+          "preview_sha256": "eb4726091f080a8f8cfee4590ef1176deda031d33b6ce5b430835a1d43539248",
+          "source_bbox": [
+            15,
+            361,
+            644,
+            634
+          ]
+        }
+      ],
+      "pivot": [
+        0.5,
+        0.978021978021978
+      ],
+      "state": "static; independent fill layers",
+      "attachments": {
+        "ground": [
+          0.5,
+          0.978021978021978
+        ],
+        "plantRoot": [
+          0.5,
+          0.27106227106227104
+        ]
+      },
+      "fill_transform": {
+        "soil_offset": [
+          53,
+          18
+        ],
+        "soil_size": [
+          522,
+          200
+        ],
+        "depth_order": [
+          "rear",
+          "soil",
+          "front"
+        ],
+        "coordinate_space": "native master pixels",
+        "status": "isolated fit"
+      }
+    },
+    {
+      "id": "general-planter-003",
+      "name": "Luống xây gạch",
+      "parts": [
+        {
+          "role": "master",
+          "file": "general-planter-003.png",
+          "native_dimensions": [
+            624,
+            216
+          ],
+          "preview_dimensions": [
+            624,
+            216
+          ],
+          "native_sha256": "cd2d362da4c3da0d502857aa9a625299cff534843a616b9f43601b985ce92668",
+          "preview_sha256": "d8d6012d5673df4d5a3e650a190ad0cda375675e717c2f165565bd97c75c81ae",
+          "source_bbox": [
+            24,
+            648,
+            648,
+            864
+          ]
+        },
+        {
+          "role": "soil",
+          "file": "general-planter-003-soil.png",
+          "native_dimensions": [
+            519,
+            167
+          ],
+          "preview_dimensions": [
+            519,
+            167
+          ],
+          "native_sha256": "12ca2696051226410816ddd8024936bec653ae4c3e61e708a381a2f44e826a78",
+          "preview_sha256": "a2c88946175b0c7aed05c1e6a1e6109f9832f360febdbda9853c5bed5281a21a",
+          "source_bbox": [
+            659,
+            686,
+            1178,
+            853
+          ]
+        },
+        {
+          "role": "rear",
+          "file": "general-planter-003-rear.png",
+          "native_dimensions": [
+            624,
+            216
+          ],
+          "preview_dimensions": [
+            624,
+            216
+          ],
+          "native_sha256": "85e9708ded9ed92a509930820bed17b55f656c580bf879e85608c79c2251fd7d",
+          "preview_sha256": "7a4b24cca822d1207d8a88c6d2ecccbac8841a3f76bbcb3cef55b869b235993a",
+          "source_bbox": [
+            24,
+            648,
+            648,
+            864
+          ]
+        },
+        {
+          "role": "front",
+          "file": "general-planter-003-front.png",
+          "native_dimensions": [
+            624,
+            216
+          ],
+          "preview_dimensions": [
+            624,
+            216
+          ],
+          "native_sha256": "1fbdf5db77c44b286e291fc6c4dc869da4e85eb6c876f4a5766de3591bee5b6e",
+          "preview_sha256": "d0785a23bdb02ab31b83a0a53cc18dd7cddd79ddc20d49948fb47adf0a1dea83",
+          "source_bbox": [
+            24,
+            648,
+            648,
+            864
+          ]
+        }
+      ],
+      "pivot": [
+        0.5,
+        0.9722222222222222
+      ],
+      "state": "static; independent fill layers",
+      "attachments": {
+        "ground": [
+          0.5,
+          0.9722222222222222
+        ],
+        "plantRoot": [
+          0.5,
+          0.2727777777777778
+        ]
+      },
+      "fill_transform": {
+        "soil_offset": [
+          56,
+          13
+        ],
+        "soil_size": [
+          511,
+          164
+        ],
+        "depth_order": [
+          "rear",
+          "soil",
+          "front"
+        ],
+        "coordinate_space": "native master pixels",
+        "status": "isolated fit"
+      }
+    },
+    {
+      "id": "general-trellis-001",
+      "name": "Giàn leo tre",
+      "parts": [
+        {
+          "role": "master",
+          "file": "general-trellis-001.png",
+          "native_dimensions": [
+            587,
+            819
+          ],
+          "preview_dimensions": [
+            550,
+            768
+          ],
+          "native_sha256": "b41b5bbbde1bf0dc47ebf23fe031789741655cadc0a9e435202b2a142c56ceb8",
+          "preview_sha256": "8d12e438b66351caea1d036cee772435bb800743d33d92a933018e9d6e37fe0e",
+          "source_bbox": [
+            1173,
+            39,
+            1760,
+            858
+          ]
+        }
+      ],
+      "pivot": [
+        0.5,
+        0.9926739926739927
+      ],
+      "state": "static",
+      "attachments": {
+        "ground": [
+          0.5,
+          0.9926739926739927
+        ]
+      },
+      "internal_openings": 22,
+      "clear_opening_cores": 22
+    }
+  ],
+  "limitations": [
+    "Visible-pixel front/back partitions, not complete hidden wall geometry",
+    "Soil placement tested only in isolated filled composition; plants/root depth and scene fit not validated",
+    "Full integrated browser/physical device/live QA pending"
+  ],
+  "qa": {
+    "alpha": "seven independent opaque-core components; 22 trellis opening cores fully transparent; exact rear/front neutral reassembly for three containers",
+    "chromium": "isolated 1440x900 DPR1 and 390x844 DPR3, 13 parts decoded and three soil composites per viewport; no errors/overflow",
+    "scene": "not tested with plants or scene",
+    "live": "DNS resolution failed"
+  },
+  "archive": "/Paperwood/general-planters-batch-01-approved.zip",
+  "archive_sha256": "c23866efcee46b991eb79b28effcbd1322bea4651458b669af23a72de250f8d8",
+  "private_readback": "Exact source/archive/manifest byte equality, ZIP CRC and twenty-six PNG/WebP hashes verified",
+  "catalog_commit": "d326e60669ee02643d04606d616f47952eafe12d"
+}
