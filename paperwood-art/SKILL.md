@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.45"
+  version: "2.7.46"
   status: pilot
 ---
 
@@ -12,6 +12,7 @@ metadata:
 - Architecture joins must overlap on actual alpha silhouettes and share ground datum; no bright slit or shadow used to disguise a structural gap. Adjust registration/planar wall span, preserve immutable masters and clear passage.
 - Use subtle flat angular paper shadows, no blur or 3D treatment: candidate baseline wall cast .10, ground cast .085, contact .15, warm brown tinted to receiver. Shadow alpha belongs to independent derived rows, clipped to visible receiving surface and linked to caster/receiver state; inspector, runtime and export share the same list. Avoid double darkening and detached shadows. Numbers are visual starting points, not physical light measurements.
 - Review actual assembled scene on desktop/mobile, not generated reference alone. Generated concepts never replace master layers. Evidence and release limits: WORK_STATUS.md commit 71ecf98afc1b192585d7d33912c194da1ac69385.
+- Owner approved actual SP05 seam/shadow renderer; immutable approved archive and public derivative integration recorded in WORK_STATUS.md commit 192a0159220d72e34ba215a37fcd6be3ef1a7104. Preserve exact approved visual policy and native rasters; no implied motion/traversal certification.
 
 
 ## Hẻm Hanzi retrofit Batch 2 — full artwork approval (2026-12-09)
