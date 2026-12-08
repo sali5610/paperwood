@@ -2,11 +2,14 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric paper-cut illustrations, game props, characters, architecture, layered scenes, UI skins and animation for Li, Hẻm Hanzi and future apps. Use for art direction, asset generation, sprite preparation, paper rendering, rigging, semantic illustration and visual QA. Do not use for generic functional UI changes unrelated to artwork.
 metadata:
-  version: "2.7.37"
+  version: "2.7.38"
   status: pilot
 ---
 
 # Paperwood Art
+
+## Market & Home 01 approved rig scope
+- Exact owner-approved rig candidate preserved; register 31 active actions using the same approved raster draw list for motion, layer inspection and PNG export. Four static masters need no invented motion. Approval of demo motion does not certify unimplemented mechanical states, individual contents or scene fit. Release evidence in WORK_STATUS.md and `approved/general-market-home-01-rig.json`.
 
 ## General Market & Home 01 (owner visual approval)
 - Owner may approve a broad sheet as variants despite original narrow brief; preserve exact selected artwork, never overwrite prior IDs. Treat native filled containers and assembled furniture as static compositions until genuinely authored separable layers and occlusion exist. Approval manifest: `approved/general-market-home-01.json`; QA and release boundaries in WORK_STATUS.md.

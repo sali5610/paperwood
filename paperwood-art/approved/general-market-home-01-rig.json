@@ -1,0 +1,22 @@
+{
+  "batch": "general-market-home-01-rig",
+  "status": "owner-approved-rig-scope",
+  "groups": 35,
+  "active_groups": 31,
+  "private_layers": 75,
+  "public_layers": 71,
+  "static_groups": 4,
+  "approved_candidate_sha256": "4a42c877fcceddd17d96bb34398d7869ea143ed470a79a69b856924a62121c38",
+  "private_archive": "/Paperwood/general-market-home-01-rig-approved.zip",
+  "archive_sha256": "50484e8fb66c3b03292a506ede97853e1b735e3617f00e172dd3bcc82f23dca7",
+  "detailed_manifest": "/Paperwood/general-market-home-01-rig-approved-manifest.json",
+  "manifest_sha256": "de9d541def0ef7694369bc485621c07cbdcb207e0f1fe3a2dc8f3f5c765f7059",
+  "public_data_sha256": "8d1e72419e0fde347234d8f034fd37d61df906e82fb07bedf733d280f59db8d1",
+  "release_adapter_qa": {
+    "frames": 186,
+    "toggles": 426,
+    "desktop_mobile_isolated": true
+  },
+  "live": "unverified DNS blocked",
+  "limitations": "Exact sampled approved actions only; no full scene, pouring or mechanical closure certification."
+}
