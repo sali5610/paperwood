@@ -1,0 +1,305 @@
+{
+  "batch": "general-signs-01",
+  "status": "owner-approved-visual",
+  "source": "general-signs-batch-01-original.png",
+  "source_sha256": "33dd1d46c3ba8b90689ed9b8af72f55c47678d35f95c3e20f738be87ba1f49f9",
+  "source_dimensions": [
+    1536,
+    1024
+  ],
+  "assets": [
+    {
+      "id": "general-sign-001",
+      "name": "Bảng hiệu gỗ mái ngói",
+      "parts": [
+        {
+          "role": "master",
+          "file": "general-sign-001.png",
+          "native_dimensions": [
+            775,
+            352
+          ],
+          "preview_dimensions": [
+            768,
+            349
+          ],
+          "native_sha256": "9e1c264106ad1ee98bc3b2ed5cbdf45f546ab39d55b128d1e7333869f12381ff",
+          "preview_sha256": "54173eb3877bb50f9c5f9a54c3c8be366297e0a01dc82a2ce9169b8726ea9bf4",
+          "source_bbox": [
+            38,
+            56,
+            813,
+            408
+          ],
+          "pivot": [
+            0.5,
+            0.02
+          ]
+        }
+      ],
+      "pivot": [
+        0.5,
+        0.02
+      ],
+      "anchors": {},
+      "proposed_text_rect": [
+        0.18,
+        0.47,
+        0.83,
+        0.8
+      ],
+      "state": "static"
+    },
+    {
+      "id": "general-sign-002",
+      "name": "Bảng gỗ treo",
+      "parts": [
+        {
+          "role": "master",
+          "file": "general-sign-002.png",
+          "native_dimensions": [
+            583,
+            335
+          ],
+          "preview_dimensions": [
+            583,
+            335
+          ],
+          "native_sha256": "9b9bc53732979841bc4311c0cb60caa6192536194a59f958cd6705075d9b4121",
+          "preview_sha256": "446024b15aeeb5ac1918555af84188be73dfb1cf7829ec93800adbdf9cb4d029",
+          "source_bbox": [
+            886,
+            40,
+            1469,
+            375
+          ],
+          "pivot": [
+            0.5,
+            0.02
+          ]
+        },
+        {
+          "role": "fixed-bracket",
+          "file": "general-sign-002-fixed-bracket.png",
+          "native_dimensions": [
+            583,
+            335
+          ],
+          "preview_dimensions": [
+            583,
+            335
+          ],
+          "native_sha256": "b0a1bbb70b5dde66622d4b6b8becb2ac115bf6e4db0c4ebc6d457588753f4a6b",
+          "preview_sha256": "cf42567325409e580334886cc3d641c64dfe930eae4e9d18dc3a59290584a6ef",
+          "source_bbox": [
+            886,
+            40,
+            1469,
+            375
+          ],
+          "pivot": [
+            0.5,
+            0.02
+          ]
+        },
+        {
+          "role": "hanging-plaque-and-lower-ropes",
+          "file": "general-sign-002-hanging-plaque-and-lower-ropes.png",
+          "native_dimensions": [
+            583,
+            335
+          ],
+          "preview_dimensions": [
+            583,
+            335
+          ],
+          "native_sha256": "0178823ed15a00e44be50b8940b569aec43d97fde3b8901da72a046ef587169c",
+          "preview_sha256": "b3bcfbc7b1fd77389f2fbd3b2466a2e76c1ec2819dd611cef2be753eace00401",
+          "source_bbox": [
+            886,
+            40,
+            1469,
+            375
+          ],
+          "pivot": [
+            0.5,
+            0.02
+          ]
+        }
+      ],
+      "pivot": [
+        0.5,
+        0.02
+      ],
+      "anchors": {
+        "ropeLeft": [
+          0.16981132075471697,
+          0.2746268656716418
+        ],
+        "ropeRight": [
+          0.6260720411663808,
+          0.2746268656716418
+        ]
+      },
+      "proposed_text_rect": [
+        0.045,
+        0.55,
+        0.76,
+        0.9
+      ],
+      "state": "visible-layer candidate; motion pending"
+    },
+    {
+      "id": "general-sign-003",
+      "name": "Bảng đứng chữ A",
+      "parts": [
+        {
+          "role": "master",
+          "file": "general-sign-003.png",
+          "native_dimensions": [
+            475,
+            487
+          ],
+          "preview_dimensions": [
+            475,
+            487
+          ],
+          "native_sha256": "973b41b5226eb3cf8d2cd5fbc12abda9837a0666576e001fcf8432fad3e8f986",
+          "preview_sha256": "d2db3220439cb187c6e22317264ab3c6260d6cc476eab50c9516fedc0bf3bb78",
+          "source_bbox": [
+            194,
+            481,
+            669,
+            968
+          ],
+          "pivot": [
+            0.5,
+            0.9876796714579056
+          ]
+        }
+      ],
+      "pivot": [
+        0.5,
+        0.9876796714579056
+      ],
+      "anchors": {},
+      "proposed_text_rect": [
+        0.24,
+        0.15,
+        0.65,
+        0.77
+      ],
+      "state": "static"
+    },
+    {
+      "id": "general-sign-004",
+      "name": "Biển vải dọc",
+      "parts": [
+        {
+          "role": "master",
+          "file": "general-sign-004.png",
+          "native_dimensions": [
+            383,
+            564
+          ],
+          "preview_dimensions": [
+            383,
+            564
+          ],
+          "native_sha256": "ebcaeaac29f8b51777e4cb121040a79d4c5b2f095aa3ac096ef31b7158b7aef4",
+          "preview_sha256": "38212c86638a2c489d73ef17fe277ebe010d9628b4132c74e53c9f21b6e32402",
+          "source_bbox": [
+            916,
+            414,
+            1299,
+            978
+          ],
+          "pivot": [
+            0.5,
+            0.02
+          ]
+        },
+        {
+          "role": "fixed-rod-and-tabs",
+          "file": "general-sign-004-fixed-rod-and-tabs.png",
+          "native_dimensions": [
+            383,
+            564
+          ],
+          "preview_dimensions": [
+            383,
+            564
+          ],
+          "native_sha256": "f22d1145eefdf9be7a610f32616b2e6c9e4b4d922c7762b5f10a2aeb10f6e47f",
+          "preview_sha256": "b05b9b71f27e7b1e722e6e47fe6db81d564dc3673a1b30826bc12dcb6ced0201",
+          "source_bbox": [
+            916,
+            414,
+            1299,
+            978
+          ],
+          "pivot": [
+            0.5,
+            0.02
+          ]
+        },
+        {
+          "role": "fabric-below-tabs",
+          "file": "general-sign-004-fabric-below-tabs.png",
+          "native_dimensions": [
+            383,
+            564
+          ],
+          "preview_dimensions": [
+            383,
+            564
+          ],
+          "native_sha256": "eb71a21f0410c3f42e959dcaccf79db58b6d474d0a0376ecdd6cf658d27da23f",
+          "preview_sha256": "200b8e46882b6db6688a6108d4d16e0c36a291a8644660c786ca96a961164892",
+          "source_bbox": [
+            916,
+            414,
+            1299,
+            978
+          ],
+          "pivot": [
+            0.5,
+            0.02
+          ]
+        }
+      ],
+      "pivot": [
+        0.5,
+        0.02
+      ],
+      "anchors": {
+        "pinnedRow": 0.2854609929078014
+      },
+      "proposed_text_rect": [
+        0.18,
+        0.32,
+        0.82,
+        0.83
+      ],
+      "state": "visible-layer candidate; motion pending"
+    }
+  ],
+  "rules": [
+    "No baked text or external cast shadow. Dynamic text must follow moving surface."
+  ],
+  "limitations": [
+    "Hanging and banner layer candidates contain only visible source pixels. No reconstructed hidden parts or completed motion.",
+    "Text placement, scene fit, actual device and live QA not validated."
+  ],
+  "archive": "/Paperwood/general-signs-batch-01-approved.zip",
+  "archive_sha256": "c1be5c65ca0edd05bb8385ebc26d1781e425c1aa2630d7ad383f4d026940f687",
+  "private_readback": "Exact source/archive/manifest bytes and sixteen PNG/WebP hashes verified; ZIP CRC passed",
+  "qa": {
+    "alpha": "four independent master components; light/dark visual inspection; two visible-layer pairs reconstruct exact master pixels",
+    "chromium": "isolated preview desktop 1440x900 DPR1 and mobile 390x844 DPR3, eight parts decoded each, no overflow/errors",
+    "motion": "not tested",
+    "scene": "not tested",
+    "live": "DNS blocked"
+  },
+  "catalog_commit": "91cf8a19adee7198136ed36edcab1d2c21db5d02"
+}
