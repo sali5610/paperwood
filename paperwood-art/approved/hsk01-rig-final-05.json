@@ -1,0 +1,1335 @@
+{
+  "status": "owner-approved motion 2026-12-09",
+  "archiveAudit": {
+    "hsk01-teacher": {
+      "id": "hsk01-teacher",
+      "archive": "hsk01-hd-characters-approved.zip",
+      "file": "sprites/teacher-idle.png",
+      "size": [
+        296,
+        799
+      ],
+      "sha256": "afb03c04b3d0d2d658ee73fbf43c6f0449d01abda7c43270a9a1312c622df091",
+      "status": "local wave approved; full joints pending"
+    },
+    "hsk01-boy": {
+      "id": "hsk01-boy",
+      "archive": "hsk01-hd-characters-approved.zip",
+      "file": "sprites/boy-idle.png",
+      "size": [
+        272,
+        788
+      ],
+      "sha256": "0a5358d4dad94c141b5f221d1be70d710e5be3cb92c40109cb09aeae01cf9a44",
+      "status": "local wave approved; full joints pending"
+    },
+    "hsk01-girl": {
+      "id": "hsk01-girl",
+      "archive": "hsk01-hd-characters-approved.zip",
+      "file": "sprites/girl-idle.png",
+      "size": [
+        226,
+        558
+      ],
+      "sha256": "3d19cce152671173803df244c62d8afe36080457464031e1fa11593e77ac50a3",
+      "status": "local wave approved; full joints pending"
+    },
+    "hsk01-ai": {
+      "id": "hsk01-ai",
+      "archive": "hsk01-hd03-ai-approved.zip",
+      "file": "hsk01-hd-ai-wave.png",
+      "size": [
+        435,
+        1017
+      ],
+      "sha256": "72229e67abb26c3b5ac57a26ddb19884d9ca830bb4babd064f03e921087e5926",
+      "status": "local wave approved; full joints pending"
+    },
+    "hsk01-cat-001": {
+      "id": "hsk01-cat-001",
+      "archive": "hsk01-cat-activities-approved.zip",
+      "file": "sprites/sit.png",
+      "size": [
+        933,
+        1364
+      ],
+      "sha256": "39fb3effa4242993d3c22cba14c692a5b8b4670ba8ac3b0e14c1c3a598930ac9",
+      "status": "9 visual states approved; full state transitions pending"
+    },
+    "hsk01-wave": {
+      "id": "hsk01-wave",
+      "archive": "hsk01-hd04-hands-approved.zip",
+      "file": "hsk01-wave-hd.png",
+      "size": [
+        449,
+        657
+      ],
+      "sha256": "cf1e2e9131fcfb809482a26f03c4534fc899ee43dac8f3f58a93171a86b5e899",
+      "status": "static icon"
+    },
+    "hsk01-thanks": {
+      "id": "hsk01-thanks",
+      "archive": "hsk01-hd04-hands-approved.zip",
+      "file": "hsk01-thanks-hd.png",
+      "size": [
+        630,
+        619
+      ],
+      "sha256": "36d847d2e604b976f93ab3f7d0a4120d0b63e0dd670d5aedbac9c675967ea0c5",
+      "status": "static icon"
+    },
+    "hsk01-teacher-smile": {
+      "id": "hsk01-teacher-smile",
+      "archive": "hsk01-hd04-heads-approved.zip",
+      "file": "hsk01-teacher-smile-hd.png",
+      "size": [
+        478,
+        484
+      ],
+      "sha256": "c34988d45a9d6c7e514615b7508f1143da77e91560c53a15c69c13f67447d6e4",
+      "status": "static expression icon; not registered face rig"
+    },
+    "hsk01-teacher-surprise": {
+      "id": "hsk01-teacher-surprise",
+      "archive": "hsk01-hd04-heads-approved.zip",
+      "file": "hsk01-teacher-surprise-hd.png",
+      "size": [
+        482,
+        485
+      ],
+      "sha256": "c884aef4b10c8823d6579f76bfb13df45da2825a256e9cea1cbcb67866e046ee",
+      "status": "static expression icon; not registered face rig"
+    },
+    "hsk01-boy-smile": {
+      "id": "hsk01-boy-smile",
+      "archive": "hsk01-hd04-heads-approved.zip",
+      "file": "hsk01-boy-smile-hd.png",
+      "size": [
+        423,
+        465
+      ],
+      "sha256": "aec845e5d6ee1375b6bf8d471541f6558b8226f437499eba20f2c4700de6ed54",
+      "status": "static expression icon; not registered face rig"
+    },
+    "hsk01-boy-surprise": {
+      "id": "hsk01-boy-surprise",
+      "archive": "hsk01-hd04-heads-approved.zip",
+      "file": "hsk01-boy-surprise-hd.png",
+      "size": [
+        428,
+        469
+      ],
+      "sha256": "6eb3dd5173d0f503270fa3e3aee663963a281df5fb7164c8c64030ac4c4bbe00",
+      "status": "static expression icon; not registered face rig"
+    },
+    "hsk01-girl-smile": {
+      "id": "hsk01-girl-smile",
+      "archive": "hsk01-hd04-heads-approved.zip",
+      "file": "hsk01-girl-smile-hd.png",
+      "size": [
+        482,
+        465
+      ],
+      "sha256": "b4be1c874ae5b24949bfc0ff48f4157f910890a8ba8b6d3dfa6aaadb0748b6c6",
+      "status": "static expression icon; not registered face rig"
+    },
+    "hsk01-girl-surprise": {
+      "id": "hsk01-girl-surprise",
+      "archive": "hsk01-hd04-heads-approved.zip",
+      "file": "hsk01-girl-surprise-hd.png",
+      "size": [
+        484,
+        464
+      ],
+      "sha256": "81f985344c0420dfc5835075bd030a120ee83538c49f31e2d5b5119783398e73",
+      "status": "static expression icon; not registered face rig"
+    },
+    "hsk01-bubble-round": {
+      "id": "hsk01-bubble-round",
+      "archive": "hsk01-hd08-approved.zip",
+      "file": "master/hsk01-bubble-round.png",
+      "size": [
+        696,
+        496
+      ],
+      "sha256": "290e8ef4c8c3f12fe117230fe03611c280c6055b89bfc3b4931dad4f6919e553",
+      "status": "dialogue runtime previously tested in isolation"
+    },
+    "hsk01-bubble-angle": {
+      "id": "hsk01-bubble-angle",
+      "archive": "hsk01-hd08-approved.zip",
+      "file": "master/hsk01-bubble-angle.png",
+      "size": [
+        790,
+        516
+      ],
+      "sha256": "e4e4a5bf21bd97f473a3a3c048d2a345c22d5359c0a986ae95ae4e5336f94c1e",
+      "status": "dialogue runtime previously tested in isolation"
+    },
+    "hsk01-bubble-cloud": {
+      "id": "hsk01-bubble-cloud",
+      "archive": "hsk01-hd08-approved.zip",
+      "file": "master/hsk01-bubble-cloud.png",
+      "size": [
+        862,
+        499
+      ],
+      "sha256": "947f9245dca625f25b6728e8cb50aa673c820594f54fe44cd548edd045ba7dd2",
+      "status": "dialogue runtime previously tested in isolation"
+    },
+    "hsk01-sign": {
+      "id": "hsk01-sign",
+      "archive": "hsk01-hd05-architecture-approved.zip",
+      "file": "sprites/hsk01-sign-hd.png",
+      "size": [
+        552,
+        326
+      ],
+      "sha256": "6b32869a0d73e833574fdba3b73d36247d33642eeb5ec0c4a78568f2d9307b5e",
+      "status": "architecture fit candidate"
+    },
+    "hsk01-frame": {
+      "id": "hsk01-frame",
+      "archive": "hsk01-hd05-architecture-approved.zip",
+      "file": "sprites/hsk01-frame-hd.png",
+      "size": [
+        628,
+        519
+      ],
+      "sha256": "98379cd658c6b66471c8a2a24e57325ea025dcd52b665382ffdf23d370223ac5",
+      "status": "architecture fit candidate"
+    },
+    "hsk01-door-left": {
+      "id": "hsk01-door-left",
+      "archive": "hsk01-hd05-architecture-approved.zip",
+      "file": "sprites/hsk01-door-left-hd.png",
+      "size": [
+        188,
+        414
+      ],
+      "sha256": "5d176341edfa895e837e0b0b526b7317be9204d4744bb2eb9f4b61b608a2b9a1",
+      "status": "architecture fit candidate"
+    },
+    "hsk01-door-right": {
+      "id": "hsk01-door-right",
+      "archive": "hsk01-hd05-architecture-approved.zip",
+      "file": "sprites/hsk01-door-right-hd.png",
+      "size": [
+        191,
+        414
+      ],
+      "sha256": "5dd0a0475b12da7758da104f4987c3506c4c9a7a3690e26260d02847253ef66f",
+      "status": "architecture fit candidate"
+    },
+    "hsk01-awning": {
+      "id": "hsk01-awning",
+      "archive": "hsk01-hd05-architecture-approved.zip",
+      "file": "sprites/hsk01-awning-hd.png",
+      "size": [
+        531,
+        242
+      ],
+      "sha256": "75499d4d63dbf30e9dfbbcf19def76708526957a63c14f0e45fc7697af4aa193",
+      "status": "architecture fit candidate"
+    },
+    "hsk01-window": {
+      "id": "hsk01-window",
+      "archive": "hsk01-hd05-architecture-approved.zip",
+      "file": "sprites/hsk01-window-hd.png",
+      "size": [
+        313,
+        329
+      ],
+      "sha256": "5e37a8d87eb39110a160c059ab992a001bf744dd62984d06e5515253080f70d9",
+      "status": "static opaque paper window"
+    },
+    "hsk01-shelf": {
+      "id": "hsk01-shelf",
+      "archive": "hsk01-hd06-furniture-approved.zip",
+      "file": "sprites/hsk01-shelf-hd.png",
+      "size": [
+        486,
+        698
+      ],
+      "sha256": "d1df0cc3dc262c8ecb5ce9f024f04823aafffb20f16b09bb94cb19141eab3daf",
+      "status": "shelf occlusion candidate"
+    },
+    "hsk01-desk-b": {
+      "id": "hsk01-desk-b",
+      "archive": "hsk01-hd06-furniture-approved.zip",
+      "file": "sprites/hsk01-desk-b-hd.png",
+      "size": [
+        619,
+        520
+      ],
+      "sha256": "d2a5d9c78d319a49b9bc8268caedc84d70b8572ccd715d10ea5575200f053d90",
+      "status": "rigid furniture; scene fit pending"
+    },
+    "hsk01-chair-b": {
+      "id": "hsk01-chair-b",
+      "archive": "hsk01-hd06-furniture-approved.zip",
+      "file": "sprites/hsk01-chair-b-hd.png",
+      "size": [
+        368,
+        574
+      ],
+      "sha256": "7ade94629d955b19e12cdbff262d4add79460b184bfcc360945c4627a7a63042",
+      "status": "rigid furniture; scene fit pending"
+    },
+    "hsk01-lantern": {
+      "id": "hsk01-lantern",
+      "archive": "hsk01-hd07-approved.zip",
+      "file": "lantern.png",
+      "size": [
+        277,
+        691
+      ],
+      "sha256": "c89cb2193bc37f8f6829e09fdfa5920a733df206210a3c642c87cc83694daf2b",
+      "status": "existing HD07 motion; full scene QA pending"
+    },
+    "hsk01-plant": {
+      "id": "hsk01-plant",
+      "archive": "hsk01-hd07-approved.zip",
+      "file": "plant.png",
+      "size": [
+        433,
+        549
+      ],
+      "sha256": "81fb1e9b6664cced23d0311ae79255aa5ca69254fc61700c1d3de1e2fc825359",
+      "status": "existing HD07 motion; full scene QA pending"
+    },
+    "hsk01-branch": {
+      "id": "hsk01-branch",
+      "archive": "hsk01-hd07-approved.zip",
+      "file": "branch.png",
+      "size": [
+        540,
+        611
+      ],
+      "sha256": "b57777bd81f8b227a244cd5fb67837126eb9aedc423da3caa03cb21a8f811d10",
+      "status": "existing HD07 motion; full scene QA pending"
+    },
+    "hsk01-scroll": {
+      "id": "hsk01-scroll",
+      "archive": "hsk01-hd07-approved.zip",
+      "file": "scroll.png",
+      "size": [
+        329,
+        627
+      ],
+      "sha256": "74ad860f46a698a14b75c56c36f62bb7649775b4352357d67b9e65c56da60ba7",
+      "status": "existing HD07 motion; full scene QA pending"
+    },
+    "hsk01-clock": {
+      "id": "hsk01-clock",
+      "archive": "hsk01-hd07-approved.zip",
+      "file": "clock.png",
+      "size": [
+        413,
+        420
+      ],
+      "sha256": "f5077f261abad7f98de5937610c298b244ec35897e643d89e3dad1bc700c7fca",
+      "status": "existing HD07 motion; full scene QA pending"
+    },
+    "hsk01-easel": {
+      "id": "hsk01-easel",
+      "archive": "hsk01-hd-props-approved.zip",
+      "file": "hsk01-hd-easel-master.png",
+      "size": [
+        270,
+        457
+      ],
+      "sha256": "0da0f7adde0ea2c3288bcee569eae940788b5aedfa3ac2e58958212dba494c3d",
+      "status": "rigid prop or furniture; scene fit pending"
+    },
+    "hsk01-chalkboard": {
+      "id": "hsk01-chalkboard",
+      "archive": "hsk01-hd-props-approved.zip",
+      "file": "hsk01-hd-chalkboard-master.png",
+      "size": [
+        737,
+        368
+      ],
+      "sha256": "505499d07bfa6aed497c9833c7983c39ed27362c0050e2237df8405f6d9034d0",
+      "status": "existing chalk layer; registration QA pending"
+    },
+    "hsk01-teacher-desk": {
+      "id": "hsk01-teacher-desk",
+      "archive": "hsk01-hd-props-approved.zip",
+      "file": "hsk01-hd-teacher-desk-master.png",
+      "size": [
+        610,
+        296
+      ],
+      "sha256": "657c1825db380a36365b0ec7af1ff57213dbe2d954a16bb3c497f89fde2abe52",
+      "status": "HD master empty desk; historical baked version superseded; scene occlusion pending"
+    },
+    "hsk01-noticeboard": {
+      "id": "hsk01-noticeboard",
+      "archive": "hsk01-hd-props-approved.zip",
+      "file": "hsk01-hd-noticeboard-master.png",
+      "size": [
+        426,
+        320
+      ],
+      "sha256": "9a683502128672ea884c05d52471e4ead86ded7afff98a8abf70d8c69ef9789c",
+      "status": "rigid prop or furniture; scene fit pending"
+    },
+    "hsk01-desk-a": {
+      "id": "hsk01-desk-a",
+      "archive": "hsk01-hd-props-approved.zip",
+      "file": "hsk01-hd-desk-a-master.png",
+      "size": [
+        346,
+        365
+      ],
+      "sha256": "8cf98d7e3468520310206dc6e4756856322e0d784d6157053caf980fd5bb0f5d",
+      "status": "rigid prop or furniture; scene fit pending"
+    },
+    "hsk01-chair-a": {
+      "id": "hsk01-chair-a",
+      "archive": "hsk01-hd-props-approved.zip",
+      "file": "hsk01-hd-chair-a-master.png",
+      "size": [
+        247,
+        402
+      ],
+      "sha256": "bb4ea04b047831cd7a6a353a39a9532740a3ad43472b9d40c8892a6513ff92ae",
+      "status": "rigid prop or furniture; scene fit pending"
+    },
+    "hsk01-globe": {
+      "id": "hsk01-globe",
+      "archive": "hsk01-hd-props-approved.zip",
+      "file": "hsk01-hd-globe-master.png",
+      "size": [
+        302,
+        448
+      ],
+      "sha256": "57394db84f40a06356ba4a79ed6b62b0951dddc744f7a35a856f64ec5312f953",
+      "status": "existing limited in-plane rotation"
+    },
+    "hsk01-books": {
+      "id": "hsk01-books",
+      "archive": "hsk01-hd-props-approved.zip",
+      "file": "hsk01-hd-books-master.png",
+      "size": [
+        352,
+        304
+      ],
+      "sha256": "954b94c198b66ef5499dc0e72393a831cb03c26f6ba48671bab84380d11bdea6",
+      "status": "BLOCKED independent hidden covers not authored"
+    },
+    "hsk01-book-open": {
+      "id": "hsk01-book-open",
+      "archive": "hsk01-hd-props-approved.zip",
+      "file": "hsk01-hd-book-open-master.png",
+      "size": [
+        417,
+        247
+      ],
+      "sha256": "4621fa0b55ddf57bc054beb7135d6bea44d8c64581055dcdc06d27edf5b09bdd",
+      "status": "existing page projection; true page turn pending"
+    },
+    "hsk01-notebook": {
+      "id": "hsk01-notebook",
+      "archive": "hsk01-hd-props-approved.zip",
+      "file": "hsk01-hd-notebook-master.png",
+      "size": [
+        254,
+        324
+      ],
+      "sha256": "55d6b6c6ca25622279a3d1e9b5032dc32526feb83e577a62fae8140e60a8b7bd",
+      "status": "rigid prop or furniture; scene fit pending"
+    },
+    "hsk01-pencils": {
+      "id": "hsk01-pencils",
+      "archive": "basket-pencil-repair-approved.zip",
+      "file": "pencils-straight-candidate.png",
+      "size": [
+        312,
+        905
+      ],
+      "sha256": "fcb84bd25e08347ec7b889d2686e70ad21a3076aecae667b51c239bb01dff94a",
+      "status": "straight-shaft repair approved; static prop"
+    },
+    "hsk01-backpack": {
+      "id": "hsk01-backpack",
+      "archive": "hsk01-hd-props-approved.zip",
+      "file": "hsk01-hd-backpack-master.png",
+      "size": [
+        357,
+        396
+      ],
+      "sha256": "b06a86ff0ac7620ae6b6efe7bbaf68a7d61ab11c21b32d273d3cda1f62a7cb4b",
+      "status": "BLOCKED concealed flap/body not authored"
+    },
+    "hsk01-ink": {
+      "id": "hsk01-ink",
+      "archive": "hsk01-hd-props-approved.zip",
+      "file": "hsk01-hd-ink-master.png",
+      "size": [
+        345,
+        289
+      ],
+      "sha256": "dfb596fbb61bede47b06dc2c0bafa741fa464561e9c7930320b4b1e0e2ab8d03",
+      "status": "BLOCKED concealed lid/interior not authored"
+    },
+    "hsk01-scrolls": {
+      "id": "hsk01-scrolls",
+      "archive": "hsk01-hd-props-approved.zip",
+      "file": "hsk01-hd-scrolls-master.png",
+      "size": [
+        374,
+        288
+      ],
+      "sha256": "0b30c28593ffa38577db271cf0fe50e5d71accc9f6ab11d3b8ce63743da1bce2",
+      "status": "BLOCKED concealed scroll/brush geometry not authored"
+    },
+    "roof-001": {
+      "id": "roof-001",
+      "archive": "paperwood-restored-01-02.zip",
+      "file": "paperwood-restored-01-02/roof-001.png",
+      "size": [
+        1358,
+        233
+      ],
+      "sha256": "d4f1b5faea2a99e105fddeed080508e27fc355abcdc7660ec5bfa0cb73751994",
+      "status": "rigid shared asset; restored approved master"
+    },
+    "doorframe-001": {
+      "id": "doorframe-001",
+      "archive": "paperwood-restored-01-02.zip",
+      "file": "paperwood-restored-01-02/doorframe-001.png",
+      "size": [
+        366,
+        412
+      ],
+      "sha256": "69d377b696e29a7dfefe25e80995d07a87f34bcf66d36dedb294220d2506c64f",
+      "status": "rigid shared asset; restored approved master"
+    },
+    "window-001": {
+      "id": "window-001",
+      "archive": "paperwood-restored-01-02.zip",
+      "file": "paperwood-restored-01-02/window-001.png",
+      "size": [
+        467,
+        319
+      ],
+      "sha256": "c52805c871ef49001160058a7082b01846e5587b6f49caa23c0709f9d0fb278f",
+      "status": "rigid shared asset; restored approved master"
+    },
+    "table-001": {
+      "id": "table-001",
+      "archive": "paperwood-restored-01-02.zip",
+      "file": "paperwood-restored-01-02/table-001.png",
+      "size": [
+        490,
+        275
+      ],
+      "sha256": "feafaf3a878d29574929f5d1088b22072fa3d7d7bf31273730cbbb93d390b078",
+      "status": "rigid shared asset; restored approved master"
+    },
+    "chair-001": {
+      "id": "chair-001",
+      "archive": "paperwood-restored-01-02.zip",
+      "file": "paperwood-restored-01-02/chair-001.png",
+      "size": [
+        206,
+        309
+      ],
+      "sha256": "f08f02195993778a7001f0b2f56170b62401dc8c9501c97600e3cd7c10c00266",
+      "status": "rigid shared asset; restored approved master"
+    },
+    "shelf-001": {
+      "id": "shelf-001",
+      "archive": "paperwood-restored-01-02.zip",
+      "file": "paperwood-restored-01-02/shelf-001.png",
+      "size": [
+        379,
+        404
+      ],
+      "sha256": "c3a1500d826ad9a75ff72875735dbdd6522259258e021a23f0a3fc1331301b4e",
+      "status": "rigid shared asset; restored approved master"
+    },
+    "wall-001": {
+      "id": "wall-001",
+      "archive": "batch-03-approved-master.zip",
+      "file": "wall-001.png",
+      "size": [
+        696,
+        447
+      ],
+      "sha256": "6a58b1c7c39da3f240b845ba12b63262d05d4fa8f85510c9a3849f3fc7e33d5e",
+      "status": "rigid shared asset"
+    },
+    "floor-001": {
+      "id": "floor-001",
+      "archive": "batch-03-approved-master.zip",
+      "file": "floor-001.png",
+      "size": [
+        669,
+        397
+      ],
+      "sha256": "d78d54b3f535711f8c036cdb14438bf5ca53c00fd95da2b9d0862ea2f8c5a4d8",
+      "status": "rigid shared asset"
+    }
+  },
+  "archives": {
+    "hsk01-hd05-architecture-approved.zip": {
+      "path": "/mnt/data/rig05-ref/hsk01-hd05-architecture-approved.zip",
+      "sha256": "19eff3653fe701f06f534960c58399541e2d6c7d822de17b88091cce909a16f2"
+    },
+    "hsk01-hd06-furniture-approved.zip": {
+      "path": "/mnt/data/rig05-ref/hsk01-hd06-furniture-approved.zip",
+      "sha256": "e3e45ec5c49350dfc016eac65289e42ff5b34e1e661144cc3c9a41b83ab9b63b"
+    },
+    "hsk01-hd-props-approved.zip": {
+      "path": "/mnt/data/rig05-ref/hsk01-hd-props-approved.zip",
+      "sha256": "b67e8de6fc8d957791cf3b82ede104bf7184486f0a0a42ab934c3257e6d0c305"
+    },
+    "hsk01-approved-master.zip": {
+      "path": "/mnt/data/rig05-ref/hsk01-approved-master.zip",
+      "sha256": "cca26a93f4c262983ee6ea308cf714c0e5769d64eae12ba5fd3441da8f4544bb"
+    },
+    "hsk01-hd07-approved.zip": {
+      "path": "/mnt/data/rig05-ref/hsk01-hd07-approved.zip",
+      "sha256": "b98e035fa407c343fb4dbc9b33a154fbccf86d73975b4ad33989367b1c2a271f"
+    },
+    "hsk01-hd08-approved.zip": {
+      "path": "/mnt/data/rig05-ref/hsk01-hd08-approved.zip",
+      "sha256": "4b143f0bf3584eb39b62a978dbdfada2d8db7b36ae02f1f796d259f4a74900cf"
+    },
+    "hsk01-hd04-hands-approved.zip": {
+      "path": "/mnt/data/rig05-ref/hsk01-hd04-hands-approved.zip",
+      "sha256": "076d08ac58a2b71be6a9a85dc7412d3e4916a77f3baf629f8a2e1b129ee760f8"
+    },
+    "hsk01-hd04-heads-approved.zip": {
+      "path": "/mnt/data/rig05-ref/hsk01-hd04-heads-approved.zip",
+      "sha256": "e32898e77ddca8ba0a840124f5e8ddc4d22ea7b6a78bfbdc68b1b68b28e42807"
+    },
+    "furniture-retrofit-candidate-02.zip": {
+      "path": "/mnt/data/rig05-ref/furniture-retrofit-candidate-02.zip",
+      "sha256": "9acdb71784fa1665a19d540eea78b2780d23463d1539294237f00498b2ff3022"
+    },
+    "hsk01-hd-characters-approved.zip": {
+      "path": "/mnt/data/npc-rig-batch-ref/hsk01-hd-characters-approved.zip",
+      "sha256": "464d7dff166d1faec9056c99960e4ef85c09b6e78b22b2ec3fe4f32a1369b184"
+    },
+    "hsk01-hd03-ai-approved.zip": {
+      "path": "/mnt/data/npc-rig-batch-ref/hsk01-hd03-ai-approved.zip",
+      "sha256": "cd1e09ba063860fbb09919d7ecd628ce2c1c102ad2962d54edaf6fcb5e40a649"
+    },
+    "hsk01-cat-activities-approved.zip": {
+      "path": "/mnt/data/cat-ref/hsk01-cat-activities-approved.zip",
+      "sha256": "decf183a5b84f7649966cdf600dc0ef42186cbdef53e3e500e6fce263d090adc"
+    },
+    "paperwood-restored-01-02.zip": {
+      "path": "/mnt/data/hd09-sources/paperwood-restored-01-02.zip",
+      "sha256": "f74f3a7fa9fc13d93e96a2c283c1598b89d227ef98bb11bf05477a37d75fb3b0"
+    },
+    "batch-03-approved-master.zip": {
+      "path": "/mnt/data/hd09-sources/batch-03-approved-master.zip",
+      "sha256": "2f0dbc9feee37ebe4474d002dd1383a15970f1bcecd0de394831bac2ef0e448e"
+    },
+    "basket-pencil-repair-approved.zip": {
+      "path": "/mnt/data/rig05-ref/basket-pencil-repair-approved.zip",
+      "sha256": "36f006f1999b50d164aaed6a22dc6d1a7acac54429265e69d1bd632dbb0cedcf"
+    }
+  },
+  "layers": {
+    "sign-fixed": {
+      "size": [
+        552,
+        326
+      ],
+      "sha256": "abf4404caa8f678968405761bbe75b2a4cdf33b920e1dd8005519b7cf45bf901"
+    },
+    "sign-hanging": {
+      "size": [
+        552,
+        326
+      ],
+      "sha256": "559fa3cc37e2f0a72b363cfa21c5f8b95c73c82cc3dfaa0b8d54d87be21738d2"
+    },
+    "awning-central-valance": {
+      "size": [
+        531,
+        242
+      ],
+      "sha256": "7d214763b74d59740226bb983e807d422052d2ae58c67884b5585be21934e673"
+    },
+    "awning-fixed": {
+      "size": [
+        531,
+        242
+      ],
+      "sha256": "5bfd66a9cdfd21b0ec9a9ec7c2257764411942b64c62e86a2777ab393a34f1d4"
+    },
+    "frame": {
+      "size": [
+        628,
+        519
+      ],
+      "sha256": "98379cd658c6b66471c8a2a24e57325ea025dcd52b665382ffdf23d370223ac5"
+    },
+    "door-left": {
+      "size": [
+        188,
+        414
+      ],
+      "sha256": "5d176341edfa895e837e0b0b526b7317be9204d4744bb2eb9f4b61b608a2b9a1"
+    },
+    "door-right": {
+      "size": [
+        191,
+        414
+      ],
+      "sha256": "5dd0a0475b12da7758da104f4987c3506c4c9a7a3690e26260d02847253ef66f"
+    },
+    "window": {
+      "size": [
+        313,
+        329
+      ],
+      "sha256": "5e37a8d87eb39110a160c059ab992a001bf744dd62984d06e5515253080f70d9"
+    },
+    "door-left-trim": {
+      "size": [
+        180,
+        406
+      ],
+      "sha256": "67309d4bed37e20df75ca9ab35cc28c11a44a964fb3ff2fef7ace02d32315106",
+      "sourceBounds": [
+        4,
+        4,
+        184,
+        410
+      ]
+    },
+    "door-right-trim": {
+      "size": [
+        183,
+        406
+      ],
+      "sha256": "c13d281ef3574868c589e6f34b4976e1499f518161d1b082922f518d329ee2b3",
+      "sourceBounds": [
+        4,
+        4,
+        187,
+        410
+      ]
+    },
+    "jamb-left": {
+      "size": [
+        628,
+        519
+      ],
+      "sha256": "b4d2f38914f11b0c1f1473adbafa4fd1cead7050e076f7c4a86890d404b51f98",
+      "inferredGeometry": true
+    },
+    "jamb-right": {
+      "size": [
+        628,
+        519
+      ],
+      "sha256": "bb787e77aca783b5e9902990ace61fb43f9152d1823786ef10155f57cdf0342c",
+      "inferredGeometry": true
+    },
+    "shelf-1-front-edge": {
+      "size": [
+        486,
+        698
+      ],
+      "sha256": "724108736f4cea8bb0e501232026a647fba0eec6e1a94c54c3ff78ff9a24ed8b"
+    },
+    "shelf-2-front-edge": {
+      "size": [
+        486,
+        698
+      ],
+      "sha256": "73ea43689640440fca3f7e89ad664f726250de121fa47929091e115a983b0749"
+    },
+    "shelf-3-front-edge": {
+      "size": [
+        486,
+        698
+      ],
+      "sha256": "59e9d338658d90b83608b53a00b69f3bfee622041e865ef4c58434ddb12037ea"
+    },
+    "shelf": {
+      "size": [
+        486,
+        698
+      ],
+      "sha256": "d1df0cc3dc262c8ecb5ce9f024f04823aafffb20f16b09bb94cb19141eab3daf"
+    },
+    "shelf-body": {
+      "size": [
+        486,
+        698
+      ],
+      "sha256": "809be091a3cd21260abaae41273132c67e84844dbb4eecf1f584efa45e6f499b"
+    },
+    "books": {
+      "size": [
+        352,
+        304
+      ],
+      "sha256": "954b94c198b66ef5499dc0e72393a831cb03c26f6ba48671bab84380d11bdea6"
+    },
+    "book-open": {
+      "size": [
+        417,
+        247
+      ],
+      "sha256": "4621fa0b55ddf57bc054beb7135d6bea44d8c64581055dcdc06d27edf5b09bdd"
+    },
+    "plant": {
+      "size": [
+        433,
+        549
+      ],
+      "sha256": "81fb1e9b6664cced23d0311ae79255aa5ca69254fc61700c1d3de1e2fc825359"
+    },
+    "npc-teacher": {
+      "size": [
+        296,
+        799
+      ],
+      "sha256": "afb03c04b3d0d2d658ee73fbf43c6f0449d01abda7c43270a9a1312c622df091"
+    },
+    "npc-boy": {
+      "size": [
+        272,
+        788
+      ],
+      "sha256": "0a5358d4dad94c141b5f221d1be70d710e5be3cb92c40109cb09aeae01cf9a44"
+    },
+    "npc-girl": {
+      "size": [
+        226,
+        558
+      ],
+      "sha256": "3d19cce152671173803df244c62d8afe36080457464031e1fa11593e77ac50a3"
+    },
+    "npc-ai": {
+      "size": [
+        435,
+        1017
+      ],
+      "sha256": "72229e67abb26c3b5ac57a26ddb19884d9ca830bb4babd064f03e921087e5926"
+    }
+  },
+  "limits": [
+    "Static audit uses archived representative images, not current full live catalog.",
+    "Door projection only: front faces, no side/back thickness; jamb fit is inferred; source master unchanged.",
+    "Sign and valance local projection only, hidden geometry not authored.",
+    "Shelf uses visible front-edge overlays, not new approved full hidden surfaces.",
+    "Full-body skeletal joints, character transitions, live site/device QA remain pending.",
+    "Door leaves use cosine front-face projection; true thickness/back-face and physical hinge collision not implemented. Thin door seam remains; inferred jamb reveal is a candidate.",
+    "Sign local vertical projection (max 3.5%), not a free-swing simulation. Central awning scallops deform only (max 6%); fixed supports unchanged.",
+    "Teacher desk HD master is empty; historical baked reference superseded; fit/occlusion not certified.",
+    "Shelf book lift is technical layer test, not autonomous gameplay. No integrated export/inspector parity claimed for these four new candidate clips.",
+    "DNS and direct web access blocked; no public candidate integration."
+  ],
+  "qa": {
+    "archiveAndMotion": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "staticDecoded": 52,
+        "motion": {
+          "door": {
+            "frames": 17,
+            "changed": 16,
+            "reset": true
+          },
+          "sign": {
+            "frames": 17,
+            "changed": 16,
+            "reset": true
+          },
+          "awning": {
+            "frames": 17,
+            "changed": 16,
+            "reset": true
+          },
+          "shelf": {
+            "frames": 17,
+            "changed": 16,
+            "reset": true
+          }
+        },
+        "reducedMotion": true,
+        "errors": [],
+        "overflow": false
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 3,
+        "staticDecoded": 52,
+        "motion": {
+          "door": {
+            "frames": 17,
+            "changed": 16,
+            "reset": true
+          },
+          "sign": {
+            "frames": 17,
+            "changed": 16,
+            "reset": true
+          },
+          "awning": {
+            "frames": 17,
+            "changed": 16,
+            "reset": true
+          },
+          "shelf": {
+            "frames": 17,
+            "changed": 16,
+            "reset": true
+          }
+        },
+        "reducedMotion": true,
+        "errors": [],
+        "overflow": false
+      }
+    ],
+    "approvedNPCAdapterRegression": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "mergeIdempotent": true,
+        "oldActionsRetained": true,
+        "characters": [
+          {
+            "id": "hsk01-teacher",
+            "frames": 6,
+            "changed": 6,
+            "fixedLowerBody": true,
+            "reset": true
+          },
+          {
+            "id": "hsk01-boy",
+            "frames": 6,
+            "changed": 6,
+            "fixedLowerBody": true,
+            "reset": true
+          },
+          {
+            "id": "hsk01-girl",
+            "frames": 6,
+            "changed": 6,
+            "fixedLowerBody": true,
+            "reset": true
+          },
+          {
+            "id": "hsk01-ai",
+            "frames": 6,
+            "changed": 6,
+            "fixedLowerBody": true,
+            "reset": true
+          }
+        ],
+        "errors": [],
+        "overflow": false
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 3,
+        "mergeIdempotent": true,
+        "oldActionsRetained": true,
+        "characters": [
+          {
+            "id": "hsk01-teacher",
+            "frames": 6,
+            "changed": 6,
+            "fixedLowerBody": true,
+            "reset": true
+          },
+          {
+            "id": "hsk01-boy",
+            "frames": 6,
+            "changed": 6,
+            "fixedLowerBody": true,
+            "reset": true
+          },
+          {
+            "id": "hsk01-girl",
+            "frames": 6,
+            "changed": 6,
+            "fixedLowerBody": true,
+            "reset": true
+          },
+          {
+            "id": "hsk01-ai",
+            "frames": 6,
+            "changed": 6,
+            "fixedLowerBody": true,
+            "reset": true
+          }
+        ],
+        "errors": [],
+        "overflow": false
+      }
+    ],
+    "scope": "isolated Chromium, exact source-derived fixture and separate approved NPC adapter fixture; not integrated live catalog",
+    "counts": {
+      "archiveRenders": 104,
+      "architectureShelfFrames": 136,
+      "npcRegressionFrames": 48
+    }
+  },
+  "runtimeSha256": "8d55f6a4bcfb3cef2d4421302af91e6bca75da8c9752f1911021944ce83c6d26",
+  "candidateArchiveSha256": "12b347aedc4e76c4a1349ebfda0f6d39307f69860b3ee5799368bc6694e35c98",
+  "integrationCommit": "5553a39a28e4a772a7aad53d7ce5e61436076d71",
+  "publicParts": [
+    {
+      "kind": "door",
+      "owner": "hsk01-frame",
+      "size": [
+        628,
+        519
+      ],
+      "min": 0,
+      "max": 78,
+      "step": 1,
+      "refs": [
+        "hsk01-door-left",
+        "hsk01-door-right"
+      ],
+      "parts": [
+        {
+          "file": "rig05-frame.png",
+          "name": "Khung cố định",
+          "w": 600,
+          "h": 496,
+          "nativeSize": [
+            628,
+            519
+          ],
+          "previewOnly": true,
+          "rig05Key": "frame",
+          "previewSha256": "46e5e2955ccfe2c065c5af4a654ecdb6a2295cb467ca6d45056648bbd78286a3"
+        },
+        {
+          "file": "rig05-door-left-trim.png",
+          "name": "Cánh trái đăng ký",
+          "w": 180,
+          "h": 406,
+          "nativeSize": [
+            180,
+            406
+          ],
+          "previewOnly": true,
+          "rig05Key": "door-left-trim",
+          "previewSha256": "1a1d5142e5fd99dc8cb9e1dcb17a930f44a93b73b3ab9ac7e4faa9f87c2d6325"
+        },
+        {
+          "file": "rig05-door-right-trim.png",
+          "name": "Cánh phải đăng ký",
+          "w": 183,
+          "h": 406,
+          "nativeSize": [
+            183,
+            406
+          ],
+          "previewOnly": true,
+          "rig05Key": "door-right-trim",
+          "previewSha256": "87a648312b9913ca71f9a93016eade7baca294e22832a4d7b0c9ae453f3be507"
+        },
+        {
+          "file": "rig05-jamb-left.png",
+          "name": "Nẹp trái suy dựng",
+          "w": 600,
+          "h": 496,
+          "nativeSize": [
+            628,
+            519
+          ],
+          "previewOnly": true,
+          "rig05Key": "jamb-left",
+          "previewSha256": "7a12996c1d444bb105680b1ba0d35845979ec59b433b3bc69c32495dcd1b5f82"
+        },
+        {
+          "file": "rig05-jamb-right.png",
+          "name": "Nẹp phải suy dựng",
+          "w": 600,
+          "h": 496,
+          "nativeSize": [
+            628,
+            519
+          ],
+          "previewOnly": true,
+          "rig05Key": "jamb-right",
+          "previewSha256": "be52d2e60b08c70fa989c8bb87aa5f54918a1b27f5116a2edd7dc0c67e8f8080"
+        }
+      ]
+    },
+    {
+      "kind": "sign",
+      "owner": "hsk01-sign",
+      "size": [
+        552,
+        326
+      ],
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "refs": [],
+      "parts": [
+        {
+          "file": "rig05-sign-fixed.png",
+          "name": "Thanh treo cố định",
+          "w": 552,
+          "h": 326,
+          "nativeSize": [
+            552,
+            326
+          ],
+          "previewOnly": true,
+          "rig05Key": "sign-fixed",
+          "previewSha256": "89ac7469216b6b241f35a6003ec7bf6e51691889786245a225a75810424e3f4a"
+        },
+        {
+          "file": "rig05-sign-hanging.png",
+          "name": "Bảng treo",
+          "w": 552,
+          "h": 326,
+          "nativeSize": [
+            552,
+            326
+          ],
+          "previewOnly": true,
+          "rig05Key": "sign-hanging",
+          "previewSha256": "36bed62c52eaa6880085fc51db6006fbf5540379fd0403a65d0f638071727e5d"
+        }
+      ]
+    },
+    {
+      "kind": "awning",
+      "owner": "hsk01-awning",
+      "size": [
+        531,
+        242
+      ],
+      "min": -1,
+      "max": 1,
+      "step": 0.01,
+      "refs": [],
+      "parts": [
+        {
+          "file": "rig05-awning-fixed.png",
+          "name": "Khung và mép cố định",
+          "w": 531,
+          "h": 242,
+          "nativeSize": [
+            531,
+            242
+          ],
+          "previewOnly": true,
+          "rig05Key": "awning-fixed",
+          "previewSha256": "b885e0efee4dbb43ae812d6f9097b78f20a6370d1b6211bfd104315ce0c12c75"
+        },
+        {
+          "file": "rig05-awning-central-valance.png",
+          "name": "Vạt vải giữa",
+          "w": 531,
+          "h": 242,
+          "nativeSize": [
+            531,
+            242
+          ],
+          "previewOnly": true,
+          "rig05Key": "awning-central-valance",
+          "previewSha256": "f3d92c65f5be679b00afe47c082e70951f5f5b117765c08af28124ff2b6d0315"
+        }
+      ]
+    },
+    {
+      "kind": "shelf",
+      "owner": "hsk01-shelf",
+      "size": [
+        486,
+        698
+      ],
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "refs": [
+        "hsk01-books",
+        "hsk01-plant",
+        "hsk01-book-open"
+      ],
+      "parts": [
+        {
+          "file": "rig05-shelf-body.png",
+          "name": "Thân kệ",
+          "w": 418,
+          "h": 600,
+          "nativeSize": [
+            486,
+            698
+          ],
+          "previewOnly": true,
+          "rig05Key": "shelf-body",
+          "previewSha256": "51dea6781af1b956ca7cb4ddd102be298f25a7d3ba09450f341d49c3ff5691b9"
+        },
+        {
+          "file": "rig05-books.png",
+          "name": "Sách tham chiếu",
+          "w": 352,
+          "h": 304,
+          "nativeSize": [
+            352,
+            304
+          ],
+          "previewOnly": true,
+          "rig05Key": "books",
+          "previewSha256": "b177e2e23a43ddc124a7108e1403a146cb2a863164bf06e615742b70d28cfd6a"
+        },
+        {
+          "file": "rig05-plant.png",
+          "name": "Cây tham chiếu",
+          "w": 433,
+          "h": 549,
+          "nativeSize": [
+            433,
+            549
+          ],
+          "previewOnly": true,
+          "rig05Key": "plant",
+          "previewSha256": "5f99c50c101603b645dd29491f0ddbe37948c22542e98327b185779ddcece25d"
+        },
+        {
+          "file": "rig05-book-open.png",
+          "name": "Sách mở tham chiếu",
+          "w": 417,
+          "h": 247,
+          "nativeSize": [
+            417,
+            247
+          ],
+          "previewOnly": true,
+          "rig05Key": "book-open",
+          "previewSha256": "a630163f89f4dbaeb2b2bc5a8e4c029201ca41e5a0525a6384a0a441bad9d2c9"
+        },
+        {
+          "file": "rig05-shelf-1-front-edge.png",
+          "name": "Mép trước tầng 1",
+          "w": 418,
+          "h": 600,
+          "nativeSize": [
+            486,
+            698
+          ],
+          "previewOnly": true,
+          "rig05Key": "shelf-1-front-edge",
+          "previewSha256": "76df4f08a492eda611ec9bf0eead9652cf875af06fa2ac0b595aa1a347879f80"
+        },
+        {
+          "file": "rig05-shelf-2-front-edge.png",
+          "name": "Mép trước tầng 2",
+          "w": 418,
+          "h": 600,
+          "nativeSize": [
+            486,
+            698
+          ],
+          "previewOnly": true,
+          "rig05Key": "shelf-2-front-edge",
+          "previewSha256": "e934220382450a62a16d59a3a153defda6c63c82759f697c2e9c7059dbf329e7"
+        },
+        {
+          "file": "rig05-shelf-3-front-edge.png",
+          "name": "Mép trước tầng 3",
+          "w": 418,
+          "h": 600,
+          "nativeSize": [
+            486,
+            698
+          ],
+          "previewOnly": true,
+          "rig05Key": "shelf-3-front-edge",
+          "previewSha256": "7a4a92895b1d6fef149d9070169bc09e6f02e604cd8d8231d58cd69d9f822b60"
+        }
+      ]
+    }
+  ],
+  "releaseQa": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "frames": 24,
+      "merge": {
+        "idempotent": true,
+        "old": true,
+        "unique": true,
+        "sources": true
+      },
+      "reset": true,
+      "reducedMotion": true,
+      "noOverflow": true,
+      "errors": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 3,
+      "frames": 24,
+      "merge": {
+        "idempotent": true,
+        "old": true,
+        "unique": true,
+        "sources": true
+      },
+      "reset": true,
+      "reducedMotion": true,
+      "noOverflow": true,
+      "errors": []
+    }
+  ],
+  "releaseQaScope": "isolated adapter fixture, not full website or physical device",
+  "live": "DNS blocked",
+  "releaseFiles": {
+    "rig05-data-sign.js": "f2001b32928a6545b65ff11c6676480d791e59bd4d1fd0d378b774ef58f0916f",
+    "rig05-data-door.js": "a17b5dca2df24698a998788067586ff4a4651b13c8bd16c43c3e52b3faa0712e",
+    "rig05-data-shelf.js": "156d076d1c3e749e4c8071d4eb077db4cff3a1e47996e2f2fadb9bf157d8cfea",
+    "rig05-data-awning.js": "3728f218e365473233da31df1fe46614e7209a58b7fb81c1541e1e62f23a64c6",
+    "rig05-runtime.js": "8d55f6a4bcfb3cef2d4421302af91e6bca75da8c9752f1911021944ce83c6d26",
+    "rig05-release.js": "5e4f0e6aa82cbe94db9cebae653efbadd96a4fa792b818b9365f1b940370f445",
+    "prepare-release.py": "0b3205a4f488f33b0e1130341d3644d29f9d1df5bf36f3ff053b030e3b1ce18e",
+    "test-release.py": "3e18baef16e18ed47b5d2dfbb68a485110bd24cfd56ef486ce59fa8c59a5c68e",
+    "release-qa.json": "f4be923ae3d78d07f9518688ccbcf3f8f9b66590ee6dc5fc2e263dea081d7d6f",
+    "release-sign-390.png": "ea7de601f8995846540a8516a91733d3bc99698717ca0779fd226c8bf4e982bc",
+    "release-sign-1440.png": "521db2a68a3c37cc50db8c990b45a26fb682b6ab21f7f2fb22a73f3b45da9ba4",
+    "release-awning-390.png": "d29efda1d6b03ae877f86cd69c5022216c23c0bbbe74547f230788c95bc2053f",
+    "release-door-1440.png": "a4abb953af5a3ed5942b1ced612dd00d3dc783d39cfaa998f8441a4d3debdee4",
+    "release-shelf-390.png": "2ae9293b144e3422d3b342b7806a5fa3388e798670dc40c8779604a9b9f5bcce",
+    "release-door-390.png": "e4064270b5038f04bdab763e0cab136df97b855d0033acb10915afd446c232ee",
+    "release-shelf-1440.png": "1397662fa6d44dbb4b32dff724212d38e820100faf256d003b11df9e16f3d135",
+    "release-awning-1440.png": "89d90648d8737724bb117ff685b81de4de66b7034a81dff4ddec01d06290ab3a"
+  },
+  "approvedArchive": {
+    "path": "/Paperwood/hsk01-rig-final-05-approved.zip",
+    "sha256": "b6271db6b236de31ef2888168d1cd609aa75bb4b8d2accd795ad261216ddef68",
+    "readback": "exact SHA256, ZIP CRC, 17 release file hashes and embedded candidate archive verified"
+  }
+}
