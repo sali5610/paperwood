@@ -37,6 +37,35 @@ try{
    return {status:document.querySelector('#status')?.textContent,assets,duplicates:Object.entries(counts).filter(x=>x[1]>1),scriptUrls:[...document.scripts].filter(s=>s.src).map(s=>new URL(s.src).pathname),overflow:document.documentElement.scrollWidth>innerWidth};
   });
   await page.screenshot({path:'spatial-audit-output/catalog-'+viewport.width+'.png'});
+  // SP04 isolated public preview uses the existing Asset Lab URL and lazy frame.
+  const cooking=page.locator('#pw-sp04-cooking');
+  if(await cooking.locator('iframe').count())throw Error('SP04 must lazy-load');
+  await cooking.locator(':scope > summary').click();
+  await page.emulateMedia({reducedMotion:'reduce'});
+  const frame=cooking.frameLocator('iframe');
+  await frame.locator('body[data-ready="1"]').waitFor({timeout:30000});
+  const canvas=frame.locator('#scene');
+  const initial=await canvas.evaluate(c=>c.toDataURL());
+  if(!await frame.locator('#next').isDisabled())throw Error('SP04 premature stir');
+  for(const id of ['carrot','greens','mushroom'])await frame.locator('[data-add="'+id+'"]').click();
+  if(await frame.locator('#counter').textContent()!=='Nạp 3/3')throw Error('SP04 load counter');
+  await frame.locator('#next').click();
+  for(const id of ['mushroom','carrot','greens'])await frame.locator('[data-add="'+id+'"]').click();
+  if(await frame.locator('#counter').textContent()!=='Bày món 3/3'||!await frame.locator('#next').isDisabled())throw Error('SP04 serve completion');
+  const final=await canvas.evaluate(c=>c.toDataURL());
+  const cookDownload=page.waitForEvent('download');await frame.locator('#export').click();
+  const cookFile=await cookDownload;
+  if(!(await readFile(await cookFile.path())).equals(Buffer.from(final.split(',')[1],'base64')))throw Error('SP04 PNG parity');
+  await frame.locator('#undo').click();
+  if(await frame.locator('#counter').textContent()!=='Bày món 2/3')throw Error('SP04 undo');
+  await frame.locator('#reset').click();
+  if(await canvas.evaluate(c=>c.toDataURL())!==initial)throw Error('SP04 reset parity');
+  if(await frame.locator('html').evaluate(e=>e.scrollWidth>e.ownerDocument.defaultView.innerWidth))throw Error('SP04 frame overflow');
+  await page.screenshot({path:'spatial-audit-output/sp04-'+viewport.width+'.png'});
+  report.sp04={load:true,stir:true,serve:true,undo:true,reset:true,png:true};
+  console.log('SP04 COOKING CHECKS',JSON.stringify({viewport,...report.sp04}));
+  await cooking.locator(':scope > summary').click();
+  await page.emulateMedia({reducedMotion:'no-preference'});
   // SP07 scene integration: exercise the existing approved scene renderer in the actual Asset Lab.
   const sp=page.locator('#pw-sp05');
   await sp.locator(':scope > summary').click();
