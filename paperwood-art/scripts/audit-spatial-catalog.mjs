@@ -37,6 +37,40 @@ try{
    return {status:document.querySelector('#status')?.textContent,assets,duplicates:Object.entries(counts).filter(x=>x[1]>1),scriptUrls:[...document.scripts].filter(s=>s.src).map(s=>new URL(s.src).pathname),overflow:document.documentElement.scrollWidth>innerWidth};
   });
   await page.screenshot({path:'spatial-audit-output/catalog-'+viewport.width+'.png'});
+  // SP07 scene integration: exercise the existing approved scene renderer in the actual Asset Lab.
+  const sp=page.locator('#pw-sp05');
+  await sp.locator(':scope > summary').click();
+  await page.waitForFunction(()=>document.querySelector('#pw-sp05')?.dataset.ready==='1'||document.querySelector('.sp05-status')?.textContent.includes('Không tải được'),{},{timeout:120000});
+  if(await sp.getAttribute('data-ready')!=='1')throw Error(await sp.locator('.sp05-status').textContent());
+  const cards=sp.locator('.sp05-card');
+  const count=await cards.count();
+  if(count!==7)throw Error('SP05 scene count: '+count);
+  const sceneChecks=[];
+  for(let i=0;i<count;i++){
+    const card=cards.nth(i);
+    const state=await card.evaluate(el=>{
+      const canvas=el.querySelector('canvas'),boxes=[...el.querySelectorAll('details input[type=checkbox]')];
+      const before=canvas.toDataURL('image/png');
+      const change=b=>{b.checked=!b.checked;b.dispatchEvent(new Event('change',{bubbles:true}));};
+      let changed=0,restoreFailures=0;
+      // Test every layer against the same neutral frame. Fully occluded layers may not change pixels.
+      for(const b of boxes){change(b);if(canvas.toDataURL('image/png')!==before)changed++;change(b);if(canvas.toDataURL('image/png')!==before)restoreFailures++;}
+      return {title:el.querySelector('h2').textContent,layers:boxes.length,changed,restoreFailures,expected:before};
+    });
+    const downloadPromise=page.waitForEvent('download');
+    await card.getByRole('button',{name:'Export PNG',exact:true}).click();
+    const download=await downloadPromise;
+    const bytes=await readFile(await download.path());
+    const exportParity=bytes.equals(Buffer.from(state.expected.split(',')[1],'base64'));
+    delete state.expected;
+    sceneChecks.push({...state,exportParity});
+    if(!state.layers||!state.changed||state.restoreFailures||!exportParity)throw Error('SP05 scene regression: '+JSON.stringify(sceneChecks.at(-1)));
+  }
+  await page.screenshot({path:'spatial-audit-output/sp05-'+viewport.width+'.png'});
+  report.sceneChecks=sceneChecks;
+  report.overflow=report.overflow||await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth);
+  console.log('SP07 SCENE CHECKS',JSON.stringify({viewport,sceneChecks}));
+
   report.viewport=viewport;report.errors=errors;report.failures=failures;
   await writeFile('spatial-audit-output/catalog-'+viewport.width+'.json',JSON.stringify(report,null,2));
   console.log('SPATIAL AUDIT',JSON.stringify({viewport,groups:report.assets.length,parts:report.assets.reduce((n,x)=>n+x.parts.length,0),duplicates:report.duplicates,errors,failures,overflow:report.overflow,status:report.status}));

@@ -2,6 +2,7 @@ name: Paperwood spatial catalog audit
 on:
   push:
     paths:
+      - 'docs/assets/**'
       - 'paperwood-art/scripts/audit-spatial-catalog.mjs'
       - '.github/workflows/spatial-catalog-audit.yml'
   workflow_dispatch:
