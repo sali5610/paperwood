@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric 2D paper-cut artwork, assets, scenes, raster rigs, educational illustrations and Asset Lab for Li, Hẻm Hanzi and future apps.
 metadata:
-  version: "2.8.1"
+  version: "2.8.2"
   status: pilot
 ---
 
@@ -12,6 +12,8 @@ metadata:
 1. Read [AGENTS.md](../AGENTS.md) first for ownership, batch execution, approval and release policy. Read only the relevant current [WORK_STATUS.md](../WORK_STATUS.md) section and module(s) below. Preserve current scope, approved IDs, source bytes, and pending/blocked status.
 2. For any new art session, load [MASTER_REFERENCES.md](MASTER_REFERENCES.md) and [ART_DIRECTION.md](ART_DIRECTION.md); retrieve and inspect actual private Batch 05 archive/source/style and Lão Lý reference, verify identity, not just filenames or memory. Reuse verified inputs within the batch. If inaccessible, stop affected generation, continue independent feasible work; never substitute an unapproved style. No reference retrieval for documentation-only changes.
 3. Use the task routing table below. Before modifying an existing asset read its exact approval manifest under [approved/](approved/) and relevant [history index](HISTORY_INDEX.md) record; current status is not inferred from old approvals.
+
+4. For any artwork generation or edit, freeze and retain the [brief lock](BRIEF_LOCK.md). Every generation/retry must carry the full applicable locked requirements plus the narrow delta; inspect the actual output against all retained criteria before promotion.
 
 ## Route by task (load only relevant modules)
 | Task | Read in addition to this file and AGENTS.md |

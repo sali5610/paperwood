@@ -4,6 +4,9 @@
 
 AGENTS.md is operational authority. Read only relevant references and current status; do not repeat a roof pilot once canonical art is approved. Evaluate visual and technical checks separately. Owner approval authorizes publication of exact approved scope only, with private master integrity, scoped regression, and verified live URL; do not claim actual iPhone testing from emulation. A failed live check blocks release certification, not unrelated private candidate production.
 
+## Requirement regression gate
+Use [BRIEF_LOCK.md](BRIEF_LOCK.md) and the batch-local brief revision as the acceptance baseline. Before promoting a generated result, verify each applicable requirement against actual output, including constraints unaffected by the latest correction. FAIL or UNVERIFIED blocks promotion; N/A requires a specific scope/stage reason. Reuse scoped evidence; no new user checkpoint or routine duplicated report.
+
 ## Mandatory workflow v0.2
 Read [workflow-v02.md](references/workflow-v02.md) FIRST. It supersedes conflicting earlier guidance. Freeze canonical reference context, approve one isolated roof specimen before scaling, run `scripts/preflight.py` with a real review record, then compose static scene, then animate, then release. Do not reuse rejected generated scenes or screenshot context. Fail closed when evidence or approval is missing. Current demo v09 remains experimental; no new release until gates pass.
 

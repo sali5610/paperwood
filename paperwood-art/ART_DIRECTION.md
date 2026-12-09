@@ -4,6 +4,9 @@
 
 Batch 05 is object style; Lão Lý character style. Prefer broad irregular flat paper pieces, subtle coherent material tones, ordinary proportions, selective curves, purposeful geometry. No baked external shadows, faux folds, 3D bevel, noisy facets, generic SVG artwork. Review full-size and thumbnail against actual master before showing. Preserve approved sheets and IDs; historical specimen details below are not current status.
 
+## Locked brief across revisions
+Follow [BRIEF_LOCK.md](BRIEF_LOCK.md) before every generation/edit/retry. Preserve all applicable original requirements and approved unaffected details; feedback is a delta, not a replacement brief. Compare actual output against every locked criterion, not just the latest visual correction.
+
 ## Mandatory high-quality artwork gate (v1.5, owner direction 2026-12-08)
 
 High-quality artwork is the default for EVERY generation, including drafts, batch sheets, characters, props, environments, illustrations, states and replacement assets. A draft may have incomplete gameplay integration, but must never intentionally use inferior artwork quality to save time.
