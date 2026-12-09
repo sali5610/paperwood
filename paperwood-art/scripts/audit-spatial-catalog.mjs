@@ -63,7 +63,19 @@ try{
     const bytes=await readFile(await download.path());
     const exportParity=bytes.equals(Buffer.from(state.expected.split(',')[1],'base64'));
     delete state.expected;
-    sceneChecks.push({...state,exportParity});
+    // Scene builder state and reset use the same registered draw list.
+    const first=card.locator('details input[type=checkbox]').first();
+    const baseline=await card.locator('canvas').evaluate(c=>c.toDataURL());
+    await first.evaluate(b=>{b.checked=false;b.dispatchEvent(new Event('change'))});
+    const stateDownload=page.waitForEvent('download');
+    await card.getByRole('button',{name:'Xuất scene JSON',exact:true}).click();
+    const stateFile=await stateDownload;
+    const sceneState=JSON.parse(await readFile(await stateFile.path(),'utf8'));
+    if(sceneState.schema!=='paperwood-scene-state-v1'||sceneState.hidden.length!==1||sceneState.layers.length!==state.layers)throw Error('Scene JSON invalid');
+    await card.getByRole('button',{name:'Khôi phục cảnh',exact:true}).click();
+    const resetParity=await card.locator('canvas').evaluate(c=>c.toDataURL())===baseline;
+    if(!resetParity||!await first.isChecked())throw Error('Scene reset regression');
+    sceneChecks.push({...state,exportParity,resetParity,sceneJson:true});
     if(!state.layers||!state.changed||state.restoreFailures||!exportParity)throw Error('SP05 scene regression: '+JSON.stringify(sceneChecks.at(-1)));
   }
   await page.screenshot({path:'spatial-audit-output/sp05-'+viewport.width+'.png'});
