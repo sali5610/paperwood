@@ -24,6 +24,13 @@ function runTests(f){
  ["duplicate IDs rejected",()=>{try{f.compile({...b,assets:["a","a"]});return false}catch{return true}}],
  ["Group02 observed R/L/R and forbidden waterfall",()=>{const obs=[{id:"h1",label:"house",box:[.46,.03,.99,.21]},{id:"h2",label:"house",box:[.01,.22,.52,.42]},{id:"h3",label:"house",box:[.46,.41,.99,.60]},{id:"g1",label:"gate",box:[.23,.70,.78,.93]},{id:"w1",label:"waterfall",box:[.11,.59,.24,.67]}];const q=[{id:"count",op:"count",label:"house",expected:3},{id:"order",op:"side_order",label:"house",expected:["R","L","R"]},{id:"gate-count",op:"count",label:"gate",expected:1},{id:"gate-after",op:"after",label:"gate",otherLabel:"house"},{id:"no-waterfall",op:"absent",label:"waterfall"}];const out=f.semantic(q,obs);return out.status==="ANNOTATIONS_MISMATCH"&&out.results.slice(0,4).every(x=>x.match)&&!out.results[4].match}]
  ];
+ const scoped={...b,assets:["bowl","spoon","plate"],requirements:[{id:"G",rule:"no shadows",source:"skill",check:"inspect"},{id:"S",rule:"spoon handle complete",source:"owner",check:"inspect",assetIds:["spoon"]}],grid:{width:1024,height:512,cols:2,rows:1,gutter:10,targetWidth:128,targetHeight:128,dpr:2}};
+ cases.push(
+ ["job scope isolated",()=>{const p=f.compile(scoped);return p.jobs[1].assets.join()==="plate"&&!p.jobs[1].prompt.includes("spoon")&&p.jobs[0].prompt.includes("spoon handle complete")&&p.jobs[1].prompt.includes("no shadows")}],
+ ["blocked jobs not emitted",()=>f.compile({...scoped,referenceInputsVerified:false}).jobs.length===0],
+ ["grid suggestion",()=>f.compile({...scoped,grid:{...scoped.grid,cols:3,targetWidth:230}}).budget.suggestedGrid.cols===2],
+ ["unknown scope rejected",()=>{try{f.compile({...scoped,requirements:[{...scoped.requirements[1],assetIds:["missing"]}]});return false}catch{return true}}]
+ );
  const results=cases.map(([name,t])=>({name,pass:t()}));if(results.some(x=>!x.pass))throw Error(JSON.stringify(results));return results;
 }
 console.log(JSON.stringify(runTests(engine),null,2));
