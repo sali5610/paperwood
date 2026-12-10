@@ -3,6 +3,15 @@
 import fs from "node:fs";
 import path from "node:path";
 import {fileURLToPath} from "node:url";
+function fingerprint(s){let h=14695981039346656037n;for(let i=0;i<s.length;i++){h=BigInt.asUintN(64,(h^BigInt(s.charCodeAt(i)))*1099511628211n)}return h.toString(16)}
+const VERIFIED_OMISSIONS = {
+  "Research leads (free to read; no external code, models or paid tools installed; inspect exact licenses and compatibility before copying or executing):": "3888976c32f0bb88",
+  "### Reviewed free-to-read research and reuse boundaries": "4391c9ad790dfa0b",
+  "Research consulted (original workflow adaptation, no third-party code imported or model installed):": "7a1bcc2f0bbbc0d0",
+  "### G2 — Exact-source outpainting (vertical or horizontal)": "9fee54ba60c6694a",
+  "### Regression fixture — Hẻm Hanzi group extension": "be2bc7945a5981ff",
+  "## Deployed-build recovery QA (2026-12-09)": "706215172805d14a"
+};
 function makePack(docs, task){
  const kinds=["prop","character","environment","scene_extension","local_edit","state","rig","release","research"];
  if(!kinds.includes(task.kind))throw Error("explicit supported task kind required");
@@ -15,6 +24,9 @@ function makePack(docs, task){
    const z=end?s.indexOf(end,a+start.length):s.length;
    if(z<0||z<=a)return s;
    const block=s.slice(a,z);
+   // A changed or newly extended block must be read until its scope is re-reviewed.
+   // Fingerprint is an accidental-change guard, not a cryptographic signature.
+   if(VERIFIED_OMISSIONS[start.trim()]!==fingerprint(block))return s;
    // A newly inserted Markdown heading is not safe to skip.
    if(block.slice(start.length).split("\n").some(l=>/^#{1,6} /.test(l)))return s;
    omitted.push({file:p,section:start.trim(),chars:block.length,reason});
