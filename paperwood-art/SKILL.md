@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric 2D paper-cut artwork, assets, scenes, raster rigs, educational illustrations and Asset Lab for Li, Hẻm Hanzi and future apps.
 metadata:
-  version: "2.8.3"
+  version: "2.8.4"
   status: pilot
 ---
 
@@ -27,7 +27,7 @@ metadata:
 | External tools/references | [sources.md](references/sources.md), verify license and compatibility before use |
 
 ## Non-negotiable execution gates
-- Art: geometry first, texture second; irregular flat cut-paper shapes, restrained material tones, credible proportions and selected curves. No 3D, faux folded volume, generic SVG artwork, arbitrary patches, excessive ornament, halo or baked external shadow. Compare actual render to approved originals at full size and game scale. Reject style drift before handoff.
+- Art: geometry first, texture second; irregular flat cut-paper shapes, restrained material tones, credible proportions and selected curves. No 3D, faux folded volume, generic SVG artwork, arbitrary patches, excessive ornament, halo or baked external shadow. Compare actual render to approved originals at full size and game scale. Reject style drift before handoff. Apply independent consistency gates and scoped mechanical checks in QA_RELEASE.md.
 - Asset: plan independent complete components, state, pivot, ownership, occlusion, hidden geometry and physical logic before generation/extraction. Never move an incomplete cropped visible silhouette into view. Preserve real alpha, source and registered native scale; no duplicates or missing limbs. Complete stationary supports and movable pieces; use separate derived variants, never redraw immutable approved masters. Static-only where rig cannot be safely completed.
 - Scene: compatible camera, contact and support, scale, deliberately dense composition, proper foreground/background; shared actual raster draw list for inspector, animation and export. Hẻm Hanzi continuous alley uses scene-first static environment and independently moving elements, no baked dynamic UI.
 - QA: compare actual output against applicable gates; run existing scoped automated checks and actual rendered desktop/mobile review. Test isolated parts, hidden backing, neutral and motion extremes, clipping, seams, z-order and applicable regression. Record tested scope and remaining limits; emulation is not a physical device. A numeric PASS does not mean art approval. Read [QA/release](QA_RELEASE.md).
