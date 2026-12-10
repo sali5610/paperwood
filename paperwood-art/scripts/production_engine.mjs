@@ -17,6 +17,7 @@ function compile(b){
  requireThat(Array.isArray(b.assets)&&b.assets.length>0&&b.assets.every(nonempty)&&unique(b.assets).length===b.assets.length,"unique asset IDs required");
  requireThat(Array.isArray(b.requirements)&&b.requirements.length>0,"locked requirements required");
  const req=b.requirements;requireThat(req.every(r=>nonempty(r.id)&&nonempty(r.rule)&&nonempty(r.check)&&nonempty(r.source))&&unique(req.map(r=>r.id)).length===req.length,"requirements need unique ID, rule, check, source");
+ requireThat(req.every(r=>r.assetIds===undefined||(Array.isArray(r.assetIds)&&r.assetIds.length>0&&unique(r.assetIds).length===r.assetIds.length&&r.assetIds.every(id=>b.assets.includes(id)))),"invalid requirement asset scope");
  const style=({prop:"batch05",character:"lao-ly",environment:"group01",scene_extension:"group01"})[b.kind]||b.style;
  requireThat(["batch05","lao-ly","group01"].includes(style),"explicit style role required");
  const refs=[
@@ -44,13 +45,19 @@ function compile(b){
  requireThat(cell.every(x=>x>0),"no usable pixels");
  const needed=[Math.ceil(tw*d),Math.ceil(th*d)];
  const fit=cell.every((x,i)=>x>=needed[i]);
- budget={cell,needed,capacity:c*r,estimatedSheets:Math.ceil(b.assets.length/(c*r)),fit,estimateOnly:true};
+ const maxCols=Math.floor((w-g)/(needed[0]+g)),maxRows=Math.floor((h-g)/(needed[1]+g));
+ const suggestedGrid=!fit&&maxCols>0&&maxRows>0?{cols:Math.min(c,maxCols),rows:Math.min(r,maxRows)}:null;
+ budget={cell,needed,capacity:c*r,estimatedSheets:Math.ceil(b.assets.length/(c*r)),fit,suggestedGrid,estimateOnly:true};
  if(!fit&&!["reuse-approved","transform-registered-layers"].includes(route))blockers.push("insufficient estimated native pixel budget; split sheet or change layout");
  }
- const ordered=req.map(r=>`[${r.id}] ${r.rule}`);
- const prompt=[`Deliverable: ${b.objective}`,`Asset IDs: ${b.assets.join(", ")}`,`Style authority: ${style}`,specific?`Specific reference: ${specific.id} (${specific.sha256})`:"",`Route: ${route}`,`Locked requirements:\n${ordered.join("\n")}`,`Requested delta: ${b.delta||"none"}`].filter(Boolean).join("\n\n");
+ const makePrompt=(ids,whole=false)=>{
+ const applicable=req.filter(r=>!r.assetIds||r.assetIds.some(id=>ids.includes(id)));
+ const ordered=applicable.map(r=>`[${r.id}] ${r.rule}${r.assetIds?" (applies to "+r.assetIds.filter(id=>ids.includes(id)).join(", ")+")":" (global)"}`);
+ return [whole?`Batch deliverable: ${b.objective}`:`Batch objective for context only: ${b.objective}`,`Generate ONLY these output IDs: ${ids.join(", ")}. Other batch outputs are not additional drawing requests.`,`Style authority: ${style}`,specific?`Specific reference: ${specific.id} (${specific.sha256})`:"",`Route: ${route}`,`Locked applicable requirements (global rules retain full meaning; verify cross-sheet constraints on assembly):\n${ordered.join("\n")}`,`Requested delta (only apply within current scope): ${b.delta||"none"}`].filter(Boolean).join("\n\n");
+ };
+ const prompt=makePrompt(b.assets,true);
  const capacity=b.kind==="prop"&&budget?.fit&&route==="generate-family"?budget.capacity:b.assets.length;
- const jobs=[];for(let i=0;i<b.assets.length;i+=capacity){const ids=b.assets.slice(i,i+capacity);jobs.push({id:`${b.batch}-job-${jobs.length+1}`,assets:ids,prompt:`Current output subset (retain global requirements): ${ids.join(", ")}\n\n${prompt}`});}
+ const jobs=[];if(!blockers.length)for(let i=0;i<b.assets.length;i+=capacity){const ids=b.assets.slice(i,i+capacity);jobs.push({id:`${b.batch}-job-${jobs.length+1}`,assets:ids,prompt:makePrompt(ids)});}
  return {batch:b.batch,revision:b.revision,route,jobs,inspectAll:refs,primary:refs.find(r=>r.id===style),specific,blockers,budget,prompt,review:req.map(r=>({id:r.id,check:r.check,status:"UNVERIFIED"})),note:"Plan only. Inspect manifest, actual reference bytes and conditioning capability; no generation or approval implied."};
 }
 
