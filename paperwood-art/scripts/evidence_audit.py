@@ -28,6 +28,9 @@ def audit(brief_path, record_path):
         minimum = spec.get('minPixels')
         if aid not in ids or (minimum is not None and (not isinstance(minimum, list) or len(minimum) != 2 or any(type(v) is not int or v <= 0 for v in minimum))):
             raise ValueError('invalid locked output specification')
+        art_min = spec.get('minArtPixels')
+        if art_min is not None and (spec.get('transparent') is not True or not isinstance(art_min, list) or len(art_min) != 2 or any(type(v) is not int or v <= 0 for v in art_min)):
+            raise ValueError('minArtPixels needs transparent sprite and two positive integers')
         if type(spec.get('padding', 0)) is not int or spec.get('padding', 0) < 0:
             raise ValueError('invalid locked padding')
     errors = []
@@ -69,6 +72,11 @@ def audit(brief_path, record_path):
                     if not hist[0] or not sum(hist[128:]):
                         row['errors'].append('missing clear background or visible content')
                     box = a.point(lambda v: 255 if v >= 16 else 0).getbbox()
+                    art_size = [box[2]-box[0], box[3]-box[1]] if box else [0,0]
+                    row['artBounds'] = box
+                    row['artPixels'] = art_size
+                    if spec.get('minArtPixels') and any(x < y for x,y in zip(art_size,spec['minArtPixels'])):
+                        row['errors'].append('visible silhouette below locked pixel minimum')
                     if box and spec.get('padding', 0) > min(box[0], box[1], im.width-box[2], im.height-box[3]):
                         row['errors'].append('insufficient locked padding')
         checks = o.get('checks', [])
