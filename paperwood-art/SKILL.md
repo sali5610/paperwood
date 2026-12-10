@@ -2,14 +2,14 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric 2D paper-cut artwork, assets, scenes, raster rigs, educational illustrations and Asset Lab for Li, Hẻm Hanzi and future apps.
 metadata:
-  version: "2.9.1"
+  version: "2.9.2"
   status: pilot
 ---
 
 # Paperwood Art — mandatory entrypoint
 
 ## Start here (once per task/batch)
-1. Read [AGENTS.md](../AGENTS.md) first for ownership, batch execution, approval and release policy. Read only the relevant current [WORK_STATUS.md](../WORK_STATUS.md) section and module(s) below. Preserve current scope, approved IDs, source bytes, and pending/blocked status.
+1. Read [AGENTS.md](../AGENTS.md) first for ownership, batch execution, approval and release policy. Read only the relevant current [WORK_STATUS.md](../WORK_STATUS.md) section and module(s) below. For a scoped generation task, use [context_pack.mjs](scripts/context_pack.mjs) where available: `node paperwood-art/scripts/context_pack.mjs REPO_ROOT TASK.json` (kind: prop/character/environment/scene_extension/local_edit/state/rig/release/research; set preservesPixels, groupExtension, release false only when explicitly inapplicable). The pack retains verbatim active requirements, defers only reviewed unchanged scoped sections, and lists additional required modules. Unknown/changed sections remain visible; reload any deferred section when scope changes. No master inspection or approval checks waived. Preserve current scope, approved IDs, source bytes, and pending/blocked status.
 2. For any new art session, load [MASTER_REFERENCES.md](MASTER_REFERENCES.md) and [ART_DIRECTION.md](ART_DIRECTION.md); retrieve and inspect actual private Batch 05 archive/source/style, Lão Lý character reference and Hẻm Hanzi Group 01 environment reference (five files), verify identity, not just filenames or memory. Reuse verified inputs within the batch. If inaccessible, stop affected generation, continue independent feasible work; never substitute an unapproved style. No reference retrieval for documentation-only changes.
 3. Use the task routing table below. Before modifying an existing asset read its exact approval manifest under [approved/](approved/) and relevant [history index](HISTORY_INDEX.md) record; current status is not inferred from old approvals.
 
