@@ -1,0 +1,121 @@
+{
+  "batch": "food-01",
+  "motionRevision": 4,
+  "status": "V3 owner-approved, V4 review candidate",
+  "v3ApprovedArchiveSha256": "287cd0c0d93d5ea98fcff93ef313688a4609473eba5cc5338dff00f53f53d3b8",
+  "masterSha256": "8e115feb24a21d74430ba76a71085d4b4eb5eafdd4effb1845063934c9d73c2c",
+  "states": {
+    "filling": 4,
+    "dough": 4,
+    "jiaozi": 8,
+    "bao": 11
+  },
+  "doughVariants": [
+    "jiaozi",
+    "bao"
+  ],
+  "qa": [
+    {
+      "samples": 317,
+      "restores": 27,
+      "steps": 31,
+      "distinct": 27,
+      "clipped": [],
+      "viewport": "desktop",
+      "errors": [],
+      "overflow": false,
+      "exports": 4,
+      "play_pause_reset": 4
+    },
+    {
+      "samples": 317,
+      "restores": 27,
+      "steps": 31,
+      "distinct": 27,
+      "clipped": [],
+      "viewport": "mobile",
+      "errors": [],
+      "overflow": false,
+      "exports": 4,
+      "play_pause_reset": 4
+    }
+  ],
+  "targeted": [
+    {
+      "n": 16,
+      "exact": 4,
+      "width": 1440,
+      "dpr": 1
+    },
+    {
+      "n": 16,
+      "exact": 4,
+      "width": 390,
+      "dpr": 3
+    }
+  ],
+  "split": {
+    "split-left": {
+      "source": "bao-steamed",
+      "native": [
+        164,
+        284
+      ],
+      "sha256": "15e392dbc353b24006d607332ac43b7e6188654e50aa630c7ad552d963aedbb0",
+      "method": "exact crop"
+    },
+    "split-right": {
+      "source": "bao-steamed",
+      "native": [
+        165,
+        284
+      ],
+      "sha256": "71db0f741fa8c7c135b1d5d480e32c3462763e0bd0df69db1aca05199411fc1a",
+      "method": "exact crop"
+    },
+    "half-left": {
+      "source": "bao-half",
+      "native": [
+        345,
+        273
+      ],
+      "sha256": "fe198a97196f45a2a5c911497939ae2c297f5df8e49a78c09c115eb9046160dd",
+      "method": "horizontal mirror"
+    },
+    "half-right": {
+      "source": "bao-half",
+      "native": [
+        345,
+        273
+      ],
+      "sha256": "3b98fc9a958c8b5446bd6b11f21eaa06ccbd8705814aef77f0ff05475b90f3e4",
+      "method": "exact copy"
+    }
+  },
+  "limitations": [
+    "2D mesh pinching five regions per folded wrapper, shared topology, not independently modeled 3D pleats",
+    "Two independent halves, cut face of left mirrored from approved right; rotation and morph not physical fracture or anatomically reconstructed hidden volume",
+    "No hand grip or actual heat simulation",
+    "isolated desktop/mobile browser test; integrated/live unverified"
+  ],
+  "files": {
+    "food-01-runtime-v4.js": "975ea38f88df88050ef470c53045ef53b10c892292754ee28b4261f2fa61dde3",
+    "food-01-split-data.js": "69b9ca1a625fc427f4312283535d3dc1b1d8ec25386f2afa4cd5e22f723d4c3d",
+    "food-01-data.js": "03a5905852255c9b8dc035c3d1a0a599bee33ebd32e53d5378b69a004f3802ec",
+    "food-01-motion-props.js": "87c206e11e3ca3dbc802b0f480629d2a1f3a316a2846f76283c4038c88caa022",
+    "test.html": "da6b3180278c4d27f56dc2a990c1b844cfaa5ce9c79af6a33f57ae7cfa27ede6",
+    "qa.py": "5e661ae1cd0cab7038711a966b2d7cd5d18523eefffd0c18f175b0d76d2aa088",
+    "qa_extra.py": "0a9f28b4b46680fc1267574ef797fbbf614aff490dca7147f3e614579b953fb8",
+    "qa.json": "16cf528dd149f7528808b9c3166f33e0a68985a884f621bb780d6f0297346689",
+    "qa-extra.json": "3adfecdfab3543d8a3d7682e1acdb2bbc00086bc1607796dc6a505789733ef18",
+    "split.json": "81aed9cd1915e63551cf0a644ebfcca213e92a9f4a56cb2f3a04acaa746044e2",
+    "desktop-review.png": "10e4aea535f9c0d740576c4449944921b2cbe751bfe643b660f3277bb6451f85",
+    "mobile-review.png": "44a88b645dde0050bb1dd7b8eb1890e135088c7098910e75d145b8e0a45509cc",
+    "jiaozi-motion-review.gif": "f873b6fca7afb38275f02bf99476f4ed17558675ea0f98caff54fea82e6f9ab2",
+    "bao-motion-review.gif": "77928bb6b215481a47897b30420c58e3f7aaa177441237a3a33ae7ddd08bff63",
+    "native/split-right.png": "71db0f741fa8c7c135b1d5d480e32c3462763e0bd0df69db1aca05199411fc1a",
+    "native/split-left.png": "15e392dbc353b24006d607332ac43b7e6188654e50aa630c7ad552d963aedbb0",
+    "native/half-right.png": "3b98fc9a958c8b5446bd6b11f21eaa06ccbd8705814aef77f0ff05475b90f3e4",
+    "native/half-left.png": "fe198a97196f45a2a5c911497939ae2c297f5df8e49a78c09c115eb9046160dd"
+  }
+}
