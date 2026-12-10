@@ -1,0 +1,454 @@
+{
+  "batch": "food-01",
+  "approval": "Owner approved exact unsliced artwork sheet on 2026-12-11; native source immutable; no rig approval implied",
+  "source_sha256": "ffdebf5719648c86a14da632affbadd770d2bce000e84b803fbe9b0a60e18efe",
+  "source_size": [
+    1448,
+    1086
+  ],
+  "extraction": "Manual cell regions; preserve original RGBA within 4px dilation of alpha>=128; clear remote matte dust; 6px crop padding. No redraw. Every alpha>=128 pixel preserved.",
+  "assets": [
+    {
+      "id": "food-01-flour",
+      "name": "Bột mì",
+      "file": "sprites/food-01-flour.png",
+      "sha256": "c129c49381a8619c78aefc1edc2ccddcf0652ac0ec1a3438d292d1fd76544cb5",
+      "source_bbox": [
+        6,
+        89,
+        353,
+        310
+      ],
+      "native_dimensions": [
+        347,
+        221
+      ],
+      "alpha128_bbox": [
+        10,
+        10,
+        337,
+        211
+      ],
+      "pivot": [
+        0.5,
+        0.954751
+      ],
+      "layer": "complete independent raster",
+      "state": "flour",
+      "preview_sha256": "624bbeb3cf6dd96c356248a82831550fa23a48b2d90ba322f96a0f80b9a192e6",
+      "preview_dimensions": [
+        256,
+        163
+      ]
+    },
+    {
+      "id": "food-01-pork-minced",
+      "name": "Thịt heo băm",
+      "file": "sprites/food-01-pork-minced.png",
+      "sha256": "17084cd3d5bc3e3e32894f7efb31d3f82df31cf2dae5af8d50c0521d65fde9be",
+      "source_bbox": [
+        370,
+        79,
+        714,
+        305
+      ],
+      "native_dimensions": [
+        344,
+        226
+      ],
+      "alpha128_bbox": [
+        10,
+        10,
+        334,
+        216
+      ],
+      "pivot": [
+        0.5,
+        0.955752
+      ],
+      "layer": "complete independent raster",
+      "state": "pork-minced",
+      "preview_sha256": "324b341ac82ff6c33558cff4bdf517b1a28aeaee5fb0dcade1995bcaba4f5bdc",
+      "preview_dimensions": [
+        256,
+        168
+      ]
+    },
+    {
+      "id": "food-01-napa-chopped",
+      "name": "Cải thảo cắt",
+      "file": "sprites/food-01-napa-chopped.png",
+      "sha256": "33a2a99fcd3faafbd00c4d75b27545eae602d8fd68f8f92d8d909b018b0d75cf",
+      "source_bbox": [
+        732,
+        72,
+        1073,
+        310
+      ],
+      "native_dimensions": [
+        341,
+        238
+      ],
+      "alpha128_bbox": [
+        10,
+        10,
+        331,
+        228
+      ],
+      "pivot": [
+        0.5,
+        0.957983
+      ],
+      "layer": "complete independent raster",
+      "state": "napa-chopped",
+      "preview_sha256": "d2e1cb023487e8a7dd914880b1c56a9f42f46f6f24a80a612816721c2673de93",
+      "preview_dimensions": [
+        256,
+        179
+      ]
+    },
+    {
+      "id": "food-01-filling",
+      "name": "Nhân thịt cải",
+      "file": "sprites/food-01-filling.png",
+      "sha256": "d845541f98a526535d57b53c5ffa47759e99c3c2f870387d176e4162f51aaee7",
+      "source_bbox": [
+        1094,
+        73,
+        1436,
+        306
+      ],
+      "native_dimensions": [
+        342,
+        233
+      ],
+      "alpha128_bbox": [
+        10,
+        10,
+        332,
+        223
+      ],
+      "pivot": [
+        0.5,
+        0.957082
+      ],
+      "layer": "complete independent raster",
+      "state": "filling",
+      "preview_sha256": "337fe84173b18b4e356fd14006dc1107a870b18582b3b9df9b750dc8390eebf6",
+      "preview_dimensions": [
+        256,
+        174
+      ]
+    },
+    {
+      "id": "food-01-dough",
+      "name": "Bột nhào",
+      "file": "sprites/food-01-dough.png",
+      "sha256": "a132d4165c0f8761668a446dd0b4e97553ac5bd26a1fee4ec03aac591168d1e0",
+      "source_bbox": [
+        20,
+        418,
+        351,
+        676
+      ],
+      "native_dimensions": [
+        331,
+        258
+      ],
+      "alpha128_bbox": [
+        10,
+        10,
+        321,
+        248
+      ],
+      "pivot": [
+        0.5,
+        0.96124
+      ],
+      "layer": "complete independent raster",
+      "state": "dough",
+      "preview_sha256": "0fc21bba9b40f39902fbab81b6c7e21065734b0a38b9493535f930aab80c9db7",
+      "preview_dimensions": [
+        256,
+        200
+      ]
+    },
+    {
+      "id": "food-01-jiaozi-wrapper",
+      "name": "Vỏ sủi cảo",
+      "file": "sprites/food-01-jiaozi-wrapper.png",
+      "sha256": "1875a2b9cea9a0f0c665f2f1275fb3745f5addf24830762c561506b9f9624b82",
+      "source_bbox": [
+        374,
+        419,
+        712,
+        678
+      ],
+      "native_dimensions": [
+        338,
+        259
+      ],
+      "alpha128_bbox": [
+        10,
+        10,
+        328,
+        249
+      ],
+      "pivot": [
+        0.5,
+        0.96139
+      ],
+      "layer": "complete independent raster",
+      "state": "jiaozi-wrapper",
+      "preview_sha256": "0baf8b9c042426206e66533adc99fa44dbc0df18ee4e6fe5199e7f04de34fd60",
+      "preview_dimensions": [
+        256,
+        196
+      ]
+    },
+    {
+      "id": "food-01-bao-wrapper",
+      "name": "Vỏ bánh bao",
+      "file": "sprites/food-01-bao-wrapper.png",
+      "sha256": "84988819ed2f5fc1010626eb02422f3c80012a02c9d6281b024e95fb1d8d88ac",
+      "source_bbox": [
+        729,
+        412,
+        1072,
+        679
+      ],
+      "native_dimensions": [
+        343,
+        267
+      ],
+      "alpha128_bbox": [
+        10,
+        10,
+        333,
+        257
+      ],
+      "pivot": [
+        0.5,
+        0.962547
+      ],
+      "layer": "complete independent raster",
+      "state": "bao-wrapper",
+      "preview_sha256": "a0d2114dabd795ce32ed9a118b1ee3943306a31598193656eb922920ee818d60",
+      "preview_dimensions": [
+        256,
+        199
+      ]
+    },
+    {
+      "id": "food-01-jiaozi-raw",
+      "name": "Sủi cảo sống",
+      "file": "sprites/food-01-jiaozi-raw.png",
+      "sha256": "d22de4412d7b197f15b57ed8d331918e2aafe2aa00040f3a7202afa1e2273759",
+      "source_bbox": [
+        1087,
+        429,
+        1445,
+        650
+      ],
+      "native_dimensions": [
+        358,
+        221
+      ],
+      "alpha128_bbox": [
+        10,
+        10,
+        348,
+        211
+      ],
+      "pivot": [
+        0.5,
+        0.954751
+      ],
+      "layer": "complete independent raster",
+      "state": "jiaozi-raw",
+      "preview_sha256": "f1e96db936f9f3cf981914d77e9770fa758d292131ffb892f5e332225ee3b8c8",
+      "preview_dimensions": [
+        256,
+        158
+      ]
+    },
+    {
+      "id": "food-01-jiaozi-boiled",
+      "name": "Sủi cảo luộc",
+      "file": "sprites/food-01-jiaozi-boiled.png",
+      "sha256": "5017e987d16eba3a61d4107d185f0e37e04cc081f6fa14a1945861271a50b9df",
+      "source_bbox": [
+        2,
+        795,
+        362,
+        1017
+      ],
+      "native_dimensions": [
+        360,
+        222
+      ],
+      "alpha128_bbox": [
+        10,
+        10,
+        351,
+        212
+      ],
+      "pivot": [
+        0.501389,
+        0.954955
+      ],
+      "layer": "complete independent raster",
+      "state": "jiaozi-boiled",
+      "preview_sha256": "649e9f004db32acf89455941fcefe92417258bbc3546ca8fb16b6da07ebabfd5",
+      "preview_dimensions": [
+        256,
+        158
+      ]
+    },
+    {
+      "id": "food-01-bao-raw",
+      "name": "Bánh bao sống",
+      "file": "sprites/food-01-bao-raw.png",
+      "sha256": "0b6c6a5305d401137f3c3675243d95d7f3c01da9232559bd0a6aa9ed3853e43f",
+      "source_bbox": [
+        382,
+        767,
+        706,
+        1052
+      ],
+      "native_dimensions": [
+        324,
+        285
+      ],
+      "alpha128_bbox": [
+        10,
+        10,
+        314,
+        275
+      ],
+      "pivot": [
+        0.5,
+        0.964912
+      ],
+      "layer": "complete independent raster",
+      "state": "bao-raw",
+      "preview_sha256": "c43ca69311b65464f3431bcdef33ddbe4ebee3047e7725acd6d9c033d5ba9cc3",
+      "preview_dimensions": [
+        256,
+        225
+      ]
+    },
+    {
+      "id": "food-01-bao-steamed",
+      "name": "Bánh bao hấp",
+      "file": "sprites/food-01-bao-steamed.png",
+      "sha256": "eac79ad58b2834e124597214be297a456899bf407e741c3bf078b494970152fd",
+      "source_bbox": [
+        740,
+        768,
+        1069,
+        1052
+      ],
+      "native_dimensions": [
+        329,
+        284
+      ],
+      "alpha128_bbox": [
+        10,
+        10,
+        319,
+        274
+      ],
+      "pivot": [
+        0.5,
+        0.964789
+      ],
+      "layer": "complete independent raster",
+      "state": "bao-steamed",
+      "preview_sha256": "cc33149d83f4a0e91069f8e446337cd60786989bc4c5eb4ed159a53be0985fef",
+      "preview_dimensions": [
+        256,
+        221
+      ]
+    },
+    {
+      "id": "food-01-bao-half",
+      "name": "Nửa bánh bao",
+      "file": "sprites/food-01-bao-half.png",
+      "sha256": "3b98fc9a958c8b5446bd6b11f21eaa06ccbd8705814aef77f0ff05475b90f3e4",
+      "source_bbox": [
+        1087,
+        774,
+        1432,
+        1047
+      ],
+      "native_dimensions": [
+        345,
+        273
+      ],
+      "alpha128_bbox": [
+        10,
+        10,
+        335,
+        263
+      ],
+      "pivot": [
+        0.5,
+        0.96337
+      ],
+      "layer": "complete independent raster",
+      "state": "bao-half",
+      "preview_sha256": "02c64f619e76a841f7058a851c32a8f0472e02286991e691d652c33406ef2a63",
+      "preview_dimensions": [
+        256,
+        203
+      ]
+    }
+  ],
+  "rig": {
+    "type": "registered discrete state swaps + rigid ingredient transport",
+    "jiaozi": [
+      "jiaozi-wrapper",
+      "filling",
+      "jiaozi-raw",
+      "jiaozi-boiled"
+    ],
+    "bao": [
+      "bao-wrapper",
+      "filling",
+      "bao-raw",
+      "bao-steamed",
+      "bao-half"
+    ],
+    "registration": "visible alpha bottom center for closed states, shared scale; filling independently over wrapper",
+    "limitations": "No continuous folding, actual bisection, cooking heat, hand or physical vessel/occlusion certification. Half bao is an independent cutaway, not two split layers.",
+    "qa": {
+      "desktop": {
+        "state_samples": 18,
+        "layer_restore_checks": 75,
+        "timeline_bounds": 806,
+        "png_exports": 4,
+        "viewport": [
+          1440,
+          960,
+          1
+        ],
+        "errors": []
+      },
+      "mobile": {
+        "state_samples": 18,
+        "layer_restore_checks": 75,
+        "timeline_bounds": 806,
+        "png_exports": 4,
+        "viewport": [
+          390,
+          844,
+          3
+        ],
+        "errors": []
+      }
+    },
+    "qa_scope": "isolated Chromium inspector adapter, not integrated website or physical device; timeline bounds sampled, discrete states, visibility restore, PNG export exact"
+  },
+  "status": "visual owner approved, independent raster sprites archived; discrete state preview tested locally, not owner motion-approved"
+}
