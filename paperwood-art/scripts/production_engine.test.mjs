@@ -31,6 +31,12 @@ function runTests(f){
  ["grid suggestion",()=>f.compile({...scoped,grid:{...scoped.grid,cols:3,targetWidth:230}}).budget.suggestedGrid.cols===2],
  ["unknown scope rejected",()=>{try{f.compile({...scoped,requirements:[{...scoped.requirements[1],assetIds:["missing"]}]});return false}catch{return true}}]
  );
+ cases.push(
+ ["zoom and occupancy accounted for",()=>{const p=f.compile({...scoped,grid:{width:1536,height:1024,cols:2,rows:2,gutter:16,targetWidth:160,targetHeight:120,dpr:3,zoom:1.5,occupancy:[.8,.8]}});return !p.budget.fit&&p.budget.needed.join()==="720,540"&&p.budget.suggestedGrid.cols===1&&p.budget.suggestedGrid.rows===1}],
+ ["four-slot budget at original zoom",()=>f.compile({...scoped,grid:{width:1536,height:1024,cols:2,rows:2,gutter:16,targetWidth:160,targetHeight:120,dpr:3,zoom:1,occupancy:[.8,.8]}}).budget.fit],
+ ["explicit slot assignment",()=>{const p=f.compile(scoped);return p.jobs[0].slotMap[1].col===2&&p.jobs[1].prompt.includes("empty slots stay empty")&&p.jobs[1].slotMap.length===1}],
+ ["invalid occupancy rejected",()=>{try{f.compile({...scoped,grid:{...scoped.grid,occupancy:[1.2,1]}});return false}catch{return true}}]
+ );
  const results=cases.map(([name,t])=>({name,pass:t()}));if(results.some(x=>!x.pass))throw Error(JSON.stringify(results));return results;
 }
 console.log(JSON.stringify(runTests(engine),null,2));
