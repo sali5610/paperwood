@@ -43,11 +43,15 @@ function compile(b){
  const [w,h,c,r,g,tw,th,d]=vals;
  const cell=[Math.floor((w-(c+1)*g)/c),Math.floor((h-(r+1)*g)/r)];
  requireThat(cell.every(x=>x>0),"no usable pixels");
- const needed=[Math.ceil(tw*d),Math.ceil(th*d)];
- const fit=cell.every((x,i)=>x>=needed[i]);
- const maxCols=Math.floor((w-g)/(needed[0]+g)),maxRows=Math.floor((h-g)/(needed[1]+g));
+ const zoom=grid.zoom??1, occupancy=grid.occupancy??[1,1];
+ requireThat(Number.isFinite(zoom)&&zoom>=1&&Array.isArray(occupancy)&&occupancy.length===2&&occupancy.every(x=>Number.isFinite(x)&&x>0&&x<=1),"invalid zoom or silhouette occupancy");
+ const needed=[Math.ceil(tw*d*zoom),Math.ceil(th*d*zoom)];
+ const estimatedArt=cell.map((x,i)=>Math.floor(x*occupancy[i]));
+ const fit=estimatedArt.every((x,i)=>x>=needed[i]);
+ const requiredCell=needed.map((x,i)=>Math.ceil(x/occupancy[i]));
+ const maxCols=Math.floor((w-g)/(requiredCell[0]+g)),maxRows=Math.floor((h-g)/(requiredCell[1]+g));
  const suggestedGrid=!fit&&maxCols>0&&maxRows>0?{cols:Math.min(c,maxCols),rows:Math.min(r,maxRows)}:null;
- budget={cell,needed,capacity:c*r,estimatedSheets:Math.ceil(b.assets.length/(c*r)),fit,suggestedGrid,estimateOnly:true};
+ budget={cell,needed,estimatedArt,requiredCell,zoom,occupancy,occupancyExplicit:grid.occupancy!==undefined,capacity:c*r,estimatedSheets:Math.ceil(b.assets.length/(c*r)),fit,suggestedGrid,estimateOnly:true};
  if(!fit&&!["reuse-approved","transform-registered-layers"].includes(route))blockers.push("insufficient estimated native pixel budget; split sheet or change layout");
  }
  const makePrompt=(ids,whole=false)=>{
@@ -57,7 +61,9 @@ function compile(b){
  };
  const prompt=makePrompt(b.assets,true);
  const capacity=b.kind==="prop"&&budget?.fit&&route==="generate-family"?budget.capacity:b.assets.length;
- const jobs=[];if(!blockers.length)for(let i=0;i<b.assets.length;i+=capacity){const ids=b.assets.slice(i,i+capacity);jobs.push({id:`${b.batch}-job-${jobs.length+1}`,assets:ids,prompt:makePrompt(ids)});}
+ const jobs=[];if(!blockers.length)for(let i=0;i<b.assets.length;i+=capacity){const ids=b.assets.slice(i,i+capacity);const slotMap=b.kind==="prop"&&budget?.fit&&route==="generate-family"?ids.map((id,j)=>({id,row:Math.floor(j/grid.cols)+1,col:j%grid.cols+1})):null;
+ const layout=slotMap?`\n\nSheet contract: ${grid.cols} columns × ${grid.rows} rows; exactly ${ids.length} assigned outputs; one complete isolated silhouette per assigned slot; empty slots stay empty; no labels, overlaps or extra objects.\n${slotMap.map(x=>`${x.id}: row ${x.row}, column ${x.col}`).join("\n")}`:"";
+ jobs.push({id:`${b.batch}-job-${jobs.length+1}`,assets:ids,slotMap,prompt:makePrompt(ids)+layout});}
  return {batch:b.batch,revision:b.revision,route,jobs,inspectAll:refs,primary:refs.find(r=>r.id===style),specific,blockers,budget,prompt,review:req.map(r=>({id:r.id,check:r.check,status:"UNVERIFIED"})),note:"Plan only. Inspect manifest, actual reference bytes and conditioning capability; no generation or approval implied."};
 }
 
