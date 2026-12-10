@@ -1,0 +1,65 @@
+{
+  "batch": "food-01",
+  "motionRevision": 3,
+  "artApproval": "unchanged owner-approved source and 12 native sprites",
+  "masterSha256": "8e115feb24a21d74430ba76a71085d4b4eb5eafdd4effb1845063934c9d73c2c",
+  "motionApproval": "candidate; owner review pending",
+  "qa": [
+    {
+      "samples": 281,
+      "restores": 26,
+      "steps": 28,
+      "distinct": 26,
+      "clipped": [],
+      "viewport": "desktop",
+      "errors": [],
+      "overflow": false,
+      "exports": 4,
+      "play_pause_reset": 4,
+      "full_playback": 4,
+      "reduced_motion": 4
+    },
+    {
+      "samples": 281,
+      "restores": 26,
+      "steps": 28,
+      "distinct": 26,
+      "clipped": [],
+      "viewport": "mobile",
+      "errors": [],
+      "overflow": false,
+      "exports": 4,
+      "play_pause_reset": 4,
+      "full_playback": 4,
+      "reduced_motion": 4
+    }
+  ],
+  "states": {
+    "filling": 4,
+    "dough": 4,
+    "jiaozi": 7,
+    "bao": 9
+  },
+  "doughVariants": [
+    "jiaozi",
+    "bao"
+  ],
+  "limitations": [
+    "2D raster silhouette morph with 48 intervals; no physical deformation mesh, hands, grip, heat, mass conservation or independently moving pleats",
+    "Water and ripples procedural review effects; reused Batch05 six props, separate front/back masks",
+    "Bao cutaway morph only; missing complementary half for true breaking",
+    "Isolated browser review, integrated/live unverified"
+  ],
+  "files": {
+    "food-01-runtime-v3.js": "4e3c8a5420813518efd0f7bed7dcf6274166b39cc8765176d95963dd8d3d48b9",
+    "food-01-motion-props.js": "87c206e11e3ca3dbc802b0f480629d2a1f3a316a2846f76283c4038c88caa022",
+    "food-01-data.js": "03a5905852255c9b8dc035c3d1a0a599bee33ebd32e53d5378b69a004f3802ec",
+    "qa.json": "871fb51ca260c210dcfdad8aa5cfcfb6550ee594b5e465b8a97063005ca7a77b",
+    "qa_motion.py": "b84ef0cc827ed473f18df06df6153fe09b3f71966cf2f0c95360b2c69b1886c9",
+    "test.html": "9fa38cd1dfb8ed52e8d5383e728f0873b57ae3f25ba1435394a48ec2981c0396",
+    "jiaozi-motion-review.gif": "6820f8d8f3f7bc9f43b0fc3679f2999fad58b0f0080c9d9aea38d0b3a62d4cbf",
+    "bao-motion-review.gif": "ce9930cf2f6709fcce372365acd5b63663ee3fc8ed7d3aaf092cca25e2c8e955",
+    "desktop-motion.png": "6f46bb334118a317ca84fabca5a5cbfd1a08a75561c6f522de9d8a00ed577723",
+    "mobile-motion.png": "6c3ae12e1b29d849a70b0eeeeb013f9070d2b065bfe87fae5a791165f0fb82b3"
+  }
+}
