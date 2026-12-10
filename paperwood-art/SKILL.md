@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric 2D paper-cut artwork, assets, scenes, raster rigs, educational illustrations and Asset Lab for Li, Hẻm Hanzi and future apps.
 metadata:
-  version: "2.9.2"
+  version: "2.9.3"
   status: pilot
 ---
 
