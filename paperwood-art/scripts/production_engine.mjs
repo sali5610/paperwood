@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 // Paperwood production planner: deterministic logic only; never generates or certifies art.
 import fs from "node:fs";
+import {fileURLToPath} from "node:url";
+import path from "node:path";
 function requireThat(ok,msg){if(!ok)throw Error(msg)}
 
 function nonempty(s){return typeof s==="string"&&s.trim().length>0}
@@ -27,11 +29,11 @@ function compile(b){
  .filter(r=>!b.identity||r.identity===b.identity).sort((a,c)=>c.score-a.score||a.id.localeCompare(c.id));
  const needsIdentity=["state","local_edit","rig","scene_extension"].includes(b.kind)||!!b.identity;
  const specific=refsRanked[0]||null;
- let blockers=[];if(needsIdentity&&!specific&&b.kind!=="scene_extension")blockers.push("specific approved identity/source not selected");
+ let blockers=[];if(needsIdentity&&!nonempty(b.identity))blockers.push("explicit immutable asset/scene identity required");if(needsIdentity&&!specific&&b.kind!=="scene_extension")blockers.push("specific approved identity/source not selected");
  if(b.kind==="scene_extension"&&(!specific||!b.identity))blockers.push("exact approved extension source must be explicitly selected");
  if(b.referenceInputsVerified!==true)blockers.push("five canonical reference files need existing checksum/CRC check and actual inspection");
  let route=({prop:"generate-family",character:"generate-character",environment:"scene-first",scene_extension:"generate-new-region-then-compose",state:"generate-missing-state",local_edit:"edit-local-region-then-compose",rig:"generate-missing-geometry"})[b.kind];
- if(b.reuse?.compatible===true&&nonempty(b.reuse.evidence)&&specific&&b.reuse.id===specific.id&&b.reuse.sha256===specific.sha256)route="reuse-approved";
+ if(["prop","character","environment","state","rig"].includes(b.kind)&&b.reuse?.compatible===true&&nonempty(b.reuse.evidence)&&specific&&b.reuse.id===specific.id&&b.reuse.sha256===specific.sha256)route="reuse-approved";
  if(b.rigid?.complete===true&&nonempty(b.rigid.evidence)&&specific&&b.rigid.id===specific.id&&b.rigid.sha256===specific.sha256&&["state","rig"].includes(b.kind))route="transform-registered-layers";
  const grid=b.grid||null;let budget=null;
  if(grid){
@@ -43,7 +45,7 @@ function compile(b){
  const needed=[Math.ceil(tw*d),Math.ceil(th*d)];
  const fit=cell.every((x,i)=>x>=needed[i]);
  budget={cell,needed,capacity:c*r,estimatedSheets:Math.ceil(b.assets.length/(c*r)),fit,estimateOnly:true};
- if(!fit&&route.startsWith("generate"))blockers.push("insufficient estimated native pixel budget; split sheet or change layout");
+ if(!fit&&!["reuse-approved","transform-registered-layers"].includes(route))blockers.push("insufficient estimated native pixel budget; split sheet or change layout");
  }
  const ordered=req.map(r=>`[${r.id}] ${r.rule}`);
  const prompt=[`Deliverable: ${b.objective}`,`Asset IDs: ${b.assets.join(", ")}`,`Style authority: ${style}`,specific?`Specific reference: ${specific.id} (${specific.sha256})`:"",`Route: ${route}`,`Locked requirements:\n${ordered.join("\n")}`,`Requested delta: ${b.delta||"none"}`].filter(Boolean).join("\n\n");
@@ -81,7 +83,7 @@ function retry(failures,history){
  requireThat(Array.isArray(failures)&&failures.length>0&&failures.every(f=>nonempty(f.id)&&nonempty(f.category)),"failures required");
  requireThat(Array.isArray(history)&&history.every(h=>nonempty(h.method)&&Array.isArray(h.failedIds)),"history required");
  const methods={preservation:"registered-local-composite",layout:"layout-guide-or-independent-regions",identity:"nearest-approved-identity-reference",style:"canonical-material-reference",alpha:"reextract-if-complete-else-regenerate-part",anatomy:"isolated-pose-or-missing-part",seam:"boundary-conditioned-extension",resolution:"split-native-sheet",motion:"registered-layer-repair"};
- const steps=failures.map(f=>{const prior=history.filter(h=>h.failedIds.includes(f.id));const last=prior.at(-1)?.method;const same=prior.filter(h=>h.method===last).length;const method=methods[f.category]||"inspect-root-cause";return {id:f.id,category:f.category,proposed:method,decision:same>=2&&method===last?"STOP_METHOD":same>=2?"SWITCH_METHOD":method===last?"ONE_CORRECTIVE_RETRY":"CHANGE_METHOD",previousFailuresOnLastMethod:same}});
+ const steps=failures.map(f=>{const prior=history.filter(h=>h.failedIds.includes(f.id));const last=prior.at(-1)?.method;const same=prior.filter(h=>h.method===last).length;const method=methods[f.category]||"inspect-root-cause";const proposedFailures=prior.filter(h=>h.method===method).length;return {id:f.id,category:f.category,proposed:method,decision:proposedFailures>=2?"STOP_METHOD":same>=2?"SWITCH_METHOD":method===last?"ONE_CORRECTIVE_RETRY":"CHANGE_METHOD",previousFailuresOnLastMethod:same,previousFailuresOnProposedMethod:proposedFailures}});
  return {steps,note:"Proposal only. Confirm tool capability and preserve full brief; do not retry stopped methods."};
 }
 
@@ -98,6 +100,6 @@ function profile(p){
 }
 
 export {compile,review,semantic,retry,profile};
-if (process.argv[1] && new URL(import.meta.url).pathname === process.argv[1]) {
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
  try {const [cmd,file]=process.argv.slice(2);const d=JSON.parse(fs.readFileSync(file,"utf8"));const out=({plan:()=>compile(d),review:()=>review(d.brief,d.record),semantic:()=>semantic(d.contract,d.observations),retry:()=>retry(d.failures,d.history),profile:()=>profile(d)})[cmd];if(!out)throw Error("use plan|review|semantic|retry|profile INPUT.json");const result=out();console.log(JSON.stringify(result,null,2));if(result.blockers?.length||result.recordedGate==="BLOCKED"||result.status==="ANNOTATIONS_MISMATCH")process.exitCode=1;}catch(e){console.error(e.message);process.exitCode=2;}
 }
