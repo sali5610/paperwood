@@ -7,6 +7,27 @@ AGENTS.md is operational authority. Read only relevant references and current st
 ## Requirement regression gate
 Use [BRIEF_LOCK.md](BRIEF_LOCK.md) and the batch-local brief revision as the acceptance baseline. Before promoting a generated result, verify each applicable requirement against actual output, including constraints unaffected by the latest correction. FAIL or UNVERIFIED blocks promotion; N/A requires a specific scope/stage reason. Reuse scoped evidence; no new user checkpoint or routine duplicated report.
 
+## Consistency evidence gate (v2.8.4, 2026-12-11)
+
+Use one consolidated review per changed batch, not additional approval checkpoints. Apply the locked requirements and reference routing in ART_DIRECTION and BRIEF_LOCK. The following axes are independent hard gates when applicable, not a weighted average:
+
+| Axis | Evidence |
+| --- | --- |
+| Style / material | Side-by-side Batch 05 or Group 01 comparison at native/game scale: silhouette, paper-plane shape/size variation, within-material tonal contrast, texture secondary, no faux volume. |
+| Identity / anatomy | Specific approved character/object reference: stable landmark proportions, invariant features, correct limb count and contact; only requested state/pose changes. Lão Lý is shape-language authority, not universal NPC identity. |
+| Scene / semantics | Group 01 and locked brief: camera, scale, intended counts/positions, required exclusions, readable path and terrain joins. Confirm dynamic content remains independent. |
+| Production / motion | Actual alpha, preserved original pixels, registered layers/pivots, support, occlusion, playback and render parity. Static-only work can mark motion N/A with reason. |
+
+For each applicable criterion record PASS / FAIL / UNVERIFIED / N/A plus concrete evidence and failure location in the existing batch brief/review. A visual or technical failure cannot be compensated by another criterion. Keep a separate owner approval bound to the actual asset SHA. Reuse existing preflight for isolated PNGs.
+
+### Mechanical checks
+Run [consistency_check.py](scripts/consistency_check.py) with `--refs DIR [DIR ...]` once per new art session after retrieving the five private canonical inputs. This checks SHA-256 of all five, ZIP CRC, and 12 internal sprite hashes. It does not substitute for visual inspection. For Group 01 extension use `--prefix ORIGINAL ASSEMBLED` after export to check exact decoded original pixels, dimensions/mode and ICC profile; `--seam ORIGINAL EXTENSION` reports cross-boundary mean absolute RGB difference and adjacent-row baselines, diagnostic only. Inspect path position/width, material regions and geometry independently; there is no universal numeric seam or style threshold. Do not run scene-prefix checks for unrelated new props.
+
+### Regression calibration and measurement
+- Existing real fixture (2026-12-11): approved Group 01 and unapproved Group 02 raw extension, both 1024 × 1536 RGB. Visual comparison shows three alternating houses in Group 02 (R/L/R) and one lower gate, but waterfall/stream and visible ornamental foliage remain instead of the locked bare pond specification; raw join is not a validated continuous path. Measured cross-boundary MAE 39.015/255 vs adjacent row MAE 3.746 and 4.781. This is a defect example, not a new style reference or an approval. Existing candidate remains unapproved; no edited artwork or scene release in this QA upgrade.
+- Local mechanical verification: all five private references match recorded hashes, archive CRC and 12 internal sprite hashes pass. Test fixture using original Group 01 plus an appended blank test region passes exact-prefix verification; altering one original pixel fails; missing reference files fail. Blank region is a test fixture only, never production artwork.
+- For subsequent generation, record first-pass result, failure category and count of corrective attempts using the same rubric. A holdout comparison requires matched briefs and approved references, distinguish fresh-context test from same-session review. Do not claim improved image consistency until actual generation data and review support it. Do not generate unrelated holdouts during an owner-approved production batch.
+
 ## Mandatory workflow v0.2
 Read [workflow-v02.md](references/workflow-v02.md) FIRST. It supersedes conflicting earlier guidance. Freeze canonical reference context, approve one isolated roof specimen before scaling, run `scripts/preflight.py` with a real review record, then compose static scene, then animate, then release. Do not reuse rejected generated scenes or screenshot context. Fail closed when evidence or approval is missing. Current demo v09 remains experimental; no new release until gates pass.
 
