@@ -20,6 +20,16 @@ def audit(brief_path, record_path):
     req = brief['requirements']
     if not ids or len(set(ids)) != len(ids) or not req or len({q['id'] for q in req}) != len(req):
         raise ValueError('unique asset and requirement IDs required')
+    for q in req:
+        scope = q.get('assetIds')
+        if scope is not None and (not isinstance(scope, list) or not scope or len(set(scope)) != len(scope) or not set(scope).issubset(ids)):
+            raise ValueError('invalid requirement asset scope')
+    for aid, spec in brief.get('outputSpecs', {}).items():
+        minimum = spec.get('minPixels')
+        if aid not in ids or (minimum is not None and (not isinstance(minimum, list) or len(minimum) != 2 or any(type(v) is not int or v <= 0 for v in minimum))):
+            raise ValueError('invalid locked output specification')
+        if type(spec.get('padding', 0)) is not int or spec.get('padding', 0) < 0:
+            raise ValueError('invalid locked padding')
     errors = []
     if record.get('briefSha256') != sha(raw):
         errors.append('brief bytes changed or not bound')
