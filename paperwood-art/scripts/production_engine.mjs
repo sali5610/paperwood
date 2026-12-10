@@ -29,7 +29,7 @@ function compile(b){
  .filter(r=>!b.identity||r.identity===b.identity).sort((a,c)=>c.score-a.score||a.id.localeCompare(c.id));
  const needsIdentity=["state","local_edit","rig","scene_extension"].includes(b.kind)||!!b.identity;
  const specific=refsRanked[0]||null;
- let blockers=[];if(needsIdentity&&!nonempty(b.identity))blockers.push("explicit immutable asset/scene identity required");if(needsIdentity&&!specific&&b.kind!=="scene_extension")blockers.push("specific approved identity/source not selected");
+ let blockers=[];if(needsIdentity&&!nonempty(b.family))blockers.push("explicit asset family required for specific reference routing");if(needsIdentity&&!nonempty(b.identity))blockers.push("explicit immutable asset/scene identity required");if(needsIdentity&&!specific&&b.kind!=="scene_extension")blockers.push("specific approved identity/source not selected");
  if(b.kind==="scene_extension"&&(!specific||!b.identity))blockers.push("exact approved extension source must be explicitly selected");
  if(b.referenceInputsVerified!==true)blockers.push("five canonical reference files need existing checksum/CRC check and actual inspection");
  let route=({prop:"generate-family",character:"generate-character",environment:"scene-first",scene_extension:"generate-new-region-then-compose",state:"generate-missing-state",local_edit:"edit-local-region-then-compose",rig:"generate-missing-geometry"})[b.kind];
@@ -49,7 +49,9 @@ function compile(b){
  }
  const ordered=req.map(r=>`[${r.id}] ${r.rule}`);
  const prompt=[`Deliverable: ${b.objective}`,`Asset IDs: ${b.assets.join(", ")}`,`Style authority: ${style}`,specific?`Specific reference: ${specific.id} (${specific.sha256})`:"",`Route: ${route}`,`Locked requirements:\n${ordered.join("\n")}`,`Requested delta: ${b.delta||"none"}`].filter(Boolean).join("\n\n");
- return {batch:b.batch,revision:b.revision,route,inspectAll:refs,primary:refs.find(r=>r.id===style),specific,blockers,budget,prompt,review:req.map(r=>({id:r.id,check:r.check,status:"UNVERIFIED"})),note:"Plan only. Inspect manifest, actual reference bytes and conditioning capability; no generation or approval implied."};
+ const capacity=b.kind==="prop"&&budget?.fit&&route==="generate-family"?budget.capacity:b.assets.length;
+ const jobs=[];for(let i=0;i<b.assets.length;i+=capacity){const ids=b.assets.slice(i,i+capacity);jobs.push({id:`${b.batch}-job-${jobs.length+1}`,assets:ids,prompt:`Current output subset (retain global requirements): ${ids.join(", ")}\n\n${prompt}`});}
+ return {batch:b.batch,revision:b.revision,route,jobs,inspectAll:refs,primary:refs.find(r=>r.id===style),specific,blockers,budget,prompt,review:req.map(r=>({id:r.id,check:r.check,status:"UNVERIFIED"})),note:"Plan only. Inspect manifest, actual reference bytes and conditioning capability; no generation or approval implied."};
 }
 
 function review(b,record){
@@ -68,12 +70,13 @@ function semantic(contract,observations){
  requireThat(Array.isArray(contract)&&contract.length>0&&Array.isArray(observations),"contract and observations required");
  requireThat(observations.every(o=>nonempty(o.label)&&nonempty(o.id)&&Array.isArray(o.box)&&o.box.length===4&&o.box.every(x=>Number.isFinite(x)&&x>=0&&x<=1)&&o.box[0]<o.box[2]&&o.box[1]<o.box[3])&&unique(observations.map(o=>o.id)).length===observations.length,"invalid observed boxes");
  let results=contract.map(q=>{
- requireThat(nonempty(q.id)&&nonempty(q.label)&&["count","side_order","absent"].includes(q.op),"invalid semantic rule");
+ requireThat(nonempty(q.id)&&nonempty(q.label)&&["count","side_order","absent","after"].includes(q.op),"invalid semantic rule");
  const obs=observations.filter(o=>o.label===q.label);
  let observed;
- if(q.op==="side_order"){requireThat(Array.isArray(q.expected)&&q.expected.every(x=>["L","R","CENTER"].includes(x)),"invalid side order");observed=[...obs].sort((a,b)=>(a.box[1]+a.box[3])-(b.box[1]+b.box[3])).map(o=>o.box[0]<.5&&o.box[2]>.5?"CENTER":o.box[2]<=.5?"L":"R")}
+ if(q.op==="side_order"){requireThat(Array.isArray(q.expected)&&q.expected.every(x=>["L","R","CENTER"].includes(x)),"invalid side order");observed=[...obs].sort((a,b)=>(a.box[1]+a.box[3])-(b.box[1]+b.box[3])).map(o=>Math.abs((o.box[0]+o.box[2])/2-.5)<=.02?"CENTER":(o.box[0]+o.box[2])/2<.5?"L":"R")}
+ else if(q.op==="after"){requireThat(nonempty(q.otherLabel),"after requires otherLabel");const others=observations.filter(o=>o.label===q.otherLabel);observed=obs.length>0&&others.length>0&&obs.every(o=>others.every(a=>(o.box[1]+o.box[3])>(a.box[1]+a.box[3])));}
  else{observed=obs.length;requireThat(q.op==="absent"||Number.isInteger(q.expected)&&q.expected>=0,"invalid count")}
- const expected=q.op==="absent"?0:q.expected;
+ const expected=q.op==="absent"?0:q.op==="after"?true:q.expected;
  return {id:q.id,observed,expected,match:JSON.stringify(observed)===JSON.stringify(expected)};
  });
  return {results,status:results.every(r=>r.match)?"ANNOTATIONS_MATCH":"ANNOTATIONS_MISMATCH",note:"Caller-supplied annotations; absence and detector completeness are not established. Actual visual inspection required."};
