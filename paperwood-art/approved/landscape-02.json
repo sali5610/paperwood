@@ -1,0 +1,262 @@
+{
+  "batch": "Landscape 02",
+  "version": "V2",
+  "date": "2026-12-12",
+  "status": "owner-approved visual",
+  "privateArchive": "/Paperwood/landscape-02-v2-approved-master.zip",
+  "archiveSHA256": "afc6600323c5645990fcbbcc38a460b515bf0cdc4f962cb6f51bd39616ee8667",
+  "privateManifest": "/Paperwood/landscape-02-v2-approved-manifest.json",
+  "manifestSHA256": "f6611e5b77e7fbf9ffb6138ee17b97c27fff48f00f3025adb344347af3a8c8cb",
+  "assets": [
+    {
+      "id": "land-sky-001",
+      "nativeSize": [
+        2118,
+        253
+      ],
+      "previewSize": [
+        1200,
+        143
+      ]
+    },
+    {
+      "id": "land-cloud-001",
+      "nativeSize": [
+        781,
+        151
+      ],
+      "previewSize": [
+        768,
+        148
+      ]
+    },
+    {
+      "id": "land-cloud-002",
+      "nativeSize": [
+        441,
+        111
+      ],
+      "previewSize": [
+        441,
+        111
+      ]
+    },
+    {
+      "id": "land-cloud-003",
+      "nativeSize": [
+        733,
+        158
+      ],
+      "previewSize": [
+        733,
+        158
+      ]
+    },
+    {
+      "id": "water-surface-001",
+      "nativeSize": [
+        2118,
+        152
+      ],
+      "previewSize": [
+        1200,
+        86
+      ]
+    },
+    {
+      "id": "water-ripple-001",
+      "nativeSize": [
+        200,
+        30
+      ],
+      "previewSize": [
+        200,
+        30
+      ]
+    },
+    {
+      "id": "water-ripple-002",
+      "nativeSize": [
+        361,
+        43
+      ],
+      "previewSize": [
+        361,
+        43
+      ]
+    },
+    {
+      "id": "water-ripple-003",
+      "nativeSize": [
+        91,
+        17
+      ],
+      "previewSize": [
+        91,
+        17
+      ]
+    },
+    {
+      "id": "water-ripple-004",
+      "nativeSize": [
+        115,
+        20
+      ],
+      "previewSize": [
+        115,
+        20
+      ]
+    },
+    {
+      "id": "water-ripple-005",
+      "nativeSize": [
+        163,
+        23
+      ],
+      "previewSize": [
+        163,
+        23
+      ]
+    },
+    {
+      "id": "water-ripple-006",
+      "nativeSize": [
+        148,
+        21
+      ],
+      "previewSize": [
+        148,
+        21
+      ]
+    },
+    {
+      "id": "water-ripple-007",
+      "nativeSize": [
+        280,
+        32
+      ],
+      "previewSize": [
+        280,
+        32
+      ]
+    },
+    {
+      "id": "water-ripple-008",
+      "nativeSize": [
+        140,
+        22
+      ],
+      "previewSize": [
+        140,
+        22
+      ]
+    },
+    {
+      "id": "water-ripple-009",
+      "nativeSize": [
+        303,
+        33
+      ],
+      "previewSize": [
+        303,
+        33
+      ]
+    },
+    {
+      "id": "water-ripple-010",
+      "nativeSize": [
+        128,
+        23
+      ],
+      "previewSize": [
+        128,
+        23
+      ]
+    },
+    {
+      "id": "water-ripple-011",
+      "nativeSize": [
+        229,
+        36
+      ],
+      "previewSize": [
+        229,
+        36
+      ]
+    },
+    {
+      "id": "water-ripple-012",
+      "nativeSize": [
+        113,
+        23
+      ],
+      "previewSize": [
+        113,
+        23
+      ]
+    },
+    {
+      "id": "water-ripple-013",
+      "nativeSize": [
+        151,
+        26
+      ],
+      "previewSize": [
+        151,
+        26
+      ]
+    },
+    {
+      "id": "water-ripple-014",
+      "nativeSize": [
+        107,
+        20
+      ],
+      "previewSize": [
+        107,
+        20
+      ]
+    },
+    {
+      "id": "water-ripple-015",
+      "nativeSize": [
+        108,
+        18
+      ],
+      "previewSize": [
+        108,
+        18
+      ]
+    },
+    {
+      "id": "water-ripple-016",
+      "nativeSize": [
+        139,
+        24
+      ],
+      "previewSize": [
+        139,
+        24
+      ]
+    },
+    {
+      "id": "water-ripple-017",
+      "nativeSize": [
+        220,
+        35
+      ],
+      "previewSize": [
+        220,
+        35
+      ]
+    }
+  ],
+  "colorRevision": "sky white mix .22, water .18; alpha unchanged and other 20 sprites byte-identical",
+  "mount": "c1de2606011b328ac929749c0dc6b947f28b5a72",
+  "dataBlobs": [
+    "ec3ef09263f49a1bdab2343890c78016d7934c96",
+    "358020f672c3a858b24e7a64d673aa720ab76ccd"
+  ],
+  "qa": "isolated Chromium 1440 DPR1 and 390 DPR3, 22 decoded unique assets, correct dimensions, no overflow/errors after syntax fix; no integrated Pages or physical-device QA",
+  "limits": "static visual only; no seam/parallax/animation or Focus runtime certification"
+}
