@@ -4,6 +4,10 @@
 
 Batch 05 is object style; Lão Lý character style; approved Hẻm Hanzi Group 01 is the environment/scene composition reference (exact private source in MASTER_REFERENCES.md). Prefer broad irregular flat paper pieces, subtle coherent material tones, ordinary proportions, selective curves, purposeful geometry. No baked external shadows, faux folds, 3D bevel, noisy facets, generic SVG artwork. Review full-size and thumbnail against actual master before showing. Preserve approved sheets and IDs; historical specimen details below are not current status.
 
+
+## Landscape 03 — approved geometry balance (2026-12-12)
+- Owner approved the exact 23-asset sheet after rejecting both overly rounded torn-paper scenery and overly abstract geometric scenery. Use this family-specific reference for future countryside assets alongside Group 01 and Batch 05: recognizable natural silhouettes, selected curves and angular irregular paper planes with varied scale and material-local tones. Preserve the approved source; do not generalize its baked composite elements into mandatory decoration. Review semantic readability, shape hierarchy and native/game-scale appearance independently. Static artwork only; no motion or camera certification. See [Landscape 03 approval](approved/landscape-03.json).
+
 ## Outdoor atmosphere palette (owner-approved Landscape 02 V2, 2026-12-12)
 - Prefer a lighter muted blue-gray sky and lighter muted teal water; atmospheric depth comes from restrained contrast, not a dark backdrop. Keep material-local geometric paper shapes and grain. Approved V2 revises sky and water RGB only (white mix .22/.18 respectively), with unchanged alpha and 20 other sprite bytes. Preserve these exact masters; use the approved palette as the reference for future outdoor sky/water variants, not a universal numeric adjustment. See [Landscape 02 approval](approved/landscape-02.json).
 
