@@ -1,0 +1,228 @@
+{
+  "batch": "Food 02",
+  "approval": "Owner approved exact source sheet 2026-12-11",
+  "source": {
+    "file": "food-02-original-source.png",
+    "sha256": "f48a8516514f6e216559af4f0c7fcbd4f4b8ac207de0e533258598b1b9584d1d",
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  "assets": [
+    {
+      "id": "food-02-noodle-raw",
+      "file": "food-02-noodle-raw.png",
+      "nativeSize": [
+        499,
+        295
+      ],
+      "sourceBox": [
+        18,
+        14,
+        517,
+        309
+      ],
+      "pivot": [
+        0.5,
+        0.9728813559322034
+      ],
+      "sha256": "cfa9cf8a230331dff0af5b01ed2d9fb3f6de509c059a525b7903d1076a7adb79",
+      "previewSha256": "610967666f79312a370335bbbd0c3e461e7f69a30d4ead1d843e87ae95516465"
+    },
+    {
+      "id": "food-02-noodle-soft",
+      "file": "food-02-noodle-soft.png",
+      "nativeSize": [
+        496,
+        302
+      ],
+      "sourceBox": [
+        519,
+        22,
+        1015,
+        324
+      ],
+      "pivot": [
+        0.5,
+        0.9735099337748344
+      ],
+      "sha256": "d2b64822d2ceab3ff8594e0eb28a7d646ce3ec19e4ad2e6a01e26aee7f3c567c",
+      "previewSha256": "c1072aeb15a20e072dca676b814ed5565be6ccef2e11b3629ba7fb29438b9b98"
+    },
+    {
+      "id": "food-02-noodle-cooked",
+      "file": "food-02-noodle-cooked.png",
+      "nativeSize": [
+        497,
+        324
+      ],
+      "sourceBox": [
+        1028,
+        4,
+        1525,
+        328
+      ],
+      "pivot": [
+        0.5,
+        0.9753086419753086
+      ],
+      "sha256": "f83fe1df5f43c1575654cf81ebcdb4f3a0d056fbcf5d2742ea43a2ad4c2f6147",
+      "previewSha256": "9b1ffb06f211656e6d48eff3870fbffcd4905db7c4d03239a6eb8c87b6b79dca"
+    },
+    {
+      "id": "food-02-noodle-lift",
+      "file": "food-02-noodle-lift.png",
+      "nativeSize": [
+        377,
+        408
+      ],
+      "sourceBox": [
+        66,
+        298,
+        443,
+        706
+      ],
+      "pivot": [
+        0.5,
+        0.9803921568627451
+      ],
+      "sha256": "4299eb39a5e1d3d33c12c147cf1303367b4cafe472eb32d9a74ba908047c140f",
+      "previewSha256": "cdb078ab3fa42ed27c69d24530d424dd3b97c0037c46e267146756003168172c"
+    },
+    {
+      "id": "food-02-broth",
+      "file": "food-02-broth.png",
+      "nativeSize": [
+        530,
+        275
+      ],
+      "sourceBox": [
+        476,
+        373,
+        1006,
+        648
+      ],
+      "pivot": [
+        0.5,
+        0.9709090909090909
+      ],
+      "sha256": "2d3bc08013640380b3eb33271395cc014b93c6aa4d0ea8d84c070dff4fbd35ac",
+      "previewSha256": "418df7708de2f4e076ac1ab920505b0c886691dbcbd55668d6def356bec5430a"
+    },
+    {
+      "id": "food-02-beef-raw",
+      "file": "food-02-beef-raw.png",
+      "nativeSize": [
+        504,
+        320
+      ],
+      "sourceBox": [
+        1020,
+        353,
+        1524,
+        673
+      ],
+      "pivot": [
+        0.5,
+        0.975
+      ],
+      "sha256": "be3b9924101ae7bd5ce2d8aac0b89d49a9ea8d7f423ecd03566c2b6d2c86972c",
+      "previewSha256": "cfd73b8fa83d8fdfe69d6f2c43c4107729cc03fb71bb11498785f3aa0c4d209c"
+    },
+    {
+      "id": "food-02-beef-braised",
+      "file": "food-02-beef-braised.png",
+      "nativeSize": [
+        492,
+        325
+      ],
+      "sourceBox": [
+        16,
+        692,
+        508,
+        1017
+      ],
+      "pivot": [
+        0.5,
+        0.9753846153846154
+      ],
+      "sha256": "4a1e9d1e6f28e7f04e62b1e5f72a8fa49a2b845bea2be4390848bcfb4a463114",
+      "previewSha256": "ec2e64b7b6b532f0aaf4a351fa7193eb48754a5f8a1b07b946249f45407d4f75"
+    },
+    {
+      "id": "food-02-bok-choy",
+      "file": "food-02-bok-choy.png",
+      "nativeSize": [
+        460,
+        374
+      ],
+      "sourceBox": [
+        535,
+        650,
+        995,
+        1024
+      ],
+      "pivot": [
+        0.5,
+        0.9812834224598931
+      ],
+      "sha256": "1eb241250e27fb2a04d6bd3b4448aefbecfae8566319f3e1b78b7f9ca6400275",
+      "previewSha256": "4d01f43e810cdc763644cd3971822e78aac075e761524de28d403f4c16f1dbaf"
+    },
+    {
+      "id": "food-02-egg-half",
+      "file": "food-02-egg-half.png",
+      "nativeSize": [
+        366,
+        307
+      ],
+      "sourceBox": [
+        1075,
+        701,
+        1441,
+        1008
+      ],
+      "pivot": [
+        0.5,
+        0.9739413680781759
+      ],
+      "sha256": "685d34efb925f56c049200ca95ae496ae205aecf179aae5e474c221fcff23907",
+      "previewSha256": "92db0cede3e3746302d99eeb85adb0747fe2858c1f93b7d9a18d64eddef8ae90"
+    }
+  ],
+  "extraction": "connected alpha>=128 region, retain original RGBA within 4px dilation, padded transparent borders; no redrawing",
+  "motion": "15 named states, group-raster state dissolve, ingredient translation, shared rim partition, bowl tilt and texture-mapped pour; no independent strand topology, actual heat, or utensil/hand grip",
+  "archiveSha256": "91918c92725afd1f00b8fe199d8383deb0191b492458951157c99ca8b9a8a3be",
+  "qa": [
+    {
+      "samples": 195,
+      "steps": 15,
+      "restores": 52,
+      "distinct": 52,
+      "clipped": [],
+      "viewport": "desktop",
+      "errors": [],
+      "overflow": false,
+      "exports": 3
+    },
+    {
+      "samples": 195,
+      "steps": 15,
+      "restores": 52,
+      "distinct": 52,
+      "clipped": [],
+      "viewport": "mobile",
+      "errors": [],
+      "overflow": false,
+      "exports": 3
+    }
+  ],
+  "motionFiles": {
+    "food-02-data.js": "2e273528bd1c35d459ad941b9147360570f82a8836467154fd4d9b0df1ae87cc",
+    "food-02-runtime.js": "74b3ebcbd48e365298fbf26a8d9ff8488c4fec26ca064a01965c91eb1c519dbc",
+    "test.html": "e777064b33c9c063024f717f7a226f83194433eb9bb862aae0963676efb359dd",
+    "qa.py": "37cc5d07a6452b5f23ce82d33f52b2a96cb4777d12c4bdaa26730191ff186200",
+    "qa.json": "aa7e6bb379a2ea7d1cdcd969390b2314471cf881833456ecfe2547c65d9b43d4"
+  }
+}
