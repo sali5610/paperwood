@@ -1,0 +1,173 @@
+{
+  "batch": "food-01",
+  "revision": 6,
+  "artApproval": "owner approved six independent authored halves 2026-12-11",
+  "sourceSha256": "d6d0d55914faeed8d348f5b1baa0efdf4d41003a528cc75bbb67371a7e7b98a6",
+  "sourceSize": [
+    1199,
+    1312
+  ],
+  "assets": [
+    {
+      "id": "bao-turn-1-left",
+      "file": "bao-turn-1-left.png",
+      "sha256": "5b1bf8e1ee281f3d68159249d435ac806ce6a750f9f4f4c6f6b86b698e2d69cb",
+      "sourceBox": [
+        184,
+        19,
+        572,
+        442
+      ],
+      "size": [
+        400,
+        435
+      ],
+      "pivot": [
+        0.5,
+        0.9724137931034482
+      ],
+      "state": 1,
+      "side": "left"
+    },
+    {
+      "id": "bao-turn-1-right",
+      "file": "bao-turn-1-right.png",
+      "sha256": "f9f93cce61d3c514dab130739e4506987edde2eb9218b18722ec723edc823b8b",
+      "sourceBox": [
+        603,
+        21,
+        971,
+        441
+      ],
+      "size": [
+        380,
+        432
+      ],
+      "pivot": [
+        0.5,
+        0.9722222222222222
+      ],
+      "state": 1,
+      "side": "right"
+    },
+    {
+      "id": "bao-turn-2-left",
+      "file": "bao-turn-2-left.png",
+      "sha256": "746465ebc131e2a71cd17391b6195117373f37685227e0a5355c8503ece618b2",
+      "sourceBox": [
+        127,
+        451,
+        555,
+        873
+      ],
+      "size": [
+        440,
+        434
+      ],
+      "pivot": [
+        0.5,
+        0.9723502304147466
+      ],
+      "state": 2,
+      "side": "left"
+    },
+    {
+      "id": "bao-turn-2-right",
+      "file": "bao-turn-2-right.png",
+      "sha256": "bd9cf6a1fd03bca4725f2e942e528d48247a53915b9a86ea435dd4cfb2ae8dc4",
+      "sourceBox": [
+        622,
+        457,
+        1050,
+        865
+      ],
+      "size": [
+        440,
+        420
+      ],
+      "pivot": [
+        0.5,
+        0.9714285714285714
+      ],
+      "state": 2,
+      "side": "right"
+    },
+    {
+      "id": "bao-turn-3-left",
+      "file": "bao-turn-3-left.png",
+      "sha256": "05452721541046a854a4b0da5cb1d0e3f171c81311329ec7463362fc74621b24",
+      "sourceBox": [
+        49,
+        876,
+        564,
+        1297
+      ],
+      "size": [
+        527,
+        433
+      ],
+      "pivot": [
+        0.5,
+        0.9722863741339491
+      ],
+      "state": 3,
+      "side": "left"
+    },
+    {
+      "id": "bao-turn-3-right",
+      "file": "bao-turn-3-right.png",
+      "sha256": "84cfec49bec5bbcb160203897dcd442660213d93e967fa044f04298dff7b536d",
+      "sourceBox": [
+        600,
+        880,
+        1158,
+        1295
+      ],
+      "size": [
+        570,
+        427
+      ],
+      "pivot": [
+        0.5,
+        0.9718969555035128
+      ],
+      "state": 3,
+      "side": "right"
+    }
+  ],
+  "motion": "review candidate; exact original tear retained, three independent art pairs interpolated; not simulated fracture",
+  "parent": "V5",
+  "sourceFile": "bao-turn-original-source.png",
+  "qa": [
+    {
+      "samples": 353,
+      "restores": 27,
+      "steps": 34,
+      "distinct": 27,
+      "clipped": [],
+      "viewport": "desktop",
+      "errors": [],
+      "overflow": false,
+      "exports": 4
+    },
+    {
+      "samples": 353,
+      "restores": 27,
+      "steps": 34,
+      "distinct": 27,
+      "clipped": [],
+      "viewport": "mobile",
+      "errors": [],
+      "overflow": false,
+      "exports": 4
+    }
+  ],
+  "registration": "Native aspect ratio preserved at all six new endpoint sprites; bottom contact anchor; only intermediate views use raster interpolation.",
+  "files": {
+    "food-01-split-data.js": "69b9ca1a625fc427f4312283535d3dc1b1d8ec25386f2afa4cd5e22f723d4c3d",
+    "food-01-runtime-v6.js": "94a36603a375b153b71aed18e1fbe9dd2284fa8d6f59c9c07445c367eeb5bbef",
+    "food-01-data.js": "03a5905852255c9b8dc035c3d1a0a599bee33ebd32e53d5378b69a004f3802ec",
+    "food-01-motion-props.js": "87c206e11e3ca3dbc802b0f480629d2a1f3a316a2846f76283c4038c88caa022",
+    "food-01-turn-data.js": "d195e3f82af7f496eb72605c4694f6da7ffb521fe4f019989dd40f37317943fb"
+  }
+}
