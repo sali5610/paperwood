@@ -93,6 +93,8 @@ try{
   await page.evaluate(()=>document.querySelector('#pw-library-tab').click());
   await page.mouse.up();
   await page.locator('#pw-cook-tab').click();
+  // Top-level navigation intentionally collapses open panels. Reopen through the actual launcher.
+  if(!await game.evaluate(p=>p.open))await game.locator(':scope > summary').click();
   await food.waitFor({state:'visible'});
   if(!(await game.locator('.pc-food-head strong').textContent()).includes('8 / 12')||await food.evaluate(c=>c.toDataURL())!==foldBefore)throw Error('Cooking tab interruption did not restore uncommitted fold');
   if(await game.locator('.pc-food .pc-actions button').first().isDisabled())throw Error('Cooking gesture locked after tab resume');
