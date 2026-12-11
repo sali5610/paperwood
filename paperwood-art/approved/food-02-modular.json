@@ -1,0 +1,332 @@
+{
+  "artApproval": "Owner approved exact modular source sheet 2026-12-11",
+  "motionStatus": "V4 candidate; V2 remains motion-approved; V3 not implicitly approved",
+  "artArchive": {
+    "path": "/Paperwood/food-02-modular-approved-master.zip",
+    "sha256": "859a725c692906b82bcac8f52b97874ad91322a61739e690bd0c390390ea4d07"
+  },
+  "art": {
+    "approval": "Owner approved exact sheet; new motion unapproved",
+    "source": {
+      "file": "food-02-modular-original-source.png",
+      "sha256": "7b9019c9fc4be9fdf8a52a82828d079a6ebb809983ac4932da6f4298e76aa058",
+      "size": [
+        1448,
+        1086
+      ]
+    },
+    "sprites": [
+      {
+        "id": "food-02-modular-nest-full",
+        "file": "food-02-modular-nest-full.png",
+        "size": [
+          377,
+          244
+        ],
+        "sha256": "3264f5683370e1f14e8453880a6d5b5b4ede764ceb0d7f6f83228a370588f9d8",
+        "sourceBBox": [
+          22,
+          112,
+          399,
+          356
+        ],
+        "pivot": [
+          0.5,
+          0.96
+        ],
+        "components": 1
+      },
+      {
+        "id": "food-02-modular-nest-base",
+        "file": "food-02-modular-nest-base.png",
+        "size": [
+          378,
+          247
+        ],
+        "sha256": "2a51225b010959a2103ab0e90a6502a7fd510d9d236059e6d3fc6adc27b5d8ac",
+        "sourceBBox": [
+          415,
+          110,
+          793,
+          357
+        ],
+        "pivot": [
+          0.5,
+          0.96
+        ],
+        "components": 1
+      },
+      {
+        "id": "food-02-modular-portion-hang",
+        "file": "food-02-modular-portion-hang.png",
+        "size": [
+          176,
+          324
+        ],
+        "sha256": "97ccc72a4b6a3f7bf7b6358fc5a55eeda1d7be968cf01f9551e39e8f035cec07",
+        "sourceBBox": [
+          847,
+          51,
+          1023,
+          375
+        ],
+        "pivot": [
+          0.53125,
+          0.12962962962962962
+        ],
+        "components": 1
+      },
+      {
+        "id": "food-02-modular-portion-hang-wide",
+        "file": "food-02-modular-portion-hang-wide.png",
+        "size": [
+          253,
+          368
+        ],
+        "sha256": "232384f2a2d5f8fc39e8d9a8b617db8d327da7431010bf7668bd15480455df25",
+        "sourceBBox": [
+          1144,
+          21,
+          1397,
+          389
+        ],
+        "pivot": [
+          0.43478260869565216,
+          0.12771739130434784
+        ],
+        "components": 1
+      },
+      {
+        "id": "food-02-modular-portion-drain",
+        "file": "food-02-modular-portion-drain.png",
+        "size": [
+          311,
+          310
+        ],
+        "sha256": "57d1dd1e09636c2d494da186c6602974a0849081ec85e27ffcd6eeda56d195e8",
+        "sourceBBox": [
+          51,
+          389,
+          362,
+          699
+        ],
+        "pivot": [
+          0.7572347266881029,
+          0.12903225806451613
+        ],
+        "components": 1
+      },
+      {
+        "id": "food-02-modular-portion-short",
+        "file": "food-02-modular-portion-short.png",
+        "size": [
+          202,
+          175
+        ],
+        "sha256": "2acb7cfb275181b53e2cf96dacd15d9cbd6732c300abdfd1c9a59d274cb97fe0",
+        "sourceBBox": [
+          463,
+          456,
+          665,
+          631
+        ],
+        "pivot": [
+          0.5816831683168316,
+          0.12571428571428572
+        ],
+        "components": 1
+      },
+      {
+        "id": "food-02-modular-portion-sweep-left",
+        "file": "food-02-modular-portion-sweep-left.png",
+        "size": [
+          309,
+          289
+        ],
+        "sha256": "fef99baf51f5d8647cd5af1eaff91986b56bd104cf48c06597ac4a580362befa",
+        "sourceBBox": [
+          731,
+          391,
+          1040,
+          680
+        ],
+        "pivot": [
+          0.872168284789644,
+          0.12802768166089964
+        ],
+        "components": 1
+      },
+      {
+        "id": "food-02-modular-portion-sweep-right",
+        "file": "food-02-modular-portion-sweep-right.png",
+        "size": [
+          296,
+          281
+        ],
+        "sha256": "d464ab8066283b3c2c5818fa95d1094ca48aa1583c5756250ce4e0f2ce1253c9",
+        "sourceBBox": [
+          1099,
+          399,
+          1395,
+          680
+        ],
+        "pivot": [
+          0.793918918918919,
+          0.12811387900355872
+        ],
+        "components": 1
+      },
+      {
+        "id": "food-02-modular-strand-loose-left",
+        "file": "food-02-modular-strand-loose-left.png",
+        "size": [
+          286,
+          337
+        ],
+        "sha256": "46662123490603a88a0cc627df119adb6b5061ac83cc9db2224c3cc591c778ef",
+        "sourceBBox": [
+          57,
+          713,
+          343,
+          1050
+        ],
+        "pivot": [
+          0.5,
+          0.96
+        ],
+        "components": 2
+      },
+      {
+        "id": "food-02-modular-portion-rest",
+        "file": "food-02-modular-portion-rest.png",
+        "size": [
+          377,
+          161
+        ],
+        "sha256": "a3e274c862687f9000b823209c70c0f5843b980c1b43bf7ece8fd97e5cc0ed37",
+        "sourceBBox": [
+          386,
+          815,
+          763,
+          976
+        ],
+        "pivot": [
+          0.5,
+          0.96
+        ],
+        "components": 1
+      },
+      {
+        "id": "food-02-modular-strand-single-a",
+        "file": "food-02-modular-strand-single-a.png",
+        "size": [
+          125,
+          334
+        ],
+        "sha256": "4800fc6bed22edfc0e1abc6b6248d4594ac305157093605ac64cf0054b7d07e6",
+        "sourceBBox": [
+          867,
+          716,
+          992,
+          1050
+        ],
+        "pivot": [
+          0.5,
+          0.96
+        ],
+        "components": 1
+      },
+      {
+        "id": "food-02-modular-strand-single-b",
+        "file": "food-02-modular-strand-single-b.png",
+        "size": [
+          190,
+          333
+        ],
+        "sha256": "2c306c1772e718b59e2d6b19140fac144862bbc09185c118e23073de71519cf8",
+        "sourceBBox": [
+          1134,
+          716,
+          1324,
+          1049
+        ],
+        "pivot": [
+          0.5,
+          0.96
+        ],
+        "components": 1
+      }
+    ],
+    "extraction": "source RGBA preserved within 4px of opaque connected components, remote alpha noise removed; 8px padding",
+    "motion": "resting portion separate from static base; authored poses substitute same logical portion, not mass-conserving individual strand physics"
+  },
+  "motion": {
+    "states": 21,
+    "method": "Static base and one registered removable portion; authored resting, short, hang and drain poses. Blend opacity during pose transitions, not individually continuous topology or mass conservation. Existing pour and topping logic unchanged; steam ends before grip sequence.",
+    "qa": [
+      {
+        "samples": 291,
+        "steps": 21,
+        "restores": 63,
+        "distinct": 63,
+        "clipped": [],
+        "viewport": "desktop",
+        "errors": [],
+        "overflow": false,
+        "exports": 3
+      },
+      {
+        "samples": 291,
+        "steps": 21,
+        "restores": 63,
+        "distinct": 63,
+        "clipped": [],
+        "viewport": "mobile",
+        "errors": [],
+        "overflow": false,
+        "exports": 3
+      }
+    ],
+    "modularQA": [
+      {
+        "samples": 314,
+        "releaseExact": true,
+        "portionToggle": true,
+        "width": 1440,
+        "dpr": 1
+      },
+      {
+        "samples": 314,
+        "releaseExact": true,
+        "portionToggle": true,
+        "width": 390,
+        "dpr": 3
+      }
+    ],
+    "limits": [
+      "12 cutouts including one compound loose group; 4 portion poses and static base used by rig. Other sprites available for future states.",
+      "No continuous per-strand topology or physical volume conservation; cookware water procedural.",
+      "Isolated desktop/mobile browser tested, integrated live not verified."
+    ]
+  },
+  "files": {
+    "food-01-motion-props.js": "87c206e11e3ca3dbc802b0f480629d2a1f3a316a2846f76283c4038c88caa022",
+    "food-02-data.js": "2e273528bd1c35d459ad941b9147360570f82a8836467154fd4d9b0df1ae87cc",
+    "food-02-extra-data.js": "7e010a773eeede1eaa32eaddcce4553996772cb241b3ce9ccd70ab7789533512",
+    "food-02-modular-data.js": "8c86fdb67458a8c1899454d9fb837df2a51801d317d44fda9efaff1c3d17ee8f",
+    "food-02-runtime.js": "1a8906c7c9713a04d6c9ee264cb1e57fcbcbc40006d870e179b9d2df78ede15a",
+    "test.html": "b94ea731d57cdc87fe68101d048dd8d674eca3e67d39f196af1dd48c14ce182e",
+    "qa.py": "ca609e73d4a58ecc418996034d3518361a2eb9f0af7d6e4b28fd1532b32e85cf",
+    "qa-modular.py": "45169765bbe5f8a5057f94ade2c40f1527b382c095505a1410a4555a30240680",
+    "qa.json": "267a5e0c14c89db6f9cfc606a58b8d3610a3291762650714f15cc31ba4363ec2",
+    "qa-modular.json": "6edb6ca4e461d547a4f23c5c3c2360a5f8bc15457d4eb40571bae23a980abf06",
+    "mobile-review.png": "e20940b4ee79bfd669e09561504b2b507aa452e3ab2d547c0a9aacbe00114185",
+    "mobile-pour.png": "3cb51ae571bb867dc1530331f868b44544cd830dd767dd9eb700d547abc836e5",
+    "desktop-review.png": "ffe98ed30313d6128552b8e2b7ca7cb38898ca5ed416e7b333761d1b2140d353",
+    "desktop-pour.png": "4df58c1677534fb2b6935acd5ed027c3a73f5e5fc4bc7ee9a4827fca3c8efbaf",
+    "drain-390.png": "a0f77d035a321ad1a67c08b5b92dc851b1259720e366c5c14d27c8d1086a9833",
+    "drain-1440.png": "b8e474c4b032ab298203ba7177b8729390bb2070c651025f778d39889f8d9b4e",
+    "rest-390.png": "f05a35f38f7719825012d10f0eb1dc3ff479513fb2f4ecc46268102aadf62b8e",
+    "rest-1440.png": "9e1cb32ccd4eedf9578edcace4806af8a3c85d470a3a2de4a3c9ffca1361db5b"
+  }
+}
