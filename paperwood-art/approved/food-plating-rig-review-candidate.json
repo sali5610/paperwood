@@ -1,0 +1,192 @@
+{
+  "status": "Review candidate: visible layer partition of four approved compositions; only garnish animation, no full assembly",
+  "sourceMasterSHA256": "0f3f50fd120832835e07b1a1c6f8ee83661b3c97c5b5b303955c3df655c2839f",
+  "nativeLayerFiles": 27,
+  "nativePartitionQA": {
+    "beef-noodle": {
+      "size": [
+        670,
+        556
+      ],
+      "visibleDiffPixels": 0,
+      "maxDelta": 0
+    },
+    "jiaozi": {
+      "size": [
+        669,
+        487
+      ],
+      "visibleDiffPixels": 0,
+      "maxDelta": 0
+    },
+    "bao": {
+      "size": [
+        616,
+        543
+      ],
+      "visibleDiffPixels": 0,
+      "maxDelta": 0
+    },
+    "mixed-vegetables": {
+      "size": [
+        732,
+        513
+      ],
+      "visibleDiffPixels": 0,
+      "maxDelta": 0
+    }
+  },
+  "publicPreviewQA": {
+    "beef-noodle": {
+      "previewSize": [
+        480,
+        398
+      ],
+      "premultipliedMAE": 0.0
+    },
+    "jiaozi": {
+      "previewSize": [
+        480,
+        349
+      ],
+      "premultipliedMAE": 0.12272387142536098
+    },
+    "bao": {
+      "previewSize": [
+        480,
+        423
+      ],
+      "premultipliedMAE": 0.0
+    },
+    "mixed-vegetables": {
+      "previewSize": [
+        480,
+        336
+      ],
+      "premultipliedMAE": 0.0
+    }
+  },
+  "browserQA": [
+    {
+      "width": 1440,
+      "dpr": 1,
+      "results": {
+        "beef-noodle": {
+          "endpointExact": true,
+          "channelMAE": 0,
+          "maxDiff": 0,
+          "distinctToggles": 4,
+          "restores": 4,
+          "clipping": 0
+        },
+        "jiaozi": {
+          "endpointExact": false,
+          "channelMAE": 0.00389832162373146,
+          "maxDiff": 2,
+          "distinctToggles": 16,
+          "restores": 16,
+          "clipping": 0
+        },
+        "bao": {
+          "endpointExact": true,
+          "channelMAE": 0,
+          "maxDiff": 0,
+          "distinctToggles": 3,
+          "restores": 3,
+          "clipping": 0
+        },
+        "mixed-vegetables": {
+          "endpointExact": true,
+          "channelMAE": 0,
+          "maxDiff": 0,
+          "distinctToggles": 4,
+          "restores": 4,
+          "clipping": 0
+        }
+      },
+      "exports": 4,
+      "errors": [],
+      "overflow": false,
+      "garnishSamples": 121
+    },
+    {
+      "width": 390,
+      "dpr": 3,
+      "results": {
+        "beef-noodle": {
+          "endpointExact": true,
+          "channelMAE": 0,
+          "maxDiff": 0,
+          "distinctToggles": 4,
+          "restores": 4,
+          "clipping": 0
+        },
+        "jiaozi": {
+          "endpointExact": false,
+          "channelMAE": 0.00389832162373146,
+          "maxDiff": 2,
+          "distinctToggles": 16,
+          "restores": 16,
+          "clipping": 0
+        },
+        "bao": {
+          "endpointExact": true,
+          "channelMAE": 0,
+          "maxDiff": 0,
+          "distinctToggles": 3,
+          "restores": 3,
+          "clipping": 0
+        },
+        "mixed-vegetables": {
+          "endpointExact": true,
+          "channelMAE": 0,
+          "maxDiff": 0,
+          "distinctToggles": 4,
+          "restores": 4,
+          "clipping": 0
+        }
+      },
+      "exports": 4,
+      "errors": [],
+      "overflow": false,
+      "garnishSamples": 121
+    }
+  ],
+  "rejected": "Hidden surfaces reconstructed by tiling raster texture had visible artifacts; excluded from this release. Need full authored empty vessels, occluded food geometry and composition matching. No other motion changed.",
+  "files": {
+    "food-plating-rig-data.js": "964ec746d08344194249f7ba852b3fde7ffd5085db8b9d892fe0df9e33746d6d",
+    "food-plating-rig-runtime.js": "7fa2f25c93876d0233837d7e2a85b1295b6981d5a81daf211e35e677d033db22",
+    "partition-qa.json": "6b55b06529a5603b408be1b0b1a7bf07a4830f014d30fb5a6b43b3a68284585e",
+    "preview-qa.json": "254dd7a7dfd01446d973fed21dde2e4ec377fd413dff02196645db4d40e9db86",
+    "browser-qa.json": "4db5cc9a73ffa5b5ac1087b19cb2c899ab5b23528496a4fe28d9a54d8716c964",
+    "garnish-390.png": "370b79187da5b0612e17d4561374fa9d48601d444d9da6f3c368c82e3cc8f925",
+    "final-390.png": "f7e475b6c232e1b91bcb1e7fba2ee1183b7eb13d8f0ce061ffcf3493921c64b5",
+    "layers/jiaozi-scallion-02.png": "7508ecb807ea421b0981e13c7c6ac1eb63b93fd380378995234e9a48776814ea",
+    "layers/mixed-vegetables-topping.png": "75b4b98edba561d2158877b0b3809a8a7f89f7b4bf042bf00ebd36d2d098f308",
+    "layers/bao-vessel-front.png": "284e82121e32aa34ae11d2823942a88742a5d9259b095789f1798206e85c8f5d",
+    "layers/jiaozi-vessel-front.png": "6d71ced33a03e0bc548edc46332aece27dd9c428cb050ada86a04ad828e3e941",
+    "layers/beef-noodle-topping.png": "afcf95f3e31a84401d3b714ddaf266638744d5b8ac2d125aef7192a83e8542d2",
+    "layers/jiaozi-scallion-11.png": "63a67deebe42e8e82cc2b907c165f0cd6d11d4a8dca8f1d998dcbbdba34d1461",
+    "layers/beef-noodle-vessel-front.png": "a8b02b93f6d9df3e5877bb35ffb6a26304dae92063bc26a0bbcd0cb0a4062736",
+    "layers/beef-noodle-food-group.png": "b3b92920a933071f4c859d6171e6cf2621290856bf82e6378c8519626a0f4ca3",
+    "layers/jiaozi-scallion-03.png": "7cd91296cf8f4002dd51416f6f35b20f02a35a5fdb2640d28dfd920219683c68",
+    "layers/jiaozi-food-group.png": "7a4f9f220ce049f41d4194b5f15de326d8cab00eef71e3c500e369dff6c1816c",
+    "layers/jiaozi-scallion-07.png": "66dae9ce89578969e167b32ed8845c031c3243f98caa3eba402e5bd44efd0398",
+    "layers/jiaozi-scallion-06.png": "8e5b2d48612b7b2a5fe42334999297ad5ad8e4b9acd54b56b17f99fd3164e38c",
+    "layers/jiaozi-scallion-08.png": "351c88847e8d2481faace02eeaae7dcf6115ae92f21ee22d64eb7bd6f61b5092",
+    "layers/mixed-vegetables-vessel-front.png": "966d6f22650411a1e98660ec827bc107156e580f58ac7f8fdb6077c3966db623",
+    "layers/mixed-vegetables-vessel-back.png": "7fcc9d620ad13e6e5f48b41b589f45f9a7930a6a09f2cbd68c3fd9cd65dbf145",
+    "layers/jiaozi-scallion-09.png": "0ab6586ab98ba7a29a816d76dac54f2465696b1cd71349681eef2d48ee300e9c",
+    "layers/jiaozi-topping.png": "6e7ccd018de2dce33eb3d15ff32cdbda580868ee4cd73a0ef4574cd80a80355b",
+    "layers/jiaozi-scallion-01.png": "7bdf95ab0569179180d4928d4e6b68e9bffa6349ada088e234b7d0e30fa62d9b",
+    "layers/beef-noodle-vessel-back.png": "844439a61953fb324a9aaa4078cf5ecaa2c447ca992f866283414690760770e9",
+    "layers/bao-food-group.png": "93ba920bad363eb2ce1ae7b7718a710c60873db030f8539a64f9c37fa93620b2",
+    "layers/jiaozi-vessel-back.png": "1f466884f301a09741f89ce44f214f1228ae0e2ca1295d4ce2e3ffbcecc9228f",
+    "layers/jiaozi-scallion-05.png": "5dee9198810cf3f5f8e410149fe8c454d6eb81e4691ae88f87d8fc8c9f8fc12d",
+    "layers/mixed-vegetables-food-group.png": "0ff4d9ec0cdaca8bffaa06da58e44eff3013f0392fd36cead120d27ce40d58cb",
+    "layers/jiaozi-scallion-04.png": "ba68aac5465ee70e9cf5a1509205726b2e7fa489cb8ef37d0478dda65562ce95",
+    "layers/jiaozi-scallion-12.png": "29bb69ec9210f82bdc15890aa7e4d31e1881ff5b508761424b50caafa261e6a6",
+    "layers/bao-vessel-back.png": "cf45a44ffc0b802eb74dec829840c14a55b2ec59edcc35e7335cbe5487f2c77d",
+    "layers/jiaozi-scallion-10.png": "76b11b7517ffd59529a069d8c9c9a71afaab2843c1f434e9eebc019dc9c81b3f"
+  }
+}
