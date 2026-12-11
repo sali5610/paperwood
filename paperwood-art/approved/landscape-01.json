@@ -1,0 +1,123 @@
+{
+  "batch": "Landscape 01",
+  "status": "owner-approved visual; placement/rig pending",
+  "date": "2026-12-11",
+  "privateArchive": "/Paperwood/landscape-01-approved-master.zip",
+  "archiveSHA256": "8904680221db6033ca3292de54bd69f4d9619ba7c31ceeb738818d092d79c21e",
+  "privateManifest": "/Paperwood/landscape-01-approved-manifest.json",
+  "manifestSHA256": "853696d4631c316c68efa749a520344c2c3867bf043bc29e951dabc2a4ca21aa",
+  "assets": [
+    {
+      "id": "terrain-bank-high-001",
+      "nativeSize": [
+        879,
+        250
+      ],
+      "previewSize": [
+        768,
+        218
+      ]
+    },
+    {
+      "id": "terrain-stairs-001",
+      "nativeSize": [
+        774,
+        221
+      ],
+      "previewSize": [
+        768,
+        219
+      ]
+    },
+    {
+      "id": "land-mid-hills-001",
+      "nativeSize": [
+        2170,
+        177
+      ],
+      "previewSize": [
+        768,
+        63
+      ]
+    },
+    {
+      "id": "terrain-cliff-001",
+      "nativeSize": [
+        861,
+        226
+      ],
+      "previewSize": [
+        768,
+        202
+      ]
+    },
+    {
+      "id": "terrain-slope-001",
+      "nativeSize": [
+        877,
+        221
+      ],
+      "previewSize": [
+        768,
+        194
+      ]
+    },
+    {
+      "id": "terrain-bank-low-001",
+      "nativeSize": [
+        861,
+        189
+      ],
+      "previewSize": [
+        768,
+        169
+      ]
+    },
+    {
+      "id": "land-atmosphere-001",
+      "nativeSize": [
+        2170,
+        205
+      ],
+      "previewSize": [
+        768,
+        73
+      ]
+    },
+    {
+      "id": "land-foreground-001",
+      "nativeSize": [
+        2170,
+        160
+      ],
+      "previewSize": [
+        768,
+        57
+      ]
+    },
+    {
+      "id": "terrain-courtyard-001",
+      "nativeSize": [
+        875,
+        212
+      ],
+      "previewSize": [
+        768,
+        186
+      ]
+    },
+    {
+      "id": "land-far-mountains-001",
+      "nativeSize": [
+        2170,
+        175
+      ],
+      "previewSize": [
+        768,
+        62
+      ]
+    }
+  ],
+  "mount": "4b315cc6dac883907d163a76c22e64e3aca5da6c",
+  "limits": "No seam, terrain connection, parallax, motion or live QA certification; existing master unchanged."
+}
