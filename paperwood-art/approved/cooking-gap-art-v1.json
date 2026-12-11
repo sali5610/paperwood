@@ -1,0 +1,682 @@
+{
+  "batch": "cooking-gap-art-v1",
+  "status": "owner-approved static artwork only",
+  "source_sha256": "995cb2e12e2ad558c7a8403c99d0faba479dbe45b39f7bf6f204d2874cdfb4f6",
+  "source_dimensions": [
+    1774,
+    887
+  ],
+  "method": "alpha >=128 component isolation with 2-pixel dilation; no master edits",
+  "limitations": [
+    "Registration and motion pending; hand silhouettes are not joint rigs",
+    "Bao states bake filling; no independent filling layer",
+    "Cooked portions not yet matched to plating endpoints",
+    "No gameplay integration or motion approval"
+  ],
+  "sprites": [
+    {
+      "id": "hand-left-grip",
+      "file": "sprites/hand-left-grip.png",
+      "source_bbox": [
+        115,
+        4,
+        465,
+        239
+      ],
+      "native_size": [
+        350,
+        235
+      ],
+      "core_bbox": [
+        121,
+        10,
+        338,
+        223
+      ],
+      "sha256": "64f6557be6eb0feba7cd396c676d2b193e5f9084d39cb5c72dd25c2ede9505b6",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-hand-left-grip",
+      "previewSha256": "07819a187a308fed54773f58f39b582c1e638c41074a838c92848b0801c641e4",
+      "previewSize": [
+        144,
+        97
+      ]
+    },
+    {
+      "id": "rolling-pin",
+      "file": "sprites/rolling-pin.png",
+      "source_bbox": [
+        471,
+        51,
+        1286,
+        183
+      ],
+      "native_size": [
+        815,
+        132
+      ],
+      "core_bbox": [
+        477,
+        57,
+        803,
+        120
+      ],
+      "sha256": "61758cd698e217ff7f93271ea012f0490f68bb9b623d949757b12e858f9b706a",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-rolling-pin",
+      "previewSha256": "720f4677bc40118746656069d5cc5e9b9010b79d05900d23c9f89a4db47dd160",
+      "previewSize": [
+        144,
+        23
+      ]
+    },
+    {
+      "id": "hand-right-grip",
+      "file": "sprites/hand-right-grip.png",
+      "source_bbox": [
+        1310,
+        4,
+        1658,
+        239
+      ],
+      "native_size": [
+        348,
+        235
+      ],
+      "core_bbox": [
+        1316,
+        10,
+        336,
+        223
+      ],
+      "sha256": "f0a8d70304ebdc532dd2e3d40a6f4eff4c5d2a2b6515e1f1d5987edc2128a627",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-hand-right-grip",
+      "previewSha256": "626076559ea11f1a2c0e1c9a365fd68f943f2be097be524a881bbbe5751a061c",
+      "previewSize": [
+        144,
+        97
+      ]
+    },
+    {
+      "id": "bao-filled-wrapper",
+      "file": "sprites/bao-filled-wrapper.png",
+      "source_bbox": [
+        119,
+        227,
+        410,
+        474
+      ],
+      "native_size": [
+        291,
+        247
+      ],
+      "core_bbox": [
+        125,
+        233,
+        279,
+        235
+      ],
+      "sha256": "a75c4434a54aa4cdcfcf701101256ef1960658f4b13ab74db3c0ad93808fe01d",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-bao-filled-wrapper",
+      "previewSha256": "d2de69373fc97257fd33e478d3445eeda98ed5bc18d93dc840445a7be505d5ce",
+      "previewSize": [
+        144,
+        122
+      ]
+    },
+    {
+      "id": "bao-rim-raised",
+      "file": "sprites/bao-rim-raised.png",
+      "source_bbox": [
+        455,
+        228,
+        716,
+        466
+      ],
+      "native_size": [
+        261,
+        238
+      ],
+      "core_bbox": [
+        461,
+        234,
+        249,
+        226
+      ],
+      "sha256": "d5ad11296673b5426f5fc7a304749c421f12406b12448bad0a5e81a693b6367b",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-bao-rim-raised",
+      "previewSha256": "302f963d4a705ca83e4649e5342f518620f1f2e8ccca4570e99e2e7d52f494f9",
+      "previewSize": [
+        144,
+        131
+      ]
+    },
+    {
+      "id": "bao-partial-pleat",
+      "file": "sprites/bao-partial-pleat.png",
+      "source_bbox": [
+        754,
+        236,
+        1027,
+        462
+      ],
+      "native_size": [
+        273,
+        226
+      ],
+      "core_bbox": [
+        760,
+        242,
+        261,
+        214
+      ],
+      "sha256": "1d093c4f81451ad8851e3813ff5d3423c6e1b3f731f4b0534e1ebe0ef7f25578",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-bao-partial-pleat",
+      "previewSha256": "087572e7c813a8e097c4b6ee10b9ac08690d72be53fabed030c95ee9bc7d71c0",
+      "previewSize": [
+        144,
+        119
+      ]
+    },
+    {
+      "id": "bao-near-closed",
+      "file": "sprites/bao-near-closed.png",
+      "source_bbox": [
+        1077,
+        233,
+        1322,
+        464
+      ],
+      "native_size": [
+        245,
+        231
+      ],
+      "core_bbox": [
+        1083,
+        239,
+        233,
+        219
+      ],
+      "sha256": "3c811407ff27e3a5936a9df08d4b9caaf479c9633de45fd1ea8cf125e2fca318",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-bao-near-closed",
+      "previewSha256": "e30fe7661117999540c2b9527915461d81c5c5e2b4438d9ba13735b6a64ed564",
+      "previewSize": [
+        144,
+        136
+      ]
+    },
+    {
+      "id": "bao-sealed",
+      "file": "sprites/bao-sealed.png",
+      "source_bbox": [
+        1377,
+        239,
+        1634,
+        464
+      ],
+      "native_size": [
+        257,
+        225
+      ],
+      "core_bbox": [
+        1383,
+        245,
+        245,
+        213
+      ],
+      "sha256": "cc4e411a36b3a76daf3740c471f7750973405a435f9ebf1f4af115150a2eeffa",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-bao-sealed",
+      "previewSha256": "3162aad308907df21aad9b3d477e9f610ac26720bf8ebba2ec6184151745e761",
+      "previewSize": [
+        144,
+        126
+      ]
+    },
+    {
+      "id": "greens-cooked-01",
+      "file": "sprites/greens-cooked-01.png",
+      "source_bbox": [
+        54,
+        486,
+        372,
+        689
+      ],
+      "native_size": [
+        318,
+        203
+      ],
+      "core_bbox": [
+        60,
+        492,
+        306,
+        191
+      ],
+      "sha256": "39b6df638709e8b9b49eee7c7c0326bc6ee14e918bfe1de2f89794ee1be4a0e2",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-greens-cooked-01",
+      "previewSha256": "ed896a3b22099ba8afc48b97a8f88efeba02fcca7b2867d7fe9bb8f218bed044",
+      "previewSize": [
+        144,
+        92
+      ]
+    },
+    {
+      "id": "greens-cooked-02",
+      "file": "sprites/greens-cooked-02.png",
+      "source_bbox": [
+        406,
+        500,
+        697,
+        678
+      ],
+      "native_size": [
+        291,
+        178
+      ],
+      "core_bbox": [
+        412,
+        506,
+        279,
+        166
+      ],
+      "sha256": "ffa1999bf51a439863484661bfbc015a9dbc7fa8a9846723e3726dea06ad9abd",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-greens-cooked-02",
+      "previewSha256": "082910e892cc8f4ef02af093126c6b30748ad26206e84184248c8bb8a8bf6dcd",
+      "previewSize": [
+        144,
+        88
+      ]
+    },
+    {
+      "id": "mushroom-cooked-01",
+      "file": "sprites/mushroom-cooked-01.png",
+      "source_bbox": [
+        720,
+        506,
+        929,
+        677
+      ],
+      "native_size": [
+        209,
+        171
+      ],
+      "core_bbox": [
+        726,
+        512,
+        197,
+        159
+      ],
+      "sha256": "d5d6d15396177771a5c624dcdd61c609bee70cce8e4f709cefef9bd971f98e65",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-mushroom-cooked-01",
+      "previewSha256": "bf6b051484718959bd494c23958993dc47eca4b537e58dce7b97dc4eec6b7664",
+      "previewSize": [
+        144,
+        118
+      ]
+    },
+    {
+      "id": "mushroom-cooked-02",
+      "file": "sprites/mushroom-cooked-02.png",
+      "source_bbox": [
+        976,
+        513,
+        1198,
+        659
+      ],
+      "native_size": [
+        222,
+        146
+      ],
+      "core_bbox": [
+        982,
+        519,
+        210,
+        134
+      ],
+      "sha256": "4dffc28f6e2e67b7006a435387ba9bb7ca88ad46d059a74ee62e7919d5a92716",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-mushroom-cooked-02",
+      "previewSha256": "ea90ecc584f42a008e25d9bc199843384af92e56cf6546118315e22ee2e23fc8",
+      "previewSize": [
+        144,
+        95
+      ]
+    },
+    {
+      "id": "carrot-cooked-01",
+      "file": "sprites/carrot-cooked-01.png",
+      "source_bbox": [
+        1242,
+        527,
+        1466,
+        647
+      ],
+      "native_size": [
+        224,
+        120
+      ],
+      "core_bbox": [
+        1248,
+        533,
+        212,
+        108
+      ],
+      "sha256": "eb15008a3c35c636cb3d260ab524949b86fd7e7d180ada7a9135209a6ff70b74",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-carrot-cooked-01",
+      "previewSha256": "86258d5414ea49c4d9c8c6643935c45643fd7afee39872d8655a35c4267c4325",
+      "previewSize": [
+        144,
+        77
+      ]
+    },
+    {
+      "id": "carrot-cooked-02",
+      "file": "sprites/carrot-cooked-02.png",
+      "source_bbox": [
+        1519,
+        523,
+        1721,
+        659
+      ],
+      "native_size": [
+        202,
+        136
+      ],
+      "core_bbox": [
+        1525,
+        529,
+        190,
+        124
+      ],
+      "sha256": "ac956cdbec476bdd0d51a50fc8844212de0a3c39c08ddf5cbc063e61a770832f",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-carrot-cooked-02",
+      "previewSha256": "682e8ee021c7d0fd992d9de77414714e157216adecbc592ba2a9555b6449735b",
+      "previewSize": [
+        144,
+        97
+      ]
+    },
+    {
+      "id": "jiaozi-cooked-01",
+      "file": "sprites/jiaozi-cooked-01.png",
+      "source_bbox": [
+        16,
+        702,
+        273,
+        870
+      ],
+      "native_size": [
+        257,
+        168
+      ],
+      "core_bbox": [
+        22,
+        708,
+        245,
+        156
+      ],
+      "sha256": "cf80e28859bc345364b917ff987f9622a62a5f99d5623bdd97654b15edd0dd54",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-jiaozi-cooked-01",
+      "previewSha256": "b99645fe434c4ad223adfc7ac5c6ea754f84617c90e16961f9094d5110c72f69",
+      "previewSize": [
+        144,
+        94
+      ]
+    },
+    {
+      "id": "jiaozi-cooked-02",
+      "file": "sprites/jiaozi-cooked-02.png",
+      "source_bbox": [
+        281,
+        703,
+        465,
+        883
+      ],
+      "native_size": [
+        184,
+        180
+      ],
+      "core_bbox": [
+        287,
+        709,
+        172,
+        168
+      ],
+      "sha256": "630b2de9c60b540802961b8a295282ce4bd1a5f8c32a04532aeef940be854959",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-jiaozi-cooked-02",
+      "previewSha256": "1d8a1498e960d17f1650727301326f60593dad3879e41c4d20ada2e96dab8a84",
+      "previewSize": [
+        144,
+        141
+      ]
+    },
+    {
+      "id": "beef-cooked-01",
+      "file": "sprites/beef-cooked-01.png",
+      "source_bbox": [
+        469,
+        716,
+        691,
+        867
+      ],
+      "native_size": [
+        222,
+        151
+      ],
+      "core_bbox": [
+        475,
+        722,
+        210,
+        139
+      ],
+      "sha256": "b0ef899a238328d3d1dbc225ed0e6ea03dd083e5bbe5eda1da39a8f5665a8f1a",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-beef-cooked-01",
+      "previewSha256": "f92ce7a4b77db5ddc30422f8bc9e9afc9c863f695c7200f8e7b07a4294b5cf0c",
+      "previewSize": [
+        144,
+        98
+      ]
+    },
+    {
+      "id": "beef-cooked-02",
+      "file": "sprites/beef-cooked-02.png",
+      "source_bbox": [
+        703,
+        716,
+        929,
+        870
+      ],
+      "native_size": [
+        226,
+        154
+      ],
+      "core_bbox": [
+        709,
+        722,
+        214,
+        142
+      ],
+      "sha256": "cbfd22b0f8f04faf502ad245b6adca6ffb484ab26bac78ed6ad052a78a5a6917",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-beef-cooked-02",
+      "previewSha256": "cd0c23481adc5956d4a34cf1271352309ddf3dc49fac4ea29e969fc1a06d6016",
+      "previewSize": [
+        144,
+        98
+      ]
+    },
+    {
+      "id": "noodle-nest",
+      "file": "sprites/noodle-nest.png",
+      "source_bbox": [
+        936,
+        704,
+        1156,
+        873
+      ],
+      "native_size": [
+        220,
+        169
+      ],
+      "core_bbox": [
+        942,
+        710,
+        208,
+        157
+      ],
+      "sha256": "e9c5ec929781123e74fe64daa518e0219a2cb609522db42a2f4fc5a928ba29e5",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-noodle-nest",
+      "previewSha256": "3efadee3c193f6a33f7631623613b5f5b7e70de499b2b685aa3ddc51d734c229",
+      "previewSize": [
+        144,
+        111
+      ]
+    },
+    {
+      "id": "noodle-hanging",
+      "file": "sprites/noodle-hanging.png",
+      "source_bbox": [
+        1165,
+        684,
+        1345,
+        883
+      ],
+      "native_size": [
+        180,
+        199
+      ],
+      "core_bbox": [
+        1171,
+        690,
+        168,
+        187
+      ],
+      "sha256": "872b553e4da29dfb9d056b5b5d871e212be4dca2bbb42570bc627296d8698121",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-noodle-hanging",
+      "previewSha256": "5795b101b0d79b02752e3a0acc47cb5a310524173fc8ce9aabdc32154c61fb29",
+      "previewSize": [
+        130,
+        144
+      ]
+    },
+    {
+      "id": "bao-plating",
+      "file": "sprites/bao-plating.png",
+      "source_bbox": [
+        1361,
+        695,
+        1573,
+        883
+      ],
+      "native_size": [
+        212,
+        188
+      ],
+      "core_bbox": [
+        1367,
+        701,
+        200,
+        176
+      ],
+      "sha256": "d82e79b76d8234e203b67e16c9fb17a4692998c5a1d2d648b96bbe6453d4c71d",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-bao-plating",
+      "previewSha256": "ae76d501a1ae9f4ace167dd674565e9c19fe88f33dff0d758140565442e6a1c8",
+      "previewSize": [
+        144,
+        128
+      ]
+    },
+    {
+      "id": "egg-half",
+      "file": "sprites/egg-half.png",
+      "source_bbox": [
+        1583,
+        710,
+        1759,
+        865
+      ],
+      "native_size": [
+        176,
+        155
+      ],
+      "core_bbox": [
+        1589,
+        716,
+        164,
+        143
+      ],
+      "sha256": "d2b77884c7be9f5dbe085604c105c43d40b77fbdb0ca09586c4cbefa245fdeee",
+      "status": "candidate; no motion registration or art approval",
+      "pivot": null,
+      "approval": "owner approved exact static artwork 2026-12-12",
+      "previewId": "cooking-gap-egg-half",
+      "previewSha256": "11ec5e4b5840862c9e7feea740f60f1bb0fce9370a74d0b549709ae1a9e2c853",
+      "previewSize": [
+        144,
+        127
+      ]
+    }
+  ],
+  "approval": "Duyệt",
+  "approval_date": "2026-12-12",
+  "archive_sha256": "6b99c51e39e06e0c1bce0c66d285f82ca3fd36c179bffba7b1fe6e0709266f35",
+  "archive_path": "/Paperwood/cooking-gap-art-v1-approved-master.zip"
+}
