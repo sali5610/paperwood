@@ -1,0 +1,254 @@
+{
+  "approval": "Owner approved all four composition targets and jiaozi scallion variant",
+  "sourceHashes": {
+    "scallion-layout-layer.png": "8a365eadb880c8b3eb33618161fdc7c1af36aa164b08ccecf02a3aa9b2b1a4f6",
+    "scallion-08.png": "f242dccafd92e45ffbfa4ac4081f616228e4fa7b047d192249289e8ca61c9f0c",
+    "scallion-02.png": "f7e35e519786ccaf5ab079bd5573bd0ec37b065d78db39c43d54f69749e7e253",
+    "scallion-06.png": "5f82e671a433b1047046b928efdfce286e22d10b1473f09d37cff3186a729c47",
+    "original-partially-approved-sheet.png": "88d18dff562ed37fc055e7bdc4b9c766f5dcb70c6620e774e477554e48d8e8e9",
+    "mixed-vegetables-approved-composition.png": "15289715cc398f17d5a2b2365cd13e3bd9d719b0012f74ec0fe82314dfa39d54",
+    "scallion-12.png": "11d45f8e898a023c10734c5891d9c8ff3435b6f73598d5620be8e03ce20154e1",
+    "beef-noodle-approved-composition.png": "34d10633e84a29ffabb8c2ab7aad48e600dd0a15e3fe3be783017a3c02d43e6d",
+    "jiaozi-scallion-review.png": "87e2bdc50db4d925ade3852fef312b8eee997e0d3bb5facb95b778f368fe37f4",
+    "scallion-01.png": "ed0dd5aa17369faeb4c93a16373da44476c5cfec2f4d029f67874aa81d357bec",
+    "scallion-10.png": "eacb30540e3bfab64cfd61e71ef6d3e41b24a7cc4e7d361cc47fae02f4cb5e3f",
+    "scallion-11.png": "78e1bd4272f8d5b83f509320552f14f8e0222ae2c7ac42f3de9a0db626112c44",
+    "scallion-04.png": "4d897f9a481d1814a6063dabeda860995f43f3167c5cd7d9ccc957619edbc8a2",
+    "scallion-09.png": "5be0578c79d71f3045b5b9ed9ba0cc5b3f0732fe9f5dc7fc2f91cf5c0525527f",
+    "garnish-source-candidate.png": "6c117b5c8504c25acffa88db83ab05f37785387a83d532015a0c0a6ebb3ac04e",
+    "scallion-07.png": "936f8bd4bd212410272caa727c70da05b53d72e05211eccd339ee7328056d58e",
+    "scallion-03.png": "a77abf83ad566008cd10c418da999d2b0f6e43cfba95537f79d1caa6be0d3270",
+    "bao-approved-composition.png": "6ebe3882497021290abed1feb78ae07541ad67bc578868d4e52bc24078ee5fd7",
+    "four-dishes-review.png": "9116bf95f071e8450a320d69c574af51ca1577c6f1de94e0696742c0718efb15",
+    "scallion-05.png": "9e7d6474e32f04e409733915d4afac5144b64dceabe6d00b58425149b254b21a"
+  },
+  "garnishRegistration": [
+    {
+      "file": "scallion-01.png",
+      "position": [
+        994,
+        119
+      ],
+      "size": [
+        23,
+        20
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "scallion-02.png",
+      "position": [
+        1031,
+        142
+      ],
+      "size": [
+        18,
+        18
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "scallion-03.png",
+      "position": [
+        1121,
+        183
+      ],
+      "size": [
+        24,
+        23
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "scallion-04.png",
+      "position": [
+        1157,
+        203
+      ],
+      "size": [
+        17,
+        17
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "scallion-05.png",
+      "position": [
+        856,
+        229
+      ],
+      "size": [
+        23,
+        22
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "scallion-06.png",
+      "position": [
+        889,
+        250
+      ],
+      "size": [
+        18,
+        17
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "scallion-07.png",
+      "position": [
+        1164,
+        286
+      ],
+      "size": [
+        23,
+        23
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "scallion-08.png",
+      "position": [
+        1209,
+        308
+      ],
+      "size": [
+        20,
+        16
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "scallion-09.png",
+      "position": [
+        942,
+        320
+      ],
+      "size": [
+        23,
+        23
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "scallion-10.png",
+      "position": [
+        982,
+        343
+      ],
+      "size": [
+        17,
+        15
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "scallion-11.png",
+      "position": [
+        1045,
+        364
+      ],
+      "size": [
+        20,
+        22
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "scallion-12.png",
+      "position": [
+        804,
+        374
+      ],
+      "size": [
+        16,
+        13
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "derivedCompositionCutouts": [
+    {
+      "id": "beef-noodle",
+      "sourceBBox": [
+        40,
+        11,
+        694,
+        551
+      ],
+      "file": "plating-beef-noodle.png",
+      "sha256": "e6341c69c43e428086eb2d01ff7f08550e5185662b0aa19567f0d525e025fb07"
+    },
+    {
+      "id": "jiaozi",
+      "sourceBBox": [
+        725,
+        58,
+        1378,
+        529
+      ],
+      "file": "plating-jiaozi.png",
+      "sha256": "9be7b6234054af6f99e02cc17f2e451f313aba1cc380fbd7fe5c37aa3413165c"
+    },
+    {
+      "id": "bao",
+      "sourceBBox": [
+        56,
+        557,
+        656,
+        1084
+      ],
+      "file": "plating-bao.png",
+      "sha256": "300c3e2cdab65a614e3418148a3af30db221b5335f4ef5044c5116c217554137"
+    },
+    {
+      "id": "mixed-vegetables",
+      "sourceBBox": [
+        692,
+        565,
+        1408,
+        1062
+      ],
+      "file": "plating-mixed-vegetables.png",
+      "sha256": "410578760e1fcecf02bbfbc0160b6736e86b902cbfa838bb2ed253aed28fdffc"
+    }
+  ],
+  "limits": "Static compositions only; full assembly and motion parity pending. All source and old masters retained."
+}
