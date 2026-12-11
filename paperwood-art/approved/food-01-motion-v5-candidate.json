@@ -1,0 +1,110 @@
+{
+  "batch": "food-01",
+  "motionRevision": 5,
+  "status": "V3 approved; V5 review candidate, replaces unapproved V4 preview only",
+  "parentV4Sha256": "f3e371b3f71d816e4ab9094a3a09f2769b7d8b48ab332225d1bcd6f97db8a18e",
+  "masterSha256": "8e115feb24a21d74430ba76a71085d4b4eb5eafdd4effb1845063934c9d73c2c",
+  "states": {
+    "filling": 4,
+    "dough": 4,
+    "jiaozi": 8,
+    "bao": 12
+  },
+  "alternateDoughBranch": true,
+  "changes": [
+    "Shared source-pixel irregular seam, progressive top-to-bottom opening; exact partition at zero separation",
+    "Matched split-to-turn anchors and reveal from inner seam; reduced final half expansion and asymmetric yaw",
+    "Staggered localized crease compression on shared raster topology, exact endpoints",
+    "Play from selected state"
+  ],
+  "limitations": [
+    "2D derived raster cutaway; left cutaway still derived from mirrored approved artwork; no separate authored view or physical fracture, grip, heat",
+    "isolated browser QA; integrated live not verified"
+  ],
+  "qa": [
+    {
+      "samples": 329,
+      "restores": 27,
+      "steps": 32,
+      "distinct": 27,
+      "clipped": [],
+      "viewport": "desktop",
+      "errors": [],
+      "overflow": false,
+      "exports": 4,
+      "play_pause_reset": 4
+    },
+    {
+      "samples": 329,
+      "restores": 27,
+      "steps": 32,
+      "distinct": 27,
+      "clipped": [],
+      "viewport": "mobile",
+      "errors": [],
+      "overflow": false,
+      "exports": 4,
+      "play_pause_reset": 4
+    }
+  ],
+  "targeted": [
+    {
+      "n": 18,
+      "exact": 4,
+      "width": 1440,
+      "dpr": 1
+    },
+    {
+      "n": 18,
+      "exact": 4,
+      "width": 390,
+      "dpr": 3
+    }
+  ],
+  "seamQA": [
+    {
+      "joinAt9": {
+        "mae": 0.001049365439366887,
+        "changedFraction": 0
+      },
+      "joinAt10": {
+        "mae": 0.007703555782122587,
+        "changedFraction": 0.000162898286310028
+      },
+      "width": 1440,
+      "dpr": 1,
+      "playFromSelected": true
+    },
+    {
+      "joinAt9": {
+        "mae": 0.001049365439366887,
+        "changedFraction": 0
+      },
+      "joinAt10": {
+        "mae": 0.007703555782122587,
+        "changedFraction": 0.000162898286310028
+      },
+      "width": 390,
+      "dpr": 3,
+      "playFromSelected": true
+    }
+  ],
+  "files": {
+    "food-01-runtime-v5.js": "ffdc55ce4b35678722420b1e8010ef8360a49ce612b761b0fbf734a703860982",
+    "food-01-data.js": "03a5905852255c9b8dc035c3d1a0a599bee33ebd32e53d5378b69a004f3802ec",
+    "food-01-motion-props.js": "87c206e11e3ca3dbc802b0f480629d2a1f3a316a2846f76283c4038c88caa022",
+    "food-01-split-data.js": "69b9ca1a625fc427f4312283535d3dc1b1d8ec25386f2afa4cd5e22f723d4c3d",
+    "test.html": "902db01d0c0e6b72b739192d5fccac75e2d3c01a9ea97e558bf5480dda51a817",
+    "qa.py": "b2fe7b14920d37cec61f7a6189eeffa1db58f65334d2ab3338d3ad36c142c23c",
+    "qa_extra.py": "e977d72de15f15fdf23f4067641cf2ec06070a1208c18a36f8be491944c5e6b3",
+    "qa_seam.py": "b82671ce51309f87ce222e8d66aa33850428e6075c547431597146858f38f785",
+    "qa.json": "903f5ccd553907267572b304f4337fc4e733e3b7dab524bdc66c8a744477970f",
+    "qa-extra.json": "1f0f31835a884ac594c0744cc340df98402c49c887a3f6c42c1954100dd93c5f",
+    "qa-seam.json": "a68516ca475aa1c130d001b33b67f52deae5090ec10c63d9b021b56044c4a5e0",
+    "mobile-review.png": "992b3e1f9dcac2f3bce6e0a226096f600b91970758d2fc8f75d3a4dd963dfdce",
+    "desktop-review.png": "2a6f001c4753ee3e07530326fe1414d1bdab726290028630d69dfc03a0c866e4",
+    "bao-motion-review.gif": "42cda4640c010db55c0d0be4a35d3a6b9181491fe351cc874dbb3dcec71963f4",
+    "jiaozi-motion-review.gif": "88f5db7c32f8177d6c92a5b4514eac0aaef46cbb659f6948f7c4ae037e8ee875",
+    "v5-break.png": "53cb09ba194872f0cd34e56b3a91a8bec9d8909e1b241f4c2d7278f7d1bf28d3"
+  }
+}
