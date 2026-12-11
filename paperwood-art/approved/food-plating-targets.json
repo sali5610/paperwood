@@ -1,0 +1,27 @@
+{
+  "status": "Owner approved exactly three finished-dish visual targets; jiaozi garnish candidate pending",
+  "source": {
+    "path": "/Paperwood/plating-original-partially-approved-sheet.png",
+    "sha256": "88d18dff562ed37fc055e7bdc4b9c766f5dcb70c6620e774e477554e48d8e8e9"
+  },
+  "approvedTargets": [
+    "beef-noodle",
+    "bao",
+    "mixed-vegetables"
+  ],
+  "archive": {
+    "path": "/Paperwood/plating-three-approved-compositions.zip",
+    "sha256": "3159af8e07b29585d2c7be4f2f2a5d7c7809f7a6777977702e55470999b59d22"
+  },
+  "candidate": {
+    "path": "/Paperwood/plating-jiaozi-garnish-candidate.zip",
+    "sha256": "6849b28eebd8190239c3ad0d15502a94df61e5a062b6f180ac65a8d2e7b4d531",
+    "status": "12 separate scallion sprites composited on original jiaozi plate; approval pending"
+  },
+  "manifest": {
+    "path": "/Paperwood/plating-manifest.json",
+    "sha256": "1f621aa70465746dfa01dad132771f005b1a0046ecdaa6df334e2c402accf3ba"
+  },
+  "readback": "All four files SHA256 equal; both ZIP CRC verified",
+  "limits": "Visual composition targets, not assembled rig; three approved quadrants pixel-identical in combined candidate; no prior master/runtime changes; serving-specific layer parity and live release pending"
+}
