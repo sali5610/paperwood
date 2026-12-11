@@ -85,8 +85,18 @@ try{
   const food=game.locator('.pc-food-canvas');
   for(let i=0;i<7;i++)await game.locator('.pc-food .pc-actions button').first().click({timeout:30000});
   await food.scrollIntoViewIfNeeded();
-  const fbox=await food.boundingBox();
+  let fbox=await food.boundingBox();
   const pt=(x,y)=>[fbox.x+x*fbox.width/520,fbox.y+y*fbox.height/340];
+  // Interrupt a real, incomplete fold by navigating away while the pointer is held.
+  const foldBefore=await food.evaluate(c=>c.toDataURL());
+  await page.mouse.move(...pt(205,273));await page.mouse.down();await page.mouse.move(...pt(205,253),{steps:4});
+  await page.evaluate(()=>document.querySelector('#pw-library-tab').click());
+  await page.mouse.up();
+  await page.locator('#pw-cook-tab').click();
+  await food.waitFor({state:'visible'});
+  if(!(await game.locator('.pc-food-head strong').textContent()).includes('8 / 12')||await food.evaluate(c=>c.toDataURL())!==foldBefore)throw Error('Cooking tab interruption did not restore uncommitted fold');
+  if(await game.locator('.pc-food .pc-actions button').first().isDisabled())throw Error('Cooking gesture locked after tab resume');
+  await food.scrollIntoViewIfNeeded();fbox=await food.boundingBox();
   await page.mouse.move(...pt(205,273));await page.mouse.down();await page.mouse.move(...pt(305,273),{steps:10});await page.mouse.up();
   if(!await game.locator('.pc-food-head strong').textContent().then(x=>x.includes('8 / 12')))throw Error('Fold accepted wrong direction');
   await page.mouse.move(...pt(205,273));await page.mouse.down();await page.mouse.move(...pt(205,163),{steps:10});await page.mouse.up();
@@ -94,7 +104,7 @@ try{
   await food.screenshot({path:'spatial-audit-output/fold-'+viewport.width+'.png'});
   await game.getByRole('button',{name:'Lùi một bước',exact:true}).click();
   if(!await game.locator('.pc-food-head strong').textContent().then(x=>x.includes('8 / 12')))throw Error('Fold undo failed');
-  report.cookingFold={wrongDirectionBlocked:true,fold:true,undo:true};
+  report.cookingFold={wrongDirectionBlocked:true,fold:true,undo:true,tabInterruptionRollback:true};
   await game.locator(':scope > summary').click();
   await page.locator('#pw-demo-tab').click();
   await page.emulateMedia({reducedMotion:'no-preference'});
