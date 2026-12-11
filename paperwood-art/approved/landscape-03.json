@@ -1,0 +1,222 @@
+{
+  "batch": "Landscape 03",
+  "date": "2026-12-12",
+  "status": "owner-approved static visual",
+  "privateArchive": "/Paperwood/landscape-03-approved-master.zip",
+  "archiveSHA256": "b9e8a6c3dc6693ca0fd85ea260405ce9448bbb78981e6d67bbe330d56e2a5e6e",
+  "privateSource": "/Paperwood/landscape-03-original-source.png",
+  "sourceSHA256": "699f7c7fb193f18e77b3594ad476fec7df22d581418b6f3f9a0a51d734786421",
+  "privateManifest": "/Paperwood/landscape-03-approved-manifest.json",
+  "manifestSHA256": "83ee76f448784826d38933c04f4e7268cc2805634490855ef12a705947e6ab31",
+  "privateContactSheet": "/Paperwood/landscape-03-style-reference.png",
+  "assets": [
+    {
+      "id": "land03-rice-paddy",
+      "nativeSize": [
+        883,
+        326
+      ],
+      "sha256": "66cfee92e83c452b196dfd7643bec671346f6f5125267c6722b9387d973f9df9",
+      "state": "static"
+    },
+    {
+      "id": "land03-lotus-pond",
+      "nativeSize": [
+        673,
+        337
+      ],
+      "sha256": "01a12c205f9b1b5aaebd050d73a44123d36695e8f58dca0bed3bb702c2262f55",
+      "state": "static"
+    },
+    {
+      "id": "land03-golden-field",
+      "nativeSize": [
+        560,
+        218
+      ],
+      "sha256": "ee433f8170f7e547639d15999742899c19af6ef647a1cfe95f9cd9585cbddb9a",
+      "state": "static"
+    },
+    {
+      "id": "land03-vegetable-trellis",
+      "nativeSize": [
+        560,
+        213
+      ],
+      "sha256": "ea679d69a4f84f6e80c1f9bc86e6758573f754f6acf6e2bb55f1fc4378c40bad",
+      "state": "static"
+    },
+    {
+      "id": "land03-stone-canal",
+      "nativeSize": [
+        430,
+        204
+      ],
+      "sha256": "e6f00eba5cfda442d19247c4daeb9653351f65c58749276bdf6c1cf0a3afb3ca",
+      "state": "static"
+    },
+    {
+      "id": "land03-orange-tree",
+      "nativeSize": [
+        277,
+        223
+      ],
+      "sha256": "d6c5bc0520e651f4a4cd237e789d40d655d67c0bac0472c863b09d62dbb3f2bc",
+      "state": "static"
+    },
+    {
+      "id": "land03-blossom-tree",
+      "nativeSize": [
+        286,
+        206
+      ],
+      "sha256": "7edd3a6466301a2108df00aa5a676a522292f7ac1f66f3d85d09ae92042c747e",
+      "state": "static"
+    },
+    {
+      "id": "land03-bamboo",
+      "nativeSize": [
+        273,
+        215
+      ],
+      "sha256": "783edc723b532d0709a1cd6d07a4687eb1b5e710ed9c5de4fa52601c050a59a1",
+      "state": "static"
+    },
+    {
+      "id": "land03-straw-hut",
+      "nativeSize": [
+        249,
+        208
+      ],
+      "sha256": "2e5daf5e25778a1311134e5a8c410718cfe97cf3a8f0f69389f927d1fd0fe43a",
+      "state": "static"
+    },
+    {
+      "id": "land03-willow",
+      "nativeSize": [
+        253,
+        240
+      ],
+      "sha256": "06f1be14093f47a099a1b6c8d0a988cf46af3aa1c42309e734fffc923d8aa554",
+      "state": "static"
+    },
+    {
+      "id": "land03-broadleaf-tree",
+      "nativeSize": [
+        261,
+        221
+      ],
+      "sha256": "456cc7d59d25f11fbfacbcda0518d88c54e78eb1b5ebced7d5dd5b906f516aab",
+      "state": "static"
+    },
+    {
+      "id": "land03-stone-bridge",
+      "nativeSize": [
+        401,
+        152
+      ],
+      "sha256": "9b603e5969b0a156b650d9c8f577ea110bfb8a4808760b756b549d8a6d9adbd8",
+      "state": "static"
+    },
+    {
+      "id": "land03-timber-bridge",
+      "nativeSize": [
+        346,
+        157
+      ],
+      "sha256": "11f3d0fc21ec2f313dbfe3fa35dc41b8d34d2439be0d822de4a7a836ec3d6d27",
+      "state": "static"
+    },
+    {
+      "id": "land03-post-fence",
+      "nativeSize": [
+        227,
+        124
+      ],
+      "sha256": "10b1440234c18c55be8f8d019475d9ade6470fc2cc23d2abc335c5df28fbe45a",
+      "state": "static"
+    },
+    {
+      "id": "land03-stone-wall",
+      "nativeSize": [
+        296,
+        114
+      ],
+      "sha256": "e61b48c912b1ba2452519550695565bdd4aa43cc213299ab11e42f0af3a5e183",
+      "state": "static"
+    },
+    {
+      "id": "land03-lattice-fence",
+      "nativeSize": [
+        261,
+        112
+      ],
+      "sha256": "4e31751a5e2ec153e4cce45050ca85d85639556bb4f86cc55ea25ecd96bb66e5",
+      "state": "static"
+    },
+    {
+      "id": "land03-waterwheel",
+      "nativeSize": [
+        264,
+        154
+      ],
+      "sha256": "1c4b0bb159737e33459f60e1a60907babf51e8fc66021619747e51235677cb1b",
+      "state": "static"
+    },
+    {
+      "id": "land03-wood-dock",
+      "nativeSize": [
+        306,
+        131
+      ],
+      "sha256": "9a7ad47c3d5a4aa761f599bcc810f441a3e767fc9a674600189aa3a381d11e2c",
+      "state": "static"
+    },
+    {
+      "id": "land03-rock-cluster",
+      "nativeSize": [
+        290,
+        135
+      ],
+      "sha256": "1df03c80a6b62b8484e61cd87a7438afdebcfacd3e71e6f6d0badaf99940d8a1",
+      "state": "static"
+    },
+    {
+      "id": "land03-grass-cluster",
+      "nativeSize": [
+        155,
+        131
+      ],
+      "sha256": "9473c079458ddf6bc6499775c76e62815fe739da8aeb153649e56146066f3032",
+      "state": "static"
+    },
+    {
+      "id": "land03-lotus-cluster",
+      "nativeSize": [
+        256,
+        143
+      ],
+      "sha256": "4777096a93382f0e94e43e25a99b781923c05b267817efc240b148651c44f1a0",
+      "state": "static"
+    },
+    {
+      "id": "land03-white-flowers",
+      "nativeSize": [
+        140,
+        135
+      ],
+      "sha256": "c8ba78511a8f1df8349bebef989813cf2f74f2b63fcb93e819ac4df7e78c1e56",
+      "state": "static"
+    },
+    {
+      "id": "land03-golden-reeds",
+      "nativeSize": [
+        157,
+        141
+      ],
+      "sha256": "1ea1dc65a461affa8d1fa2e383daceeab5b63822475db24c83c1e68a8ca7ff7a",
+      "state": "static"
+    }
+  ],
+  "qa": "Library readback SHA256 matched archive, source and manifest; 23 alpha-separated sprites visually reviewed on white; clear transparent borders. Placement, individual layers and motion pending."
+}
