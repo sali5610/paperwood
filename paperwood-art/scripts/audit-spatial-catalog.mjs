@@ -38,14 +38,18 @@ try{
   });
   await page.screenshot({path:'spatial-audit-output/catalog-'+viewport.width+'.png'});
   // SP04 is inside the Nấu ăn tab and the vegetable recipe; exercise real navigation.
+  const cooking=page.locator('#pw-sp04-cooking');
+  // Lazy-load is a pre-navigation contract; selecting vegetables already opens details.
+  if(await cooking.locator('iframe').count())throw Error('SP04 must lazy-load before opening the cooking view');
+  await page.emulateMedia({reducedMotion:'reduce'});
   await page.locator('#pw-cook-tab').click();
   await page.locator('#pw-cook-dishes button[data-recipe="vegetables"]').click();
-  const cooking=page.locator('#pw-sp04-cooking');
-  if(await cooking.locator('iframe').count())throw Error('SP04 must lazy-load');
-  await cooking.locator(':scope > summary').click();
-  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.waitForFunction(()=>{const p=document.querySelector('#pw-sp04-cooking');return p?.open&&p.getClientRects().length>0;});
+  await cooking.locator('iframe').waitFor({state:'visible',timeout:30000});
   const frame=cooking.frameLocator('iframe');
-  await frame.locator('body[data-ready="1"]').waitFor({timeout:30000});
+  await frame.locator('body[data-ready="1"],body[data-ready="error"]').waitFor({state:'attached',timeout:30000});
+  if(await frame.locator('body').getAttribute('data-ready')!=='1')throw Error('SP04 decode failed: '+await frame.locator('#status').textContent());
+  await frame.locator('#scene').waitFor({state:'visible',timeout:30000});
   const canvas=frame.locator('#scene');
   const initial=await canvas.evaluate(c=>c.toDataURL());
   if(!await frame.locator('#next').isDisabled())throw Error('SP04 premature stir');
@@ -64,7 +68,14 @@ try{
   if(await canvas.evaluate(c=>c.toDataURL())!==initial)throw Error('SP04 reset parity');
   if(await frame.locator('html').evaluate(e=>e.scrollWidth>e.ownerDocument.defaultView.innerWidth))throw Error('SP04 frame overflow');
   await page.screenshot({path:'spatial-audit-output/sp04-'+viewport.width+'.png'});
-  report.sp04={load:true,stir:true,serve:true,undo:true,reset:true,png:true};
+  // Verify actual collapse/reopen, not just a hidden iframe reporting ready.
+  await cooking.locator(':scope > summary').click();
+  await cooking.locator('iframe').waitFor({state:'hidden'});
+  await cooking.locator(':scope > summary').click();
+  await cooking.locator('iframe').waitFor({state:'visible'});
+  await canvas.waitFor({state:'visible'});
+  if(await cooking.locator('iframe').count()!==1||await canvas.evaluate(c=>c.toDataURL())!==initial)throw Error('SP04 reopen state regression');
+  report.sp04={load:true,stir:true,serve:true,undo:true,reset:true,png:true,reopen:true};
   console.log('SP04 COOKING CHECKS',JSON.stringify({viewport,...report.sp04}));
   await cooking.locator(':scope > summary').click();
   // Cooking gameplay launcher is a separate public panel. Check the real fold gesture with public assets.
