@@ -37,7 +37,9 @@ try{
    return {status:document.querySelector('#status')?.textContent,assets,duplicates:Object.entries(counts).filter(x=>x[1]>1),scriptUrls:[...document.scripts].filter(s=>s.src).map(s=>new URL(s.src).pathname),overflow:document.documentElement.scrollWidth>innerWidth};
   });
   await page.screenshot({path:'spatial-audit-output/catalog-'+viewport.width+'.png'});
-  // SP04 isolated public preview uses the existing Asset Lab URL and lazy frame.
+  // SP04 is inside the Nấu ăn tab and the vegetable recipe; exercise real navigation.
+  await page.locator('#pw-cook-tab').click();
+  await page.locator('#pw-cook-dishes button[data-recipe="vegetables"]').click();
   const cooking=page.locator('#pw-sp04-cooking');
   if(await cooking.locator('iframe').count())throw Error('SP04 must lazy-load');
   await cooking.locator(':scope > summary').click();
@@ -65,6 +67,25 @@ try{
   report.sp04={load:true,stir:true,serve:true,undo:true,reset:true,png:true};
   console.log('SP04 COOKING CHECKS',JSON.stringify({viewport,...report.sp04}));
   await cooking.locator(':scope > summary').click();
+  // Cooking gameplay launcher is a separate public panel. Check the real fold gesture with public assets.
+  const game=page.locator('#pw-cooking-game');
+  await game.locator(':scope > summary').click();
+  await game.getByRole('button',{name:'Sủi cảo luộc',exact:true}).click({timeout:30000});
+  const food=game.locator('.pc-food-canvas');
+  for(let i=0;i<7;i++)await game.locator('.pc-food .pc-actions button').first().click({timeout:30000});
+  await food.scrollIntoViewIfNeeded();
+  const fbox=await food.boundingBox();
+  const pt=(x,y)=>[fbox.x+x*fbox.width/520,fbox.y+y*fbox.height/340];
+  await page.mouse.move(...pt(205,273));await page.mouse.down();await page.mouse.move(...pt(305,273),{steps:10});await page.mouse.up();
+  if(!await game.locator('.pc-food-head strong').textContent().then(x=>x.includes('8 / 12')))throw Error('Fold accepted wrong direction');
+  await page.mouse.move(...pt(205,273));await page.mouse.down();await page.mouse.move(...pt(205,163),{steps:10});await page.mouse.up();
+  if(!await game.locator('.pc-food-head strong').textContent().then(x=>x.includes('9 / 12')))throw Error('Fold gesture failed');
+  await food.screenshot({path:'spatial-audit-output/fold-'+viewport.width+'.png'});
+  await game.getByRole('button',{name:'Lùi một bước',exact:true}).click();
+  if(!await game.locator('.pc-food-head strong').textContent().then(x=>x.includes('8 / 12')))throw Error('Fold undo failed');
+  report.cookingFold={wrongDirectionBlocked:true,fold:true,undo:true};
+  await game.locator(':scope > summary').click();
+  await page.locator('#pw-demo-tab').click();
   await page.emulateMedia({reducedMotion:'no-preference'});
   // SP07 scene integration: exercise the existing approved scene renderer in the actual Asset Lab.
   const sp=page.locator('#pw-sp05');
