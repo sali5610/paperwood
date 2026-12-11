@@ -1,0 +1,317 @@
+{
+  "batch": "Food 02 supplemental",
+  "approval": "Owner approved exact source sheet 2026-12-11",
+  "source": {
+    "file": "food-02-extra-original-source.png",
+    "sha256": "29c7f773748e1521631c46f51ed7cc6403d4096315650a2ccfd486949c0eba91",
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  "assets": [
+    {
+      "id": "food-02-strand-a",
+      "file": "food-02-strand-a.png",
+      "nativeSize": [
+        210,
+        386
+      ],
+      "sourceBox": [
+        193,
+        6,
+        403,
+        392
+      ],
+      "pivot": [
+        0.6571428571428571,
+        0.046632124352331605
+      ],
+      "sha256": "aaa5a5adb23326d72a0e41d4421532c570378f87d50f5b25c62894cfb0f015d8",
+      "previewSha256": "06384b6bc177b4e15e1299780272384dfd1fe001a9a71032b2c741080fa98aa1"
+    },
+    {
+      "id": "food-02-strand-b",
+      "file": "food-02-strand-b.png",
+      "nativeSize": [
+        245,
+        386
+      ],
+      "sourceBox": [
+        639,
+        6,
+        884,
+        392
+      ],
+      "pivot": [
+        0.7061224489795919,
+        0.046632124352331605
+      ],
+      "sha256": "d6a3e8b912350e4e29d0ffde3b946e73bbc0ac770733ca26aa6e204c66ab5dce",
+      "previewSha256": "9b5b20fa02515376f3e1829b8620c5f5ce7771859d7ddcd7e51b75793f942fd9"
+    },
+    {
+      "id": "food-02-strand-c",
+      "file": "food-02-strand-c.png",
+      "nativeSize": [
+        226,
+        380
+      ],
+      "sourceBox": [
+        1130,
+        5,
+        1356,
+        385
+      ],
+      "pivot": [
+        0.6238938053097345,
+        0.04736842105263158
+      ],
+      "sha256": "8b304fa49ec724c7e346034f67d3e89065a2430046a68c57ba234b2c2643866f",
+      "previewSha256": "ab866bbf6d63b043aeea16b8505b0e7e0d0e5f61de31a5f0ddf8e8eddd18f729"
+    },
+    {
+      "id": "food-02-chopstick-a",
+      "file": "food-02-chopstick-a.png",
+      "nativeSize": [
+        401,
+        249
+      ],
+      "sourceBox": [
+        99,
+        405,
+        500,
+        654
+      ],
+      "pivot": [
+        0.032418952618453865,
+        0.9357429718875502
+      ],
+      "sha256": "aeed8f449195169729be852940a996c778cc8b8135f5cdbf774adfa0f3f4c9d2",
+      "previewSha256": "3cd0cac85878acc7e45f561e494e05b909c920e920e59955bf72e14e7b6d4982"
+    },
+    {
+      "id": "food-02-chopstick-b",
+      "file": "food-02-chopstick-b.png",
+      "nativeSize": [
+        393,
+        249
+      ],
+      "sourceBox": [
+        584,
+        405,
+        977,
+        654
+      ],
+      "pivot": [
+        0.03307888040712468,
+        0.9357429718875502
+      ],
+      "sha256": "e80145a22f4a35010a6981d476b41e2d423c38f182d1cf9f001445fbf4f90268",
+      "previewSha256": "19830465fe174d44f3523f91c3f4ba94ba61b1a074477a77a6bda5f6ac5fa4fc"
+    },
+    {
+      "id": "food-02-drop-large",
+      "file": "food-02-drop-large.png",
+      "nativeSize": [
+        164,
+        133
+      ],
+      "sourceBox": [
+        1218,
+        411,
+        1382,
+        544
+      ],
+      "pivot": [
+        0.5,
+        0.9398496240601504
+      ],
+      "sha256": "d186757ca57596b3830f677395e1c8f047c19aebef6b9b1c1c11b7b96ce4d6c3",
+      "previewSha256": "5f4a574e662552d6b21c002b9f922a649252b9dd9ddf3aec266e2ab0bd2bd770"
+    },
+    {
+      "id": "food-02-drop-medium",
+      "file": "food-02-drop-medium.png",
+      "nativeSize": [
+        110,
+        90
+      ],
+      "sourceBox": [
+        1119,
+        519,
+        1229,
+        609
+      ],
+      "pivot": [
+        0.5,
+        0.9111111111111111
+      ],
+      "sha256": "9130e1794806e369a506fbd13ec7fe7748c8a7fd7ca82fbadd61d70c711b3a38",
+      "previewSha256": "4de114a7a11eaf7c481404016def218727f1aa7b1484a9f71216407d995149a4"
+    },
+    {
+      "id": "food-02-drop-small",
+      "file": "food-02-drop-small.png",
+      "nativeSize": [
+        64,
+        57
+      ],
+      "sourceBox": [
+        1252,
+        567,
+        1316,
+        624
+      ],
+      "pivot": [
+        0.5,
+        0.8596491228070176
+      ],
+      "sha256": "44f6ee16037a987e505ae48a1ed5031d889204ac18aad3d686469a1f05d7a522",
+      "previewSha256": "0dbed4f5b629951bcccbb81639561dde855606323f5727a80a46f32856d4fbae"
+    },
+    {
+      "id": "food-02-pour-start",
+      "file": "food-02-pour-start.png",
+      "nativeSize": [
+        177,
+        209
+      ],
+      "sourceBox": [
+        225,
+        663,
+        402,
+        872
+      ],
+      "pivot": [
+        0.9096045197740112,
+        0.10526315789473684
+      ],
+      "sha256": "a9aa555512b68ed82cd480708de0d734e055319d108b36db4699a6ce77f346bc",
+      "previewSha256": "10705ed587465b08a06e8f41cd0817e2f5c5149bb09b1233f3eaedb60a28c15d"
+    },
+    {
+      "id": "food-02-pour-full",
+      "file": "food-02-pour-full.png",
+      "nativeSize": [
+        174,
+        363
+      ],
+      "sourceBox": [
+        700,
+        659,
+        874,
+        1022
+      ],
+      "pivot": [
+        0.9137931034482759,
+        0.05509641873278237
+      ],
+      "sha256": "e0a29f12ae918aa8665b098613f0bb27bbe319bace0371600caac3a08fa51640",
+      "previewSha256": "7bc135a62d23f034b27a642d913506591e784eeb661b6b78dbc6d70d31907a09"
+    },
+    {
+      "id": "food-02-pour-end",
+      "file": "food-02-pour-end.png",
+      "nativeSize": [
+        164,
+        236
+      ],
+      "sourceBox": [
+        1192,
+        664,
+        1356,
+        900
+      ],
+      "pivot": [
+        0.9085365853658537,
+        0.08050847457627118
+      ],
+      "sha256": "1647d4fbd9ed97feab1eac5a7ed042b9ea8a1cf6ee734646d0de73d7540a57d5",
+      "previewSha256": "561bd81c850a0fcd2986bc7e3dff29588dc0cdd5f073aae005b3bb16fa8da039"
+    },
+    {
+      "id": "food-02-drop-tail-small",
+      "file": "food-02-drop-tail-small.png",
+      "nativeSize": [
+        40,
+        42
+      ],
+      "sourceBox": [
+        1211,
+        897,
+        1251,
+        939
+      ],
+      "pivot": [
+        0.5,
+        0.8095238095238095
+      ],
+      "sha256": "7d35eb917b20a20a744995c8ab2d2561f56a5ca7c7566bbcd070d42fefaae00a",
+      "previewSha256": "9b8a1ee354ac78d33214c03a88ef64de7e89c07f5c1d7ce1e68f647fa59417a9"
+    },
+    {
+      "id": "food-02-drop-tail-large",
+      "file": "food-02-drop-tail-large.png",
+      "nativeSize": [
+        61,
+        89
+      ],
+      "sourceBox": [
+        1209,
+        931,
+        1270,
+        1020
+      ],
+      "pivot": [
+        0.5,
+        0.9101123595505618
+      ],
+      "sha256": "08f4b79dae9cc69da1b056f357df65ee9e1288110f8846427e410ad20afbdd6f",
+      "previewSha256": "31c0bbbc30f9551df9055ede2db911cd0bcd9b5bda9b817b169a5e965990ffad"
+    }
+  ],
+  "extraction": "13 connected alpha>=128 regions including 2 detached tail droplets; original RGBA retained within four-pixel dilation; padding, no redraw",
+  "motion": "V2 review candidate; 6 noodle, 3 beef, 9 soup states; independent ribbons and tip-pivot chopsticks; authored stream states, 2 animated tail droplets; 3 additional droplets available as independent assets; no topology of original nest, hand, physical fluid or heat",
+  "archiveSha256": "ff19c895b25cd36b5b3e7c0b283a6cde7c1a901142a746cf7b58a78fe20eda37",
+  "parentArchiveSha256": "91918c92725afd1f00b8fe199d8383deb0191b492458951157c99ca8b9a8a3be",
+  "qa": [
+    {
+      "samples": 243,
+      "steps": 18,
+      "restores": 66,
+      "distinct": 62,
+      "clipped": [],
+      "viewport": "desktop",
+      "errors": [],
+      "overflow": false,
+      "exports": 3
+    },
+    {
+      "samples": 243,
+      "steps": 18,
+      "restores": 66,
+      "distinct": 66,
+      "clipped": [],
+      "viewport": "mobile",
+      "errors": [],
+      "overflow": false,
+      "exports": 3
+    }
+  ],
+  "motionFiles": {
+    "food-02-extra-data.js": "7e010a773eeede1eaa32eaddcce4553996772cb241b3ce9ccd70ab7789533512",
+    "food-02-runtime.js": "3a554e58b6e37ce648afe1d64f436eb5243e1e2892faf1195012cacf8f31c385",
+    "food-02-data.js": "2e273528bd1c35d459ad941b9147360570f82a8836467154fd4d9b0df1ae87cc",
+    "food-01-motion-props.js": "87c206e11e3ca3dbc802b0f480629d2a1f3a316a2846f76283c4038c88caa022",
+    "test.html": "444da4d0a6bc440030f41900f31e638a23b79c8a9520d4aee3bb27927a9e594d",
+    "qa.py": "3e784aae094b89525c87b14edcc9667f699783b329895d1370bfc8f3377ae1b0",
+    "qa.json": "81e32ef4c1a78acecb2076b57d63dc992bae14c7a1daba74e4374ae9fede525b"
+  },
+  "limitations": [
+    "Isolated Chromium desktop and mobile viewport, not live integrated browser or actual mobile device.",
+    "128 of 132 layer toggles visibly changed sampled image; all 132 restored exact original frame.",
+    "Whole ribbon raster deformation and crossfade; not continuous individual strand topology in noodle nest.",
+    "Pour uses registered authored raster transitions; no fluid simulation."
+  ]
+}
