@@ -1,0 +1,78 @@
+{
+  "batch": "food-02",
+  "revision": 3,
+  "artApproval": "original and supplemental approved, unchanged",
+  "motionApproval": "V2 owner approved; V3 candidate",
+  "v2ArchiveSha256": "583d4c31823acde7359e430fd296500863ec745844da5f9c76b9aa83ade6c819",
+  "states": 21,
+  "changes": [
+    "Both ends of lifted ribbons registered; keep nest dimensions unchanged",
+    "Lift higher, move portion to side to drain, lower and release into soup",
+    "Pour to exposed broth surface; adjust vessel lip and stream reach"
+  ],
+  "limits": [
+    "Authored whole-ribbon raster deformation; separate lifted portions are composited over intact nest, no strand extraction topology or mass conservation",
+    "Water surface procedural; no physical fluid, heat, or hand rig",
+    "Isolated Chromium only; live integration pending"
+  ],
+  "qa": [
+    {
+      "samples": 291,
+      "steps": 21,
+      "restores": 61,
+      "distinct": 61,
+      "clipped": [],
+      "viewport": "desktop",
+      "errors": [],
+      "overflow": false,
+      "exports": 3
+    },
+    {
+      "samples": 291,
+      "steps": 21,
+      "restores": 61,
+      "distinct": 61,
+      "clipped": [],
+      "viewport": "mobile",
+      "errors": [],
+      "overflow": false,
+      "exports": 3
+    }
+  ],
+  "targeted": [
+    {
+      "nestSamples": 121,
+      "contactSamples": 249,
+      "releaseExact": true,
+      "drainClearance": true,
+      "width": 1440,
+      "dpr": 1
+    },
+    {
+      "nestSamples": 121,
+      "contactSamples": 249,
+      "releaseExact": true,
+      "drainClearance": true,
+      "width": 390,
+      "dpr": 3
+    }
+  ],
+  "files": {
+    "food-02-runtime.js": "a6b6ce3d9a0e56599fd41f3097a9de847600c7c1d228e2a257d765f7012a4cda",
+    "food-02-data.js": "2e273528bd1c35d459ad941b9147360570f82a8836467154fd4d9b0df1ae87cc",
+    "food-02-extra-data.js": "7e010a773eeede1eaa32eaddcce4553996772cb241b3ce9ccd70ab7789533512",
+    "food-01-motion-props.js": "87c206e11e3ca3dbc802b0f480629d2a1f3a316a2846f76283c4038c88caa022",
+    "test.html": "444da4d0a6bc440030f41900f31e638a23b79c8a9520d4aee3bb27927a9e594d",
+    "patch-v3.py": "e9578095c3e0c278ff3cf14f4eee62ed5cb9bcaf7dc49932848b528ba82bac02",
+    "qa.py": "3e784aae094b89525c87b14edcc9667f699783b329895d1370bfc8f3377ae1b0",
+    "qa-extra.py": "f601c0b91387d547530f7958b64a147f9cacc2c442dca6eb25371fd69dce37b4",
+    "qa.json": "b1ea300e16bd484663aab00b6068a773ca69096d472407f78db6053bbc446068",
+    "qa-extra.json": "10af301b5e574e2ac7c16021a4d623cd373c67da8ee75e959ced9dbaec1b4ed7",
+    "desktop-review.png": "0ba0a4ae7eff7b6ae49658ec95ffe639526612b5f97f82f10e0c94911b32a6c4",
+    "mobile-review.png": "3f47adbf8a46709f2f6d38f4d53ab1a9e7d351e91dccef7f022d826a02916f09",
+    "desktop-pour.png": "9d6bd8be99db07b75083efa4da8e0c69ee60028b77aff5098fd1dd2384f05ce3",
+    "mobile-pour.png": "8e44032a1312114e6b2d24e1519e58a74c7f655273937c1240088f4598f58d9e",
+    "drain-1440.png": "ebffe40660ba2a7cf9aee68303e9a5dd1845df4a023652547039edfdcd8b23d1",
+    "drain-390.png": "30e6c7866876a6e9db4f5470876699f279276b52e1c4b6b54d142c7db5dfbff1"
+  }
+}

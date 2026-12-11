@@ -1,0 +1,9 @@
+{
+  "motionApproval": "Owner approved exact V2 motion 2026-12-11",
+  "archive": "/Paperwood/food-02-motion-v2-approved.zip",
+  "sha256": "583d4c31823acde7359e430fd296500863ec745844da5f9c76b9aa83ade6c819",
+  "runtimeBlob": "528d24d610b19af8bc9878f7ae8a73649461042b",
+  "sourceApprovalBlob": "5c39b0272b34a723146b75d83cd3ba9f4455172d",
+  "readbackVerified": true,
+  "scope": "V2 motion only; V3 requires separate approval"
+}
