@@ -28,3 +28,6 @@ Scope-first navigation (latest owner decision) supersedes older batch-primary/to
 
 ## Asset-first home (owner feedback 2026-12-11)
 - The default Asset Lab view is the searchable asset catalog. Keep scene previews, experimental layouts, game demos and builders in a separate explicit Demo & layout tab, collapsed by default. Never prepend large demo images or opened demo panels to the asset gallery. Returning to the library must preserve asset filters, selection, notes and inspector data. Keep all existing demos, dependencies and the sole URL; do not alter artwork or rigs for this navigation-only change.
+
+## Cooking recipe view (owner feedback 2026-12-11)
+- Keep Nấu ăn as a dedicated top-level view alongside the default shared Kho asset and Demo & layout. Group cooking motion by dish, with the ordered process from preparation to serving/inspection, step selection and whole-sequence playback where authored states exist. Reuse canonical asset IDs and actual approved/candidate renderer states; never copy assets into recipe-specific storage or fabricate missing motion. Link relevant assets to their shared inspector. Keep the cooking game as a secondary experience within Nấu ăn; label missing cooking states and interaction-only demos honestly. Preserve the single public URL and existing asset browsing.
