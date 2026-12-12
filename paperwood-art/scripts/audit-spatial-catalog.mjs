@@ -124,7 +124,8 @@ try{
   const worldHost=page.locator('#pw-living-world-mount');
   const state=()=>worldHost.evaluate(h=>h.pwLandscape.state);
   const manifest=await worldHost.evaluate(h=>h.pwLandscape.manifest);
-  if(manifest.objects.filter(o=>o.id.endsWith('-side-return')).length!==4)throw Error('Missing registered right returns');
+  const shells=manifest.objects.filter(o=>o.asset.startsWith('lw-house-'));
+  if(new Set(shells.map(o=>o.asset)).size!==4||manifest.objects.some(o=>o.id.endsWith('-side-return'))||shells.some(o=>!report.assets.some(a=>a.id===o.asset)))throw Error('Invalid approved shell registration');
   if(manifest.nodes.length!==30||manifest.edges.length!==34)throw Error('Living World traversal regression');
   await world.locator('.view canvas').screenshot({path:'spatial-audit-output/living-world-'+viewport.width+'.png'});
   const arrivals=[];
@@ -147,7 +148,7 @@ try{
   if(!same(before,await state()))throw Error('Cooking focus restore regression');
   await world.locator(':scope > summary').click();
   await page.emulateMedia({reducedMotion:'no-preference'});
-  report.livingWorld={...worldState,arrivals,studyRestore:true,cookingRestore:true,sideReturns:4};
+  report.livingWorld={...worldState,arrivals,studyRestore:true,cookingRestore:true,houseShells:4};
   // SP07 scene integration: exercise the existing approved scene renderer in the actual Asset Lab.
   const sp=page.locator('#pw-sp05');
   await sp.locator(':scope > summary').click();

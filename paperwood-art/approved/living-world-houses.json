@@ -1,0 +1,72 @@
+{
+  "source": "living-world-houses-source.png",
+  "sha256": "db6f05cf8d0898b2f975358bb088027021860b034fc6c6f588ff6e28d3bc2ccf",
+  "approval": "Owner approved static shells",
+  "camera": "PW-CAM-01 shallow frontal right return",
+  "layers": [
+    {
+      "id": "lw-house-school",
+      "layer": "shell",
+      "state": "static",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "transition": null,
+      "occlusion": "behind station props",
+      "origin": [
+        53,
+        84
+      ],
+      "sha256": "fe3d92224ce810fd668102ad06a6fe52c8506e32b8acbef5fe916b56b0ce6577"
+    },
+    {
+      "id": "lw-house-upper-home",
+      "layer": "shell",
+      "state": "static",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "transition": null,
+      "occlusion": "behind station props",
+      "origin": [
+        664,
+        126
+      ],
+      "sha256": "44eefde017a7a207fe50d1c723f3220a9d215e149db355306e61e8970510b065"
+    },
+    {
+      "id": "lw-house-middle-home",
+      "layer": "shell",
+      "state": "static",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "transition": null,
+      "occlusion": "behind station props",
+      "origin": [
+        27,
+        729
+      ],
+      "sha256": "bd707944c9be560da18483c0aae9d2097c4e820b5b097d1e3e95eb23e9169be3"
+    },
+    {
+      "id": "lw-house-kitchen-bay",
+      "layer": "shell",
+      "state": "static",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "transition": null,
+      "occlusion": "behind station props",
+      "origin": [
+        643,
+        749
+      ],
+      "sha256": "7215379f78ec02c34b8587b9d4acb115595d9aa95e0abb8a1a3c1381c87cff27"
+    }
+  ]
+}
