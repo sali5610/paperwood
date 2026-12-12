@@ -1,5 +1,5 @@
 <!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><style>
-*{box-sizing:border-box}body{margin:0;background:#a4cddb;overflow:hidden}#view{width:100vw;height:100dvh;overflow-x:auto;overflow-y:hidden;touch-action:pan-x;scrollbar-width:none}#strip{position:relative;height:100%;isolation:isolate}canvas,img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#person{inset:auto;width:1.375%;height:auto;transform:translate(-50%,-95%);z-index:5;filter:drop-shadow(0 2px 1px #48250744)}nav{position:fixed;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;background:#fff2d6;border:1px solid #945d39;border-radius:18px;box-shadow:0 2px 6px #4322;padding:4px}button{font:600 15px system-ui;color:#563925;background:none;border:0;border-radius:14px;min-width:36px;height:36px}button.on{background:#873b26;color:white}#path{z-index:8;display:none}</style>
+*{box-sizing:border-box}body{margin:0;background:#a4cddb;overflow:hidden}#view{width:100vw;height:100dvh;overflow-x:auto;overflow-y:hidden;touch-action:pan-x;scrollbar-width:none}#strip{position:relative;height:100%;isolation:isolate}canvas,img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#person{inset:auto;width:1.375%;height:auto;transform:translate(-50%,-95%);z-index:5;filter:drop-shadow(0 2px 1px #48250744)}nav{position:fixed;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;background:#fff2d6;border:1px solid #945d39;border-radius:18px;box-shadow:0 2px 6px #4322;padding:4px}button{font:600 15px system-ui;color:#563925;background:none;border:0;border-radius:14px;min-width:36px;height:36px}button.on{background:#873b26;color:white}#path{z-index:4;display:none}nav button{white-space:nowrap;padding:0 8px}</style>
 <div id=view><div id=strip><img id=person src="world/walker.webp"><canvas id=path width=4364 height=687></canvas></div></div><nav></nav>
 <script>
 let masks=[];function polygon(v,...p){masks.push([v,p])}
@@ -34,41 +34,69 @@ for(let p of [
 ])polygon(0,...p)
 
 const W=2182,H=343.5,strip=document.querySelector('#strip'),view=document.querySelector('#view'),person=document.querySelector('#person'),path=document.querySelector('#path'),nav=document.querySelector('nav')
-let roads=[
-[[16,258],[66,264],[94,255],[112,245],[109,222],[121,207],[130,198],[111,192],[98,177],[83,174],[56,174]],
-[[98,177],[143,173],[169,167],[210,169],[270,174],[329,175],[351,194],[386,218],[414,246],[442,251],[495,251],[551,250],[564,236],[589,228],[611,236],[623,221],[652,187],[692,187],[771,188],[850,191],[938,198],[956,197],[984,164],[995,164],[1021,181],[1063,184],[1087,183]],
-[[1063,184],[1073,206],[1109,243],[1137,252],[1156,252],[1225,250],[1310,251],[1414,245],[1423,225],[1439,203],[1477,199],[1497,196],[1545,188],[1594,187],[1627,190],[1652,190],[1701,192],[1764,194],[1794,194],[1815,221],[1850,227],[1900,229],[1975,226],[2045,225],[2060,219],[2074,195],[2059,160],[2035,129],[2052,122],[2107,123]],
-[[143,173],[160,151],[143,141],[153,132],[168,119]],
-[[652,187],[631,176],[614,157],[587,152],[578,139]],
-[[984,164],[972,152],[946,150],[964,149]],
-[[1497,196],[1514,184],[1525,166],[1549,156],[1583,149],[1575,139],[1558,131]],
-[[1701,192],[1677,225],[1752,224],[1815,221]]]
+let roads=[[[16,258],[66,258],[94,255],[112,245],[109,222],[121,207],[130,198],[111,192],[98,177],[83,174],[56,174]],[[98,177],[143,173],[169,167],[210,169],[270,174],[329,175],[346,189],[363,205],[386,223],[407,240],[420,248],[442,248],[495,248],[544,248],[551,245],[560,239],[570,233],[580,231],[589,231],[599,233],[611,236],[623,221],[633,209],[642,198],[652,187],[692,187],[727,187],[734,187],[750,187],[770,187],[790,187],[806,187],[815,188],[850,191],[900,191],[938,190],[949,188],[958,180],[968,171],[978,164],[984,164],[995,166],[1021,181],[1063,184],[1087,183]],[[1063,184],[1069,195],[1076,204],[1085,215],[1094,226],[1103,237],[1112,246],[1137,252],[1156,252],[1225,245],[1260,244],[1310,244],[1360,244],[1414,244],[1416,236],[1423,225],[1430,216],[1439,203],[1477,199],[1497,196],[1545,188],[1594,187],[1627,190],[1652,190],[1701,192],[1764,194],[1794,194],[1799,203],[1803,212],[1808,221],[1815,224],[1850,224],[1900,224],[1975,224],[2045,224],[2045,217],[2049,209],[2053,201],[2056,194],[2049,188],[2045,179],[2041,170],[2037,161],[2033,152],[2029,143],[2025,134],[2025,127],[2052,123],[2107,123]],[[143,173],[160,151],[143,141],[153,132],[168,119]],[[652,187],[631,176],[614,157],[587,152],[578,139]],[[984,164],[981,158],[973,151],[964,148]],[[1497,196],[1507,186],[1514,179],[1523,171],[1532,162],[1544,156],[1561,151],[1583,149],[1575,139],[1558,131]],[[1701,192],[1697,197],[1692,202],[1687,207],[1682,212],[1677,218],[1677,224],[1752,224],[1815,224]]]
 let stops=[66,56,168,210,329,495,578,692,850,964,1087,1156,1310,1439,1558,1652,1764,1900,2052,2107]
 let ctx=path.getContext('2d');ctx.scale(2,2);ctx.strokeStyle='#942e26';ctx.lineWidth=1.5;ctx.lineJoin='round'
-let graph={},key=p=>p.join()
-for(let r of roads){ctx.beginPath();r.forEach((p,i)=>{ctx.lineTo(...p);graph[key(p)]??=[];if(i){graph[key(p)].push(r[i-1]);graph[key(r[i-1])].push(p)}});ctx.stroke()}
-let nodes=Object.keys(graph).map(k=>k.split(',').map(Number))
-for(let x of stops){let p=nodes.find(n=>n[0]==x);ctx.beginPath();ctx.arc(...p,3,0,7);ctx.fillStyle='#ffce60';ctx.fill();ctx.stroke()}
+let graph={},key=p=>p.join(),edges=[]
+for(let r of roads){r.forEach((p,i)=>{graph[key(p)]??=[];if(i){let a=r[i-1];graph[key(p)].push(a);graph[key(a)].push(p);edges.push([a,p]);ctx.beginPath();ctx.setLineDash(a[0]>=1497&&p[0]<=1627&&a[1]>=185&&p[1]>=185?[3,2]:[]);ctx.moveTo(...a);ctx.lineTo(...p);ctx.stroke()}})}
+ctx.setLineDash([]);let nodes=Object.keys(graph).map(k=>k.split(',').map(Number))
+for(let x of stops){let p=nodes.find(n=>n[0]==x);if(!p)throw new Error('missing stop '+x);ctx.beginPath();ctx.arc(...p,3,0,7);ctx.fillStyle='#ffce60';ctx.fill();ctx.stroke()}
 masks.push([119,[0,42,235,42,235,109,0,108]],[34,[0,278,233,272,233,344,0,344]],[20,[0,316,234,317,234,344,0,344]],[0,[12,217,61,182,106,220,97,251,13,251]],[0,[16,154,41,125,107,125,130,142,113,170,18,170]],[0,[131,80,170,61,213,78,199,116,137,116]],[16,[186,116,238,116,232,165,192,165]],[44,[1512,199,1556,171,1594,152,1631,183,1611,235,1540,234]])
+const occluders=[{"id":"g2-stone-bridge-front","p":[[550,240,559,236,568,233,578,230,589,229,599,231,610,236,614,240,614,246,605,241,596,238,588,237,579,239,571,243,565,249,550,249]]},{"id":"g3-wood-bridge-front-rail","p":[[732,175,808,175,808,178,732,178],[732,180,808,180,808,183,732,183],[733,173,737,173,737,189,733,189],[750,173,754,173,754,189,750,189],[770,173,774,173,774,189,770,189],[790,173,794,173,794,189,790,189],[806,173,810,173,810,189,806,189]]},{"id":"g4-quay-bollard-0","p":[[1272,244,1274,243,1279,243,1281,245,1280,248,1280,253,1272,253,1272,248,1271,246]]},{"id":"g4-quay-bollard-1","p":[[1393,242,1395,241,1401,241,1403,243,1402,246,1402,252,1393,252,1393,246,1392,244]]},{"id":"g4-quay-bollard-2","p":[[1481,241,1483,240,1489,240,1491,242,1490,245,1490,252,1481,252,1481,245,1480,243]]},{"id":"g4-willow-near-crown","p":[[1559,182,1567,172,1583,164,1596,162,1610,170,1617,176,1623,185,1627,194,1624,194,1626,207,1619,203,1617,222,1614,227,1608,214,1603,225,1598,216,1594,227,1587,215,1584,199,1579,212,1574,205,1570,193,1564,194,1567,186,1558,190]]},{"id":"g5-teahouse-left-stair-side","p":[[1695,196,1701,195,1701,216,1687,220,1687,215,1691,210,1695,204]]},{"id":"g5-teahouse-right-stair-side","p":[[1777,196,1782,195,1798,219,1801,220,1801,224,1796,224,1777,215]]}];
 let layers=['sky','distance','ground','trees','houses','water','front','occlusion']
 function draw(x,img,extract=false){
 let w=img.naturalWidth,h=img.naturalHeight,mask=document.createElement('canvas');mask.width=w;mask.height=h;let g=mask.getContext('2d');g.scale(6,6);g.translate(-x,0)
 function fill(id,p){g.fillStyle='rgb('+id+',0,0)';g.beginPath();for(let i=0;i<p.length;i+=2)g.lineTo(p[i],p[i+1]);g.fill()}
 g.fillStyle='rgb(60,0,0)';g.fillRect(x,44,300,H)
 for(let n of [119,44,48,34,20,16,0])for(let [v,p] of masks)if(v==n)fill(v==119?30:v==34?150:v==20?180:v==44||v==48?90:120,p)
-fill(210,[1527,199,1550,179,1568,176,1588,155,1616,178,1629,202,1605,232,1540,230]);fill(210,[732,182,808,182,808,194,732,194])
+for(const o of occluders)for(const p of o.p)fill(210,p)
 let ids=g.getImageData(0,0,w,h).data;g.resetTransform();g.drawImage(img,0,0);let a=g.getImageData(0,0,w,h)
 let raw=new Uint32Array(a.data.buffer)
-layers.forEach((name,k)=>{if(!extract&&k!==7)return;let c=document.createElement('canvas');c.width=w;c.height=h;c.dataset.layer=name;c.style.cssText='left:'+100*x/W+'%;width:'+100*w/6/W+'%;z-index:'+(k<5?k:k===7?7:2);let z=c.getContext('2d'),b=z.createImageData(w,h),d=new Uint32Array(b.data.buffer);for(let j=0;j<raw.length;j++)if(Math.round(ids[j*4]/30)==k)d[j]=raw[j];z.putImageData(b,0,0);if(extract)extract(name,c);else strip.append(c)})}
-for(let x=0;x<W;x+=300){let i=new Image;i.style.cssText="left:"+100*x/W+"%;width:"+100*Math.min(300,W-x)/W+"%";strip.append(i);i.onload=()=>{if(x==600||x==1500)draw(x,i)};i.dataset.tile=x;i.src='world/m'+x+'.webp'}
-window.exportLayers=(x,callback)=>draw(x,document.querySelector('[data-tile="'+x+'"]'),callback);let pos=[66,264],current=pos,token=0
+layers.forEach((name,k)=>{if(!extract)return;let c=document.createElement('canvas');c.width=w;c.height=h;c.dataset.layer=name;c.style.cssText='left:'+100*x/W+'%;width:'+100*w/6/W+'%;z-index:'+(k<5?k:k===7?7:2);let z=c.getContext('2d'),b=z.createImageData(w,h),d=new Uint32Array(b.data.buffer);for(let j=0;j<raw.length;j++)if(Math.round(ids[j*4]/30)==k)d[j]=raw[j];z.putImageData(b,0,0);if(extract)extract(name,c);else strip.append(c)})}
+// Registered static visible-pixel masks; no hidden geometry certification.
+function paintOccluders(x,img,callback){
+  const scale=6,tileW=img.naturalWidth/scale,tileH=img.naturalHeight/scale;
+  for(const o of occluders){
+    const xs=o.p.flatMap(p=>p.filter((_,i)=>i%2===0)),ys=o.p.flatMap(p=>p.filter((_,i)=>i%2===1));
+    const l=Math.max(x,Math.floor(Math.min(...xs))),r=Math.min(x+tileW,Math.ceil(Math.max(...xs))),t=Math.max(0,Math.floor(Math.min(...ys))),b=Math.min(tileH,Math.ceil(Math.max(...ys)));
+    if(r<=l||b<=t)continue;
+    const c=document.createElement('canvas');c.width=Math.round((r-l)*scale);c.height=Math.round((b-t)*scale);
+    const g=c.getContext('2d');g.scale(scale,scale);g.translate(-l,-t);g.beginPath();
+    for(const p of o.p){g.moveTo(p[0],p[1]);for(let j=2;j<p.length;j+=2)g.lineTo(p[j],p[j+1]);g.closePath()}
+    g.clip();g.drawImage(img,x,0,tileW,tileH);
+    c.dataset.occluder=o.id;c.style.cssText='inset:auto;left:'+100*l/W+'%;top:'+100*t/H+'%;width:'+100*(r-l)/W+'%;height:'+100*(b-t)/H+'%;z-index:7';
+    if(callback)callback(o.id,c,{x:l,y:t,scale});else strip.append(c)
+  }
+}
+for(let x=0;x<W;x+=300){let i=new Image;i.style.cssText="left:"+100*x/W+"%;width:"+100*Math.min(300,W-x)/W+"%";strip.append(i);i.onload=()=>paintOccluders(x,i);i.dataset.tile=x;i.src='world/m'+x+'.webp'}
+window.exportLayers=(x,callback)=>draw(x,document.querySelector('[data-tile="'+x+'"]'),callback);
+window.exportOccluders=(x,callback)=>paintOccluders(x,document.querySelector('[data-tile="'+x+'"]'),callback);
+let pos=[66,258],token=0,activeEdge=null
 function place(p){pos=p;person.style.left=p[0]/W*100+'%';person.style.top=p[1]/H*100+'%'}
 function fit(){strip.style.width=W*view.clientHeight/H+'px';place(pos)}
 onresize=fit;fit()
-function walk(goal){let queue=[[current]],seen=new Set,route
-while(queue.length){let r=queue.shift(),u=r.at(-1);if(key(u)==key(goal)){route=r;break}if(seen.has(key(u)))continue;seen.add(key(u));for(let p of graph[key(u)])queue.push([...r,p])}
-let id=++token,start=performance.now(),from=pos
-function step(t){if(token!=id)return;let p=route[0],u=Math.min(1,(t-start)/(Math.hypot(p[0]-from[0],p[1]-from[1])*19||1));place(from.map((v,i)=>v+(p[i]-v)*u));if(u===1){current=p;route.shift();from=p;start=t}if(route.length)requestAnimationFrame(step)}requestAnimationFrame(step)}
-view.onclick=e=>{let b=strip.getBoundingClientRect(),dist=p=>Math.hypot(p[0]-(e.clientX-b.left)*W/b.width,p[1]-e.clientY*H/b.height);walk(nodes.slice().sort((a,b)=>dist(a)-dist(b))[0])}
+const distance=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+function project(p,a,b){let dx=b[0]-a[0],dy=b[1]-a[1],u=Math.max(0,Math.min(1,((p[0]-a[0])*dx+(p[1]-a[1])*dy)/(dx*dx+dy*dy||1)));return [a[0]+dx*u,a[1]+dy*u]}
+function nearest(p){let best=null;for(const edge of edges){const q=project(p,...edge),d=distance(p,q);if(!best||d<best.d)best={q,edge,d}}return best}
+function plan(start,target){
+  const adj=new Map(nodes.map(p=>[key(p),[]])),coords=new Map(nodes.map(p=>[key(p),p]));
+  function link(a,b,e){let k=key(a),j=key(b);if(k===j)return;coords.set(k,a);coords.set(j,b);if(!adj.has(k))adj.set(k,[]);if(!adj.has(j))adj.set(j,[]);adj.get(k).push({k:j,e,w:distance(a,b)});adj.get(j).push({k,e,w:distance(a,b)})}
+  for(const e of edges)link(...e,e);
+  for(const n of [start,target])for(const p of n.edge)link(n.q,p,n.edge);
+  if(start.edge===target.edge)link(start.q,target.q,start.edge);
+  let sk=key(start.q),tk=key(target.q),ds=new Map([[sk,0]]),prev=new Map(),todo=new Set(adj.keys());
+  while(todo.size){let u=null,v=Infinity;for(const k of todo){const d=ds.get(k)??Infinity;if(d<v){u=k;v=d}}if(u===null||u===tk)break;todo.delete(u);for(const n of adj.get(u)||[]){if(v+n.w<(ds.get(n.k)??Infinity)){ds.set(n.k,v+n.w);prev.set(n.k,{from:u,e:n.e})}}}
+  if(!ds.has(tk))return [];let route=[];for(let k=tk;k!==sk;){let n=prev.get(k);if(!n)return [];route.unshift({p:coords.get(k),edge:n.e});k=n.from}return route
+}
+function walk(target){
+ const start=activeEdge?{q:pos.slice(),edge:activeEdge}:nearest(pos),route=plan(start,target);let id=++token;let from=pos.slice(),last=performance.now();
+ if(!route.length)return;
+ function step(t){if(token!==id)return;let budget=Math.min(64,t-last)/19;last=t;
+ while(route.length&&budget>=0){const next=route[0];activeEdge=next.edge;let d=distance(from,next.p);if(d<=budget+1e-6){place(next.p);from=next.p;budget-=d;route.shift()}else{let u=budget/d;from=from.map((v,i)=>v+(next.p[i]-v)*u);place(from);break}}
+ if(route.length)requestAnimationFrame(step);else activeEdge=target.edge
+ }requestAnimationFrame(step)
+}
+let down=null,dragged=false;view.addEventListener('pointerdown',e=>{down=[e.clientX,e.clientY];dragged=false});view.addEventListener('pointermove',e=>{if(down&&Math.hypot(e.clientX-down[0],e.clientY-down[1])>7)dragged=true});view.addEventListener('pointercancel',()=>{dragged=true;down=null});view.addEventListener('pointerup',()=>{down=null});
+view.onclick=e=>{if(dragged)return;let b=strip.getBoundingClientRect(),goal=nearest([(e.clientX-b.left)*W/b.width,(e.clientY-b.top)*H/b.height]);if(goal.d<=20)walk(goal)};
 for(let [i,x] of [85,490,930,1420,1890,0].entries()){let b=document.createElement('button');b.textContent=x?i+1:'Lối đi';b.onclick=()=>{if(x)view.scrollTo({left:x*strip.offsetWidth/W-view.clientWidth/2});else path.style.display=b.classList.toggle('on')?'block':'none'};nav.append(b)}
 </script>
