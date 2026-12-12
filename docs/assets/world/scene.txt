@@ -19,7 +19,9 @@ nav button,aside button{font:23px Georgia,serif;display:grid;place-items:center;
 #reset{font:600 14px system-ui}
 @media(max-width:350px){nav button,aside button{min-width:37px}}
 @media(min-width:850px){nav{left:calc(50% - 151px)}aside{right:calc(50% - 151px)}}
-main{overflow:clip}.mark{transform-origin:50% 100%}canvas{filter:saturate(.66) contrast(.96) brightness(.985)}aside{left:50%;right:auto;transform:translateX(-50%)}.mark.small :is(span,i,.ok){display:none}.gate b{color:#734326}.mark.gate{min-width:112px;height:62px}.mark.gate.small{min-width:62px;height:36px}.gate:not(.small) b{font-size:18px}html{touch-action:none}</style><canvas></canvas><main></main><div id=loading>Đang mở Hẻm Hanzi…</div><aside><button id=minus aria-label="Thu nhỏ">−</button><button id=reset aria-label="Về góc mặc định"></button><button id=plus aria-label="Phóng to">+</button></aside>
+main{overflow:clip}.mark{transform-origin:50% 100%}canvas{filter:saturate(.66) contrast(.96) brightness(.985)}aside{left:50%;right:auto;transform:translateX(-50%)}.mark.small :is(span,i,.ok){display:none}.gate b{color:#734326}.mark.gate{min-width:112px;height:62px}.mark.gate.small{min-width:62px;height:36px}.gate:not(.small) b{font-size:18px}html{touch-action:none}canvas,main,.mark{touch-action:none;-webkit-touch-callout:none}html,body{height:100%;overscroll-behavior:none}
+#spot{position:absolute;pointer-events:none;width:25px;height:13px;border:2px solid #fff2ce;border-radius:50%;box-shadow:0 1px 3px #432717;background:#b14e2870;transform:translate(-50%,-50%)}
+</style><canvas></canvas><div id=spot hidden></div><main></main><div id=loading>Đang mở Hẻm Hanzi…</div><aside><button id=minus aria-label="Thu nhỏ">−</button><button id=reset aria-label="Về góc mặc định"></button><button id=plus aria-label="Phóng to">+</button></aside>
 <script>
 const createCanvas=(w,h)=>Object.assign(document.createElement('canvas'),{width:w,height:h})
 let ctx,assets={},W=720,H=1280;
@@ -2098,7 +2100,9 @@ function resize(){
 function requestZoom(r){desired=Math.max(low,Math.min(high,r))}
 function setZoom(r){ratio=Math.max(low,Math.min(high,r));zoom=Math.max(base*ratio,W/3300);$('#reset').textContent=Math.round(100*ratio)+'%';$('#minus').disabled=ratio<=low;$('#plus').disabled=ratio>=high}
 function current(){return times.reduce((best,t,i)=>Math.abs(playhead-t)<Math.abs(playhead-times[best])?i:best,0)}
-function go(i){target=times[i]}
+let pan=null,showUntil=0
+function destination(t){target=t;pan=null;showUntil=performance.now()+700}
+function go(i){destination(times[i])}
 function walkTo(px,py){
  const x=focusX+(px-W/2)/zoom,y=focusY+(py-H/2)/zoom
  for(const r of targets)if(Math.abs(x-r.x)<r.w/2&&y>=r.y-r.h&&y<=r.y+4)return go(r.i)
@@ -2106,7 +2110,7 @@ function walkTo(px,py){
  for(const p of route){
  const dx=p.b[0]-p.a[0],dy=p.b[1]-p.a[1],u=clamp(((x-p.a[0])*dx+(y-p.a[1])*dy)/(dx*dx+dy*dy||1))
  const d=Math.hypot(x-p.a[0]-dx*u,y-p.a[1]-dy*u)
- if(d<best){best=d;target=p.start+p.dt*u}
+ if(d<best){best=d;destination(p.start+p.dt*u)}
  }
 }
 let targets=[]
@@ -2154,28 +2158,67 @@ function render(now){
  const follow=(a,b,rate)=>a+Math.sign(b-a)*Math.min(dt*(slow?74:144)/zoom,Math.abs(b-a)*(1-Math.exp(-rate*dt)))
  focusX=follow(oldX,focusX,4);focusY=follow(oldY,focusY,3)
  }
+ if(pan){
+ const dx=Math.min(2100,W/(2*zoom)),dy=Math.min(620,H/(2*zoom))
+ focusX=pan.x=Math.max(dx-350,Math.min(3900-dx,pan.x))
+ focusY=pan.y=Math.max(dy-80,Math.min(1180-dy,pan.y))
+ }
+ const spot=$('#spot');spot.hidden=now>showUntil&&Math.abs(playhead-target)<.01
+ if(!spot.hidden){const [sx,sy]=sample(target).s;spot.style.left=W/2+(sx-focusX)*zoom+'px';spot.style.top=H/2+(sy-focusY)*zoom+'px'}
  started=true
  ctx.setTransform(pixel,0,0,pixel,0,0);ctx.imageSmoothingQuality='medium';frame(now/1000);signs()
 }
 boards.forEach((el,i)=>el.onclick=e=>{if(e.detail===0)go(i)})
-let pts=new Map(),dist=()=>Math.hypot(...['x','y'].map(k=>[...pts.values()][0][k]-[...pts.values()][1][k])),pinch,clicked
-addEventListener('gesturestart',e=>e.preventDefault(),{passive:false});addEventListener('pointerdown',e=>{
- if(e.target.closest('nav,aside'))return
- pts.set(e.pointerId,e);clicked=e
- if(pts.size===2){pinch=ratio/dist();clicked=null}
+let gesture=null
+const pinchGap=a=>Math.max(1,Math.hypot(a[0].clientX-a[1].clientX,a[0].clientY-a[1].clientY))
+function begin(x,y,node){
+ gesture={x,y,ox:focusX,oy:focusY,index:boards.indexOf(node.closest('.mark')),drag:false}
+}
+function move(x,y){
+ const g=gesture
+ if(!g||g.pinch)return
+ const dx=x-g.x,dy=y-g.y
+ if(!g.drag&&Math.hypot(dx,dy)<12)return
+ g.drag=true
+ pan={x:g.ox-dx/zoom,y:g.oy-dy/zoom}
+}
+function finish(x,y){
+ const g=gesture
+ if(!g)return
+ move(x,y);gesture=null
+ if(!g.drag&&!g.pinch){if(g.index>=0)go(g.index);else walkTo(x,y)}
+}
+const block={passive:false}
+addEventListener('gesturestart',e=>e.preventDefault(),block)
+addEventListener('touchstart',e=>{
+ if(e.target.closest('aside')||!ready)return
+ e.preventDefault()
+ const a=e.touches
+ if(a.length===1)begin(a[0].clientX,a[0].clientY,e.target)
+ else gesture={pinch:ratio/pinchGap(a)}
+},block)
+addEventListener('touchmove',e=>{
+ if(!gesture)return
+ e.preventDefault()
+ const a=e.touches
+ if(gesture.pinch){if(a.length===2)requestZoom(gesture.pinch*pinchGap(a));return}
+ move(a[0].clientX,a[0].clientY)
+},block)
+addEventListener('touchend',e=>{
+ if(!gesture)return
+ e.preventDefault()
+ if(!e.touches.length)finish(e.changedTouches[0].clientX,e.changedTouches[0].clientY)
+},block)
+addEventListener('touchcancel',()=>gesture=null)
+addEventListener('pointerdown',e=>{
+ if(e.pointerType==='touch'||e.target.closest('aside')||!ready||e.button!==0)return
+ begin(e.clientX,e.clientY,e.target);e.target.setPointerCapture(e.pointerId)
 })
-addEventListener('pointermove',e=>{
- if(!pts.has(e.pointerId))return
- let p=pts.get(e.pointerId);pts.set(e.pointerId,e)
- if(pts.size===2)requestZoom(pinch*dist())
- else if(pts.size===1){if(clicked&&Math.hypot(clicked.x-e.x,clicked.y-e.y)>5)clicked=null
- if(!clicked)target=Math.max(0,Math.min(T,target+(p.x-e.x)/(zoom*95)))}
-})
-addEventListener('pointerup',e=>{if(!pts.delete(e.pointerId))return
- if(clicked){let i=boards.indexOf(clicked.target.closest('.mark'));if(i>=0)go(i);else walkTo(e.clientX,e.clientY)}clicked=null})
-addEventListener('pointercancel',e=>{pts.delete(e.pointerId);clicked=null})
+addEventListener('pointermove',e=>{if(e.pointerType!=='touch'&&e.buttons)move(e.clientX,e.clientY)})
+addEventListener('pointerup',e=>{if(e.pointerType!=='touch')finish(e.clientX,e.clientY)})
+addEventListener('pointercancel',e=>{if(e.pointerType!=='touch')gesture=null})
 addEventListener('wheel',e=>{e.preventDefault();requestZoom(desired*Math.exp(-e.deltaY*.0015))},{passive:false})
-$('#plus').onclick=()=>requestZoom(desired+.11);$('#minus').onclick=()=>requestZoom(desired-.11);$('#reset').onclick=()=>requestZoom(1)
+$('#plus').onclick=()=>requestZoom(desired+.11);$('#minus').onclick=()=>requestZoom(desired-.11);$('#reset').onclick=()=>{pan=null;requestZoom(1)}
 addEventListener('resize',resize)
 async function boot(){
  await Promise.all(Object.entries((Object.assign({},...await Promise.all([0,1,2,3,4,5].map(async i=>(await fetch('world/art-'+i+'.json')).json())),{"cut-3103": "world/cut-3103.webp", "cut-891a7": "world/cut-891a7.webp", "cut-a6a1": "world/cut-a6a1.webp", "cut-ffd14": "world/cut-ffd14.webp", "cut-b997e": "world/cut-b997e.webp", "terrain-paving": "world/terrain-paving.webp", "terrain-land": "world/terrain-land.webp", "terrain-craft": "world/terrain-craft.webp"}))).map(async([key,url])=>{let im=new Image;im.src=url;await im.decode();assets[key]=im}))
