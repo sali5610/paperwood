@@ -4,6 +4,18 @@ Cập nhật 13/12/2026. Mở tài liệu này trước mỗi lần làm tiếp 
 
 ## Điểm tiếp tục
 
+Đã duyệt tranh toàn cảnh HSK1 ngày 13/12/2026. Khóa bản gốc riêng tư trong Paperwood. Dùng Group 1 làm chuẩn vật liệu và chiều sâu cho HSK2. Đọc .agents/skills/paperwood-world/SKILL.md. Bắt đầu HSK2 từ chuyến bay cuối HSK1, đối chiếu giáo trình để thiết kế địa hình mới. Giữ nguyên bản tranh đã duyệt. Nếu tiếp tục HSK1, tách lớp chuyển động và kiểm tra lại tuyến trên tranh trước khi tích hợp. Chưa duyệt rig, đường tương tác trên tranh hay bản web.
+
+| Tệp riêng tư | Nội dung | SHA-256 |
+|---|---|---|
+| Paperwood-HSK1.png | 34912 × 5496, tăng độ phân giải 4× | bd397cb540c7260d6a79665b80711e07d2b626ee75154b3fe4ef2b003f6ed34e |
+| HSK1-source.zip | Nguồn dựng, mặt nạ phối cảnh và các bước ghép | dc3a2b2cead99633ed02d5bcb63d7998e996ea073c2227d2ad8b675b2ec4ed4f |
+| Review.jpg | Ruộng lúa và mặt nước 5 nhóm | 35bd80cf394fa00b64c2a94d38b187e2aff5093289afa5ae632b91bc8c8834ca |
+
+## Lịch sử thử nghiệm trước khi duyệt tranh
+
+Các thông số lọc màu và trạng thái duyệt dưới đây chỉ áp dụng cho bản thử cũ.
+
 13/12/2026 · Bản xem thử terrain. Chủ dự án yêu cầu mảng giấy có hình dáng, bớt vàng cam và xanh tươi. Năm tờ cắt rời gồm 36 mảng (6 mặt cỏ, 6 vách, 8 cụm ven đường và bờ nước, 4 dãy núi, 12 đá lát và bậc). Dùng cutouts.json để neo vào đường và sườn đã khóa, giữ các lớp che khuất riêng. Mẫu vật liệu chỉ làm lớp lót. Giảm độ bão hòa canvas còn 66%, tương phản 96%, sáng 98,5%, giữ bảng HTML. Đối chiếu cả tuyến trước khi làm từng làng. Chưa duyệt master hoặc rig. Bản chỉnh trực tiếp cho web trong docs/assets/world/scene.txt. Giữ nguyên điểm vào Living World.
 
 Đã duyệt Phase 2 về bố cục terrain và đường đi ngày 13/12/2026. Đang duyệt bố cục giấy cắt và màu trầm Phase 3 trên cả 5 vùng. Bản Paperwood.html dựng terrain bằng Canvas 2D với mảng màu giấy, tách lớp nền, cầu, đường, nước và bậc theo tuyến gốc. Đã thay bề mặt trên 5 vùng. Kiểm tra đồng thời năm vùng và bốn điểm nối. Bản này là thử nghiệm chất liệu và chuyển động, chưa phê duyệt master raster. Còn kiểm tra mật độ điểm ảnh ở DPR 3, hiệu năng trên thiết bị thật, thay kiến trúc và nhân vật tạm. Giữ tuyến, zoom và bảng hiệu neo theo nhà. Tọa độ móng bản thử được điều chỉnh để tránh lấn đường.

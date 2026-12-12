@@ -1,11 +1,22 @@
 ---
 name: paperwood-world
-description: Plan, build, revise or review Paperwood Living World maps for HSK 2 and later courses, including Vietnamese requests for bản đồ, làng, terrain, đường đi, cầu, cổng, bố cục, chiều sâu and chuyển động. Use alongside paperwood-art for artwork.
+description: Plan, build, revise or review Paperwood Living World maps for HSK1, HSK2, HSK 2 and later courses, including Vietnamese requests for bản đồ, làng, terrain, đường đi, cầu, cổng, bố cục, chiều sâu and chuyển động. Use alongside paperwood-art for artwork.
 ---
 
 # Paperwood Living World
 
 Apply these decisions from the first sketch onward. For the current project fetch the latest sali5610/paperwood AGENTS.md, paperwood-art/SKILL.md, SPATIAL.md and LIVING_WORLD.md. Inspect original private Batch 05, Lão Lý and Hẻm Hanzi Group 01 references before generating assets. Follow PW-CAM-01.
+
+## Start from the approved visual reference
+
+Open the private Paperwood files Paperwood-HSK1.png and Review.jpg before HSK2 thumbnails or generation. Inspect the full scroll, Group 1 at phone scale and the five water crops. Verify the approved file digests in LIVING_WORLD.md. Never substitute a rejected iteration, the old terrain demo or an isolated prop sheet. Protect the approved master and work on a derivative. Approval covers the composite illustration only.
+
+- Use Group 1 as the common lighting and material key. Compare sky, ridges, tile, wood, stone, foliage and water at matching depth. Keep the highest local contrast at lesson entrances and roofs. Lower contrast slightly on adjacent props, progressively on distant buildings and ridges. Keep the foreground rich but visually quiet. Avoid global filters, brown haze and fluorescent yellow greens.
+- Assign depth at the ground contact. Keep each tree, from trunk to highest leaf, on one depth plane. Never fade by screen height. Separate occluding branches for animation with the same palette. Check that a distant roof cannot cut across a nearer crown. Keep short directional contact shadows and stronger overlaps at eaves, stair risers and foundations. Use irregular paper facets, subtle grain and real proportions even in a modern city. Remove glossy bevels and 3D shading.
+- Compose whole adjoining environments first. Reserve continuous overlaps for sky, ridges, terrain, path, shore and water. Correct BOTH sides of a visible seam in one shared scene. Preserve landmarks outside the repair. Regenerate incorrect views. Keep natural silhouettes beyond support edges. Avoid clipped texture fills, isolated house collages and repeated tiling.
+- Form paddies with straight polygon banks, angled subdivisions and visible bank thickness. Use sparse folded tufts over broad two-tone planes, scaled smaller in the distance. Avoid bare flat panels, dense individual grains, sawtooth edges and wavy bands. Let paths curve independently.
+- Use clear jade water with irregular, thin, tapered cut-paper reflections. Vary spacing and length. Avoid raised diamonds, heavy black shadows and repeating stamps. Check both banks, lotuses, boat shadows and waterfall contact.
+- Review shared boundaries at full height and same-scale phone crops through every gate. Compare the whole route at thumbnail scale and native detail at maximum zoom. Similar RGB values alone cannot establish a visual match. Preserve source resolution and disclose super-resolution. Show one current review.
 
 ## Design a new map
 
@@ -32,6 +43,10 @@ Apply these decisions from the first sketch onward. For the current project fetc
 
 - Render courtyard ground before props, paths, treads, rails and architecture. Clip each court to its own terrace. Size it from the footprint and threshold, never stretch the whole court to the navigation anchor. Keep only a narrow approach where needed. Keep the sill and attached signage with the facade.
 - Check recognition at phone size with neighboring shops in view. Preserve physical sizes, reserve negative space and local contrast around entrances, and try a consistent in-world lesson marker. Keep scenery opaque. Check the actual numbered markers against doors, signs, moving characters and gate silhouettes. Use a floating board above the visible roof edge, never a numbered pennant. Match the supplied Hẻm Hanzi cream paper, wood frame, lesson number, title, progress dots and completion mark. Project a permanent bottom-center anchor above each roof. Clip naturally at the viewport boundary. Never clamp to the screen edge, change size on focus, follow the actor, or reposition a label while panning. Scale labels only with zoom. Check partial exits and re-entry in both directions. Use a fixed zoom range with a closer initial frame, pinch, buttons and reset. Scale the whole world uniformly and verify every stop at the limits and default. Keep example progress separate from actual learner data.
+
+## Mobile interaction
+
+Anchor review boards above gates as well as lesson boards above roofs. At distant zoom show only the lesson number or compact review identity. Support direct tap to walk, drag to pan and pinch to zoom with separate gesture thresholds. Ease camera motion, respect reduced motion and never snap back during manual pan. Verify touch on Safari before claiming support.
 
 ## Validate and hand off
 
