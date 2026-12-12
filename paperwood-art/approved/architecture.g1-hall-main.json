@@ -1,0 +1,35 @@
+{
+  "id": "g1-hall-main",
+  "batch": "01",
+  "approval_date": "2026-12-13",
+  "status": "owner-approved visual master; archived and byte-identical readback verified",
+  "source_panorama": "Paperwood-HSK1.png",
+  "source_panorama_sha256": "bd397cb540c7260d6a79665b80711e07d2b626ee75154b3fe4ef2b003f6ed34e",
+  "source_box": [
+    2228,
+    982,
+    3275,
+    1323
+  ],
+  "master": {
+    "library_path": "/Paperwood/batch-01-g1-hall-main-approved.png",
+    "size": [
+      2094,
+      682
+    ],
+    "mode": "RGBA",
+    "sha256": "a0cac0201533d32e1582f325dd670fc5ba27e23bd8770be7c14c1281bed4e116"
+  },
+  "archive": {
+    "library_path": "/Paperwood/batch-01-g1-hall-main-approved.zip",
+    "sha256": "302b28a37351a84cffb8896669c748d2ea3961a5dbe8a6b536ed28a9582ced56"
+  },
+  "manifest": {
+    "library_path": "/Paperwood/batch-01-g1-hall-main-approved-manifest.json",
+    "sha256": "917e9aeb3f36ba2ea695f739b4776e1a44ee63db6f03849cecea85512ed980"
+  },
+  "approval_scope": "Exact registered raster approved after in-scene and 50% overlay review; no other roof or panorama modification approved.",
+  "layer": "static roof with transparent rafter gaps",
+  "motion": "N/A",
+  "runtime": "pending; public preview and desktop/mobile integration not verified"
+}
