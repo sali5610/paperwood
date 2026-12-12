@@ -4,7 +4,7 @@ Cập nhật 12/12/2026. Mở tài liệu này trước mỗi lần làm tiếp 
 
 ## Điểm tiếp tục
 
-Bản đang duyệt giữ tuyến ở review-route.json. Sân được cắt theo tầng và vẽ trước cảnh phụ, đường, cầu, nhà. Thử cờ đỏ đánh số trên 15 mặt tiền và giảm tương phản dãy nhà phụ. Chưa duyệt cờ hoặc artwork. Kiểm tra các nhà trong video dọc và Hanh-trinh.png.
+Bản đang duyệt giữ tuyến ở review-route.json. Sân được cắt theo tầng và vẽ trước cảnh phụ, đường, cầu, nhà. Bỏ cờ. Bảng giấy nổi khung gỗ neo trên mái 15 nhà, tên bài rút gọn theo mục lục, tiến độ mẫu. Paperwood.html là bản tương tác độc lập, kéo ngang, chụm hai ngón, nút cộng trừ và chạm phần trăm để về mặc định. Đang thử giới hạn 68–122%, mở ở 100%. Giữ nguyên phép chiếu và tỉ lệ vật thể, chữ theo màn hình. Artwork chưa duyệt. Kiểm tra các nhà trong video dọc và Hanh-trinh.png.
 
 Đã duyệt địa hình HSK 1, cả hai chiều và ba nhánh tắt, gồm cầu tre ngang Nhà 7. Bản khóa nằm ở paperwood-art/approved/hsk1-route.json và Luot-ve-source.zip, video Luot-ve.mp4. Artwork và rig chưa duyệt. Chưa triển khai web. Bản xem hiện tại Paperwood-Motion.mp4 và Paperwood-Motion-source.zip. Thử chuyển động môi trường trên 4 lớp RGBA, bờ gần, nước, cỏ, sen, đèn lồng và cánh hoa. Chỉ phần nan trong guồng đang xoay, cần tách riêng vành, nan, giá và lớp nền lộ ra cho rig hoàn chỉnh. Chưa duyệt chuyển động. Giữ nguyên hình học và đường đi đã khóa.
 

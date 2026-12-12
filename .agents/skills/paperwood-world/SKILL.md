@@ -31,7 +31,7 @@ Apply these decisions from the first sketch onward. For the current project fetc
 ## Courtyards and lesson readability
 
 - Render courtyard ground before props, paths, treads, rails and architecture. Clip each court to its own terrace. Size it from the footprint and threshold, never stretch the whole court to the navigation anchor. Keep only a narrow approach where needed. Keep the sill and attached signage with the facade.
-- Check recognition at phone size with neighboring shops in view. Preserve physical sizes, reserve negative space and local contrast around entrances, and try a consistent in-world lesson marker. Keep scenery opaque. Check the actual numbered markers against doors, signs, moving characters and gate silhouettes. The HSK 1 red pennant is a review proposal.
+- Check recognition at phone size with neighboring shops in view. Preserve physical sizes, reserve negative space and local contrast around entrances, and try a consistent in-world lesson marker. Keep scenery opaque. Check the actual numbered markers against doors, signs, moving characters and gate silhouettes. Use a floating board above the visible roof edge, never a numbered pennant. Match the supplied Hẻm Hanzi cream paper, wood frame, lesson number, title, progress dots and completion mark. Use screen-space typography at each camera distance, minimize non-focus labels when crowded, prioritize the focused lesson. Use a fixed zoom range with a closer initial frame, pinch, buttons and reset. Scale the whole world uniformly and verify every stop at the limits and default. Keep example progress separate from actual learner data.
 
 ## Validate and hand off
 
