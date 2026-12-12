@@ -163,10 +163,10 @@ try{
   const manifest=await worldHost.evaluate(h=>h.pwLandscape.manifest);
   const shells=manifest.objects.filter(o=>o.asset.startsWith('lw-house-'));
   if(new Set(shells.map(o=>o.asset)).size!==4||manifest.objects.some(o=>o.id.endsWith('-side-return'))||shells.some(o=>!report.assets.some(a=>a.id===o.asset)))throw Error('Invalid approved shell registration');
-  if(manifest.nodes.length!==41||manifest.edges.length!==45)throw Error('Living World traversal regression');
+  if(manifest.nodes.length!==42||manifest.edges.length!==46)throw Error('Living World traversal regression');
   await world.locator('.view canvas').screenshot({path:'spatial-audit-output/living-world-'+viewport.width+'.png'});
   const arrivals=[];
-  for(const dest of ['upper-center','low-center','gate','village2','wharf','low-center','market-west','bank']){
+  for(const dest of ['upper-center','low-center','gate','village2','sen-review','wharf','low-center','market-west','bank']){
     await world.locator('[data-go="'+dest+'"]').click();
     await page.waitForFunction(id=>{const s=document.querySelector('#pw-living-world-mount').pwLandscape.state;return s.current===id&&!s.moving},dest,{timeout:20000});
     if(dest==='gate'||dest==='village2'||dest==='wharf'){
