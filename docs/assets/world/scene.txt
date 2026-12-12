@@ -19,7 +19,7 @@ nav button,aside button{font:23px Georgia,serif;display:grid;place-items:center;
 #reset{font:600 14px system-ui}
 @media(max-width:350px){nav button,aside button{min-width:37px}}
 @media(min-width:850px){nav{left:calc(50% - 151px)}aside{right:calc(50% - 151px)}}
-main{overflow:clip}.mark{transform-origin:50% 100%}canvas{filter:saturate(.66) contrast(.96) brightness(.985)}</style><canvas></canvas><main></main><div id=loading>Đang mở Hẻm Hanzi…</div><nav><button id=prev aria-label="Bài trước">‹</button><button id=run aria-label="Đi dạo"></button><button id=next aria-label="Bài sau">›</button></nav><aside><button id=minus aria-label="Thu nhỏ">−</button><button id=reset aria-label="Về góc mặc định"></button><button id=plus aria-label="Phóng to">+</button></aside>
+main{overflow:clip}.mark{transform-origin:50% 100%}canvas{filter:saturate(.66) contrast(.96) brightness(.985)}aside{left:50%;right:auto;transform:translateX(-50%)}.mark.small :is(span,i,.ok){display:none}.gate b{color:#734326}.mark.gate{min-width:112px;height:62px}.mark.gate.small{min-width:62px;height:36px}.gate:not(.small) b{font-size:18px}html{touch-action:none}</style><canvas></canvas><main></main><div id=loading>Đang mở Hẻm Hanzi…</div><aside><button id=minus aria-label="Thu nhỏ">−</button><button id=reset aria-label="Về góc mặc định"></button><button id=plus aria-label="Phóng to">+</button></aside>
 <script>
 const createCanvas=(w,h)=>Object.assign(document.createElement('canvas'),{width:w,height:h})
 let ctx,assets={},W=720,H=1280;
@@ -119,7 +119,7 @@ function sample(t){
 }
 const depthScale=z=>.66-.00065*z
 function actor({p,k,u,s,f,fixed}){
- let x=s[0],y=s[1],dir=Math.sign(p.b[0]-p.a[0]),z=Math.sin(Math.PI*u)**2,hip=y-25-z,face=dir*3;
+ let x=s[0],y=s[1],dir=(typeof heading==="undefined"?1:heading)*(Math.sign(p.b[0]-p.a[0])||1),z=Math.sin(Math.PI*u)**2,hip=y-25-z,face=dir*3;
  const d=depthScale(s[2])
  ctx.save();ctx.translate(x,y);ctx.scale(d,d);ctx.translate(-x,-y)
  oval(x,y+2,13,3,'#41271855');ctx.lineCap='round';
@@ -1378,6 +1378,14 @@ function lay(id,x,y,w,h,angle=0){
  const im=scrap(id),[a,b]=cutouts[id].pivot
  if(!h)h=im.height*w/im.width
  ctx.save();ctx.translate(x,y);if(angle)ctx.rotate(angle)
+ if(!id.startsWith('range')&&!id.startsWith('sod')){
+ const deep=id.startsWith('scarp'),key='shade-'+id
+ if(!paperCache.has(key)){
+ const tile=createCanvas(im.width,im.height),g=tile.getContext('2d')
+ g.drawImage(im,0,0);g.globalCompositeOperation='source-in';g.fillStyle=deep?'#39251950':'#39251942';g.fillRect(0,0,tile.width,tile.height);paperCache.set(key,tile)
+ }
+ ctx.drawImage(paperCache.get(key),-a*w+(deep?2:1),-b*h+(deep?4:1.5),w,h)
+ }
  ctx.drawImage(im,-a*w,-b*h,w,h);ctx.restore()
 }
 function edgeHeight(pts,x){
@@ -1413,8 +1421,8 @@ function terrainPieces(id,z,crest,rear,face){
  if(sz>.32&&span>65)lay('margin'+which,mid+span*(sz-.65),y+3,52+sz*54,0,grade)
  }else{
  const top=edgeHeight(rear,mid)
- ctx.save();ctx.globalAlpha=.61;lay('sod'+variant,mid,y-35,w*1.14,76+sz*17,grade*.67)
- lay('sod'+((variant+2)%6),mid-22,top+25,w*1.23,71+sz*30,-grade*.45);ctx.restore()
+ ctx.save();ctx.globalAlpha=.52;lay('sod'+variant,mid,y-41,w*1.12,66+sz*17,grade*.67)
+ lay('sod'+((variant+2)%6),mid-22,top+22,w*1.19,61+sz*27,-grade*.45);ctx.restore()
  }
  }
  x+=span
@@ -1425,6 +1433,23 @@ function bank(fore){
  for(const [x,k,w] of positions)lay('margin'+k,x,fore?1053:864+(k%2)*3,w)
 }
 function footway(){
+ for(const {pts:p,type} of paths){
+ if(type==='stairs'||type==='bridge'||!inView(p[0][0],350))continue
+ const rng=dice(403+p[0][0])
+ for(let j=1;j<p.length-1;j++){
+ const [x,y]=p[j],a=Math.atan2(p[j+1][1]-p[j-1][1],p[j+1][0]-p[j-1][0])
+ const side=rng()>.5?1:-1,dx=-Math.sin(a)*side,dy=Math.cos(a)*side
+ if(rng()<(type==='ramp'?.25:.45))continue
+ const X=x+dx*22,Y=y+dy*22
+ ctx.save();ctx.translate(X,Y);ctx.rotate(a)
+ const w=6+rng()*12
+ poly(road(x),[-w,-side*7],[w,-side*8],[w*.85,side*1],[2,side*(3+rng()*4)],[-w*.73,side*4])
+ ctx.restore()
+ if(rng()>.52)lay('margin'+Math.floor(rng()*4),X+dx*6,Y+dy*6+3,22+rng()*24)
+ else lay('step'+Math.floor(rng()*3),X,Y,10+rng()*9,4,a*.38)
+ }
+ }
+
  for(const {pts:p,type,from} of paths){
  if(type!=='level'||!inView(p[0][0],360))continue
  const rand=dice(p[0][0]*119)
@@ -1552,8 +1577,8 @@ function terrace(id,z,crest,depth,green='#aab365'){
  }
  ctx.save();ctx.beginPath();for(let p of [...rear,...crest.slice().reverse()])ctx.lineTo(...p);ctx.closePath();ctx.clip()
  for(let [x,u] of [[-400,649],[649,2190],[2190,2864],[2864,4090]])if(inView((x+u)/2,(u-x)/2+4))fill(x,260,u-x,650,grass(x))
- terrainPieces(id,z,crest,rear,false)
  ctx.restore()
+ terrainPieces(id,z,crest,rear,false)
  terrainPieces(id,z,crest,rear,true)
 }
 function terrain(){
@@ -1678,7 +1703,7 @@ function terrain(){
  }
  courts()
  for(let [id,x,y,w] of [['white-flowers',1822,531,39],['grass-cluster',1843,537,43],['golden-reeds',1231,532,47],['grass-cluster',2616,519,38],['rock-cluster',1180,790,70],['golden-reeds',1405,785,49],['golden-reeds',3273,788,46],['grass-cluster',727,781,55],['grass-cluster',1493,780,61],['grass-cluster',2023,774,70],['rock-cluster',2576,710,109],['white-flowers',257,610,43],['grass-cluster',3390,450,34]])obj3(id,x,y,w*(id.includes("rock")?.83:.61))
- for(let {pts:p,type} of paths)if(type!=='bridge'&&inView(p[0][0],340))trail(p,54,'#a47f5488',type)
+ for(let {pts:p,type} of paths)if(type!=='bridge'&&inView(p[0][0],340)){ctx.save();ctx.translate(1.1,2.4);trail(p,53,'#50341f47',type);ctx.restore()}
  for(let {pts:p,type} of paths)if(type!=='bridge'&&inView(p[0][0],340)){
  let x=p[0][0],c=x<649?'#c7b69b':x<1411?'#e9c68f':x<2190?'#d6bf9c':x<2864?'#cd9c77':'#b4b3a6'
  trail(p,51,road(x),type)
@@ -1759,6 +1784,7 @@ function courts(){
  poly(road(x),[x-h,y+4],[x+h,y+4],[x+h-4,y+18],[x+18,v-5],[x-18,v-5],[x-h+4,y+18])
  }
   ctx.restore()
+  for(const side of [-1,1])lay('margin'+((i+(side+1))%4),x+side*(half-1),y+10,24+(i%3)*7)
  }
  poly(road(3300),[3196,370],[3403,370],[3411,399],[3388,433],[3268,430],[3207,414])
  fill(3196,365,205,16,'#c7b899');fill(3196,380,205,4,'#988568')
@@ -1770,6 +1796,7 @@ function buildings(level){
  if(level!==z)continue
  const height=i<4?w*[436,323,339,397][i]/480:w*facade[i-4];sizes.push({id:'house'+(i+1),x,y,z,h:height/(66*depthScale(z)),width:w,height})
  foundations.push({id:"h"+(i+1),x,y,z,w:w*.98})
+ poly('#39221b42',[x-w*.49,y-3],[x+w*.49,y-3],[x+w*.54,y+9],[x-w*.41,y+12])
  fill(x-w*.49,y-4,w*.98,9,'#927655')
  fill(x-w*.49,y-5,w*.98,5,'#d1b78c')
  oval(x,y,w*.5,6,'#67473944')
@@ -1783,7 +1810,11 @@ function buildings(level){
  }
  for(let [x,y,w] of gates){
  if((x===2182?0:100)!==level)continue
- for(let a of [-1,1])fill(x+a*w*.296-11,y-6,22,9,'#a18e68')
+ for(let a of [-1,1]){
+ const u=x+a*w*.296
+ poly('#39251955',[u-10,y],[u+8,y],[u+16,y+6],[u-6,y+6])
+ fill(u-11,y-6,22,9,'#a18e68')
+ }
  if(x>2800)paint('streetgate',x-w/2,y-92,w,92);else continue
  }
  if(level!==200)return
@@ -2054,66 +2085,102 @@ const boards=names.map((name,i)=>{
  el.ariaLabel='Bài '+(i+1)+' '+name+', '+progress+'/4';root.append(el)
  return el
 })
+const arches=[...gates,[3518,402,68]]
+arches.forEach((_,i)=>{
+ const e=document.createElement('button');e.className='mark gate';e.innerHTML='<b>Tổng ôn '+(i+1)+'</b><span>'+(i===4?'Sân bay · HSK 2':'Bài '+(3*i+1)+' – '+(3*i+3))+'</span>';root.append(e);boards.push(e);times.push(stops['g'+(i+1)]+.12)
+})
+let desired=1,velocity=0,heading=1,started=false
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
 function resize(){
  W=innerWidth;H=innerHeight;pixel=Math.min(2,devicePixelRatio||1);cv.width=W*pixel;cv.height=H*pixel;ctx=cv.getContext('2d')
  base=Math.min(1.31,W/294,H/525);setZoom(ratio)
 }
+function requestZoom(r){desired=Math.max(low,Math.min(high,r))}
 function setZoom(r){ratio=Math.max(low,Math.min(high,r));zoom=Math.max(base*ratio,W/3300);$('#reset').textContent=Math.round(100*ratio)+'%';$('#minus').disabled=ratio<=low;$('#plus').disabled=ratio>=high}
 function current(){return times.reduce((best,t,i)=>Math.abs(playhead-t)<Math.abs(playhead-times[best])?i:best,0)}
-function go(i){playing=false;target=times[Math.max(0,Math.min(14,i))]}
+function go(i){target=times[i]}
+function walkTo(px,py){
+ const x=focusX+(px-W/2)/zoom,y=focusY+(py-H/2)/zoom
+ for(const r of targets)if(Math.abs(x-r.x)<r.w/2&&y>=r.y-r.h&&y<=r.y+4)return go(r.i)
+ let best=Infinity
+ for(const p of route){
+ const dx=p.b[0]-p.a[0],dy=p.b[1]-p.a[1],u=clamp(((x-p.a[0])*dx+(y-p.a[1])*dy)/(dx*dx+dy*dy||1))
+ const d=Math.hypot(x-p.a[0]-dx*u,y-p.a[1]-dy*u)
+ if(d<best){best=d;target=p.start+p.dt*u}
+ }
+}
+let targets=[]
 function signs(){
  const roofs=names.map((_,i)=>i===14?{x:3296,y:246,width:224,height:0}:sizes.find(o=>o.id==='house'+(i+1)))
  const rects=roofs.map((o,i)=>({i,x:W/2+(o.x-focusX)*zoom,y:H/2+(o.y-o.height+([0,0,0,0,11,26,10,15,13,39,2,4,21,0,0][i])-focusY)*zoom,w:o.width*zoom,h:(i===14?134:o.height)*zoom}))
  // A single roof-relative anchor. Only the viewport clips the sign.
- const k=Math.min(1,zoom/1.04)
+ targets=roofs.map((o,i)=>({i,x:o.x,y:i===14?380:o.y,w:o.width,h:i===14?134:o.height}))
+ arches.forEach(([x,y,w],j)=>{
+ const h=j===4?74:j===3?92:w*assets['general-arch-002'].height/assets['general-arch-002'].width
+ targets.push({i:15+j,x,y,w,h})
+ rects.push({i:15+j,x:W/2+(x-focusX)*zoom,y:H/2+(y-h-focusY)*zoom})
+ })
+ const small=ratio<.91
  for(const r of rects){
-  const el=boards[r.i]
+  const el=boards[r.i],k=Math.min(1,zoom/(small?.85:1.13))
+  el.classList.toggle('small',small)
+  if(r.i>=15){const title=(small?'Ôn ':'Tổng ôn ')+(r.i-14);if(el.firstChild.textContent!==title)el.firstChild.textContent=title}
   el.style.transform='translate3d('+r.x+'px,'+(r.y-11*zoom)+'px,0) translate(-50%,-100%) scale('+k+')'
   el.inert=r.x < -100 || r.x > W+100 || r.y < 0 || r.y > H+110
  }
 }
 function render(now){
  let dt=Math.max(0,Math.min(.05,(now-last)/1000));last=now
- if(playing){target=playhead=Math.min(T,playhead+dt);if(playhead===T)playing=false}
- else playhead+=Math.sign(target-playhead)*Math.min(Math.abs(playhead-target),dt*3)
+ const oldX=focusX,oldY=focusY
+ if(dt)setZoom(ratio+(desired-ratio)*(1-Math.exp(-dt*10)))
+ if(Math.abs(ratio-desired)<.001)setZoom(desired)
+ const delta=target-playhead,slow=reduced.matches
+ const speed=Math.min(slow?.45:.94,Math.sqrt(Math.abs(delta)*4))
+ velocity+=(Math.sign(delta)*speed-velocity)*(1-Math.exp(-dt*8))
+ if(Math.abs(delta)<.001||Math.abs(velocity*dt)>=Math.abs(delta)){playhead=target;velocity=0}
+ else playhead=Math.max(0,Math.min(T,playhead+dt*velocity))
+ if(Math.abs(velocity)>.01)heading=Math.sign(velocity)
  let x=0,y=0
  for(let j=-8;j<=8;j++){let a=sample(Math.min(T,Math.max(0,playhead+j*.05))).s;x+=a[0]/17;y+=a[1]/17}
- let closest=current(),d=Math.abs(times[closest]-playhead)
+ let closest=times.slice(0,15).reduce((a,t,i)=>Math.abs(t-playhead)<Math.abs(times[a]-playhead)?i:a,0),d=Math.abs(times[closest]-playhead)
  let f=loc[closest],roof=closest===14?268:f[1]-8-f[2]*.81*(closest<4?[436,323,339,397][closest]/480:facade[closest-4])
  let bias=Math.exp(-d*d/1.7)
  focusX=Math.max(120,Math.min(x+((f?f[0]:3296)-N['h'+(closest+1)][0])*.51*bias,3500))
  let fy=Math.min(1120-H/(2*zoom),y-94)
  focusY=Math.min(fy,roof+(H/2-121)/zoom+Math.min(d*d*185,500))
- if(H/zoom>1100)focusY=Math.min(546,y-55)
- if(W/zoom>990)focusX=Math.max(W/zoom/2-350,Math.min(focusX,3900-W/zoom/2))
+ focusY=lerp(focusY,Math.min(546,y-55),clamp((H/zoom-970)/180))
+ focusX=Math.max(W/zoom/2-350,Math.min(focusX,3900-W/zoom/2))
+ if(started&&dt){
+ const follow=(a,b,rate)=>a+Math.sign(b-a)*Math.min(dt*(slow?74:144)/zoom,Math.abs(b-a)*(1-Math.exp(-rate*dt)))
+ focusX=follow(oldX,focusX,4);focusY=follow(oldY,focusY,3)
+ }
+ started=true
  ctx.setTransform(pixel,0,0,pixel,0,0);ctx.imageSmoothingQuality='medium';frame(now/1000);signs()
- $('#run').className=playing?'pause':'';$('#prev').disabled=playhead<=times[0];$('#next').disabled=playhead>=times[14]
 }
 boards.forEach((el,i)=>el.onclick=e=>{if(e.detail===0)go(i)})
 let pts=new Map(),dist=()=>Math.hypot(...['x','y'].map(k=>[...pts.values()][0][k]-[...pts.values()][1][k])),pinch,clicked
 addEventListener('gesturestart',e=>e.preventDefault(),{passive:false});addEventListener('pointerdown',e=>{
  if(e.target.closest('nav,aside'))return
- playing=false;target=playhead;pts.set(e.pointerId,e);clicked=e
+ pts.set(e.pointerId,e);clicked=e
  if(pts.size===2){pinch=ratio/dist();clicked=null}
 })
 addEventListener('pointermove',e=>{
  if(!pts.has(e.pointerId))return
  let p=pts.get(e.pointerId);pts.set(e.pointerId,e)
- if(pts.size===2)setZoom(pinch*dist())
+ if(pts.size===2)requestZoom(pinch*dist())
  else if(pts.size===1){if(clicked&&Math.hypot(clicked.x-e.x,clicked.y-e.y)>5)clicked=null
- playhead=target=Math.max(0,Math.min(T,playhead+(p.x-e.x)/(zoom*95)))}
+ if(!clicked)target=Math.max(0,Math.min(T,target+(p.x-e.x)/(zoom*95)))}
 })
 addEventListener('pointerup',e=>{if(!pts.delete(e.pointerId))return
- if(clicked){let i=boards.indexOf(clicked.target.closest('.mark'));if(i>=0)go(i)}clicked=null})
+ if(clicked){let i=boards.indexOf(clicked.target.closest('.mark'));if(i>=0)go(i);else walkTo(e.clientX,e.clientY)}clicked=null})
 addEventListener('pointercancel',e=>{pts.delete(e.pointerId);clicked=null})
-addEventListener('wheel',e=>{e.preventDefault();setZoom(ratio*Math.exp(-e.deltaY*.0015))},{passive:false})
-$('#plus').onclick=()=>setZoom(ratio+.11);$('#minus').onclick=()=>setZoom(ratio-.11);$('#reset').onclick=()=>setZoom(1)
-$('#prev').onclick=()=>go(current()-1);$('#next').onclick=()=>go(current()+1);$('#run').onclick=()=>{if(playhead>=T)playhead=0;playing=!playing}
+addEventListener('wheel',e=>{e.preventDefault();requestZoom(desired*Math.exp(-e.deltaY*.0015))},{passive:false})
+$('#plus').onclick=()=>requestZoom(desired+.11);$('#minus').onclick=()=>requestZoom(desired-.11);$('#reset').onclick=()=>requestZoom(1)
 addEventListener('resize',resize)
 async function boot(){
  await Promise.all(Object.entries((Object.assign({},...await Promise.all([0,1,2,3,4,5].map(async i=>(await fetch('world/art-'+i+'.json')).json())),{"cut-3103": "world/cut-3103.webp", "cut-891a7": "world/cut-891a7.webp", "cut-a6a1": "world/cut-a6a1.webp", "cut-ffd14": "world/cut-ffd14.webp", "cut-b997e": "world/cut-b997e.webp", "terrain-paving": "world/terrain-paving.webp", "terrain-land": "world/terrain-land.webp", "terrain-craft": "world/terrain-craft.webp"}))).map(async([key,url])=>{let im=new Image;im.src=url;await im.decode();assets[key]=im}))
  resize();$('#loading').remove();ready=true;render(0)
- function loop(t){if(t-last>=32&&!document.hidden)render(t);requestAnimationFrame(loop)}
+ function loop(t){if(t-last>=15&&!document.hidden)render(t);requestAnimationFrame(loop)}
  if(!location.hash.includes('test'))requestAnimationFrame(loop)
 }
 boot().catch(e=>{$('#loading').textContent=e.message;console.error(e)})
