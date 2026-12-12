@@ -1,3 +1,7 @@
+## Asset Library retrofit 01 — roofs, consolidated candidate v3
+- Scope is the existing Asset Library, not Living World scene edits. Ten stable roof IDs: retain six approved originals (001–006), restore higher-resolution preview derivatives from native bytes, propose replacements for 007–010. New native sizes: 007 1710×539, 008 1565×409, 009 1658×273, 010 1616×424. Frontal-only modules restricted to compatible facade use; no arbitrary return or warp. Static independent roof occlusion layer, provisional pivot; motion N/A for stationary structure. Structural attachment and production runtime/export parity remain unverified; no owner approval or deployment.
+- Consolidated private archive `/Paperwood/asset-library-retrofit-01-v3-candidate.zip` SHA256 `6bb2d59cd84fd09b9c4f4ed86c0d89d4129060a6fcdeadd9fd3f9cee9f088586`, manifest `/Paperwood/asset-library-retrofit-01-v3-candidate-manifest.json` SHA256 `6a1acc81a8f5b109fde377fe4fc29e748d220d33f690145e20c36c61d5e03ab3`; exact Library readback and archive CRC checked. Isolated Chromium 1440×900 DPR1 and 390×844 DPR3: 20/20 hide/restore checks, no overflow/page errors. Actual sprite review, not a generated infographic. Four replacement candidates await consolidated visual review. Keep prior masters and active catalog unchanged. No next batch until disposition.
+
 ## Living World — 2026-12-12 · Terrain approved
 Use .agents/skills/paperwood-world/SKILL.md for all courses. HSK 1 terrain and reverse shortcuts locked in paperwood-art/approved/hsk1-route.json. Artwork and rig remain pending. No demo release.
 
