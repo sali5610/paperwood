@@ -1,0 +1,729 @@
+{
+  "batch": "Landscape 03",
+  "revision": "rig-v3",
+  "status": "candidate",
+  "masterArchiveSha256": "b9e8a6c3dc6693ca0fd85ea260405ce9448bbb78981e6d67bbe330d56e2a5e6e",
+  "assets": [
+    {
+      "id": "land03-blossom-tree",
+      "sourceSha256": "7edd3a6466301a2108df00aa5a676a522292f7ac1f66f3d85d09ae92042c747e",
+      "layers": [
+        {
+          "id": "land03-blossom-tree-v3-fixed",
+          "file": "layers/land03-blossom-tree-v3-fixed.png",
+          "role": "fixed",
+          "sha256": "c34a2f31a4acff8fd6d062687f951a7c266b2ec0cf8812bf94b99e8462aa1594",
+          "size": [
+            286,
+            206
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-blossom-tree-v3-branch-left",
+          "file": "layers/land03-blossom-tree-v3-branch-left.png",
+          "role": "branch-left",
+          "sha256": "d6b98b47037a4388912c1c4ae761e452aee199c881004b11aac7308817b0f909",
+          "size": [
+            286,
+            206
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-blossom-tree-v3-branch-upper-right",
+          "file": "layers/land03-blossom-tree-v3-branch-upper-right.png",
+          "role": "branch-upper-right",
+          "sha256": "5adb24505da694ea2d38aec26d1ca373aa6c5388573606b8c1c47287055e3d61",
+          "size": [
+            286,
+            206
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ],
+      "config": {
+        "mode": "joint",
+        "period": 4.4,
+        "joints": [
+          {
+            "role": "branch-left",
+            "pivot": [
+              108.36363636363636,
+              91.54545454545455
+            ],
+            "angle": 0.035,
+            "phase": 0
+          },
+          {
+            "role": "branch-upper-right",
+            "pivot": [
+              211.34782608695653,
+              50.30434782608695
+            ],
+            "angle": 0.035,
+            "phase": 0.83
+          }
+        ],
+        "size": [
+          286,
+          206
+        ],
+        "preview": [
+          256,
+          184
+        ]
+      },
+      "status": "Rig V3 candidate: đầu cành/ngọn lộ rõ chuyển động độc lập tại khớp; thân gốc đứng yên. Không phải bộ phận tháo rời hoặc hình học khuất hoàn chỉnh."
+    },
+    {
+      "id": "land03-white-flowers",
+      "sourceSha256": "c8ba78511a8f1df8349bebef989813cf2f74f2b63fcb93e819ac4df7e78c1e56",
+      "layers": [
+        {
+          "id": "land03-white-flowers-v3-fixed",
+          "file": "layers/land03-white-flowers-v3-fixed.png",
+          "role": "fixed",
+          "sha256": "44ed26829220455fda9364a3f0970b912fbfcf9ee7b49a64327dbf61d452f6c5",
+          "size": [
+            140,
+            135
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-white-flowers-v3-flower-left",
+          "file": "layers/land03-white-flowers-v3-flower-left.png",
+          "role": "flower-left",
+          "sha256": "e0eee097f4a3dbe59c9c62096e42ec4356e2bb982a67d286a57ed9f4009e5434",
+          "size": [
+            140,
+            135
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-white-flowers-v3-flower-right",
+          "file": "layers/land03-white-flowers-v3-flower-right.png",
+          "role": "flower-right",
+          "sha256": "319ba5104368bf6beab511afdc9dc498dc4a8d6d0ce61bc7ec5b07da2d3794a9",
+          "size": [
+            140,
+            135
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ],
+      "config": {
+        "mode": "joint",
+        "period": 4.4,
+        "joints": [
+          {
+            "role": "flower-left",
+            "pivot": [
+              53.0625,
+              75.0625
+            ],
+            "angle": 0.065,
+            "phase": 0
+          },
+          {
+            "role": "flower-right",
+            "pivot": [
+              83.84210526315789,
+              58.73684210526316
+            ],
+            "angle": 0.065,
+            "phase": 0.83
+          }
+        ],
+        "size": [
+          140,
+          135
+        ],
+        "preview": [
+          140,
+          135
+        ]
+      },
+      "status": "Rig V3 candidate: đầu cành/ngọn lộ rõ chuyển động độc lập tại khớp; thân gốc đứng yên. Không phải bộ phận tháo rời hoặc hình học khuất hoàn chỉnh."
+    },
+    {
+      "id": "land03-golden-reeds",
+      "sourceSha256": "1ea1dc65a461affa8d1fa2e383daceeab5b63822475db24c83c1e68a8ca7ff7a",
+      "layers": [
+        {
+          "id": "land03-golden-reeds-v3-fixed",
+          "file": "layers/land03-golden-reeds-v3-fixed.png",
+          "role": "fixed",
+          "sha256": "08bcad6a14a34b07277a8e8846ae4b667c66dcecf8eecc00e9186e0ffa2ad979",
+          "size": [
+            157,
+            141
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-golden-reeds-v3-reed-left",
+          "file": "layers/land03-golden-reeds-v3-reed-left.png",
+          "role": "reed-left",
+          "sha256": "c0b3eabca8771aeb0b59e252e6aad20c23edb073c0d82eefc7fec699f9273230",
+          "size": [
+            157,
+            141
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-golden-reeds-v3-reed-high-left",
+          "file": "layers/land03-golden-reeds-v3-reed-high-left.png",
+          "role": "reed-high-left",
+          "sha256": "a0dc28b157edbc75d8acee14bc0aa007358cea7bdb3a5edaa825a47032fefb73",
+          "size": [
+            157,
+            141
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-golden-reeds-v3-reed-high-right",
+          "file": "layers/land03-golden-reeds-v3-reed-high-right.png",
+          "role": "reed-high-right",
+          "sha256": "cf557f20a7d96ed57a15e977d18706be194b945d497b2753cf8602d3dc816bf2",
+          "size": [
+            157,
+            141
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-golden-reeds-v3-reed-right",
+          "file": "layers/land03-golden-reeds-v3-reed-right.png",
+          "role": "reed-right",
+          "sha256": "52142e27157c1adae8a72bde3305a1ebd486899e2afcef1736240a1d1ba02803",
+          "size": [
+            157,
+            141
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ],
+      "config": {
+        "mode": "joint",
+        "period": 4.4,
+        "joints": [
+          {
+            "role": "reed-left",
+            "pivot": [
+              57.69230769230769,
+              71.38461538461539
+            ],
+            "angle": 0.06,
+            "phase": 0
+          },
+          {
+            "role": "reed-high-left",
+            "pivot": [
+              71.5,
+              74
+            ],
+            "angle": 0.055,
+            "phase": 0.83
+          },
+          {
+            "role": "reed-high-right",
+            "pivot": [
+              101.9,
+              65
+            ],
+            "angle": 0.055,
+            "phase": 1.66
+          },
+          {
+            "role": "reed-right",
+            "pivot": [
+              113.17647058823529,
+              84.6470588235294
+            ],
+            "angle": 0.06,
+            "phase": 2.4899999999999998
+          }
+        ],
+        "size": [
+          157,
+          141
+        ],
+        "preview": [
+          157,
+          141
+        ]
+      },
+      "status": "Rig V3 candidate: đầu cành/ngọn lộ rõ chuyển động độc lập tại khớp; thân gốc đứng yên. Không phải bộ phận tháo rời hoặc hình học khuất hoàn chỉnh."
+    },
+    {
+      "id": "land03-waterwheel",
+      "sourceSha256": "1c4b0bb159737e33459f60e1a60907babf51e8fc66021619747e51235677cb1b",
+      "layers": [
+        {
+          "id": "land03-waterwheel-v3-fixed",
+          "file": "layers/land03-waterwheel-v3-fixed.png",
+          "role": "fixed",
+          "sha256": "fceea91df6693a1f4d9e2260f0a110ca223519b4e331519fdbfe2c3da9d5e3e0",
+          "size": [
+            264,
+            154
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-waterwheel-v3-water",
+          "file": "layers/land03-waterwheel-v3-water.png",
+          "role": "water",
+          "sha256": "e54f0ff62d4790dfd60a8cbf72a9c8935bcd8d4102f32ee3ab5a85a3932f0a40",
+          "size": [
+            264,
+            154
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-waterwheel-v3-rear",
+          "file": "layers/land03-waterwheel-v3-rear.png",
+          "role": "rear",
+          "sha256": "8551e5e6ac8e1538b5249a0fff759eb03c6493a2ce18a9e635ddf47b50e52c05",
+          "size": [
+            264,
+            154
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-waterwheel-v3-wheel",
+          "file": "layers/land03-waterwheel-v3-wheel.png",
+          "role": "wheel",
+          "sha256": "dd24bf91e7ef0da44db183eba8ffcde914e4362655670795b82d78e18e1653d9",
+          "size": [
+            264,
+            154
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-waterwheel-v3-hub",
+          "file": "layers/land03-waterwheel-v3-hub.png",
+          "role": "hub",
+          "sha256": "8c8f3ab2ced5fcb02e33486a85f6cde30cc62a9e4a508990e7c81824ab779c0a",
+          "size": [
+            264,
+            154
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-waterwheel-v3-front",
+          "file": "layers/land03-waterwheel-v3-front.png",
+          "role": "front",
+          "sha256": "f5f7d3a6300b660ecabe5fb98dc3d1eaebd8e622a3bdbc8e678bde8cc686cc61",
+          "size": [
+            264,
+            154
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ],
+      "config": {
+        "mode": "wheel",
+        "pivot": [
+          0.36363636363636365,
+          0.44155844155844154
+        ],
+        "axisRatio": 0.8070175438596491,
+        "period": 9.5,
+        "amplitude": 0.018,
+        "native": [
+          264,
+          154
+        ],
+        "preview": [
+          256,
+          149
+        ],
+        "rearMode": "surface-only",
+        "rearPivot": [
+          112,
+          67
+        ],
+        "size": [
+          264,
+          154
+        ]
+      },
+      "status": "Rig V3 candidate: mặt vành sau nhìn thấy được tách riêng, chuyển sắc vật liệu cùng pha quay; không có hình học đầy đủ vành sau / nan / bản chèo. Trục và đá giữ cố định."
+    }
+  ],
+  "blocked": [
+    "complete rear wheel and connecting paddles",
+    "individual stalks in composite golden field",
+    "unexposed branch and root geometry",
+    "integrated game scene and live verification"
+  ],
+  "qa": {
+    "isolated": {
+      "viewports": [
+        {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "checks": [
+            {
+              "id": "land03-blossom-tree",
+              "layerCount": 3,
+              "delta": 15676,
+              "clipped": 0
+            },
+            {
+              "id": "land03-white-flowers",
+              "layerCount": 3,
+              "delta": 16729,
+              "clipped": 0
+            },
+            {
+              "id": "land03-golden-reeds",
+              "layerCount": 5,
+              "delta": 21979,
+              "clipped": 0
+            },
+            {
+              "id": "land03-waterwheel",
+              "layerCount": 6,
+              "delta": 37537,
+              "clipped": 0
+            }
+          ],
+          "overflow": false,
+          "errors": []
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "dpr": 3,
+          "checks": [
+            {
+              "id": "land03-blossom-tree",
+              "layerCount": 3,
+              "delta": 15676,
+              "clipped": 0
+            },
+            {
+              "id": "land03-white-flowers",
+              "layerCount": 3,
+              "delta": 16729,
+              "clipped": 0
+            },
+            {
+              "id": "land03-golden-reeds",
+              "layerCount": 5,
+              "delta": 21979,
+              "clipped": 0
+            },
+            {
+              "id": "land03-waterwheel",
+              "layerCount": 6,
+              "delta": 37537,
+              "clipped": 0
+            }
+          ],
+          "overflow": false,
+          "errors": []
+        }
+      ],
+      "reducedMotion": {
+        "scheduled": 0,
+        "canvas": true
+      }
+    },
+    "joints": [
+      {
+        "id": "land03-blossom-tree",
+        "w": 256,
+        "h": 184,
+        "neutralAlphaMAE": 0.027768342391304348,
+        "neutralPremultMAE": 0.2966623152883553,
+        "minOverlap": 36,
+        "rearDelta": 0,
+        "significantConnectedComponents": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "id": "land03-white-flowers",
+        "w": 140,
+        "h": 135,
+        "neutralAlphaMAE": 0.09608465608465608,
+        "neutralPremultMAE": 0.3140602413804693,
+        "minOverlap": 22,
+        "rearDelta": 0,
+        "significantConnectedComponents": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "id": "land03-golden-reeds",
+        "w": 157,
+        "h": 141,
+        "neutralAlphaMAE": 0.11225549984189366,
+        "neutralPremultMAE": 0.3149999069962329,
+        "minOverlap": 12,
+        "rearDelta": 0,
+        "significantConnectedComponents": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "id": "land03-waterwheel",
+        "w": 256,
+        "h": 149,
+        "neutralAlphaMAE": 1.7192218959731544,
+        "neutralPremultMAE": 2.0404880919093578,
+        "minOverlap": null,
+        "rearDelta": 747
+      }
+    ],
+    "scene": {
+      "scope": "fixed registered screenshot fixture; no gameplay, collision, continuous terrain or camera certification",
+      "layout": [
+        [
+          "land-far-mountains-001",
+          -40,
+          56,
+          980
+        ],
+        [
+          "land-mid-hills-001",
+          -40,
+          105,
+          980
+        ],
+        [
+          "terrain-courtyard-001",
+          5,
+          145,
+          890
+        ],
+        [
+          "terrain-bank-low-001",
+          8,
+          260,
+          885
+        ],
+        [
+          "land03-blossom-tree",
+          115,
+          135,
+          230
+        ],
+        [
+          "land03-white-flowers",
+          370,
+          220,
+          90
+        ],
+        [
+          "land03-waterwheel",
+          550,
+          204,
+          260
+        ],
+        [
+          "land03-golden-reeds",
+          480,
+          230,
+          102
+        ],
+        [
+          "land03-rock-cluster",
+          755,
+          306,
+          110
+        ],
+        [
+          "land03-grass-cluster",
+          440,
+          289,
+          68
+        ]
+      ],
+      "assets": {
+        "land-far-mountains-001": "9e1d4bcf483c828f372817630086554706747ae52ba651e70814966de6da7a28",
+        "land-mid-hills-001": "e049753f775b6e24b2c266924ce7eca3ae438f16388c85b3d26a2545981fda7c",
+        "terrain-courtyard-001": "6c34b68228cbb55725e31c239f33099feefebcc8a6a1d4a023d62f4f74f05a3d",
+        "terrain-bank-low-001": "9c40288ab39f26b7c7e08dc2a3ffed5eb153c4313d860879425d2efe1c714d5b",
+        "land03-rock-cluster": "1df03c80a6b62b8484e61cd87a7438afdebcfacd3e71e6f6d0badaf99940d8a1",
+        "land03-grass-cluster": "9473c079458ddf6bc6499775c76e62815fe739da8aeb153649e56146066f3032"
+      },
+      "results": [
+        {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "checks": {
+            "nearOpaque": 3832,
+            "changed": 82976,
+            "foregroundViolations": 0
+          },
+          "overflow": false,
+          "errors": []
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "dpr": 3,
+          "checks": {
+            "nearOpaque": 3832,
+            "changed": 82976,
+            "foregroundViolations": 0
+          },
+          "overflow": false,
+          "errors": []
+        }
+      ],
+      "visualLimits": "Visible terrain side gaps and horizon seam remain; fixed-layout fixture only. Waterwheel pool connection is provisional."
+    }
+  },
+  "masterProtection": "Original archive untouched; extracted source hashes verified against approved manifest.",
+  "visualReview": "Inspected isolated layer sheet, six-frame desktop render, and scene fixture. Visible rear strip is surface-only; no complete rear rotor approval.",
+  "archive": "/Paperwood/landscape-03-rig-v3-candidate.zip",
+  "archiveSha256": "ddb49a051c38c62dfb4ae3a322a8a0d1b83ad69bc9feac24db6610d752895d46",
+  "manifestSha256": "f62834da2b40717f3775f048eb59e65643015efb1b2f5bd5e52ab5975e757013",
+  "readback": "Byte-identical SHA256 and ZIP CRC verified",
+  "live": "not verified: local DNS failure",
+  "note": "V3 candidate supersedes four existing motion candidates only; 18/23 motion candidate count unchanged. All original visual approvals remain."
+}
