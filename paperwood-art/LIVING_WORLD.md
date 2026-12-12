@@ -4,7 +4,7 @@ Cập nhật 12/12/2026. Mở tài liệu này trước mỗi lần làm tiếp 
 
 ## Điểm tiếp tục
 
-Bản đang duyệt giữ tuyến ở review-route.json. Sân được cắt theo tầng và vẽ trước cảnh phụ, đường, cầu, nhà. Bỏ cờ. Bảng giấy nổi khung gỗ neo trên mái 15 nhà, tên bài rút gọn theo mục lục, tiến độ mẫu. Paperwood.html là bản tương tác độc lập, kéo ngang, chụm hai ngón, nút cộng trừ và chạm phần trăm để về mặc định. Đang thử giới hạn 68–122%, mở ở 100%. Giữ nguyên phép chiếu và tỉ lệ vật thể, tâm đáy bảng cố định theo mái. Khi kéo, bảng khuất dần cùng nhà ở cả bốn mép. Không bám màn hình, đổi vị trí hoặc thu gọn theo nhân vật. Chỉ thay đổi kích thước theo zoom. Artwork chưa duyệt. Kiểm tra các nhà trong video dọc và Hanh-trinh.png.
+Đã duyệt hành vi neo bảng cố định trên mái, ra khỏi khung cùng nhà và quay lại đúng vị trí ngày 12/12/2026. Giữ tuyến ở review-route.json. Sân được cắt theo tầng và vẽ trước cảnh phụ, đường, cầu, nhà. Bỏ cờ. Bảng giấy nổi khung gỗ neo trên mái 15 nhà, tên bài rút gọn theo mục lục, tiến độ mẫu. Paperwood.html là bản tương tác độc lập, kéo ngang, chụm hai ngón, nút cộng trừ và chạm phần trăm để về mặc định. Bản duyệt dùng giới hạn 68–122%, mở ở 100%. Giữ nguyên phép chiếu và tỉ lệ vật thể, tâm đáy bảng cố định theo mái. Khi kéo, bảng khuất dần cùng nhà ở cả bốn mép. Không bám màn hình, đổi vị trí hoặc thu gọn theo nhân vật. Chỉ thay đổi kích thước theo zoom. Artwork chưa duyệt. Kiểm tra các nhà trong video dọc và Hanh-trinh.png.
 
 Đã duyệt địa hình HSK 1, cả hai chiều và ba nhánh tắt, gồm cầu tre ngang Nhà 7. Bản khóa nằm ở paperwood-art/approved/hsk1-route.json và Luot-ve-source.zip, video Luot-ve.mp4. Artwork và rig chưa duyệt. Chưa triển khai web. Bản xem hiện tại Paperwood-Motion.mp4 và Paperwood-Motion-source.zip. Thử chuyển động môi trường trên 4 lớp RGBA, bờ gần, nước, cỏ, sen, đèn lồng và cánh hoa. Chỉ phần nan trong guồng đang xoay, cần tách riêng vành, nan, giá và lớp nền lộ ra cho rig hoàn chỉnh. Chưa duyệt chuyển động. Giữ nguyên hình học và đường đi đã khóa.
 
@@ -43,6 +43,12 @@ Quãng đường phải gọn, tránh đi bộ lâu qua khoảng trống. Tuyế
 | 5 · Phố Viễn Du | 13. Trà quán → 14. Rạp chiếu phim → 15. Nhà ga sân bay Đại Hưng | Đi ngang quanh rạp rồi lên Đại Hưng. Giữ vườn phía dưới. |
 
 Nhà 15 là ga hành khách Đại Hưng. Cổng 5 là cửa lên máy bay tổng ôn bài 13–15. Qua cổng, người học bay tới bản đồ HSK 2. Chi tiết hoạt cảnh bay và đường quay lại chưa chốt.
+
+## Bước kế tiếp sau khi duyệt bảng
+
+Đối chiếu lại audit v8 với nguồn hiện tại ở zoom 122%, khung 390 × 844, DPR 3. Kiểm tra giới hạn canvas 2×, độ nét từng ảnh và bộ nhớ khi pan. Giữ nguyên hình học, vị trí bảng và tuyến. Lập danh sách lớp cho Phố Gặp Gỡ gồm ba nhà, cổng, đường ngang, bậc thang và guồng nước. Trình duyệt trước khi tạo artwork. Sau đó thử hoàn thiện một đoạn liên tục đến đầu Làng Sen, kiểm tra hai chiều ở 68%, 100%, 122% trước khi nhân rộng. Không tự động duyệt artwork hoặc phát hành.
+
+SHA-256 của bản duyệt HTML `ba501f6357ef19aae008d875649c2b87bca2bb4b01f3327eccad6aa9827bbb31`. Nguồn ZIP `4f5dc0ba1748915081914369cdf0640d217aac4d366d0ef7fbb183b656667ff6`.
 
 ## Thứ tự sản xuất
 
