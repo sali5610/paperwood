@@ -2188,43 +2188,72 @@ function finish(x,y){
  move(x,y);gesture=null
  if(!g.drag&&!g.pinch){if(g.index>=0)go(g.index);else walkTo(x,y)}
 }
+// Keep input on the top-level document in iOS Safari. The iframe paints only.
+const host=window.frameElement?.closest('#pw-map')
+const input=(host||document.body).ownerDocument.createElement('div')
+input.id='pw-world-input'
+input.style.cssText='position:absolute;inset:0;z-index:1;touch-action:none;overscroll-behavior:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;background:rgba(0,0,0,.001);cursor:grab'
+;(host||document.body).append(input)
+if(host)host.addEventListener('close',input.remove.bind(input),{once:true})
+const localPoint=e=>{
+ const r=input.getBoundingClientRect()
+ return [(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height]
+}
+function startInput(e){
+ if(!ready)return
+ const [x,y]=localPoint(e)
+ const hit=[...document.querySelectorAll('aside button,.mark')].reverse().find(el=>{
+ const r=el.getBoundingClientRect();return x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom
+ })
+ begin(x,y,hit||cv)
+ if(hit?.closest('aside'))gesture.control=hit
+}
+const fingers=new Map()
+function down(id,e){
+ fingers.set(id,e)
+ if(fingers.size===1)startInput(e)
+ else gesture={pinch:ratio/pinchGap([...fingers.values()])}
+}
+function slide(id,e){
+ if(!fingers.has(id)||!gesture)return
+ fingers.set(id,e)
+ if(gesture.pinch){if(fingers.size===2)requestZoom(gesture.pinch*pinchGap([...fingers.values()]));return}
+ if(!gesture.control)move(...localPoint(e))
+}
+function release(id,e){
+ if(!fingers.delete(id)||fingers.size||!gesture)return
+ const [x,y]=localPoint(e)
+ if(gesture.control){const g=gesture;gesture=null;if(Math.hypot(x-g.x,y-g.y)<14)g.control.click()}
+ else finish(x,y)
+}
+function abortInput(){fingers.clear();gesture=null}
 const block={passive:false}
-addEventListener('gesturestart',e=>e.preventDefault(),block)
-addEventListener('touchstart',e=>{
- if(e.target.closest('aside')||!ready)return
- e.preventDefault()
- const a=e.touches
- if(a.length===1)begin(a[0].clientX,a[0].clientY,e.target)
- else gesture={pinch:ratio/pinchGap(a)}
-},block)
-addEventListener('touchmove',e=>{
- if(!gesture)return
- e.preventDefault()
- const a=e.touches
- if(gesture.pinch){if(a.length===2)requestZoom(gesture.pinch*pinchGap(a));return}
- move(a[0].clientX,a[0].clientY)
-},block)
-addEventListener('touchend',e=>{
- if(!gesture)return
- e.preventDefault()
- if(!e.touches.length)finish(e.changedTouches[0].clientX,e.changedTouches[0].clientY)
-},block)
-addEventListener('touchcancel',()=>gesture=null)
-addEventListener('pointerdown',e=>{
- if(e.pointerType==='touch'||e.target.closest('aside')||!ready||e.button!==0)return
- begin(e.clientX,e.clientY,e.target);e.target.setPointerCapture(e.pointerId)
-})
-addEventListener('pointermove',e=>{if(e.pointerType!=='touch'&&e.buttons)move(e.clientX,e.clientY)})
-addEventListener('pointerup',e=>{if(e.pointerType!=='touch')finish(e.clientX,e.clientY)})
-addEventListener('pointercancel',e=>{if(e.pointerType!=='touch')gesture=null})
-addEventListener('wheel',e=>{e.preventDefault();requestZoom(desired*Math.exp(-e.deltaY*.0015))},{passive:false})
+if(input.ownerDocument.defaultView.PointerEvent){
+ input.addEventListener('pointerdown',e=>{
+ if(e.button!==0)return
+ e.preventDefault();down(e.pointerId,e)
+ try{input.setPointerCapture(e.pointerId)}catch{}
+ },block)
+ input.addEventListener('pointermove',e=>slide(e.pointerId,e))
+ input.addEventListener('pointerup',e=>release(e.pointerId,e))
+ input.addEventListener('pointercancel',abortInput)
+}else{
+ for(const [name,fn] of [['touchstart',down],['touchmove',slide],['touchend',release]])
+ input.addEventListener(name,e=>{e.preventDefault();for(const t of e.changedTouches)fn(t.identifier,t)},block)
+ input.addEventListener('touchcancel',abortInput)
+}
+input.addEventListener('gesturestart',e=>e.preventDefault(),block)
+input.addEventListener('wheel',e=>{e.preventDefault();requestZoom(desired*Math.exp(-e.deltaY*.0015))},{passive:false})
 $('#plus').onclick=()=>requestZoom(desired+.11);$('#minus').onclick=()=>requestZoom(desired-.11);$('#reset').onclick=()=>{pan=null;requestZoom(1)}
 addEventListener('resize',resize)
 async function boot(){
  await Promise.all(Object.entries((Object.assign({},...await Promise.all([0,1,2,3,4,5].map(async i=>(await fetch('world/art-'+i+'.json')).json())),{"cut-3103": "world/cut-3103.webp", "cut-891a7": "world/cut-891a7.webp", "cut-a6a1": "world/cut-a6a1.webp", "cut-ffd14": "world/cut-ffd14.webp", "cut-b997e": "world/cut-b997e.webp", "terrain-paving": "world/terrain-paving.webp", "terrain-land": "world/terrain-land.webp", "terrain-craft": "world/terrain-craft.webp"}))).map(async([key,url])=>{let im=new Image;im.src=url;await im.decode();assets[key]=im}))
  resize();$('#loading').remove();ready=true;render(0)
- function loop(t){if(t-last>=15&&!document.hidden)render(t);requestAnimationFrame(loop)}
- if(!location.hash.includes('test'))requestAnimationFrame(loop)
+ const screenWindow=input.ownerDocument.defaultView
+ function loop(t){if(!input.isConnected||host&&!host.open)return
+ screenWindow.requestAnimationFrame(loop)
+ if(t-last>=15&&!document.hidden)render(t)}
+ if(!location.hash.includes('test'))screenWindow.requestAnimationFrame(loop)
 }
 boot().catch(e=>{$('#loading').textContent=e.message;console.error(e)})
 </script></html>
