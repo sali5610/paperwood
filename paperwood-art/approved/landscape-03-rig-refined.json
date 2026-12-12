@@ -348,5 +348,5 @@
   "limits": "Existing approved original art unchanged. Preview 384 px maximum, logical registration restored by canvas. Hidden rotor background transparent. Other trees retain ambient motion. No integrated gameplay or physical-device certification.",
   "readback": "Both immutable approved archives byte-identical and CRC verified; 27 archived layer hashes checked",
   "qa": "Exact preview data and adapter tested in isolated Chromium 1440x900 DPR1 and 390x844 DPR3: four actual moving canvases, zero errors or horizontal overflow; reduced motion zero scheduled frames. Full catalog and live HTTP not verified.",
-  "publicStatus": "Staged, mount pending"
+  "publicStatus": "Mounted in main at cb0a637ed14024361ada47cbec7f227483b55775, four IDs and 23 layer preview entries verified by GitHub readback; independent live HTTP not verified."
 }
