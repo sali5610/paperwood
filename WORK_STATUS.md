@@ -1,3 +1,6 @@
+## Living World — motion requirements (2026-12-12)
+Group 1 composition pending revision. Verify geometry, traversal and motion clearance before generating production layers. See LIVING_WORLD.md for the motion checklist. No runtime change.
+
 ## Living World — Group 1 composition review (2026-12-12)
 Resume from paperwood-art/LIVING_WORLD.md. Five-group routes and themes approved. Group 1 artwork pending. Live demo remains V13.
 

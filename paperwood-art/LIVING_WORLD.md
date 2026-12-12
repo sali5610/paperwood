@@ -4,7 +4,7 @@ Cập nhật 12/12/2026. Mở tài liệu này trước mỗi lần làm tiếp 
 
 ## Điểm tiếp tục
 
-Đang ở phần 1, duyệt bố cục dọc Phố Gặp Gỡ. V13 vẫn là demo cũ. Chưa phát hành cảnh mới. Bản phác có lớp học dưới trái, hiên giữa, nhà giao lưu quốc tế trên phải, cổng giữa bên phải và guồng nước dưới phải. Cần làm rõ chân cầu thang trên bên trái nối sân hiên và lối dốc từ nhà 3 xuống cổng. Kiểm tra lại đường đi hai chiều ở mép nối với Làng Sen. Chưa duyệt artwork, chuyển động hay collision.
+Phần 1, Phố Gặp Gỡ. Bản phác chưa đạt. Dựng lại khối, kiểm tra hai chiều đường đi, mặt phẳng và khoảng chuyển động trước khi duyệt bố cục dọc. V13 vẫn là demo cũ. Chưa phát hành cảnh mới. Bản phác có lớp học dưới trái, hiên giữa, nhà giao lưu quốc tế trên phải, cổng giữa bên phải và guồng nước dưới phải. Cần làm rõ chân cầu thang trên bên trái nối sân hiên và lối dốc từ nhà 3 xuống cổng. Kiểm tra lại đường đi hai chiều ở mép nối với Làng Sen. Chưa duyệt artwork, chuyển động hay collision.
 
 ## Đã duyệt
 
@@ -28,6 +28,26 @@ Nhà 15 là ga hành khách Đại Hưng. Cổng 5 là cửa lên máy bay tổn
 3. Đăng ký mặt đất và từng bậc, kiểm tra chân, va chạm, quay đầu, đi dốc, camera bám, che khuất và lối qua trụ cổng. Đi cả hai chiều, xem khung hình khi di chuyển. Đường nối đúng trên đồ thị chưa chứng minh được chân bám cảnh.
 4. Ghép group tiếp theo, giữ nguyên nhóm trước đã duyệt. Lặp kiểm tra tại bốn chỗ chuyển cao độ giữa → cao → thấp → giữa. Sau group 5 mới dựng đoạn bay sang HSK 2.
 5. Kiểm tra ảnh thật trên điện thoại mô phỏng, iPad và desktop, cả toàn cảnh lẫn zoom. Chỉ cập nhật một demo tại https://sali5610.github.io/paperwood/assets/ và xác minh live. Lưu riêng master, source, lớp, manifest, kiểm checksum và cập nhật GitHub khi duyệt. Ghi trạng thái và việc kế tiếp sau mỗi phần.
+
+## Chuyển động bắt buộc cho cả 5 group
+
+Mọi vật phải được thiết kế để diễn hoạt ngay từ bố cục. Trước khi vẽ, lập danh sách theo ID cho từng vật và từng bộ phận. Ghi tầng, điểm tiếp đất, phần cố định, phần di động, điểm xoay, giới hạn chuyển động, tác nhân, trạng thái nghỉ, nhịp, chuyển trạng thái, lớp che trước/sau và vùng nền sẽ lộ ra. Mọi đối tượng cần có chuyển động hoặc phản ứng phù hợp. Mặt đất và kết cấu chịu lực giữ vững, thể hiện qua ánh sáng, bóng đổ và tương tác. Không rung cả cảnh, không áp cùng một vòng lặp lên mọi vật.
+
+Các chuyển động đề xuất cho Phố Gặp Gỡ cần thử trên cảnh thực tế:
+
+| Cụm | Phần cần tách và kiểm tra |
+|---|---|
+| Trời và núi | Mây trôi, các dãy núi lệch theo chiều sâu khi pan. Kiểm tra mép nền ở hai cực camera. |
+| Lớp học | Trang sách lật quanh gáy, cửa xoay trên bản lề. Vẽ đủ mặt bàn, khung cửa và phần trong phòng. |
+| Hiên | Tách các cột, ghế, mặt bàn và đạo cụ. Ghế dịch khi có người ngồi, bóng lá chạy qua sân và ghế. |
+| Nhà giao lưu | Đèn đung đưa từ móc, tua đèn trễ nhịp, quả địa cầu xoay quanh trục khi chạm. Giữ trạng thái chưa học tắt đèn. |
+| Cây, cỏ và hoa | Tách thân, nhánh, cụm lá và ngọn. Gió chung hướng, lệch pha theo độ mềm. Giữ gốc cố định. |
+| Nước và guồng | Tách giá, trục, bánh, dòng nước sau, giọt và bọt trước. Dòng chạm cánh đúng chiều quay. |
+| Đường, bậc thang, đá | Bóng tiếp xúc theo từng bước, lá khô phản ứng khi đi qua. Giữ mặt đỡ và vùng va chạm ổn định. |
+| Cổng | Tách mái, hai trụ, ngưỡng và vật treo. Bóng di chuyển qua người, trụ che đúng thứ tự, giữ lối thông. |
+| Nhân vật | Chuyển trạng thái đứng, đi, quay, lên xuống bậc. Khớp chân trụ với mặt bậc, kiểm tra tay và đạo cụ khi đổi hướng. |
+
+Trước khi khóa master, xem chuyển động ở biên độ lớn nhất, khung giữa và điểm nối vòng lặp. Kiểm tra xuyên lớp, hở nền, bóng đổ, pivot, chân trượt và mép cắt khi pan hoặc zoom trên điện thoại và desktop. Inspector, animation và export cùng đọc một bộ layer. Có chế độ giảm chuyển động. Danh sách này là yêu cầu sản xuất, chưa phải kết quả kiểm thử.
 
 ## Quy tắc không được bỏ
 
