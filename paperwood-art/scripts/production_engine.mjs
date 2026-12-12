@@ -54,6 +54,7 @@ function compile(b){
  if(["prop","character","environment","state","rig"].includes(b.kind)&&b.reuse?.compatible===true&&nonempty(b.reuse.evidence)&&specific&&b.reuse.id===specific.id&&b.reuse.sha256===specific.sha256)route="reuse-approved";
  if(b.rigid?.complete===true&&nonempty(b.rigid.evidence)&&specific&&b.rigid.id===specific.id&&b.rigid.sha256===specific.sha256&&["state","rig"].includes(b.kind))route="transform-registered-layers";
  const grid=b.grid||null;let budget=null;
+ if(b.kind==="prop"&&route==="generate-family"&&b.assets.length>1&&!grid)blockers.push("multi-asset generation needs an explicit native pixel grid budget");
  if(grid){
  const vals=["width","height","cols","rows","gutter","targetWidth","targetHeight","dpr"].map(k=>grid[k]);
  requireThat(vals.every(Number.isFinite)&&vals.every((x,i)=>i===4?x>=0:x>0)&&vals.slice(0,7).every(Number.isInteger),"invalid pixel budget");
@@ -81,7 +82,7 @@ function compile(b){
  const jobs=[];if(!blockers.length)for(let i=0;i<b.assets.length;i+=capacity){const ids=b.assets.slice(i,i+capacity);const slotMap=b.kind==="prop"&&budget?.fit&&route==="generate-family"?ids.map((id,j)=>({id,row:Math.floor(j/grid.cols)+1,col:j%grid.cols+1})):null;
  const layout=slotMap?`\n\nSheet contract: ${grid.cols} columns × ${grid.rows} rows; exactly ${ids.length} assigned outputs; one complete isolated silhouette per assigned slot; empty slots stay empty; no labels, overlaps or extra objects.\n${slotMap.map(x=>`${x.id}: row ${x.row}, column ${x.col}`).join("\n")}`:"";
  jobs.push({id:`${b.batch}-job-${jobs.length+1}`,assets:ids,slotMap,prompt:makePrompt(ids)+layout});}
- return {batch:b.batch,revision:b.revision,route,jobs,inspectAll:refs,primary:refs.find(r=>r.id===style),specific,blockers,budget,prompt,review:req.map(r=>({id:r.id,check:r.check,status:"UNVERIFIED"})),note:"Plan only. Inspect manifest, actual reference bytes and conditioning capability; no generation or approval implied."};
+ return {batch:b.batch,revision:b.revision,route,jobs,inspectAll:refs,primary:refs.find(r=>r.id===(style==="group01"?"scene-assembly":style)),assemblyAuthority:refs.find(r=>r.id==="scene-assembly"),specific,blockers,budget,prompt,review:req.map(r=>({id:r.id,check:r.check,status:"UNVERIFIED"})),note:"Plan only. Inspect manifest, actual reference bytes and conditioning capability; no generation or approval implied."};
 }
 
 function review(b,record){
