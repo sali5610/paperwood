@@ -1,0 +1,936 @@
+{
+  "batch": "Asset Library retrofit 01 (existing roof family, no new catalog IDs)",
+  "status": "Owner approved V3 visual artwork 2026-12-13; isolated static layer QA; attachment and runtime release certification pending",
+  "camera": "PW-CAM-01: shallow frontal-oblique; use frontal modules only on frontal faces; no arbitrary rotation/warp",
+  "references": {
+    "batch-05-approved-master.zip": "b01d994e684d49c92535701de68bcbd30cf1a34aaad1dce00c2de67e3d7170e5",
+    "batch-05-original-source.png": "309f1311ad4e53ea1d3b23649fd029f5adc8642e44b3952220732aa915e6ff97",
+    "batch-05-style-reference.png": "aa7d5dd58a80a98efadec5cce7cf5e951a93c04711d418de70a76581c9ca1cc2",
+    "lao-ly-character-reference-original.jpeg": "bc2c0657696809699fa7bed1265032825128ee2c8b12e27469351485d6b6db4a",
+    "hanzi-group-01-environment-approved.png": "9620a5506dbe5c2fbe90a24d39bba486efc349cc81aa871084b3415932b54e96"
+  },
+  "generationRejects": [
+    "two poster outputs rejected, no sprite extraction or fake QA",
+    "previous incorrect infographic outputs excluded; 008/010 new source is two transparent roof sprites"
+  ],
+  "assets": [
+    {
+      "id": "roof-001",
+      "revision": "existing",
+      "status": "owner-approved visual; retained master; placement unverified",
+      "source": "unchanged approved master",
+      "historicalMasterSha256": "d4f1b5faea2a99e105fddeed080508e27fc355abcdc7660ec5bfa0cb73751994",
+      "sourceSha256": "d4f1b5faea2a99e105fddeed080508e27fc355abcdc7660ec5bfa0cb73751994",
+      "sourceRect": null,
+      "nativeFile": "masters/roof-001.png",
+      "nativeSha256": "d4f1b5faea2a99e105fddeed080508e27fc355abcdc7660ec5bfa0cb73751994",
+      "nativeSize": [
+        1358,
+        233
+      ],
+      "alphaBounds": [
+        6,
+        6,
+        1352,
+        227
+      ],
+      "oldPreviewSize": [
+        1200,
+        206
+      ],
+      "previewSize": [
+        1358,
+        233
+      ],
+      "previewSha256": "e7aa9c0c1a12136ca7351abd24a80eb7be4c93ce0bc57d291d1c3d97ed70be6c",
+      "previewAlphaBounds": [
+        6,
+        6,
+        1352,
+        227
+      ],
+      "maxVisibleCssWidthAtDpr3Zoom122": 367,
+      "view": "frontal curved eave; use as facade/eave module only",
+      "layers": [
+        {
+          "id": "roof-001::roof-body",
+          "file": "masters/roof-001.png",
+          "preview": "preview/roof-001.webp",
+          "static": true,
+          "role": "independent roof/occlusion assembly",
+          "drawOrder": "above compatible building structure",
+          "pivotStatus": "provisional, actual structural attachment pending",
+          "pivot": [
+            0.5,
+            0.9742489270386266
+          ],
+          "states": [
+            "visible",
+            "hidden (inspection only)"
+          ],
+          "autonomousMotion": null,
+          "reason": "load-bearing roof is stationary; no animated part in source; hidden building surface not authored in this batch"
+        }
+      ],
+      "styleReview": "owner-approved visual V3",
+      "placement": "NOT certified; no side return, warp or stretch allowed",
+      "publicDerivative": {
+        "file": "roof-001.webp",
+        "size": [
+          1358,
+          233
+        ],
+        "sha256": "d59d8b555c150e66c17ff6f7aff1b97b937dcbde6d35953676afd2134d0051d9",
+        "encoding": "WebP Q94 RGB, lossless alpha"
+      }
+    },
+    {
+      "id": "roof-002",
+      "revision": "existing",
+      "status": "owner-approved visual; retained master; placement unverified",
+      "source": "unchanged approved master",
+      "historicalMasterSha256": "c0cc1aafd644b9822c357497b2801e27e2ff42b4432fe2435267e316b6c7f887",
+      "sourceSha256": "c0cc1aafd644b9822c357497b2801e27e2ff42b4432fe2435267e316b6c7f887",
+      "sourceRect": null,
+      "nativeFile": "masters/roof-002.png",
+      "nativeSha256": "c0cc1aafd644b9822c357497b2801e27e2ff42b4432fe2435267e316b6c7f887",
+      "nativeSize": [
+        2172,
+        724
+      ],
+      "alphaBounds": [
+        89,
+        247,
+        2082,
+        534
+      ],
+      "oldPreviewSize": [
+        768,
+        256
+      ],
+      "previewSize": [
+        1536,
+        512
+      ],
+      "previewSha256": "945930e22076ab3de6103a545f8926cb70fff2b6f91156b100bb558e5eb29e0f",
+      "previewAlphaBounds": [
+        62,
+        174,
+        1473,
+        378
+      ],
+      "maxVisibleCssWidthAtDpr3Zoom122": 385,
+      "view": "frontal shed eave; no independent side roof plane",
+      "layers": [
+        {
+          "id": "roof-002::roof-body",
+          "file": "masters/roof-002.png",
+          "preview": "preview/roof-002.webp",
+          "static": true,
+          "role": "independent roof/occlusion assembly",
+          "drawOrder": "above compatible building structure",
+          "pivotStatus": "provisional, actual structural attachment pending",
+          "pivot": [
+            0.4997697974217311,
+            0.7375690607734806
+          ],
+          "states": [
+            "visible",
+            "hidden (inspection only)"
+          ],
+          "autonomousMotion": null,
+          "reason": "load-bearing roof is stationary; no animated part in source; hidden building surface not authored in this batch"
+        }
+      ],
+      "styleReview": "owner-approved visual V3",
+      "placement": "NOT certified; no side return, warp or stretch allowed",
+      "publicDerivative": {
+        "file": "roof-002.webp",
+        "size": [
+          1536,
+          512
+        ],
+        "sha256": "a2e6e50d7b3e9f6407b022ed8748b9ec07337ea74eca5270d0a48789fac5206a",
+        "encoding": "WebP Q94 RGB, lossless alpha"
+      }
+    },
+    {
+      "id": "roof-003",
+      "revision": "existing",
+      "status": "owner-approved visual; retained master; placement unverified",
+      "source": "unchanged approved master",
+      "historicalMasterSha256": "40c629582902ab6c3367519e7481f369ecdb094e58ca91b787600c13f24a8ac2",
+      "sourceSha256": "40c629582902ab6c3367519e7481f369ecdb094e58ca91b787600c13f24a8ac2",
+      "sourceRect": null,
+      "nativeFile": "masters/roof-003.png",
+      "nativeSha256": "40c629582902ab6c3367519e7481f369ecdb094e58ca91b787600c13f24a8ac2",
+      "nativeSize": [
+        1700,
+        298
+      ],
+      "alphaBounds": [
+        24,
+        24,
+        1676,
+        274
+      ],
+      "oldPreviewSize": [
+        768,
+        135
+      ],
+      "previewSize": [
+        1536,
+        269
+      ],
+      "previewSha256": "b8a1ae973b98330e43a4c341192d0fad11d5758d3bc1bfd77da1fdab7fe3d8eb",
+      "previewAlphaBounds": [
+        19,
+        20,
+        1516,
+        249
+      ],
+      "maxVisibleCssWidthAtDpr3Zoom122": 409,
+      "view": "front low-gable silhouette; full roof volume not established",
+      "layers": [
+        {
+          "id": "roof-003::roof-body",
+          "file": "masters/roof-003.png",
+          "preview": "preview/roof-003.webp",
+          "static": true,
+          "role": "independent roof/occlusion assembly",
+          "drawOrder": "above compatible building structure",
+          "pivotStatus": "provisional, actual structural attachment pending",
+          "pivot": [
+            0.5,
+            0.9194630872483222
+          ],
+          "states": [
+            "visible",
+            "hidden (inspection only)"
+          ],
+          "autonomousMotion": null,
+          "reason": "load-bearing roof is stationary; no animated part in source; hidden building surface not authored in this batch"
+        }
+      ],
+      "styleReview": "owner-approved visual V3",
+      "placement": "NOT certified; no side return, warp or stretch allowed",
+      "publicDerivative": {
+        "file": "roof-003.webp",
+        "size": [
+          1536,
+          269
+        ],
+        "sha256": "17084dde40c92ca93a4cc283e0fef5eab502e3bd5cabf497c19a74eba8a998a8",
+        "encoding": "WebP Q94 RGB, lossless alpha"
+      }
+    },
+    {
+      "id": "roof-004",
+      "revision": "existing",
+      "status": "owner-approved visual; retained master; placement unverified",
+      "source": "unchanged approved master",
+      "historicalMasterSha256": "0d39f027da64979afe11aef86fd5f6d92354038d1eeb330d78b91bbff36cc543",
+      "sourceSha256": "0d39f027da64979afe11aef86fd5f6d92354038d1eeb330d78b91bbff36cc543",
+      "sourceRect": null,
+      "nativeFile": "masters/roof-004.png",
+      "nativeSha256": "0d39f027da64979afe11aef86fd5f6d92354038d1eeb330d78b91bbff36cc543",
+      "nativeSize": [
+        1727,
+        250
+      ],
+      "alphaBounds": [
+        24,
+        24,
+        1703,
+        226
+      ],
+      "oldPreviewSize": [
+        768,
+        111
+      ],
+      "previewSize": [
+        1536,
+        222
+      ],
+      "previewSha256": "57c19adb8075726ab80306096cac2fadac006cf06644b4d09437001b5a1425db",
+      "previewAlphaBounds": [
+        20,
+        19,
+        1517,
+        202
+      ],
+      "maxVisibleCssWidthAtDpr3Zoom122": 409,
+      "view": "frontal curved eave; no separate return",
+      "layers": [
+        {
+          "id": "roof-004::roof-body",
+          "file": "masters/roof-004.png",
+          "preview": "preview/roof-004.webp",
+          "static": true,
+          "role": "independent roof/occlusion assembly",
+          "drawOrder": "above compatible building structure",
+          "pivotStatus": "provisional, actual structural attachment pending",
+          "pivot": [
+            0.5,
+            0.904
+          ],
+          "states": [
+            "visible",
+            "hidden (inspection only)"
+          ],
+          "autonomousMotion": null,
+          "reason": "load-bearing roof is stationary; no animated part in source; hidden building surface not authored in this batch"
+        }
+      ],
+      "styleReview": "owner-approved visual V3",
+      "placement": "NOT certified; no side return, warp or stretch allowed",
+      "publicDerivative": {
+        "file": "roof-004.webp",
+        "size": [
+          1536,
+          222
+        ],
+        "sha256": "1622178f727d2e06c3f6204fcb8a52825c729291456a04d5c2ae3035833fcd7b",
+        "encoding": "WebP Q94 RGB, lossless alpha"
+      }
+    },
+    {
+      "id": "roof-005",
+      "revision": "existing",
+      "status": "owner-approved visual; retained master; placement unverified",
+      "source": "unchanged approved master",
+      "historicalMasterSha256": "bce83737b13e35cf345235d712f2c40411acff88dac330dd30a67d08bf39d0ee",
+      "sourceSha256": "bce83737b13e35cf345235d712f2c40411acff88dac330dd30a67d08bf39d0ee",
+      "sourceRect": null,
+      "nativeFile": "masters/roof-005.png",
+      "nativeSha256": "bce83737b13e35cf345235d712f2c40411acff88dac330dd30a67d08bf39d0ee",
+      "nativeSize": [
+        1710,
+        183
+      ],
+      "alphaBounds": [
+        24,
+        24,
+        1686,
+        159
+      ],
+      "oldPreviewSize": [
+        768,
+        82
+      ],
+      "previewSize": [
+        1536,
+        164
+      ],
+      "previewSha256": "7b9347fe6af280eb64c44a1545826452830f25dd32a91090ce53502c1bc3029b",
+      "previewAlphaBounds": [
+        19,
+        19,
+        1517,
+        145
+      ],
+      "maxVisibleCssWidthAtDpr3Zoom122": 409,
+      "view": "frontal terracotta eave; no separate return",
+      "layers": [
+        {
+          "id": "roof-005::roof-body",
+          "file": "masters/roof-005.png",
+          "preview": "preview/roof-005.webp",
+          "static": true,
+          "role": "independent roof/occlusion assembly",
+          "drawOrder": "above compatible building structure",
+          "pivotStatus": "provisional, actual structural attachment pending",
+          "pivot": [
+            0.5,
+            0.8688524590163934
+          ],
+          "states": [
+            "visible",
+            "hidden (inspection only)"
+          ],
+          "autonomousMotion": null,
+          "reason": "load-bearing roof is stationary; no animated part in source; hidden building surface not authored in this batch"
+        }
+      ],
+      "styleReview": "owner-approved visual V3",
+      "placement": "NOT certified; no side return, warp or stretch allowed",
+      "publicDerivative": {
+        "file": "roof-005.webp",
+        "size": [
+          1536,
+          164
+        ],
+        "sha256": "f0e4ea2c5476d7a1de941ca7ee6ac5b55cb752940ef1c3021cc98f7c0270ce06",
+        "encoding": "WebP Q94 RGB, lossless alpha"
+      }
+    },
+    {
+      "id": "roof-006",
+      "revision": "existing",
+      "status": "owner-approved visual; retained master; placement unverified",
+      "source": "unchanged approved master",
+      "historicalMasterSha256": "09f2f1cf1478d2e77c82f2b2439ec6cb37fedfd79652d17ffe7d6c1ef92cc955",
+      "sourceSha256": "09f2f1cf1478d2e77c82f2b2439ec6cb37fedfd79652d17ffe7d6c1ef92cc955",
+      "sourceRect": null,
+      "nativeFile": "masters/roof-006.png",
+      "nativeSha256": "09f2f1cf1478d2e77c82f2b2439ec6cb37fedfd79652d17ffe7d6c1ef92cc955",
+      "nativeSize": [
+        1575,
+        219
+      ],
+      "alphaBounds": [
+        24,
+        24,
+        1551,
+        195
+      ],
+      "oldPreviewSize": [
+        768,
+        107
+      ],
+      "previewSize": [
+        1536,
+        214
+      ],
+      "previewSha256": "44a3975a16483cdfd8eee9ed075cc92aef2e10591f6bce450718637155e79ccb",
+      "previewAlphaBounds": [
+        22,
+        21,
+        1514,
+        192
+      ],
+      "maxVisibleCssWidthAtDpr3Zoom122": 407,
+      "view": "frontal double eave; keep as facade module",
+      "layers": [
+        {
+          "id": "roof-006::roof-body",
+          "file": "masters/roof-006.png",
+          "preview": "preview/roof-006.webp",
+          "static": true,
+          "role": "independent roof/occlusion assembly",
+          "drawOrder": "above compatible building structure",
+          "pivotStatus": "provisional, actual structural attachment pending",
+          "pivot": [
+            0.5,
+            0.8904109589041096
+          ],
+          "states": [
+            "visible",
+            "hidden (inspection only)"
+          ],
+          "autonomousMotion": null,
+          "reason": "load-bearing roof is stationary; no animated part in source; hidden building surface not authored in this batch"
+        }
+      ],
+      "styleReview": "owner-approved visual V3",
+      "placement": "NOT certified; no side return, warp or stretch allowed",
+      "publicDerivative": {
+        "file": "roof-006.webp",
+        "size": [
+          1536,
+          214
+        ],
+        "sha256": "dfa48a6b8e0822380fff847c0712e42d75a5adbf6dbb8f2e24b3c00442f3978d",
+        "encoding": "WebP Q94 RGB, lossless alpha"
+      }
+    },
+    {
+      "id": "roof-007",
+      "revision": "v2",
+      "status": "owner-approved visual; replacement V3; placement unverified",
+      "source": "new visual candidate, historical master preserved",
+      "historicalMasterSha256": "ed6e2303dad950de4af8d08db18c787bc64b7904aee396ba57ea07a7c212ec97",
+      "sourceSha256": "2184b0ba50020b57cf8c02b039636e462a27bd4dbc7d029c58d8d002ca93b39c",
+      "sourceRect": [
+        44,
+        7,
+        1730,
+        522
+      ],
+      "nativeFile": "masters/roof-007-v2.png",
+      "nativeSha256": "ea0c9e34098f300e378098d94df8827d2b8dd0bd8e7703714128c97bd6e29953",
+      "nativeSize": [
+        1710,
+        539
+      ],
+      "alphaBounds": [
+        12,
+        12,
+        1698,
+        527
+      ],
+      "oldPreviewSize": [
+        752,
+        429
+      ],
+      "previewSize": [
+        1536,
+        484
+      ],
+      "previewSha256": "80b47525a2dd9ed6299bd2a1224f9d9f68a74dd15efa175cde5bf54cf282e1c4",
+      "previewAlphaBounds": [
+        10,
+        10,
+        1526,
+        474
+      ],
+      "maxVisibleCssWidthAtDpr3Zoom122": 414,
+      "view": "gable-front with receding right tile slope; candidate, attachment unverified",
+      "layers": [
+        {
+          "id": "roof-007::roof-body",
+          "file": "masters/roof-007-v2.png",
+          "preview": "preview/roof-007.webp",
+          "static": true,
+          "role": "independent roof/occlusion assembly",
+          "drawOrder": "above compatible building structure",
+          "pivotStatus": "provisional, actual structural attachment pending",
+          "pivot": [
+            0.5,
+            0.9777365491651205
+          ],
+          "states": [
+            "visible",
+            "hidden (inspection only)"
+          ],
+          "autonomousMotion": null,
+          "reason": "load-bearing roof is stationary; no animated part in source; hidden building surface not authored in this batch"
+        }
+      ],
+      "styleReview": "owner-approved visual V3",
+      "placement": "NOT certified; no side return, warp or stretch allowed",
+      "publicDerivative": {
+        "file": "roof-007.webp",
+        "size": [
+          1536,
+          484
+        ],
+        "sha256": "9fb44d7776b8f5a3c6db456e1e6ea41ce8ad8178585a5b99ff0e9e82b38597a8",
+        "encoding": "WebP Q94 RGB, lossless alpha"
+      }
+    },
+    {
+      "id": "roof-008",
+      "revision": "v3",
+      "status": "owner-approved visual; replacement V3; placement unverified",
+      "source": "new raster replacement; immutable original preserved separately",
+      "historicalMasterSha256": "ddcae09d784a54400012daa8f074928e3e4eaa196f91252c192569412d010261",
+      "sourceSha256": "e3cf0535f5baa7b50e685015c3d50421d1ff48ad25b1e3a633f38e71f0cd8ab4",
+      "sourceRect": [
+        106,
+        19,
+        1671,
+        428
+      ],
+      "nativeFile": "masters/roof-008-v3.png",
+      "nativeSha256": "384f2faa3554f448a1f5d2caef7d072c51f57838ef7da4a622b0c44dc7853c0b",
+      "nativeSize": [
+        1565,
+        409
+      ],
+      "alphaBounds": [
+        12,
+        12,
+        1553,
+        397
+      ],
+      "oldPreviewSize": [
+        768,
+        316
+      ],
+      "previewSize": [
+        1536,
+        401
+      ],
+      "previewSha256": "0aedb2491ab99f11b4256abc6a0513848bddae6b78fb95584970b23d0ddca54c",
+      "previewAlphaBounds": [
+        12,
+        12,
+        1525,
+        389
+      ],
+      "maxVisibleCssWidthAtDpr3Zoom122": 413,
+      "view": "shallow frontal-oblique hip roof, short right return; front and right support must agree",
+      "layers": [
+        {
+          "id": "roof-008::roof-body",
+          "file": "masters/roof-008-v3.png",
+          "preview": "preview/roof-008.webp",
+          "static": true,
+          "role": "independent roof/occlusion assembly",
+          "drawOrder": "above compatible building structure",
+          "pivotStatus": "provisional based on lowest roof edge; exact attachment requires compatible structure",
+          "pivot": [
+            0.5,
+            0.97066
+          ],
+          "states": [
+            "visible",
+            "hidden (inspection only)"
+          ],
+          "autonomousMotion": null,
+          "reason": "static architectural roof body and occluder; no autonomous motion or moving attachments requested"
+        }
+      ],
+      "styleReview": "owner-approved visual V3",
+      "placement": "NOT certified; no side return, warp or stretch allowed",
+      "publicDerivative": {
+        "file": "roof-008.webp",
+        "size": [
+          1536,
+          401
+        ],
+        "sha256": "fdf23740ab543dde5519f1436aa97c67dd3d1f6930fce02896218c72f0c1aed7",
+        "encoding": "WebP Q94 RGB, lossless alpha"
+      }
+    },
+    {
+      "id": "roof-009",
+      "revision": "v2",
+      "status": "owner-approved visual; replacement V3; placement unverified",
+      "source": "new visual candidate, historical master preserved",
+      "historicalMasterSha256": "7e95d160ed3bf966cc74bc2821c0228fc95113340932aebb5867b08ef4d83b9a",
+      "sourceSha256": "2184b0ba50020b57cf8c02b039636e462a27bd4dbc7d029c58d8d002ca93b39c",
+      "sourceRect": [
+        78,
+        620,
+        1712,
+        869
+      ],
+      "nativeFile": "masters/roof-009-v2.png",
+      "nativeSha256": "b146e5edf3762a1002b7785fe71b1640e601ef4e0c42f8499c19fc236697cc0e",
+      "nativeSize": [
+        1658,
+        273
+      ],
+      "alphaBounds": [
+        12,
+        12,
+        1646,
+        261
+      ],
+      "oldPreviewSize": [
+        768,
+        339
+      ],
+      "previewSize": [
+        1536,
+        253
+      ],
+      "previewSha256": "8b1518de751f0c3c89105bf2a2219545c9e3d1bdd0bda8684bd18a45a0fa36f4",
+      "previewAlphaBounds": [
+        11,
+        11,
+        1525,
+        242
+      ],
+      "maxVisibleCssWidthAtDpr3Zoom122": 413,
+      "view": "front-facing shed plane with short visible right end; candidate, attachment unverified",
+      "layers": [
+        {
+          "id": "roof-009::roof-body",
+          "file": "masters/roof-009-v2.png",
+          "preview": "preview/roof-009.webp",
+          "static": true,
+          "role": "independent roof/occlusion assembly",
+          "drawOrder": "above compatible building structure",
+          "pivotStatus": "provisional, actual structural attachment pending",
+          "pivot": [
+            0.5,
+            0.9560439560439561
+          ],
+          "states": [
+            "visible",
+            "hidden (inspection only)"
+          ],
+          "autonomousMotion": null,
+          "reason": "load-bearing roof is stationary; no animated part in source; hidden building surface not authored in this batch"
+        }
+      ],
+      "styleReview": "owner-approved visual V3",
+      "placement": "NOT certified; no side return, warp or stretch allowed",
+      "publicDerivative": {
+        "file": "roof-009.webp",
+        "size": [
+          1536,
+          253
+        ],
+        "sha256": "b611ca0a07612d000e38e803c866635b02710c0217eff2e2c97617b74d911655",
+        "encoding": "WebP Q94 RGB, lossless alpha"
+      }
+    },
+    {
+      "id": "roof-010",
+      "revision": "v3",
+      "status": "owner-approved visual; replacement V3; placement unverified",
+      "source": "new raster replacement; immutable original preserved separately",
+      "historicalMasterSha256": "15dc1e3fdfd6263a722131d29f02db6b028abc05a002bf50bf4a8f9f6f12c2ba",
+      "sourceSha256": "e3cf0535f5baa7b50e685015c3d50421d1ff48ad25b1e3a633f38e71f0cd8ab4",
+      "sourceRect": [
+        84,
+        457,
+        1700,
+        881
+      ],
+      "nativeFile": "masters/roof-010-v3.png",
+      "nativeSha256": "c622c7ea1e63c56e223a0ed1f1a5bb65ad45e018e1c2e7d85d8dc09a8896b52a",
+      "nativeSize": [
+        1616,
+        424
+      ],
+      "alphaBounds": [
+        12,
+        12,
+        1604,
+        412
+      ],
+      "oldPreviewSize": [
+        768,
+        328
+      ],
+      "previewSize": [
+        1536,
+        403
+      ],
+      "previewSha256": "3e32c081ba11960714a978ff93ddf0c9a3c84778354c29f956a3f4435073d85d",
+      "previewAlphaBounds": [
+        12,
+        12,
+        1525,
+        392
+      ],
+      "maxVisibleCssWidthAtDpr3Zoom122": 413,
+      "view": "frontal two-tier eave with real openings between supports; frontal facade use only",
+      "layers": [
+        {
+          "id": "roof-010::roof-body",
+          "file": "masters/roof-010-v3.png",
+          "preview": "preview/roof-010.webp",
+          "static": true,
+          "role": "independent roof/occlusion assembly",
+          "drawOrder": "above compatible building structure",
+          "pivotStatus": "provisional based on lowest roof edge; exact attachment requires compatible structure",
+          "pivot": [
+            0.5,
+            0.971698
+          ],
+          "states": [
+            "visible",
+            "hidden (inspection only)"
+          ],
+          "autonomousMotion": null,
+          "reason": "static architectural roof body and occluder; no autonomous motion or moving attachments requested"
+        }
+      ],
+      "styleReview": "owner-approved visual V3",
+      "placement": "NOT certified; no side return, warp or stretch allowed",
+      "publicDerivative": {
+        "file": "roof-010.webp",
+        "size": [
+          1536,
+          403
+        ],
+        "sha256": "accbde332a725b8137f2a8665f78195b47ccb32f6d7c9cc4868275327fb59fb4",
+        "encoding": "WebP Q94 RGB, lossless alpha"
+      }
+    }
+  ],
+  "qa": {
+    "scope": "private isolated asset QA; no live Asset Lab, no approved compatible structural backing, no scene certification",
+    "views": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "checks": [
+          {
+            "id": "roof-001",
+            "layer": "roof-001::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-002",
+            "layer": "roof-002::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-003",
+            "layer": "roof-003::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-004",
+            "layer": "roof-004::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-005",
+            "layer": "roof-005::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-006",
+            "layer": "roof-006::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-007",
+            "layer": "roof-007::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-008",
+            "layer": "roof-008::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-009",
+            "layer": "roof-009::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-010",
+            "layer": "roof-010::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          }
+        ],
+        "overflow": false,
+        "pageErrors": []
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 3,
+        "checks": [
+          {
+            "id": "roof-001",
+            "layer": "roof-001::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-002",
+            "layer": "roof-002::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-003",
+            "layer": "roof-003::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-004",
+            "layer": "roof-004::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-005",
+            "layer": "roof-005::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-006",
+            "layer": "roof-006::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-007",
+            "layer": "roof-007::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-008",
+            "layer": "roof-008::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-009",
+            "layer": "roof-009::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          },
+          {
+            "id": "roof-010",
+            "layer": "roof-010::roof-body",
+            "hiddenClear": true,
+            "restoredExact": true,
+            "loaded": true,
+            "exportExact": true
+          }
+        ],
+        "overflow": false,
+        "pageErrors": []
+      }
+    ],
+    "limits": "Exact structural attachment unresolved; front facade-only assets cannot be used on oblique faces. Roof body static; no animation invented. Four candidates need visual approval.",
+    "alpha": "10 actual independent RGBA masters, native size checked, no upscale, alpha present; source preserved; transparent margins checked",
+    "status": "isolated raster fixture passed 20 layer hide/show checks; export is current canvas, production parity unverified"
+  },
+  "approval": {
+    "date": "2026-12-13",
+    "scope": "all ten roof visual assets and retained masters, not placement or rig certification",
+    "decision": "Duyệt",
+    "candidateArchiveSha256": "6bb2d59cd84fd09b9c4f4ed86c0d89d4129060a6fcdeadd9fd3f9cee9f088586"
+  },
+  "privateArchive": "/Paperwood/asset-library-retrofit-01-v3-approved-master.zip",
+  "privateApprovalManifest": "/Paperwood/asset-library-retrofit-01-v3-approved-manifest.json"
+}
