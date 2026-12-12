@@ -1,10 +1,13 @@
 # Paperwood · Living World — Kế hoạch triển khai HSK 1
 
-Cập nhật 12/12/2026. Mở tài liệu này trước mỗi lần làm tiếp Living World. Nếu người dùng thay đổi quyết định, cập nhật ở đây và trong quy chuẩn liên quan.
+Cập nhật 13/12/2026. Mở tài liệu này trước mỗi lần làm tiếp Living World. Nếu người dùng thay đổi quyết định, cập nhật ở đây và trong quy chuẩn liên quan.
 
 ## Điểm tiếp tục
 
-Đang duyệt Phase 2 trước Phase 1 theo yêu cầu. Bản Paperwood.html dựng terrain bằng Canvas 2D với mảng màu giấy, tách lớp nền, cầu, đường, nước và bậc theo tuyến gốc. Đã thay bề mặt trên 5 vùng. Kiểm tra kỹ Phố Gặp Gỡ qua Làng Sen. Bản này là thử nghiệm chất liệu và chuyển động, chưa phê duyệt master raster. Còn kiểm tra mật độ điểm ảnh ở DPR 3, hiệu năng trên thiết bị thật, thay kiến trúc và nhân vật tạm. Không thay đổi tọa độ móng, lộ trình, zoom và bảng hiệu.
+Đã duyệt Phase 2 về bố cục terrain và đường đi ngày 13/12/2026. Tiếp theo làm Phase 1 kiểm tra độ nét. Bản Paperwood.html dựng terrain bằng Canvas 2D với mảng màu giấy, tách lớp nền, cầu, đường, nước và bậc theo tuyến gốc. Đã thay bề mặt trên 5 vùng. Kiểm tra kỹ Phố Gặp Gỡ qua Làng Sen. Bản này là thử nghiệm chất liệu và chuyển động, chưa phê duyệt master raster. Còn kiểm tra mật độ điểm ảnh ở DPR 3, hiệu năng trên thiết bị thật, thay kiến trúc và nhân vật tạm. Giữ tuyến, zoom và bảng hiệu neo theo nhà. Tọa độ móng bản thử được điều chỉnh để tránh lấn đường.
+Đã khóa đường đi ngày 13/12. Giữ điểm dừng, cao độ, kết nối, khớp cầu và bậc. Nắn đoạn giữa theo sườn đồi và mép nước, thay đổi bề rộng theo sân và lối mòn. Dùng chung mẫu tọa độ cho bước chân và mặt đường. Tránh vách nhọn và đường rộng đều. Giữ bản gốc Paperwood-Motion-source.zip (revision 14), gồm lớp, nguồn và manifest. SHA-256 motion.json là 67d6a15aa073a7c3d8d0a9f80fb9b14b827790a45f14474f25ce1a4440fabbcb.
+Quy tắc địa hình 13/12. Các nhánh dốc nối sân theo tiếp tuyến, bước chân chia theo độ dài cung. Tạo sườn bằng biên của tầng nhận dốc, vách chỉ thuộc một tầng. Không dựng thêm vách cục bộ dưới đường. Kiểm tra vùng hiển thị bằng hộp bao hai chiều. Giữ thứ tự sinh chi tiết cố định khi lia camera. Đối chiếu render đầy đủ và render theo vùng nhìn ở 68%, 100%, 122%.
+Bản duyệt ngày 13/12. Giữ sân thoáng. Bỏ bo viền, hàng đá và đầu đường tròn tại chuyển tiếp. Cho hai mép đường rẽ vào bậc theo đường cong, nối bước chân qua điểm đổi hướng, chuyển vật liệu theo chiều đi. Kiểm tra khi đi ngược. Chạy node clearance.cjs sau node test.cjs để đo khoảng cách tới móng cùng cao độ trên toàn bộ nhánh. Đây là kiểm tra hình học bổ sung. Phải xem chuyển động tại Bài 2, 9, cổng 3 và Bài 11.
 
 Đã duyệt hành vi neo bảng cố định trên mái, ra khỏi khung cùng nhà và quay lại đúng vị trí ngày 12/12/2026. Giữ tuyến ở review-route.json. Sân được cắt theo tầng và vẽ trước cảnh phụ, đường, cầu, nhà. Bỏ cờ. Bảng giấy nổi khung gỗ neo trên mái 15 nhà, tên bài rút gọn theo mục lục, tiến độ mẫu. Paperwood.html là bản tương tác độc lập, kéo ngang, chụm hai ngón, nút cộng trừ và chạm phần trăm để về mặc định. Bản duyệt dùng giới hạn 68–122%, mở ở 100%. Giữ nguyên phép chiếu và tỉ lệ vật thể, tâm đáy bảng cố định theo mái. Khi kéo, bảng khuất dần cùng nhà ở cả bốn mép. Không bám màn hình, đổi vị trí hoặc thu gọn theo nhân vật. Chỉ thay đổi kích thước theo zoom. Artwork chưa duyệt. Kiểm tra các nhà trong video dọc và Hanh-trinh.png.
 
@@ -46,11 +49,11 @@ Quãng đường phải gọn, tránh đi bộ lâu qua khoảng trống. Tuyế
 
 Nhà 15 là ga hành khách Đại Hưng. Cổng 5 là cửa lên máy bay tổng ôn bài 13–15. Qua cổng, người học bay tới bản đồ HSK 2. Chi tiết hoạt cảnh bay và đường quay lại chưa chốt.
 
-## Bước kế tiếp sau khi duyệt bảng
+## Phase 1 sau khi duyệt terrain
 
 Đối chiếu lại audit v8 với nguồn hiện tại ở zoom 122%, khung 390 × 844, DPR 3. Kiểm tra giới hạn canvas 2×, độ nét từng ảnh và bộ nhớ khi pan. Giữ nguyên hình học, vị trí bảng và tuyến. Lập danh sách lớp cho Phố Gặp Gỡ gồm ba nhà, cổng, đường ngang, bậc thang và guồng nước. Trình duyệt trước khi tạo artwork. Sau đó thử hoàn thiện một đoạn liên tục đến đầu Làng Sen, kiểm tra hai chiều ở 68%, 100%, 122% trước khi nhân rộng. Không tự động duyệt artwork hoặc phát hành.
 
-SHA-256 của bản duyệt HTML `ba501f6357ef19aae008d875649c2b87bca2bb4b01f3327eccad6aa9827bbb31`. Nguồn ZIP `4f5dc0ba1748915081914369cdf0640d217aac4d366d0ef7fbb183b656667ff6`.
+SHA-256 của bản duyệt HTML `f4b3815354ee0ea4ac5a1dd044d385a48e013c8b9bea5f190662205a3609202d`. Nguồn ZIP `7b855323482a787c07a76109b70c889bf0f5c235a780c8e2045f5bad4c2578dc`.
 
 ## Thứ tự sản xuất
 
