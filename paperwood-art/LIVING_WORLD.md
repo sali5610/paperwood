@@ -4,6 +4,8 @@ Cập nhật 12/12/2026. Mở tài liệu này trước mỗi lần làm tiếp 
 
 ## Điểm tiếp tục
 
+Bản đang duyệt giữ tuyến ở review-route.json. Sân được cắt theo tầng và vẽ trước cảnh phụ, đường, cầu, nhà. Thử cờ đỏ đánh số trên 15 mặt tiền và giảm tương phản dãy nhà phụ. Chưa duyệt cờ hoặc artwork. Kiểm tra các nhà trong video dọc và Hanh-trinh.png.
+
 Đã duyệt địa hình HSK 1, cả hai chiều và ba nhánh tắt, gồm cầu tre ngang Nhà 7. Bản khóa nằm ở paperwood-art/approved/hsk1-route.json và Luot-ve-source.zip, video Luot-ve.mp4. Artwork và rig chưa duyệt. Chưa triển khai web. Bản xem hiện tại Paperwood-Motion.mp4 và Paperwood-Motion-source.zip. Thử chuyển động môi trường trên 4 lớp RGBA, bờ gần, nước, cỏ, sen, đèn lồng và cánh hoa. Chỉ phần nan trong guồng đang xoay, cần tách riêng vành, nan, giá và lớp nền lộ ra cho rig hoàn chỉnh. Chưa duyệt chuyển động. Giữ nguyên hình học và đường đi đã khóa.
 
 Hành trình thị giác bắt buộc của HSK 1 theo chiều Nhà 1 đến Đại Hưng là Phố cổ → Làng quê → Thị trấn → Phố thương mại → Thành phố. Mở rộng quy mô và hiện đại hóa dần. Đổi cùng lúc đường chân trời, mật độ, hình dáng công trình, chất liệu mặt đường, bờ nước và phương tiện. Từng vùng có khoảng thở, đoạn chuyển tiếp và dấu hiệu riêng. Thử che tên vùng, nhìn khung dọc ở mỗi vùng vẫn phải nhận ra khác biệt. Giữ chất giấy cắt hình học vintage xuyên suốt.

@@ -28,6 +28,11 @@ Apply these decisions from the first sketch onward. For the current project fetc
 - Test the entire projected footprint. Leave a level landing between a bridge abutment and first stair, and between the last tread and a gate. Keep both gate feet on the courtyard. Check full ramp faces against water, planting and docks. Keep buildings on solid support at the surrounding street elevation unless a grade change is intended. Never carve a pit just to frame a building.
 - Inspect both approaches and the midpoint, including branches. Keep water behind banks, the actor between rails and the front rail clear of landings. Save changes to the current review source and plan. Report conflicts with earlier route rules explicitly. Do not relax other maps or silently mark a review as approved.
 
+## Courtyards and lesson readability
+
+- Render courtyard ground before props, paths, treads, rails and architecture. Clip each court to its own terrace. Size it from the footprint and threshold, never stretch the whole court to the navigation anchor. Keep only a narrow approach where needed. Keep the sill and attached signage with the facade.
+- Check recognition at phone size with neighboring shops in view. Preserve physical sizes, reserve negative space and local contrast around entrances, and try a consistent in-world lesson marker. Keep scenery opaque. Check the actual numbered markers against doors, signs, moving characters and gate silhouettes. The HSK 1 red pennant is a review proposal.
+
 ## Validate and hand off
 
 Use the current map JSON with node scripts/check-world.mjs MAP.json from this skill directory. See paperwood-art/approved/hsk1-route.json in sali5610/paperwood for the schema and regression example. Build fresh data for each map. Nodes use world x, unprojected y and z. Scene routes use local x, projected y = y minus z, z and incoming edge type. Use z values 0, 100, 200. Edges are bidirectional. Provide terraces with sorted rear and crest polylines, foundation records with center x, contact y, width w and z, and levelRuns for approaches intended to be flat. The current checker samples the foundation at unit spacing with four projected units of clearance.
