@@ -114,14 +114,40 @@ try{
   const worlds=await page.locator('#pw-demo-view > details').evaluateAll(ps=>ps.filter(p=>p.querySelector(':scope > summary')?.textContent.startsWith('Living World')).map(p=>p.id));
   if(JSON.stringify(worlds)!=='["pw-living-world"]')throw Error('Living World duplicate/stale panels: '+worlds);
   if(report.scriptUrls.filter(p=>p.endsWith('/living-world.js')).length!==1||report.scriptUrls.some(p=>/(?:landscape-integration-v\d+|living-world-v\d+)\.js$/.test(p)))throw Error('Living World stale entry scripts');
+  await page.emulateMedia({reducedMotion:'reduce'});
   const world=page.locator('#pw-living-world');
   await world.locator(':scope > summary').click();
   await page.waitForFunction(()=>['1','error'].includes(document.querySelector('#pw-living-world-mount')?.dataset.ready),{},{timeout:120000});
   if(await page.locator('#pw-living-world-mount').getAttribute('data-ready')!=='1')throw Error('Current Living World failed to mount');
   const worldState=await page.locator('#pw-living-world-mount').evaluate(h=>({version:window.PWLivingWorldCurrent.VERSION,current:h.pwLandscape.state.current,width:h.shadowRoot.querySelector('canvas').width}));
   if(!worldState.version||!worldState.width)throw Error('Living World invalid current canvas');
+  const worldHost=page.locator('#pw-living-world-mount');
+  const state=()=>worldHost.evaluate(h=>h.pwLandscape.state);
+  const manifest=await worldHost.evaluate(h=>h.pwLandscape.manifest);
+  if(manifest.objects.filter(o=>o.id.endsWith('-side-return')).length!==4)throw Error('Missing registered right returns');
+  if(manifest.nodes.length!==30||manifest.edges.length!==34)throw Error('Living World traversal regression');
+  await world.locator('.view canvas').screenshot({path:'spatial-audit-output/living-world-'+viewport.width+'.png'});
+  const arrivals=[];
+  for(const dest of ['upper-center','low-center','market-west','bank']){
+    await world.locator('[data-go="'+dest+'"]').click();
+    await page.waitForFunction(id=>{const s=document.querySelector('#pw-living-world-mount').pwLandscape.state;return s.current===id&&!s.moving},dest,{timeout:20000});
+    arrivals.push(dest);
+  }
+  const before=await state();
+  await world.locator('[data-focus="study"]').click();
+  await page.waitForFunction(()=>document.querySelector('#pw-living-world-mount').shadowRoot.querySelector('dialog').open,{},{timeout:20000});
+  await world.getByRole('button',{name:'山',exact:true}).click();
+  await world.locator('[data-close]').click();
+  const afterStudy=await state();
+  const same=(a,b)=>JSON.stringify([a.current,a.actor,a.camera,a.mode])===JSON.stringify([b.current,b.actor,b.camera,b.mode]);
+  if(!same(before,afterStudy)||afterStudy.progress.study!==1)throw Error('Study restore regression');
+  await world.locator('[data-focus="kitchen"]').click();
+  await page.waitForFunction(()=>window.PWFocusCooking?.active,{},{timeout:20000});
+  await page.locator('#pw-cook-view .pw-focus-back button').click();
+  if(!same(before,await state()))throw Error('Cooking focus restore regression');
   await world.locator(':scope > summary').click();
-  report.livingWorld=worldState;
+  await page.emulateMedia({reducedMotion:'no-preference'});
+  report.livingWorld={...worldState,arrivals,studyRestore:true,cookingRestore:true,sideReturns:4};
   // SP07 scene integration: exercise the existing approved scene renderer in the actual Asset Lab.
   const sp=page.locator('#pw-sp05');
   await sp.locator(':scope > summary').click();
