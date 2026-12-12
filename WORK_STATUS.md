@@ -1,3 +1,6 @@
+## Living World — Group 1 composition review (2026-12-12)
+Resume from paperwood-art/LIVING_WORLD.md. Five-group routes and themes approved. Group 1 artwork pending. Live demo remains V13.
+
 ## Living World V13 — scene and travel
 Connected Sen landscape derivative, 3 lesson house placements and one gateway per village. Visual navigation only. Walking sprite remains static with reversible facing and stride timing. Check transition at west bank and edge resolution at zoom. No lesson gameplay added.
 

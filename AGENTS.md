@@ -1,5 +1,7 @@
 # Paperwood — mandatory project instructions
 
+For every Living World task, read [the current plan](paperwood-art/LIVING_WORLD.md) first and update the resume point at the end of each phase.
+
 ## Mandatory perspective gate for every asset
 Apply [PW-CAM-01](paperwood-art/SPATIAL.md#mandatory-perspective-lock-pw-cam-01-owner-decision-2026-12-12) before generation and at scene QA. Regenerate mismatched views. Never patch incompatible art into a composition. This overrides earlier provisional V7 assembly guidance.
 
