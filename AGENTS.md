@@ -5,6 +5,9 @@ For every Living World task, including new HSK 2 maps, apply [paperwood-world](.
 ## Canonical scene assembly standard (owner decision 2026-12-13)
 Apply [PW-ASSEMBLY-01](paperwood-art/MASTER_REFERENCES.md#pw-assembly-01--canonical-scene-assembly-reference-owner-decision-2026-12-13) to every asset family. New reference supersedes conflicting older scene visual guidance. Re-audit existing batches sequentially starting with roof family; preserve exact previously approved master bytes. One Next is one major batch, one consolidated review. Do not publish density regressions or incompatible modules.
 
+## Architecture source-first method
+Apply PW-SOURCE-FIRST in paperwood-art/ART_DIRECTION.md to architectural batches. The owner rejects repeated isolated roof generation and procedural raster collage as visual substitutes. Lock the complete building family grammar first, plan layers/states, author compatible components, then test actual assembly. No changed consumer app scope or new owner checkpoint. Respect private-source and cost authorization gates.
+
 ## Mandatory fast visual gates
 Use the current production engine and PW-VIS-01 in paperwood-art/ART_DIRECTION.md for every artwork batch. Missing/incorrect contact shadows, excessive or insufficient geometric detail, faux 3D, incompatible assembly or wrong output/native density independently block candidate promotion. Apply gates immediately to actual output before unnecessary rig/export work; consolidate review from real raster assembly. A Next is not permission to skip a gate, split the task or move to an unrelated batch.
 
