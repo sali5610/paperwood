@@ -19,7 +19,7 @@ nav button,aside button{font:23px Georgia,serif;display:grid;place-items:center;
 #reset{font:600 14px system-ui}
 @media(max-width:350px){nav button,aside button{min-width:37px}}
 @media(min-width:850px){nav{left:calc(50% - 151px)}aside{right:calc(50% - 151px)}}
-main{overflow:clip}.mark{transform-origin:50% 100%}</style><canvas></canvas><main></main><div id=loading>Đang mở Hẻm Hanzi…</div><nav><button id=prev aria-label="Bài trước">‹</button><button id=run aria-label="Đi dạo"></button><button id=next aria-label="Bài sau">›</button></nav><aside><button id=minus aria-label="Thu nhỏ">−</button><button id=reset aria-label="Về góc mặc định"></button><button id=plus aria-label="Phóng to">+</button></aside>
+main{overflow:clip}.mark{transform-origin:50% 100%}canvas{filter:saturate(.66) contrast(.96) brightness(.985)}</style><canvas></canvas><main></main><div id=loading>Đang mở Hẻm Hanzi…</div><nav><button id=prev aria-label="Bài trước">‹</button><button id=run aria-label="Đi dạo"></button><button id=next aria-label="Bài sau">›</button></nav><aside><button id=minus aria-label="Thu nhỏ">−</button><button id=reset aria-label="Về góc mặc định"></button><button id=plus aria-label="Phóng to">+</button></aside>
 <script>
 const createCanvas=(w,h)=>Object.assign(document.createElement('canvas'),{width:w,height:h})
 let ctx,assets={},W=720,H=1280;
@@ -603,6 +603,842 @@ const materials=new Map()
 function dice(seed){return ()=>((seed=Math.imul(1664525,seed)+1013904223>>>0)/4294967296)}
 // Native atlas sampling, cut by the approved world silhouettes.
 // Crossfade only the overlapping outer paper edges. No mirrored world chunks.
+const cutouts={
+ "scarp0": {
+  "file": "cut-891a7",
+  "rect": [
+   22,
+   68,
+   846,
+   216
+  ],
+  "size": [
+   1774,
+   887
+  ],
+  "layer": "terraces-and-channels",
+  "pivot": [
+   0.5,
+   0.05
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "scarp1": {
+  "file": "cut-891a7",
+  "rect": [
+   892,
+   71,
+   860,
+   213
+  ],
+  "size": [
+   1774,
+   887
+  ],
+  "layer": "terraces-and-channels",
+  "pivot": [
+   0.5,
+   0.05
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "scarp2": {
+  "file": "cut-891a7",
+  "rect": [
+   22,
+   349,
+   834,
+   214
+  ],
+  "size": [
+   1774,
+   887
+  ],
+  "layer": "terraces-and-channels",
+  "pivot": [
+   0.5,
+   0.05
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "scarp3": {
+  "file": "cut-891a7",
+  "rect": [
+   901,
+   348,
+   852,
+   214
+  ],
+  "size": [
+   1774,
+   887
+  ],
+  "layer": "terraces-and-channels",
+  "pivot": [
+   0.5,
+   0.05
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "scarp4": {
+  "file": "cut-891a7",
+  "rect": [
+   20,
+   623,
+   837,
+   217
+  ],
+  "size": [
+   1774,
+   887
+  ],
+  "layer": "terraces-and-channels",
+  "pivot": [
+   0.5,
+   0.05
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "scarp5": {
+  "file": "cut-891a7",
+  "rect": [
+   902,
+   625,
+   849,
+   214
+  ],
+  "size": [
+   1774,
+   887
+  ],
+  "layer": "terraces-and-channels",
+  "pivot": [
+   0.5,
+   0.05
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "sod0": {
+  "file": "cut-3103",
+  "rect": [
+   29,
+   85,
+   719,
+   239
+  ],
+  "size": [
+   1536,
+   1024
+  ],
+  "layer": "terraces-and-channels",
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "sod1": {
+  "file": "cut-3103",
+  "rect": [
+   783,
+   86,
+   725,
+   242
+  ],
+  "size": [
+   1536,
+   1024
+  ],
+  "layer": "terraces-and-channels",
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "sod2": {
+  "file": "cut-3103",
+  "rect": [
+   23,
+   401,
+   728,
+   241
+  ],
+  "size": [
+   1536,
+   1024
+  ],
+  "layer": "terraces-and-channels",
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "sod3": {
+  "file": "cut-3103",
+  "rect": [
+   784,
+   400,
+   735,
+   243
+  ],
+  "size": [
+   1536,
+   1024
+  ],
+  "layer": "terraces-and-channels",
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "sod4": {
+  "file": "cut-3103",
+  "rect": [
+   30,
+   714,
+   717,
+   246
+  ],
+  "size": [
+   1536,
+   1024
+  ],
+  "layer": "terraces-and-channels",
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "sod5": {
+  "file": "cut-3103",
+  "rect": [
+   783,
+   720,
+   733,
+   242
+  ],
+  "size": [
+   1536,
+   1024
+  ],
+  "layer": "terraces-and-channels",
+  "pivot": [
+   0.5,
+   0.5
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "margin0": {
+  "file": "cut-a6a1",
+  "rect": [
+   22,
+   126,
+   582,
+   113
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "ground-and-courts",
+  "pivot": [
+   0.5,
+   0.92
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "margin1": {
+  "file": "cut-a6a1",
+  "rect": [
+   646,
+   122,
+   579,
+   117
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "ground-and-courts",
+  "pivot": [
+   0.5,
+   0.92
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "margin2": {
+  "file": "cut-a6a1",
+  "rect": [
+   20,
+   403,
+   584,
+   119
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "ground-and-courts",
+  "pivot": [
+   0.5,
+   0.92
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "margin3": {
+  "file": "cut-a6a1",
+  "rect": [
+   647,
+   405,
+   576,
+   117
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "ground-and-courts",
+  "pivot": [
+   0.5,
+   0.92
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "margin4": {
+  "file": "cut-a6a1",
+  "rect": [
+   20,
+   677,
+   582,
+   208
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "ground-and-courts",
+  "pivot": [
+   0.5,
+   0.92
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "margin5": {
+  "file": "cut-a6a1",
+  "rect": [
+   649,
+   689,
+   586,
+   186
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "ground-and-courts",
+  "pivot": [
+   0.5,
+   0.92
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "margin6": {
+  "file": "cut-a6a1",
+  "rect": [
+   21,
+   1009,
+   583,
+   164
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "ground-and-courts",
+  "pivot": [
+   0.5,
+   0.92
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "margin7": {
+  "file": "cut-a6a1",
+  "rect": [
+   655,
+   1015,
+   580,
+   160
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "ground-and-courts",
+  "pivot": [
+   0.5,
+   0.92
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "behind path"
+ },
+ "range0": {
+  "file": "cut-b997e",
+  "rect": [
+   31,
+   147,
+   1024,
+   205
+  ],
+  "size": [
+   1086,
+   1448
+  ],
+  "layer": "distant-ridge",
+  "pivot": [
+   0.5,
+   1
+  ],
+  "state": "rest",
+  "transition": "parallax",
+  "occlusion": "behind path"
+ },
+ "range1": {
+  "file": "cut-b997e",
+  "rect": [
+   31,
+   460,
+   1024,
+   216
+  ],
+  "size": [
+   1086,
+   1448
+  ],
+  "layer": "distant-ridge",
+  "pivot": [
+   0.5,
+   1
+  ],
+  "state": "rest",
+  "transition": "parallax",
+  "occlusion": "behind path"
+ },
+ "range2": {
+  "file": "cut-b997e",
+  "rect": [
+   31,
+   824,
+   1024,
+   177
+  ],
+  "size": [
+   1086,
+   1448
+  ],
+  "layer": "distant-ridge",
+  "pivot": [
+   0.5,
+   1
+  ],
+  "state": "rest",
+  "transition": "parallax",
+  "occlusion": "behind path"
+ },
+ "range3": {
+  "file": "cut-b997e",
+  "rect": [
+   31,
+   1190,
+   1024,
+   152
+  ],
+  "size": [
+   1086,
+   1448
+  ],
+  "layer": "distant-ridge",
+  "pivot": [
+   0.5,
+   1
+  ],
+  "state": "rest",
+  "transition": "parallax",
+  "occlusion": "behind path"
+ },
+ "step0": {
+  "file": "cut-ffd14",
+  "rect": [
+   36,
+   164,
+   359,
+   135
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "paths-and-bridges",
+  "pivot": [
+   0.5,
+   0.31
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "below actor"
+ },
+ "step1": {
+  "file": "cut-ffd14",
+  "rect": [
+   450,
+   167,
+   352,
+   133
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "paths-and-bridges",
+  "pivot": [
+   0.5,
+   0.31
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "below actor"
+ },
+ "step2": {
+  "file": "cut-ffd14",
+  "rect": [
+   852,
+   163,
+   360,
+   136
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "paths-and-bridges",
+  "pivot": [
+   0.5,
+   0.31
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "below actor"
+ },
+ "step3": {
+  "file": "cut-ffd14",
+  "rect": [
+   30,
+   462,
+   366,
+   138
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "paths-and-bridges",
+  "pivot": [
+   0.5,
+   0.31
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "below actor"
+ },
+ "step4": {
+  "file": "cut-ffd14",
+  "rect": [
+   437,
+   463,
+   369,
+   138
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "paths-and-bridges",
+  "pivot": [
+   0.5,
+   0.31
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "below actor"
+ },
+ "step5": {
+  "file": "cut-ffd14",
+  "rect": [
+   853,
+   456,
+   375,
+   144
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "paths-and-bridges",
+  "pivot": [
+   0.5,
+   0.31
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "below actor"
+ },
+ "step6": {
+  "file": "cut-ffd14",
+  "rect": [
+   16,
+   772,
+   390,
+   127
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "paths-and-bridges",
+  "pivot": [
+   0.5,
+   0.31
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "below actor"
+ },
+ "step7": {
+  "file": "cut-ffd14",
+  "rect": [
+   429,
+   772,
+   389,
+   127
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "paths-and-bridges",
+  "pivot": [
+   0.5,
+   0.31
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "below actor"
+ },
+ "step8": {
+  "file": "cut-ffd14",
+  "rect": [
+   841,
+   770,
+   393,
+   129
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "paths-and-bridges",
+  "pivot": [
+   0.5,
+   0.31
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "below actor"
+ },
+ "step9": {
+  "file": "cut-ffd14",
+  "rect": [
+   20,
+   1061,
+   382,
+   106
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "paths-and-bridges",
+  "pivot": [
+   0.5,
+   0.31
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "below actor"
+ },
+ "step10": {
+  "file": "cut-ffd14",
+  "rect": [
+   434,
+   1061,
+   383,
+   106
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "paths-and-bridges",
+  "pivot": [
+   0.5,
+   0.31
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "below actor"
+ },
+ "step11": {
+  "file": "cut-ffd14",
+  "rect": [
+   844,
+   1060,
+   390,
+   108
+  ],
+  "size": [
+   1254,
+   1254
+  ],
+  "layer": "paths-and-bridges",
+  "pivot": [
+   0.5,
+   0.31
+  ],
+  "state": "rest",
+  "transition": "world",
+  "occlusion": "below actor"
+ }
+}
+const paperCache=new Map()
+function scrap(id){
+ if(paperCache.has(id))return paperCache.get(id)
+ const {file,rect:[x,y,w,h],size:[W,H]}=cutouts[id],im=assets[file],c=createCanvas(w,h),g=c.getContext('2d')
+ g.drawImage(im,x*im.width/W,y*im.height/H,w*im.width/W,h*im.height/H,0,0,w,h)
+ if(id.startsWith('range')){
+ g.globalCompositeOperation='destination-in'
+ const blend=g.createLinearGradient(0,0,w,0)
+ for(const [t,a] of [[0,0],[.11,1],[.89,1],[1,0]])blend.addColorStop(t,'rgba(0,0,0,'+a+')')
+ g.fillStyle=blend;g.fillRect(0,0,w,h)
+ }
+ paperCache.set(id,c);return c
+}
+function lay(id,x,y,w,h,angle=0){
+ const im=scrap(id),[a,b]=cutouts[id].pivot
+ if(!h)h=im.height*w/im.width
+ ctx.save();ctx.translate(x,y);if(angle)ctx.rotate(angle)
+ ctx.drawImage(im,-a*w,-b*h,w,h);ctx.restore()
+}
+function edgeHeight(pts,x){
+ for(let i=1;i<pts.length;i++)if(x<=pts[i][0]){
+ let [a,b]=pts[i-1],[c,d]=pts[i];return lerp(b,d,clamp((x-a)/(c-a)))
+ }
+ return pts.at(-1)[1]
+}
+function ridge(j,cx){
+ const step=[342,307,279,253][j],speed=[.68,.51,.35,.21][j]
+ const base=[325,358,393,419][j]
+ for(let i=-6;i<20;i++){
+ const x=i*step+cx*speed+j*107
+ if(Math.abs(x-cx)>((typeof zoom==='undefined'?540:W/(2*zoom))+step))continue
+ const h=step*(.34+.051*Math.sin(3.5*i+j))
+ lay('range'+j,x,base+Math.cos(i*2.15+j)*9,step*1.43,h)
+ }
+}
+function terrainPieces(id,z,crest,rear,face){
+ const start=crest[0][0],end=crest.at(-1)[0],rand=dice(9921+z+start)
+ let x=start
+ for(let i=0;x<end-2;i++){
+ const span=Math.min(end-x,119+rand()*89),mid=x+span/2
+ const u=edgeHeight(crest,x),v=edgeHeight(crest,x+span),y=edgeHeight(crest,mid)
+ const grade=Math.atan2(v-u,span)
+ const shape=Math.floor(rand()*6),variant=Math.floor(rand()*2)+(mid<649||mid>2180&&mid<2820?0:mid<1650?2:4)
+ const w=span+38,sz=rand(),which=Math.floor(rand()*4)
+ if(inView(mid,w)){
+ if(face){
+ lay('scarp'+shape,mid,(u+v)/2-2,w,Math.min(83,w*.34+7),grade)
+ if(mid>2790&&sz>.60)lay('margin'+(which%2),mid-15,y+3,62)
+ 
+ if(sz>.32&&span>65)lay('margin'+which,mid+span*(sz-.65),y+3,52+sz*54,0,grade)
+ }else{
+ const top=edgeHeight(rear,mid)
+ ctx.save();ctx.globalAlpha=.61;lay('sod'+variant,mid,y-35,w*1.14,76+sz*17,grade*.67)
+ lay('sod'+((variant+2)%6),mid-22,top+25,w*1.23,71+sz*30,-grade*.45);ctx.restore()
+ }
+ }
+ x+=span
+ }
+}
+function bank(fore){
+ const positions=fore?[[24,6,171],[336,4,129],[710,5,182],[1180,4,155],[1420,5,121],[1870,6,166],[2290,7,144]]:[[48,7,128],[316,5,106],[604,4,155],[874,5,102],[1207,6,120],[1479,4,152],[1842,5,123],[2025,6,97],[2588,7,111],[3315,5,99],[3510,4,151]]
+ for(const [x,k,w] of positions)lay('margin'+k,x,fore?1053:864+(k%2)*3,w)
+}
+function footway(){
+ for(const {pts:p,type,from} of paths){
+ if(type!=='level'||!inView(p[0][0],360))continue
+ const rand=dice(p[0][0]*119)
+ for(let i=1;i<p.length-1;i++){
+ const [x,y]=p[i],a=rand(),b=rand(),c=rand()
+ if(x<2890&&a>.48&&Math.abs(p[i+1][1]-y)<10){
+ const w=12+b*13
+ lay('step'+((x>1400&&x<2180?3:0)+Math.floor(c*3)),x,y+(b-.45)*25,w,w*.29)
+ }
+ }
+ }
+ for(const [x,y,w,k] of [[48,820,55,3],[200,808,65,1],[489,595,56,0],[734,566,87,2],[893,776,65,0],[1161,461,63,1],[1482,597,56,0],[1837,535,69,2],[1968,620,90,1],[2257,792,74,3],[2547,786,75,0],[2757,606,41,3],[2933,615,70,1],[3145,715,80,2],[3455,455,61,0]])lay('margin'+k,x,y,w)
+}
+
 const terrainArt={"schema":["atlas","quadrant TL TR BL BR","worldWidth","worldHeight","paperOpacity"],"materials":{
 "moss":["land",0,147,100,0.67],"cliff":["land",1,148,144,0.92],"water":["land",2,149,120,1],"hill":["land",3,150,115,0.48],"highland":["land",3,150,122,0.19],"midland":["land",3,147,111,0.32],"lowland":["land",3,149,117,0.52],
 "stone":["paving",0,162,102,1],"soil":["paving",1,158,99,0.78],"brick":["paving",2,159,115,0.88],"city":["paving",3,160,106,1],
@@ -678,31 +1514,15 @@ function leaves(x,y,k){
   poly('#f6d0676e',[x,y],[a,b],[a+3*k,b+7*k])
  }
 }
-function verge(crest,z){
- for(let i=1;i<crest.length;i++){
- let [x,y]=crest[i-1],[u,v]=crest[i],r=dice(x*77+z),n=Math.ceil((u-x)/28)
- for(let j=0;j<n;j++){
- let a=j/n,b=(j+1)/n,X=x+(u-x)*a,Y=y+(v-y)*a,U=x+(u-x)*b,V=y+(v-y)*b,h=2+r()*5
- 
- poly('#5a402f7d',[X,Y],[U,V],[U,V+5],[X+4,Y+9])
- poly(x>2864?'#738869':'#777637',[X,Y-6],[U,V-4],[U,V+h*.3],[X+4,Y+h],[X-1,Y])
- poly(x>2864?'#a3b08cc0':r()>.5?'#c3b95caa':'#bca452a1',[X,Y-8],[U,V-7],[U,V],[X+4,Y+h*.36],[X-2,Y-3])
- if(r()>.56)leaves(X+7,Y-5,.56+r()*.64)
- }
- }
-}
 function tread(x,y,u,v,j){
- const d=Math.min(8,(v-y)*.42),a=x-30,b=x+30
- poly('#78533b',[a,y-5],[b,y-6],[u+31,v-4],[u-30,v-4])
- poly(stock('riser'),[a,y],[b,y],[u+29,v-5],[u-29,v-5])
- poly('#7049327a',[a,y+1],[b,y],[u+30,v-4],[b-14,y+3],[a+1,y+4])
- poly(stock('tread'),[a+2,y-7],[b-3,y-7],[b,y-4],[b-1,y+2],[a+1,y+3],[a-1,y-2])
- poly('#f5d59d',[a,y],[b,y-1],[b-1,y+2],[a+1,y+3])
- poly('#b7906a',[a+2,y-7],[a+19,y-7],[a+7,y],[a,y])
- const joint=x+((j*23)%34)-17
- line([joint,y-6],[joint+1,y+2],'#815840',.8)
+ const wood=x>1050&&x<1210||x>2320&&x<2500
+ const w=63+1.5*Math.sin(j*7),h=v-y+7
+ const z=Math.sign(u-x)
+ poly(wood?'#594331':'#806449',[x-30,y-2],[x+30,y-2],[u+31,v+1],[u-31,v+1])
+ poly(wood?'#44352c':'#715443',[x-z*31,y],[x-z*30,y+h*.67],[u-z*30,v+1],[u-z*27,v-4])
+ 
+ lay('step'+((wood?9:6)+(j*7+Math.floor(x/67))%3),x,y,w,h)
 }
-
 function terrace(id,z,crest,depth,green='#aab365'){
  let rear=crest.map(([x,y],i)=>[x,y-depth+(i%3)*6+(i===0||i===crest.length-1?40:0)])
  if(id==='valley')rear=rear.map(([x,y])=>[x,x>=3001&&x<=3202?757:y])
@@ -732,13 +1552,14 @@ function terrace(id,z,crest,depth,green='#aab365'){
  }
  ctx.save();ctx.beginPath();for(let p of [...rear,...crest.slice().reverse()])ctx.lineTo(...p);ctx.closePath();ctx.clip()
  for(let [x,u] of [[-400,649],[649,2190],[2190,2864],[2864,4090]])if(inView((x+u)/2,(u-x)/2+4))fill(x,260,u-x,650,grass(x))
+ terrainPieces(id,z,crest,rear,false)
  ctx.restore()
- verge(crest,z)
+ terrainPieces(id,z,crest,rear,true)
 }
 function terrain(){
- fill(-400,346,4500,530,'#899c61')
+ fill(-400,371,4500,530,'#899c61')
  for(let j=0;j<3;j++){
- let pts=[];for(let i=-8;i<85;i++)pts.push([i*52,325+92*j+30*Math.cos(i*.85+j)+19*Math.sin(i*2)])
+ let pts=[];for(let i=-8;i<85;i++)pts.push([i*52,371+77*j+20*Math.cos(i*.85+j)+19*Math.sin(i*2)])
  poly([stock('hill',['#7c8c54','#84924e','#859559']),stock('hill',['#a1974b','#a69f4e','#998e47']),stock('hill',['#aaa353','#b4a256','#b9a45a'])][j],...pts,[4250,897],[-415,897])
  }
  paint('viaduct',2866,204,1080,193)
@@ -779,6 +1600,7 @@ function terrain(){
   }else riverRand()
   x+=w
  }
+ bank(false)
  for(let [x,y,w] of [[1013,679,46],[1661,408,48],[434,606,37]]){
  let f=x+8
  poly('#437d70',[x-w*.96,y-2],[x-w*.6,y-12],[x+w*.7,y-14],[x+w*.99,y-4],[x+w*.44,y+5],[x-w*.46,y+5])
@@ -848,6 +1670,11 @@ function terrain(){
  right.push([x+shoulder+4*Math.sin(y*.056),y])
  }
  poly(grass(p[0][0]),...left,...right.reverse())
+ if(type==='stairs'){
+ const q=p[0][1]<p.at(-1)[1]?p:p.slice().reverse()
+ const edge=q.slice(1,-1)
+ poly('#44311d52',...edge.map(([a,b])=>[a-33,b-4]),...edge.slice().reverse().map(([a,b])=>[a+34,b+4]))
+ }
  }
  courts()
  for(let [id,x,y,w] of [['white-flowers',1822,531,39],['grass-cluster',1843,537,43],['golden-reeds',1231,532,47],['grass-cluster',2616,519,38],['rock-cluster',1180,790,70],['golden-reeds',1405,785,49],['golden-reeds',3273,788,46],['grass-cluster',727,781,55],['grass-cluster',1493,780,61],['grass-cluster',2023,774,70],['rock-cluster',2576,710,109],['white-flowers',257,610,43],['grass-cluster',3390,450,34]])obj3(id,x,y,w*(id.includes("rock")?.83:.61))
@@ -855,17 +1682,13 @@ function terrain(){
  for(let {pts:p,type} of paths)if(type!=='bridge'&&inView(p[0][0],340)){
  let x=p[0][0],c=x<649?'#c7b69b':x<1411?'#e9c68f':x<2190?'#d6bf9c':x<2864?'#cd9c77':'#b4b3a6'
  trail(p,51,road(x),type)
- if(x>=649&&x<1411&&type==='level')for(let j=1;j<p.length-1;j+=3){
- let [X,Y]=p[j],k=j%3;Y+=6*Math.sin(X);X+=4*Math.cos(X)
- poly('#b08c60',[X-11,Y],[X-7,Y-4],[X+10,Y-3],[X+13,Y+2],[X+4,Y+6],[X-9,Y+5])
- poly(stock('tread'),[X-11,Y],[X-7,Y-5],[X+10,Y-4],[X+12,Y+1],[X+4,Y+4],[X-9,Y+3])
- }
+
  }
  for(let {pts:p,type} of paths){
  if(type!=='level'||p[0][0]>2600||!inView(p[0][0],300))continue
  const r=dice(p[0][0]+705)
  for(let j=1;j<p.length-1;j++){
-  if(r()<.45)continue
+  if(r()<.76)continue
   let [X,Y]=p[j],k=r()>.5?-1:1
   Y+=k*27
   if(X<610||X>2180){
@@ -876,6 +1699,7 @@ function terrain(){
   }else leaves(X,Y,.44)
  }
  }
+ footway()
  strip([[-470,806],[0,802]],51,road(0))
  strip([[3580,419],[3700,419],[3840,442],[4060,447]],51,road(3580))
  for(let {pts:p,type} of paths){
@@ -984,9 +1808,7 @@ function frame(t){
  poly('#f8efd8', [u,y],[u+21,y-8],[u+42,y-8],[u+70,y-26],[u+89,y-22],[u+103,y-10],[u+144,y-9],[u+187,y],[u+86,y+6])
  }
  ctx.save();ctx.translate(W/2-cx*zoom,H/2-cy*zoom);ctx.scale(zoom,zoom)
- for(let j=0;j<3;j++){
- let pts=[];for(let i=-9;i<88;i++)pts.push([i*107+cx*(.6-.2*j),226+47*j+Math.sin(i*3.1+j*2)*38+Math.cos(i)*35])
- poly([stock('highland',['#8caea3','#91aea4','#93b3a9']),stock('midland',['#6a9081','#749480','#6c9180']),stock('lowland',['#839351','#909f60','#849958'])][j],...pts,[9500,560],[-1200,560])}
+ for(let j=0;j<4;j++)ridge(j,cx)
  ctx.save();ctx.translate(cx*.25,0)
  ctx.globalAlpha=.91;paint('horizon',-240,68,3100,390);ctx.globalAlpha=1
  if(cx>2460)paint('plane',2530-(t-40)*47,195-(t-40)*12,85,34)
@@ -1026,6 +1848,7 @@ function frame(t){
  }
  poly('#6f7653',...shore.map(([u,v])=>[u,v-4]),[5200,1250],[-600,1250])
  poly(grass(0),...shore,[5200,1250],[-600,1250])
+ bank(true)
  for(let j=-1;j<19;j++){
  let u=j*241+Math.sin(j*27)*53,v=u>2480?1040:1042+Math.sin(j*4.1)*32
  if(Math.abs(u-1.14*cx)>W/zoom*.65+200)continue
@@ -1288,7 +2111,7 @@ $('#plus').onclick=()=>setZoom(ratio+.11);$('#minus').onclick=()=>setZoom(ratio-
 $('#prev').onclick=()=>go(current()-1);$('#next').onclick=()=>go(current()+1);$('#run').onclick=()=>{if(playhead>=T)playhead=0;playing=!playing}
 addEventListener('resize',resize)
 async function boot(){
- await Promise.all(Object.entries((Object.assign({},...await Promise.all([0,1,2,3,4,5].map(async i=>(await fetch('world/art-'+i+'.json')).json())),{"terrain-paving": "world/terrain-paving.webp", "terrain-land": "world/terrain-land.webp", "terrain-craft": "world/terrain-craft.webp"}))).map(async([key,url])=>{let im=new Image;im.src=url;await im.decode();assets[key]=im}))
+ await Promise.all(Object.entries((Object.assign({},...await Promise.all([0,1,2,3,4,5].map(async i=>(await fetch('world/art-'+i+'.json')).json())),{"cut-3103": "world/cut-3103.webp", "cut-891a7": "world/cut-891a7.webp", "cut-a6a1": "world/cut-a6a1.webp", "cut-ffd14": "world/cut-ffd14.webp", "cut-b997e": "world/cut-b997e.webp", "terrain-paving": "world/terrain-paving.webp", "terrain-land": "world/terrain-land.webp", "terrain-craft": "world/terrain-craft.webp"}))).map(async([key,url])=>{let im=new Image;im.src=url;await im.decode();assets[key]=im}))
  resize();$('#loading').remove();ready=true;render(0)
  function loop(t){if(t-last>=32&&!document.hidden)render(t);requestAnimationFrame(loop)}
  if(!location.hash.includes('test'))requestAnimationFrame(loop)

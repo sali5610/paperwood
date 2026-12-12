@@ -1,3 +1,6 @@
+## Living World · layered terrain review
+Five private sheets with 36 registered cutouts rendered from reduced WebP previews. Muted canvas grade. Route, foundations and three branches unchanged. Art direction still in review.
+
 ## Living World · HSK 1 terrain preview
 Owner requested an editable checkpoint. Asset Lab opens one lazy-loaded map via Living World. Five regions, 15 stops, 12 WebP material samples. Geometry approved, texture treatment pending redesign. Edit docs/assets/world/scene.txt. Native sheets remain private.
 
