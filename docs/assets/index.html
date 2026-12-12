@@ -22,7 +22,37 @@ main{max-width:1680px;padding:24px}.workspace{display:grid;grid-template-columns
 #pw-demo-view>.pw-demo-heading{margin:0 0 12px}#pw-demo-view>.pw-demo-heading p{margin:6px 0;color:#746e60}
 #pw-demo-view>details{margin:10px 0!important;max-width:none!important}
 @media(max-width:1000px){.pw-view-nav{padding:10px 16px 0}#pw-demo-view{padding:16px}.pw-view-nav button{flex:1}}
-</style><nav class="pw-view-nav" aria-label="Khu vực Asset Lab"><button type="button" id="pw-library-tab" aria-controls="pw-library-view" aria-pressed="true">Kho asset</button><button type="button" id="pw-cook-tab" aria-controls="pw-cook-view" aria-pressed="false">Nấu ăn</button><button type="button" id="pw-demo-tab" aria-controls="pw-demo-view" aria-pressed="false">Demo &amp; layout</button></nav>
+</style><nav class="pw-view-nav" aria-label="Khu vực Asset Lab"><button type="button" id="pw-library-tab" aria-controls="pw-library-view" aria-pressed="true">Kho asset</button><button type="button" id="pw-cook-tab" aria-controls="pw-cook-view" aria-pressed="false">Nấu ăn</button><button type="button" id="pw-demo-tab" aria-controls="pw-demo-view" aria-pressed="false">Demo &amp; layout</button><button type="button" id="pw-map-open" aria-haspopup="dialog">Living World</button></nav>
+<style>
+#pw-map-open{background:#853e2c;color:#fff6de;border-color:#853e2c}
+@media(max-width:600px){.pw-view-nav{display:grid;grid-template-columns:1fr 1fr}}
+#pw-map{position:fixed;inset:0;background:#e6dcc6;width:100%;height:100dvh;max-width:none;max-height:none;padding:0;margin:0;border:0;overflow:hidden}
+#pw-map iframe{display:block;width:100%;height:100%;border:0}
+#pw-map-close{position:absolute;top:calc(10px + env(safe-area-inset-top));right:12px;z-index:2;background:#27352edf;color:#fff;border:none;border-radius:50%;width:44px;height:44px;font:26px system-ui;padding:0}
+html:has(#pw-map[open]){overflow:hidden}
+</style>
+<dialog id="pw-map" aria-label="Living World · Hẻm Hanzi"><button id="pw-map-close" aria-label="Đóng bản đồ" type="button">×</button><p role="status">Đang mở Hẻm Hanzi…</p></dialog>
+<script>
+(()=>{
+ const dialog=document.getElementById('pw-map'), status=dialog.querySelector('p');
+ let generation=0;
+ document.getElementById('pw-map-open').onclick=async()=>{
+  const id=++generation;
+  dialog.showModal();status.hidden=false;status.textContent='Đang mở Hẻm Hanzi…';
+  try{
+   const result=await fetch('world/scene.txt',{cache:'no-cache'});
+   if(!result.ok)throw Error(result.status);
+   const html=await result.text();
+   if(id!==generation||!dialog.open)return;
+   const frame=document.createElement('iframe');frame.title='Hẻm Hanzi · 5 vùng';frame.srcdoc=html;
+   status.hidden=true;dialog.append(frame);
+  }catch(e){status.textContent='Không tải được bản đồ. Đóng rồi mở lại để thử lại.'}
+ };
+ document.getElementById('pw-map-close').onclick=()=>dialog.close();
+ dialog.onclose=()=>{generation++;dialog.querySelector('iframe')?.remove()};
+})();
+</script>
+
 <style>
 #pw-cook-view{max-width:1320px;margin:auto;padding:22px 24px}#pw-cook-view .cook-heading p{margin:6px 0 16px}.cook-dishes,.cook-controls,.cook-assets{display:flex;flex-wrap:wrap;gap:8px}.cook-dishes button{flex:1 1 130px;text-align:left;min-height:54px;font-weight:600}.cook-dishes button small{display:block;font-weight:400;margin-top:4px}.cook-dishes button.active small{color:inherit}.cook-preview{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(250px,1fr);gap:18px;margin-top:16px;align-items:start}.cook-stage{border:1px solid #d9d1c2;background:#fbf8ef;border-radius:8px;padding:12px;min-width:0}.cook-stage canvas{display:block;width:100%;height:auto;background:#e9e3d5;border-radius:5px}.cook-stage input[type=range]{width:100%;padding:0;accent-color:#465a44}.cook-controls button,.cook-assets button{min-height:44px}.cook-controls{margin:10px 0}.cook-phases{display:grid;gap:10px;min-width:0}.cook-phase{border:1px solid #d9d1c2;border-radius:8px;padding:10px;background:#fbf8ef}.cook-phase h3{font:600 14px system-ui;margin:0 0 8px}.cook-phase button{display:block;width:100%;text-align:left;min-height:40px;margin:3px 0;white-space:normal}.cook-phase button[aria-current=true]{background:#465a44;color:white}.cook-assets button{font-size:12px}.cook-heading h2{font-size:26px}#pw-cook-view>details,#pw-cook-veg>details{margin:16px 0!important;max-width:none!important}#pw-cook-note{line-height:1.5}
 @media(max-width:760px){#pw-cook-view{padding:16px}.cook-preview{grid-template-columns:1fr;gap:12px}.cook-dishes button{flex-basis:calc(50% - 8px);min-width:0}.cook-phase button{min-height:44px}.pw-view-nav button{padding:8px 10px;white-space:nowrap;flex:1 1 auto}}
