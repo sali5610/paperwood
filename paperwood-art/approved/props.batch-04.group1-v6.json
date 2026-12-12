@@ -24,5 +24,14 @@
     "potted-plant-001"
   ],
   "retrieval": "Active Batch 04 Group 1 reference; historical V1/V3/V4/V5 and rejected sheets not sources for future art. V6 archive contains inherited historical rig evidence; only final shown layer sets are approved for runtime, never blindly load all files.",
-  "release": "pending runtime integration and independent live verification"
+  "release": {
+    "status": "publication submitted; live unverified",
+    "commit": "b2a4126988fac892036b3b293967d94a220ec2ee",
+    "data": "docs/assets/batch04-v6-data.js",
+    "runtime": "docs/assets/batch04-v6-runtime.js",
+    "public_preview": "40 selected raster WebP derivatives + one water texture; master bytes private; stable IDs replaced in-place",
+    "qa": "Isolated Chromium 1440 DPR1 and 390 DPR3: 11 clips × 17 sampled frames × 2 viewports = 374, no canvas-border clipping; mobile/desktop watering render inspected or captured; no errors/overflow in isolated fixture. Full catalog/device/live pending. Browser projection and stream rendering approximations, not frame-pixel identical to Python source.",
+    "workflow_run": "49034816750",
+    "live": "unreachable in web tool and container DNS"
+  }
 }
