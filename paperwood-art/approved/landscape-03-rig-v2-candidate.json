@@ -1,0 +1,383 @@
+{
+  "batch": "Landscape 03",
+  "revision": "rig-v2",
+  "status": "candidate, not owner-approved motion",
+  "sourceArchiveSha256": "b9e8a6c3dc6693ca0fd85ea260405ce9448bbb78981e6d67bbe330d56e2a5e6e",
+  "assets": [
+    {
+      "id": "land03-waterwheel",
+      "sourceSha256": "1c4b0bb159737e33459f60e1a60907babf51e8fc66021619747e51235677cb1b",
+      "native": [
+        264,
+        154
+      ],
+      "state": "candidate",
+      "status": "Motion candidate V2: bánh xe quay trong mặt phẳng ellipse, đá/trụ cố định; phần nan bị che phục dựng từ pixel đối diện. Vành sau là depth tĩnh, chưa duyệt rig.",
+      "layers": [
+        {
+          "id": "land03-waterwheel-v2-fixed",
+          "file": "layers/land03-waterwheel-v2-fixed.png",
+          "sha256": "1439ee5371fc47e4b898718d6b583831b4458622d0b7ca1d962b5ccfbb02401e",
+          "role": "fixed",
+          "size": [
+            264,
+            154
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-waterwheel-v2-water",
+          "file": "layers/land03-waterwheel-v2-water.png",
+          "sha256": "e54f0ff62d4790dfd60a8cbf72a9c8935bcd8d4102f32ee3ab5a85a3932f0a40",
+          "role": "water",
+          "size": [
+            264,
+            154
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-waterwheel-v2-wheel",
+          "file": "layers/land03-waterwheel-v2-wheel.png",
+          "sha256": "dd24bf91e7ef0da44db183eba8ffcde914e4362655670795b82d78e18e1653d9",
+          "role": "wheel",
+          "size": [
+            264,
+            154
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-waterwheel-v2-hub",
+          "file": "layers/land03-waterwheel-v2-hub.png",
+          "sha256": "8c8f3ab2ced5fcb02e33486a85f6cde30cc62a9e4a508990e7c81824ab779c0a",
+          "role": "hub",
+          "size": [
+            264,
+            154
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-waterwheel-v2-front",
+          "file": "layers/land03-waterwheel-v2-front.png",
+          "sha256": "f5f7d3a6300b660ecabe5fb98dc3d1eaebd8e622a3bdbc8e678bde8cc686cc61",
+          "role": "front",
+          "size": [
+            264,
+            154
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ],
+      "config": {
+        "mode": "wheel",
+        "pivot": [
+          0.36363636363636365,
+          0.44155844155844154
+        ],
+        "axisRatio": 0.8070175438596491,
+        "period": 9.5,
+        "amplitude": 0.018,
+        "native": [
+          264,
+          154
+        ],
+        "preview": [
+          256,
+          149
+        ]
+      }
+    },
+    {
+      "id": "land03-vegetable-trellis",
+      "sourceSha256": "ea679d69a4f84f6e80c1f9bc86e6758573f754f6acf6e2bb55f1fc4378c40bad",
+      "native": [
+        560,
+        213
+      ],
+      "state": "candidate",
+      "status": "Motion candidate V2: hai quả bầu độc lập xoay nhẹ tại cuống; rau là biến dạng vùng lá nhìn thấy, không tách từng cây. Nền lá phía sau quả được phục dựng cục bộ.",
+      "layers": [
+        {
+          "id": "land03-vegetable-trellis-v2-fixed",
+          "file": "layers/land03-vegetable-trellis-v2-fixed.png",
+          "sha256": "6778f9cd4dc6f94658dce4ca13e79295689bcfc41f3cbbbd7794a0cfa4ef3517",
+          "role": "fixed",
+          "size": [
+            560,
+            213
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-vegetable-trellis-v2-foliage",
+          "file": "layers/land03-vegetable-trellis-v2-foliage.png",
+          "sha256": "e15f7929a79b4135ac145091a0cc224d297b485fb6eaeb1b6a0dd5946368a1c4",
+          "role": "foliage",
+          "size": [
+            560,
+            213
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-vegetable-trellis-v2-gourd1",
+          "file": "layers/land03-vegetable-trellis-v2-gourd1.png",
+          "sha256": "2f4a0488022d1a5b9894c0cc283d1027405ec71e3de11c5db0f354421ca513d0",
+          "role": "gourd1",
+          "size": [
+            560,
+            213
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-vegetable-trellis-v2-gourd2",
+          "file": "layers/land03-vegetable-trellis-v2-gourd2.png",
+          "sha256": "d3b4339dbe4f6d52b6b47eae5bda38e075884ca78022e401b13da40c95f85724",
+          "role": "gourd2",
+          "size": [
+            560,
+            213
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ],
+      "config": {
+        "mode": "trellis",
+        "pivots": [
+          [
+            0.17857142857142858,
+            0.3615023474178404
+          ],
+          [
+            0.3357142857142857,
+            0.3380281690140845
+          ]
+        ],
+        "period": 3.8,
+        "amplitude": 0.013,
+        "native": [
+          560,
+          213
+        ],
+        "preview": [
+          384,
+          146
+        ]
+      }
+    },
+    {
+      "id": "land03-golden-field",
+      "sourceSha256": "ee433f8170f7e547639d15999742899c19af6ef647a1cfe95f9cd9585cbddb9a",
+      "native": [
+        560,
+        218
+      ],
+      "state": "candidate",
+      "status": "Motion candidate V2: chuyển động mềm trong vùng lúa chín; bó lúa và cỏ đứng yên. Chưa có hình học riêng từng thân lúa để thu hoạch hoặc lay từng nhánh.",
+      "layers": [
+        {
+          "id": "land03-golden-field-v2-fixed",
+          "file": "layers/land03-golden-field-v2-fixed.png",
+          "sha256": "86d8b1dbebfb0fe32314981ca03d0a207b45b38a791a2a017284f47644bd50bc",
+          "role": "fixed",
+          "size": [
+            560,
+            218
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "land03-golden-field-v2-crop",
+          "file": "layers/land03-golden-field-v2-crop.png",
+          "sha256": "b472926619f4e66725a34627136ee4a2a59c0126712858830eef3d6c7c3cf4ea",
+          "role": "crop",
+          "size": [
+            560,
+            218
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ],
+      "config": {
+        "mode": "crop",
+        "period": 3.2,
+        "amplitude": 0.012,
+        "native": [
+          560,
+          218
+        ],
+        "preview": [
+          384,
+          149
+        ]
+      }
+    }
+  ],
+  "remaining": [
+    "individual stalk geometry; rear wheel actual mechanical depth; complete detached branches and gameplay placement pending"
+  ],
+  "qa": {
+    "viewports": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "checks": [
+          {
+            "id": "land03-waterwheel",
+            "layerCount": 5,
+            "delta": 35148,
+            "clipped": 0
+          },
+          {
+            "id": "land03-vegetable-trellis",
+            "layerCount": 4,
+            "delta": 25031,
+            "clipped": 0
+          },
+          {
+            "id": "land03-golden-field",
+            "layerCount": 2,
+            "delta": 90435,
+            "clipped": 0
+          }
+        ],
+        "overflow": false,
+        "errors": []
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 3,
+        "checks": [
+          {
+            "id": "land03-waterwheel",
+            "layerCount": 5,
+            "delta": 35148,
+            "clipped": 0
+          },
+          {
+            "id": "land03-vegetable-trellis",
+            "layerCount": 4,
+            "delta": 25031,
+            "clipped": 0
+          },
+          {
+            "id": "land03-golden-field",
+            "layerCount": 2,
+            "delta": 90435,
+            "clipped": 0
+          }
+        ],
+        "overflow": false,
+        "errors": []
+      }
+    ],
+    "reducedMotion": {
+      "scheduled": 0,
+      "canvas": true
+    }
+  },
+  "occlusionQA": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "checks": [
+        {
+          "id": "land03-waterwheel",
+          "nearOpaqueForegroundPixels": 4194,
+          "changedAcross6Frames": 0
+        },
+        {
+          "id": "land03-vegetable-trellis",
+          "nearOpaqueForegroundPixels": 1279,
+          "changedAcross6Frames": 0
+        },
+        {
+          "id": "land03-golden-field",
+          "nearOpaqueForegroundPixels": 1317,
+          "changedAcross6Frames": 0
+        }
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 3,
+      "checks": [
+        {
+          "id": "land03-waterwheel",
+          "nearOpaqueForegroundPixels": 4194,
+          "changedAcross6Frames": 0
+        },
+        {
+          "id": "land03-vegetable-trellis",
+          "nearOpaqueForegroundPixels": 1279,
+          "changedAcross6Frames": 0
+        },
+        {
+          "id": "land03-golden-field",
+          "nearOpaqueForegroundPixels": 1317,
+          "changedAcross6Frames": 0
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Wheel is reconstructed candidate, exact neutral pixel parity not claimed; rear rim depth is static.",
+    "Golden field and vegetable leaves use bounded visible texture flow, not independently harvestable stalks.",
+    "Scene test is isolated foreground draw-order fixture, not production camera/placement.",
+    "No owner motion approval or live verification."
+  ],
+  "archive": "/Paperwood/landscape-03-rig-v2-candidate.zip",
+  "archiveSha256": "9335720a26eeb5e2291f5f7d0e4712bd9bdd77a70fd58bc205d660cf468608a3",
+  "manifestSha256": "b43a7e51b9050eefaa24a8a1fc4e3fbeb3c7daf2c65aa2af59820d58249e4225",
+  "readback": "Byte-identical SHA256 and ZIP CRC verified",
+  "live": "not verified: local DNS failure",
+  "note": "Existing V1 retained for 15 other motion assets; V2 replaces only three candidate views by ID. Static masters unchanged."
+}
