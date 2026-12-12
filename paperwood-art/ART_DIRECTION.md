@@ -11,6 +11,9 @@ Batch 05 is object style; Lão Lý character style; approved Hẻm Hanzi Group 0
 ## Outdoor atmosphere palette (owner-approved Landscape 02 V2, 2026-12-12)
 - Prefer a lighter muted blue-gray sky and lighter muted teal water; atmospheric depth comes from restrained contrast, not a dark backdrop. Keep material-local geometric paper shapes and grain. Approved V2 revises sky and water RGB only (white mix .22/.18 respectively), with unchanged alpha and 20 other sprite bytes. Preserve these exact masters; use the approved palette as the reference for future outdoor sky/water variants, not a universal numeric adjustment. See [Landscape 02 approval](approved/landscape-02.json).
 
+## Cooking hands V1 — approved bare-hand reference (2026-12-12)
+- For cooking closeups, use bare hands ending at the wrist, no sleeves or cuffs. Match approved Cooking Gap V1 geometry, muted peach skin and varied planar paper shapes; no low-poly 3D. Preserve the seven independent static silhouettes and composite chopsticks reference in `approved/cooking-hands-v1.json`. The latter is pose reference only, never a moving hand/tool rig. Register tool contact and separately complete occluded anatomy before animating; preserve existing masters.
+
 ## Cooking gap V1 — approved static family (2026-12-12)
 - Owner approved the exact 22 cleaned raster sprites (rolling pin, two grip silhouettes, five bao gather states, cooked vegetables and serving portions) in `approved/cooking-gap-art-v1.json`. Reuse these exact pixels; they supplement, not replace, Food 01/02, Batch 05 and the four approved plating compositions. No hand rig, bake-free filling separation, state registration or serving parity approval is implied. Preserve all original bytes and scope future rig variants separately.
 
