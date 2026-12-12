@@ -4,6 +4,8 @@ Cập nhật 13/12/2026. Mở tài liệu này trước mỗi lần làm tiếp 
 
 ## Điểm tiếp tục
 
+Mở [HSK1-NEXT.md](HSK1-NEXT.md) trước. Bản web đã chuyển sang tranh HSK1 cùng tuyến và mặt nạ lớp. Các phần cần kiểm tra tiếp được ghi trong tài liệu đó.
+
 Đã duyệt tranh toàn cảnh HSK1 ngày 13/12/2026. Khóa bản gốc riêng tư trong Paperwood. Dùng Group 1 làm chuẩn vật liệu và chiều sâu cho HSK2. Đọc .agents/skills/paperwood-world/SKILL.md. Bắt đầu HSK2 từ chuyến bay cuối HSK1, đối chiếu giáo trình để thiết kế địa hình mới. Giữ nguyên bản tranh đã duyệt. Nếu tiếp tục HSK1, tách lớp chuyển động và kiểm tra lại tuyến trên tranh trước khi tích hợp. Chưa duyệt rig, đường tương tác trên tranh hay bản web.
 
 | Tệp riêng tư | Nội dung | SHA-256 |
