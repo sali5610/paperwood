@@ -2,6 +2,8 @@
 
 ## Living World village layout (owner decision 2026-12-12)
 
+Plan all FIVE connected groups together before rendering. Author distinct terrain silhouettes, elevation sequences, path curvature, sight lines, water flow and house spacing per group. No mirrored or repeated terrain templates. Avoid sealed panoramas that cannot continue at their edges. Adjacent scenes share a walkable handoff at matching elevation and projected foot contact, with overlapping scenery across the camera seam. Review composition first. The scripts/valley-plan.mjs layout and names are proposals only. Its routing check does not establish collision, art approval or render readiness.
+
 The owner retired the book concept before selecting continuous terrain. No page base, book spine, page turns or hinged village reveals. Papercraft governs the visual material. Camera travel and terrain connect settlements.
 
 At the village establishing view, use the approved approximate 20/70/10 composition. The far 20% contains separate sky/clouds, distant mountains and secondary hills. The playable middle 70% needs three physically traversable elevations in EACH village. Keep elevation independent of screen Y. Connect lower, middle and upper ground via terrain, staggered stairs, ramps or bridges. Verify actual ascent, descent, collision, foot contact and occlusion. The near 10% includes river, banks and independent foreground framing. Maintain side coverage and depth parallax while panning X/Y and zooming. Test each village independently. Three houses on one level or painted terraces do not meet the traversal requirement.
