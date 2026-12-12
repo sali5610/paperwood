@@ -40,3 +40,7 @@ Use the current map JSON with node scripts/check-world.mjs MAP.json from this sk
 Render the full connected route and check branches in both directions. Inspect actual portrait frames at each join, maximum zoom and each landing, plus desktop and tablet layouts. Check contact, silhouette gaps, depth, parallax, image sharpness, water flow and camera pacing manually. The geometry checker cannot establish visual quality. Use the actual layered assets for preview, export and animation. Record ID, pivot, support, state, movement range, transition, occluder and revealed backing. Keep load-bearing structures stable.
 
 Show only the current consolidated review. Preserve approved masters privately with checksums. Update the course handoff and repository at approval. Scope approval to the reviewed work. A route or terrain approval does not authorize publishing an unfinished demo. Only use the project's existing Asset Lab URL for requested releases.
+
+## Road continuity (2026-12-13)
+
+Curve the walking line and both road edges into stair treads together. Avoid caps, curbs around dead ends or crosswise strips to disguise breaks. Transition materials along the direction of travel. Move obstructing foundations back and leave room for the actor to turn. Inspect both directions and shortcuts, including the approach, first contact and exit. Keep terrace silhouettes stable while panning. Use the approved Phase 2 handoff in paperwood-art/LIVING_WORLD.md for HSK 1.
