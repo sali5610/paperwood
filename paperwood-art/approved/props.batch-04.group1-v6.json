@@ -1,0 +1,28 @@
+{
+  "batch": "04",
+  "revision": "group1-rig-v6-opening-swing",
+  "status": "owner-approved",
+  "approved_date": "2026-12-13",
+  "scope": "Exact craft sheet and all shown V5/V6 2D motions; not physical simulation or game integration certification",
+  "archive": "/Paperwood/batch-04-group1-rig-v6-approved-master.zip",
+  "archive_sha256": "82fce25a565d9002ef5429c67f6926c5bbfda76c345506048e9be544a4078ef8",
+  "manifest": "/Paperwood/batch-04-group1-rig-v6-approved-original-manifest.json",
+  "manifest_sha256": "4980e7998c25f60942a839a4adc7e97ef36d4f3d4176d39fd04e4e871a6851fe",
+  "source": "/Paperwood/batch-04-group1-approved-source.png",
+  "source_sha256": "0c103d6aa5400f30081c5b3462b3f36c9804abd3136156531eef2d9db00cfba3",
+  "scene_reference_sha256": "202e1eaf86c2579562c3b1bd0fb63a74f6f7cdf6fca7a3c6a081dc0538c292d9",
+  "verified": {
+    "archive_crc": true,
+    "raster_hashes": "64/64"
+  },
+  "assets": [
+    "book-stack-001",
+    "teapot-001",
+    "teacup-001",
+    "basket-001",
+    "lantern-001",
+    "potted-plant-001"
+  ],
+  "retrieval": "Active Batch 04 Group 1 reference; historical V1/V3/V4/V5 and rejected sheets not sources for future art. V6 archive contains inherited historical rig evidence; only final shown layer sets are approved for runtime, never blindly load all files.",
+  "release": "pending runtime integration and independent live verification"
+}
