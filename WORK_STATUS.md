@@ -1,3 +1,6 @@
+## Living World — forecourt correction
+House 2 route now follows the existing forecourt at Z100 both ways. Preview only. V13 unchanged.
+
 ## Living World — open navigation
 Direct route h2 ↔ g1 ↔ h4 at Z100 tested in the planning graph and motion mockup. h3 optional. No runtime or release change.
 

@@ -4,7 +4,7 @@ Cập nhật 12/12/2026. Mở tài liệu này trước mỗi lần làm tiếp 
 
 ## Điểm tiếp tục
 
-Phần 1, Phố Gặp Gỡ. Pho-Gap-Go.mp4 kiểm tra đường ngang hai chiều từ h2 đến g1 rồi qua j12 đến h4 ở Z=100, dài 15 giây. Đường cũ qua h3 vẫn mở. Cổng y=481. Mô hình kỹ thuật, chưa duyệt mỹ thuật hay chuyển động. V13 vẫn là bản live cũ.
+Phần 1, Phố Gặp Gỡ. Pho-Gap-Go.mp4 kiểm tra đường ngang hai chiều từ h2 đến g1 rồi qua j12 đến h4 ở Z=100, dài 13 giây. Từ nhà 2 đi thẳng trên sân có sẵn phía trước cả hai trụ cổng. Không thêm mặt đất, không vòng sau cổng. Đường cũ qua h3 vẫn mở. Cổng y=481. Mô hình kỹ thuật, chưa duyệt mỹ thuật hay chuyển động. V13 vẫn là bản live cũ.
 
 Tiếp tục từ phản hồi về tuyến đi. Giữ nguyên các mốc, hoàn thiện hình học chiếu nghỉ, mở rộng phần nối phía Làng Sen và kiểm tra vùng che mái cổng, chân thật cùng biên độ của guồng quay. Dùng mẫu Hẻm Hanzi Group 01 cho hình thức, tuyệt đối không lấy phong cách của mô hình kỹ thuật làm master. Chưa đưa bản thử lên trang hoặc triển khai gameplay.
 
