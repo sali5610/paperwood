@@ -6,6 +6,8 @@ Cập nhật 12/12/2026. Mở tài liệu này trước mỗi lần làm tiếp 
 
 Đã duyệt địa hình HSK 1, cả hai chiều và ba nhánh tắt, gồm cầu tre ngang Nhà 7. Bản khóa nằm ở paperwood-art/approved/hsk1-route.json và Luot-ve-source.zip, video Luot-ve.mp4. Artwork và rig chưa duyệt. Chưa triển khai web. Bản xem hiện tại Paperwood-Motion.mp4 và Paperwood-Motion-source.zip. Thử chuyển động môi trường trên 4 lớp RGBA, bờ gần, nước, cỏ, sen, đèn lồng và cánh hoa. Chỉ phần nan trong guồng đang xoay, cần tách riêng vành, nan, giá và lớp nền lộ ra cho rig hoàn chỉnh. Chưa duyệt chuyển động. Giữ nguyên hình học và đường đi đã khóa.
 
+Bước duyệt hiện tại là cảnh quan phụ. Chỉ dùng SVG tạm cho 10 mẫu trong Canh-phu.svg và placeholders.json, chưa tạo hình chính thức đến khi người dùng duyệt. Không xem SVG là master. Phố Gặp Gỡ có bảng tin và bàn đá, Làng Sen có ao sen và giếng, Đồi Tre có hồ suối và giàn phơi dược liệu, Phố Chợ có sạp trái cây và thuyền, Phố Viễn Du có luống trà và ống gió. Giữ bản đã duyệt riêng. Xem xét chủ đề và vị trí trong một lượt, không triển khai lên web.
+
 Khi bắt đầu HSK 2 hoặc map mới, đọc .agents/skills/paperwood-world/SKILL.md trong sali5610/paperwood và chạy scripts/check-world.mjs của skill trên dữ liệu map mới. Kế thừa quy tắc, lấy chủ đề từ giáo trình mới và dựng địa hình riêng. Các số đo bên dưới thuộc HSK 1.
 
 Giữ đủ ba tầng địa hình xuyên suốt cả năm làng kể cả nơi nhân vật không đi. Đặt cây, ruộng, vườn và cảnh phụ đúng mặt tầng, chừa lòng suối và tránh chặn lối. Không cắt tầng theo phạm vi đường đi. Cổng Ôn 2 và mái Nhà 7 có khoảng trống. Từ cổng qua nhà 7 và hai đầu cầu đi ngang ở Z100. Bờ bên Nhà 8 có chiếu nghỉ rồi lên dốc. Không thêm thang vào cầu.
