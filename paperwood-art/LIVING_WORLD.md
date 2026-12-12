@@ -4,7 +4,7 @@ Cập nhật 13/12/2026. Mở tài liệu này trước mỗi lần làm tiếp 
 
 ## Điểm tiếp tục
 
-Đã duyệt Phase 2 về bố cục terrain và đường đi ngày 13/12/2026. Tiếp theo làm Phase 1 kiểm tra độ nét. Bản Paperwood.html dựng terrain bằng Canvas 2D với mảng màu giấy, tách lớp nền, cầu, đường, nước và bậc theo tuyến gốc. Đã thay bề mặt trên 5 vùng. Kiểm tra kỹ Phố Gặp Gỡ qua Làng Sen. Bản này là thử nghiệm chất liệu và chuyển động, chưa phê duyệt master raster. Còn kiểm tra mật độ điểm ảnh ở DPR 3, hiệu năng trên thiết bị thật, thay kiến trúc và nhân vật tạm. Giữ tuyến, zoom và bảng hiệu neo theo nhà. Tọa độ móng bản thử được điều chỉnh để tránh lấn đường.
+Đã duyệt Phase 2 về bố cục terrain và đường đi ngày 13/12/2026. Đang duyệt vật liệu Phase 3 trên toàn map. Bản Paperwood.html dựng terrain bằng Canvas 2D với mảng màu giấy, tách lớp nền, cầu, đường, nước và bậc theo tuyến gốc. Đã thay bề mặt trên 5 vùng. Kiểm tra đồng thời năm vùng và bốn điểm nối. Bản này là thử nghiệm chất liệu và chuyển động, chưa phê duyệt master raster. Còn kiểm tra mật độ điểm ảnh ở DPR 3, hiệu năng trên thiết bị thật, thay kiến trúc và nhân vật tạm. Giữ tuyến, zoom và bảng hiệu neo theo nhà. Tọa độ móng bản thử được điều chỉnh để tránh lấn đường.
 Đã khóa đường đi ngày 13/12. Giữ điểm dừng, cao độ, kết nối, khớp cầu và bậc. Nắn đoạn giữa theo sườn đồi và mép nước, thay đổi bề rộng theo sân và lối mòn. Dùng chung mẫu tọa độ cho bước chân và mặt đường. Tránh vách nhọn và đường rộng đều. Giữ bản gốc Paperwood-Motion-source.zip (revision 14), gồm lớp, nguồn và manifest. SHA-256 motion.json là 67d6a15aa073a7c3d8d0a9f80fb9b14b827790a45f14474f25ce1a4440fabbcb.
 Quy tắc địa hình 13/12. Các nhánh dốc nối sân theo tiếp tuyến, bước chân chia theo độ dài cung. Tạo sườn bằng biên của tầng nhận dốc, vách chỉ thuộc một tầng. Không dựng thêm vách cục bộ dưới đường. Kiểm tra vùng hiển thị bằng hộp bao hai chiều. Giữ thứ tự sinh chi tiết cố định khi lia camera. Đối chiếu render đầy đủ và render theo vùng nhìn ở 68%, 100%, 122%.
 Bản duyệt ngày 13/12. Giữ sân thoáng. Bỏ bo viền, hàng đá và đầu đường tròn tại chuyển tiếp. Cho hai mép đường rẽ vào bậc theo đường cong, nối bước chân qua điểm đổi hướng, chuyển vật liệu theo chiều đi. Kiểm tra khi đi ngược. Chạy node clearance.cjs sau node test.cjs để đo khoảng cách tới móng cùng cao độ trên toàn bộ nhánh. Đây là kiểm tra hình học bổ sung. Phải xem chuyển động tại Bài 2, 9, cổng 3 và Bài 11.
@@ -49,9 +49,9 @@ Quãng đường phải gọn, tránh đi bộ lâu qua khoảng trống. Tuyế
 
 Nhà 15 là ga hành khách Đại Hưng. Cổng 5 là cửa lên máy bay tổng ôn bài 13–15. Qua cổng, người học bay tới bản đồ HSK 2. Chi tiết hoạt cảnh bay và đường quay lại chưa chốt.
 
-## Phase 1 sau khi duyệt terrain
+## Phase 3 · Terrain toàn tuyến trước khi làm từng làng
 
-Đối chiếu lại audit v8 với nguồn hiện tại ở zoom 122%, khung 390 × 844, DPR 3. Kiểm tra giới hạn canvas 2×, độ nét từng ảnh và bộ nhớ khi pan. Giữ nguyên hình học, vị trí bảng và tuyến. Lập danh sách lớp cho Phố Gặp Gỡ gồm ba nhà, cổng, đường ngang, bậc thang và guồng nước. Trình duyệt trước khi tạo artwork. Sau đó thử hoàn thiện một đoạn liên tục đến đầu Làng Sen, kiểm tra hai chiều ở 68%, 100%, 122% trước khi nhân rộng. Không tự động duyệt artwork hoặc phát hành.
+Chỉ đạo ngày 13/12/2026. Tạo artwork terrain chung trước rồi gắn lên cả năm vùng. Không tập trung một làng trước bước này. Bản đang duyệt dùng 12 mẫu từ ba atlas giấy cắt 1254 × 1254, tách theo terrain-art.json. Các biên cong, mặt nạ, chuyển động và thứ tự lớp lấy từ map khóa. Hồ sơ gồm terrain.sha256, layers.json và ba PNG nguồn nguyên bản. Đo độ nét khi sản xuất từng batch. Duyệt terrain toàn tuyến trước khi thay kiến trúc và cảnh phụ riêng cho từng vùng. Chưa triển khai web. Giới hạn bản xem 2×, chưa đo iPhone thật.
 
 SHA-256 của bản duyệt HTML `f4b3815354ee0ea4ac5a1dd044d385a48e013c8b9bea5f190662205a3609202d`. Nguồn ZIP `7b855323482a787c07a76109b70c889bf0f5c235a780c8e2045f5bad4c2578dc`.
 
