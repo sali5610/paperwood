@@ -1,3 +1,6 @@
+## Living World V10 — Làng Sen
+East market dogleg crosses the front-facing approved arch northwards at z100. Wide farm and pond settlement, one reused home, no cloned terraces. 41 nodes, 45 edges. Reused approved rasters only. No new masters. Wharf approach stays inland. Visual placement provisional.
+
 ## Living World V9 — hillside and stair motion
 Six Landscape03 placements. Projected stride timing with independent camera tracking. Static actor, approximate contacts only. V8 houses and perspective lock unchanged.
 
