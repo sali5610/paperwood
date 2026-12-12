@@ -1,3 +1,6 @@
+## Living World — 2026-12-12 · Terrain approved
+Use .agents/skills/paperwood-world/SKILL.md for all courses. HSK 1 terrain and reverse shortcuts locked in paperwood-art/approved/hsk1-route.json. Artwork and rig remain pending. No demo release.
+
 ## Living World V14 — approved direct forecourt route
 Existing ground, both directions at Z100. Approval limited to route. No new art or gameplay. Private source and review checksums in paperwood-art/approved/forecourt.json.
 

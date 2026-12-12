@@ -4,14 +4,18 @@ Cập nhật 12/12/2026. Mở tài liệu này trước mỗi lần làm tiếp 
 
 ## Điểm tiếp tục
 
-Đã khóa bố cục đường đi, nhịp và cao độ toàn tuyến 51,375 giây. Bản duyệt riêng Lang-Sen.mp4, Lang-Sen-source.zip và Duong-noi.png. Nguồn tọa độ duy nhất là terrain-layers.json trong gói đã khóa, tương ứng paperwood-art/approved/hsk1-route.json. Không lấy tọa độ cũ thay vào. Không đăng bản kỹ thuật lên web. Chỉ đăng đúng cảnh khi có yêu cầu.
+Đã duyệt địa hình HSK 1, cả hai chiều và ba nhánh tắt, gồm cầu tre ngang Nhà 7. Bản khóa nằm ở paperwood-art/approved/hsk1-route.json và Luot-ve-source.zip, video Luot-ve.mp4. Artwork và rig chưa duyệt. Chưa triển khai web. Bước tiếp theo là tách lớp và kiểm tra chuyển động theo địa hình đã khóa.
 
-Bản xem hiện tại Luot-ve.mp4 chạy từ Đại Hưng qua đường ngang vườn trà, bến chợ và sân trước cổng 1 tới Nhà 2. Luot-ve-source.zip giữ nguyên tuyến, thử dịch hình cổng tránh chân trụ, lan can trước, đèn lồng và chuyển động ngược. Các thử nghiệm này chưa duyệt. Tiếp theo tách lớp cảnh quan, kiểm tra mặt bậc, vùng che và rig chi tiết.
+Khi bắt đầu HSK 2 hoặc map mới, đọc .agents/skills/paperwood-world/SKILL.md trong sali5610/paperwood và chạy scripts/check-world.mjs của skill trên dữ liệu map mới. Kế thừa quy tắc, lấy chủ đề từ giáo trình mới và dựng địa hình riêng. Các số đo bên dưới thuộc HSK 1.
 
-Quãng đường phải gọn, tránh đi bộ lâu qua khoảng trống. Bản thử 51,36 giây. Giữ 3 cao độ trong mỗi làng. Hai điểm liên tiếp có thể cùng tầng. Kiểm tra mọi bộ ba nhà và cổng liên tiếp trên tuyến chính, không để cả ba cùng tầng. Không thêm dốc chỉ để tách hai điểm. Các tọa độ của bản Phố Gặp Gỡ ở trên là mốc gốc trước khi thu gọn. Không xếp nhà cuối, cổng và nhà đầu kế tiếp sát nhau trên cùng cao độ. Chừa sân trước cổng, khoảng đệm sau cổng và chiếu nghỉ ngoài chân nhà. Nguồn đề xuất hiện tại nằm trong valley-plan.mjs thuộc Lang-Sen-source.zip. Sơ đồ gốc chỉ làm mốc đối chiếu ở các đoạn đã đổi.
+Giữ đủ ba tầng địa hình xuyên suốt cả năm làng kể cả nơi nhân vật không đi. Đặt cây, ruộng, vườn và cảnh phụ đúng mặt tầng, chừa lòng suối và tránh chặn lối. Không cắt tầng theo phạm vi đường đi. Cổng Ôn 2 và mái Nhà 7 có khoảng trống. Từ cổng qua nhà 7 và hai đầu cầu đi ngang ở Z100. Bờ bên Nhà 8 có chiếu nghỉ rồi lên dốc. Không thêm thang vào cầu.
+
+Quy tắc địa hình áp dụng toàn bản đồ. Dựng sân theo toàn bộ bề ngang móng nhà và chân trụ, nối cửa ra đường cùng tầng. Đắp nền theo tim dốc và bậc, tránh đường treo trên vách. Chừa dòng chảy dưới cầu, hai đầu có mố tiếp đất. Phải kiểm tra cả tuyến chính lẫn đường tắt khi thay nền.
+
+Quãng đường phải gọn, tránh đi bộ lâu qua khoảng trống. Tuyến đã duyệt khoảng 51 giây. Giữ 3 cao độ trong mỗi làng. Hai điểm liên tiếp có thể cùng tầng. Kiểm tra mọi bộ ba nhà và cổng liên tiếp trên tuyến chính, không để cả ba cùng tầng. Không thêm dốc chỉ để tách hai điểm. Không xếp nhà cuối, cổng và nhà đầu kế tiếp sát nhau trên cùng cao độ. Chừa sân trước cổng, khoảng đệm sau cổng và chiếu nghỉ ngoài chân nhà. Nguồn hiện tại nằm trong valley-plan.mjs thuộc Luot-ve-source.zip. Sơ đồ gốc chỉ làm mốc đối chiếu ở các đoạn đã đổi.
  
 - Cổng 1 giữ sân trước và đường ngang từ Nhà 2 sang Nhà 4.
-- Từ Nhà 6 xuống Cổng 2 rồi đi ngang tới Nhà 7. Cầu cao dẫn tới phòng khám.
+- Từ Nhà 6 xuống Cổng 2 rồi đi ngang tới Nhà 7. Cầu tre ngang sân Nhà 7. Lên dốc sau cầu tới phòng khám.
 - Từ Nhà 9 xuống Cổng 3 ở bến thấp, đi ngang tới Nhà 10.
 - Từ Nhà 12 xuống sân Cổng 4 rồi đi ngang tới Nhà 13. Cổng 5 cùng tầng với Nhà 15.
 
@@ -21,14 +25,14 @@ Quãng đường phải gọn, tránh đi bộ lâu qua khoảng trống. Bản 
 
 - Đi tự do và học tự do trên cả 5 group. Số bài chỉ gợi ý thứ tự. Không khóa nhà, đường, cổng hay bài học theo tiến độ. Đi qua cổng không tự mở hoặc bắt làm tổng ôn. Tại Phố Gặp Gỡ, đường ngang h2 ↔ g1 ở Z=100 bổ sung vào sơ đồ gốc. Nhánh lên h3 luôn là lựa chọn.
 
-- Giữ sơ đồ 5 group, 15 nhà, 5 cổng và 4 đoạn nối. Mỗi group có 3 cao độ đi được. Giữ đường cong, hướng đi và các nhánh trong paperwood-art/approved/hsk1-route.json. Sơ đồ gốc Paperwood-5-group.png và terrain-plan-approved.zip. Tên mới theo paperwood-art/approved/hsk1-themes.json, thay cho tên tạm trên sơ đồ.
+- Giữ sơ đồ 5 group, 15 nhà, 5 cổng và 4 đoạn nối. Mỗi group có 3 cao độ đi được. Giữ tuyến gốc ngoài cụm Cổng 2 đến Nhà 8 đã chỉnh ở trên. Sơ đồ gốc Paperwood-5-group.png và terrain-plan-approved.zip. Tên mới theo paperwood-art/approved/hsk1-themes.json, thay cho tên tạm trên sơ đồ.
 - Mỗi nhà ứng với một bài theo thứ tự. Cổng ôn đúng 3 bài của vùng vừa đi qua. Không đặt điều kiện điểm số. Nhà chưa học vẫn có đồ vật, chưa bật đèn, chưa có người. Giữ lối đi thông.
 
 | Phần | Bối cảnh theo thứ tự bài | Tuyến địa hình |
 |---|---|---|
 | 1 · Phố Gặp Gỡ | 1. Lớp học → 2. Hiên giao lưu → 3. Nhà giao lưu quốc tế | Từ sân thấp đi gấp khúc lên cao, vòng xuống cổng giữa. |
 | 2 · Làng Sen | 4. Nhà gia đình → 5. Sân vườn nghỉ ngơi → 6. Tiệm tạp hóa và liên lạc | Vào ở giữa, men ao xuống thấp, qua cầu rồi lên ruộng cao. |
-| 3 · Thị Trấn Đồi Tre | 7. Xưởng làm việc → 8. Phòng khám → 9. Trường học | Vào ở giữa, lên cầu cao tới phòng khám, xuống trường rồi ra bến thấp. |
+| 3 · Thị Trấn Đồi Tre | 7. Xưởng làm việc → 8. Phòng khám → 9. Trường học | Vào ở giữa, qua cầu ngang, lên dốc tới phòng khám, xuống trường rồi ra bến thấp. |
 | 4 · Phố Chợ Ven Sông | 10. Chợ trái cây → 11. Khu sinh viên → 12. Nhà trú tuyết | Vào từ bến thấp, đường rẽ qua sân cao hoặc ven nước, gặp lại ở giữa. |
 | 5 · Phố Viễn Du | 13. Trà quán → 14. Rạp chiếu phim → 15. Nhà ga sân bay Đại Hưng | Từ giữa đi vòng xuống vườn hoặc theo đường nhánh, lên cao tới Đại Hưng. |
 

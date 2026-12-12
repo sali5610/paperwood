@@ -1,16 +1,16 @@
 ---
 name: paperwood-art
-description: Produce, extend, review and integrate reusable geometric 2D paper-cut artwork, assets, scenes, raster rigs, educational illustrations and Asset Lab for Li, Hẻm Hanzi and future apps.
+description: Produce, extend, review and integrate reusable geometric 2D paper-cut artwork, assets, scenes, raster rigs, educational illustrations and Asset Lab for Li, Hẻm Hanzi and future apps. Apply to Living World terrain and maps for HSK 2 and later courses.
 metadata:
-  version: "2.9.4"
+  version: "2.9.5"
   status: pilot
 ---
 
 # Paperwood Art — mandatory entrypoint
 
-For Living World, read [LIVING_WORLD.md](LIVING_WORLD.md) for the approved decisions and current handoff before starting work.
+For Living World, apply [paperwood-world](../.agents/skills/paperwood-world/SKILL.md) across courses and read [LIVING_WORLD.md](LIVING_WORLD.md) for the approved decisions and current handoff before starting work.
 
-Use approved/hsk1-route.json for the locked 51.375s route. The earlier planning sketch in scripts/valley-plan.mjs is historical. Adjacent stops may share elevation, but never three consecutive stops on the main walk. Keep shortcuts open. Route approval is separate from artwork and web publication. Keep the approved settings in approved/hsk1-themes.json and the flight through the final review gate to HSK 2. Living World uses continuous terrain with three walkable elevations per village. The earlier book concept was retired. Every village requires three lesson houses and its own cumulative review gate. Apply [village layout](SPATIAL.md#living-world-village-layout-owner-decision-2026-12-12) before composition.
+Use approved/hsk1-route.json for the HSK 1 terrain and level bamboo bridge approved on 2026-12-12. The earlier planning sketch in scripts/valley-plan.mjs is historical. Adjacent stops may share elevation, but never three consecutive stops on the main walk. Keep shortcuts open. Route approval is separate from artwork and web publication. Keep the approved settings in approved/hsk1-themes.json and the flight through the final review gate to HSK 2. Living World uses continuous terrain with three walkable elevations per village. The earlier book concept was retired. Every village requires three lesson houses and its own cumulative review gate. Apply [village layout](SPATIAL.md#living-world-village-layout-owner-decision-2026-12-12) before composition.
 
 Every Living World object needs an animation or physically grounded response plan before art production. Record moving parts, anchors, clearance, depth and revealed surfaces. Review motion in context before master approval.
 
