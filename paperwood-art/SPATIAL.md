@@ -1,5 +1,11 @@
 # Scene composition, camera & placement
 
+## Living World village layout (owner decision 2026-12-12)
+
+Plan each village as one continuous landscape before placing independent props. Reserve **three distinct lesson houses, one per lesson, and one cumulative review gate per village**. For village n (1-based), assign lessons 3n−2, 3n−1 and 3n. The gate reviews precisely that trio. A decorative hut, kitchen activity or transit-only arch does not satisfy a lesson or review slot. A boundary gate may also provide onward travel, but its review belongs to the outgoing village only. Do not infer unlock conditions.
+
+Block out all four entrances, walkable approaches and camera views before rendering. Vary layout and silhouettes by village. Check actual touch traversal, individual lesson destinations, review coverage, occlusion, terrain continuity and pixel density on phone and desktop before declaring a village complete.
+
 ## Mandatory perspective lock PW-CAM-01 (owner decision 2026-12-12)
 Applies to every future Paperwood asset, variant, rig, scene and revision. Supersedes V7 side-wall placement as a reusable solution. V7 is a known failed roof junction reference only.
 - Before generation, identify the target scene and approved camera reference. Record view family, front and receding axes, verticals, visible top/side extent, facing, scale, base contacts, support plane and intended occlusion in the brief. Use visual landmarks where exact angles are unknown. Inherit the same registration through retries, states and layers. A separate close-up needs its own camera contract.

@@ -8,6 +8,8 @@ metadata:
 
 # Paperwood Art — mandatory entrypoint
 
+For Living World, every village requires three lesson houses and its own cumulative review gate. Apply [village layout](SPATIAL.md#living-world-village-layout-owner-decision-2026-12-12) before composition.
+
 ## Start here (once per task/batch)
 1. Read [AGENTS.md](../AGENTS.md) first for ownership, batch execution, approval and release policy. Read only the relevant current [WORK_STATUS.md](../WORK_STATUS.md) section and module(s) below. For a scoped generation task, use [context_pack.mjs](scripts/context_pack.mjs) where available: `node paperwood-art/scripts/context_pack.mjs REPO_ROOT TASK.json` (kind: prop/character/environment/scene_extension/local_edit/state/rig/release/research; set preservesPixels, groupExtension, release false only when explicitly inapplicable). The pack retains verbatim active requirements, defers only reviewed unchanged scoped sections, and lists additional required modules. Unknown/changed sections remain visible; reload any deferred section when scope changes. No master inspection or approval checks waived. Preserve current scope, approved IDs, source bytes, and pending/blocked status.
 2. For any new art session, load [MASTER_REFERENCES.md](MASTER_REFERENCES.md) and [ART_DIRECTION.md](ART_DIRECTION.md); retrieve and inspect actual private Batch 05 archive/source/style, Lão Lý character reference and Hẻm Hanzi Group 01 environment reference (five files), verify identity, not just filenames or memory. Reuse verified inputs within the batch. If inaccessible, stop affected generation, continue independent feasible work; never substitute an unapproved style. No reference retrieval for documentation-only changes.
