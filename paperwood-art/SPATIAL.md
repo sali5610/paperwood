@@ -1,5 +1,14 @@
 # Scene composition, camera & placement
 
+## Mandatory perspective lock PW-CAM-01 (owner decision 2026-12-12)
+Applies to every future Paperwood asset, variant, rig, scene and revision. Supersedes V7 side-wall placement as a reusable solution. V7 is a known failed roof junction reference only.
+- Before generation, identify the target scene and approved camera reference. Record view family, front and receding axes, verticals, visible top/side extent, facing, scale, base contacts, support plane and intended occlusion in the brief. Use visual landmarks where exact angles are unknown. Inherit the same registration through retries, states and layers. A separate close-up needs its own camera contract.
+- Author each volume coherently. For buildings, the ridge, front and side eaves, roof planes, corner posts, walls, floor and threshold must agree. For props, compare ellipse axes and openings with their supports. For stairs, check tread direction, landing height and foot contacts. Check character and prop scale against those same surfaces.
+- If the view is incompatible, reject the placement and regenerate the affected asset or coherent assembly in the correct view. Preserve the approved original separately. Never force a fit with a detached return, second roof strip, warp, mirror, nonuniform scale, masking, filler or decoration hiding the error. Do not flatten interactive parts into a backdrop. Separate moving layers with registered pivots and hidden surfaces.
+- Review isolated silhouettes and actual assembled desktop/mobile renders at game scale and close zoom, including motion extremes. Verify continuous edges, support, clearance, depth order and no floating, clipping or perspective drift. Record evidence per asset/view. Any failure or missing evidence blocks that placement from promotion until corrected and rechecked. Candidate art requires owner approval before replacing existing art.
+
+
+
 > Active module for Paperwood v2.8.0. Read [SKILL.md](SKILL.md) and [root AGENTS.md](../AGENTS.md) first. The introduction below routes the rules; dated source sections are retained verbatim for provenance. Historical evidence is not a current PASS; consult current [WORK_STATUS.md](../WORK_STATUS.md) and approval manifests. Latest owner decisions and explicit supersession take precedence; do not follow superseded operational instructions.
 
 Scene-first for Hẻm Hanzi continuous alley, compatible modular complete props only. Freeze camera and dimensions; maintain contact, support, footprint, clearance and occlusion. Inspect actual desktop/mobile density, not just numerical placement. Historical calibration values and examples are provisional unless exact scope has been approved. See current WORK_STATUS.md for work-package status.

@@ -1,5 +1,9 @@
 # Paperwood — mandatory project instructions
 
+## Mandatory perspective gate for every asset
+Apply [PW-CAM-01](paperwood-art/SPATIAL.md#mandatory-perspective-lock-pw-cam-01-owner-decision-2026-12-12) before generation and at scene QA. Regenerate mismatched views. Never patch incompatible art into a composition. This overrides earlier provisional V7 assembly guidance.
+
+
 
 ## Modular Paperwood skill (documentation refactor v2.8.0)
 - Canonical entrypoint remains `paperwood-art/SKILL.md`. Follow its task routing table and load only applicable active modules, current status and exact asset-specific approval/decision records. Preserve the immutable pre-refactor history; use `paperwood-art/HISTORY_INDEX.md` for targeted old approvals and decisions. Store new enduring rules in their owning module and batch evidence in existing status/approval records; do not append routine history to SKILL.md. Preserve all existing ownership, reference, QA and release gates.

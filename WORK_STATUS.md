@@ -1,3 +1,7 @@
+
+## Living World — perspective correction (2026-12-12)
+V7 front roof and detached side-wall cap conflict on all four assemblies. PW-CAM-01 supersedes that workaround for every future asset. Replacement shells pending visual review and scene registration. Approved masters and single live demo unchanged.
+
 ## Living World V7 — side-depth and continuous terrain assembly (2026-12-12)
 - Reused exact approved Terrain03 raster side-wall as four right returns, uniformly scaled to registered facade posts, adjusted school shell and one tree to avoid overlap; replaced giant side panels with staggered slope/cliff rows and independent backing strips. Increased sky allowance and capped desktop canvas width. Source masters, 30 graph nodes/34 edges and stations unchanged; single active runtime/version label. Actual source-raster reconstruction inspected at 940×720 and 350×640; JS syntax, manifest ID uniqueness and graph/station parity pass. Integrated browser audit expanded to check mount, destinations, study/cooking focus return; live verification pending at commit. Visual composition candidate only, roof junctions and terrain joins remain provisional; no navmesh or physical-device certification.
 

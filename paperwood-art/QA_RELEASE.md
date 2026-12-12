@@ -1,5 +1,9 @@
 # Production QA, approval & release
 
+## PW-CAM-01 — perspective rejection gate
+For each asset/view record reference, isolated inspection and actual scene evidence on desktop/mobile at play scale and zoom. Apply [PW-CAM-01](SPATIAL.md#mandatory-perspective-lock-pw-cam-01-owner-decision-2026-12-12). Reject patched or mismatched views even when runtime tests pass. Regenerate and recheck before promotion.
+
+
 > Active module for Paperwood v2.8.0. Read [SKILL.md](SKILL.md) and [root AGENTS.md](../AGENTS.md) first. The introduction below routes the rules; dated source sections are retained verbatim for provenance. Historical evidence is not a current PASS; consult current [WORK_STATUS.md](../WORK_STATUS.md) and approval manifests. Latest owner decisions and explicit supersession take precedence; do not follow superseded operational instructions.
 
 AGENTS.md is operational authority. Read only relevant references and current status; do not repeat a roof pilot once canonical art is approved. Evaluate visual and technical checks separately. Owner approval authorizes publication of exact approved scope only, with private master integrity, scoped regression, and verified live URL; do not claim actual iPhone testing from emulation. A failed live check blocks release certification, not unrelated private candidate production.

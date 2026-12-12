@@ -1,4 +1,8 @@
 # Brief lock — prevent requirement drift
+
+## PW-CAM-01 — mandatory for every visual brief
+Include [the perspective contract](SPATIAL.md#mandatory-perspective-lock-pw-cam-01-owner-decision-2026-12-12) as a locked requirement with target reference, projected axes, visible faces, facing, scale, contacts and occlusion. Carry it into every generation and retry. Regenerate mismatched views as coherent assets.
+
 Applicable to every Paperwood image generation, edit, retry, state/pose, asset sheet and environment candidate. Read once per batch, then use its short locked contract at every generation. Root AGENTS.md governs ownership, batch scope and speed. This gate does not authorize new approval checkpoints, extra workstreams, or altering approved scope.
 
 ## 1. Freeze the working brief
