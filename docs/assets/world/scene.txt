@@ -62,6 +62,12 @@ function applyDepth(p){for(const rec of drawRecords)if(rec.kind==='occluder')rec
 // Registered static visible-pixel masks; no hidden geometry certification.
 function paintOccluders(x,img,callback){
   const scale=6,tileW=img.naturalWidth/scale,tileH=img.naturalHeight/scale;
+  // Composite once BEFORE clipping. Clipping both base and translucent patch separately
+  // applies antialias coverage twice, creating colored pixels at the contour.
+  const merged=document.createElement('canvas');merged.width=img.naturalWidth;merged.height=img.naturalHeight;
+  const mg=merged.getContext('2d');mg.drawImage(img,0,0);
+  if(rampImage.complete&&rampImage.naturalWidth&&ramp.x+ramp.w>x&&ramp.x<x+tileW)
+    mg.drawImage(rampImage,(ramp.x-x)*scale,ramp.y*scale,ramp.w*scale,ramp.h*scale);
   for(const o of occluders){
     const xs=o.p.flatMap(p=>p.filter((_,i)=>i%2===0)),ys=o.p.flatMap(p=>p.filter((_,i)=>i%2===1));
     const l=Math.max(x,Math.floor(Math.min(...xs))),r=Math.min(x+tileW,Math.ceil(Math.max(...xs))),t=Math.max(0,Math.floor(Math.min(...ys))),b=Math.min(tileH,Math.ceil(Math.max(...ys)));
@@ -69,7 +75,7 @@ function paintOccluders(x,img,callback){
     const c=document.createElement('canvas');c.width=Math.round((r-l)*scale);c.height=Math.round((b-t)*scale);
     const g=c.getContext('2d');g.scale(scale,scale);g.translate(-l,-t);g.beginPath();
     for(const p of o.p){g.moveTo(p[0],p[1]);for(let j=2;j<p.length;j+=2)g.lineTo(p[j],p[j+1]);g.closePath()}
-    g.clip();g.drawImage(img,x,0,tileW,tileH);if(rampImage.complete&&rampImage.naturalWidth&&ramp.x+ramp.w>l&&ramp.x<r)g.drawImage(rampImage,ramp.x,ramp.y,ramp.w,ramp.h);
+    g.clip();g.drawImage(merged,x,0,tileW,tileH);
     c.dataset.occluder=o.id;c.style.cssText='inset:auto;left:'+100*l/W+'%;top:'+100*t/H+'%;width:'+100*(r-l)/W+'%;height:'+100*(b-t)/H+'%;z-index:7';
     if(callback)callback(o.id,c,{x:l,y:t,scale});else {strip.append(c);registerLayer(c,o.id,l,t,r-l,b-t,7,'occluder');c.style.zIndex=gateDepth(o.id,...pos)}
   }
