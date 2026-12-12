@@ -8,7 +8,7 @@ Cập nhật 12/12/2026. Mở tài liệu này trước mỗi lần làm tiếp 
 
 Hành trình thị giác bắt buộc của HSK 1 theo chiều Nhà 1 đến Đại Hưng là Phố cổ → Làng quê → Thị trấn → Phố thương mại → Thành phố. Mở rộng quy mô và hiện đại hóa dần. Đổi cùng lúc đường chân trời, mật độ, hình dáng công trình, chất liệu mặt đường, bờ nước và phương tiện. Từng vùng có khoảng thở, đoạn chuyển tiếp và dấu hiệu riêng. Thử che tên vùng, nhìn khung dọc ở mỗi vùng vẫn phải nhận ra khác biệt. Giữ chất giấy cắt hình học vintage xuyên suốt.
 
-Bản xem hiện tại đi từ Nhà 1 tới Nhà 15. Chỉ duyệt ý tưởng bố cục theo 5 vùng, dùng SVG tạm cho khối kiến trúc và cảnh phụ. Chưa duyệt artwork. Không gen hình và không đưa lên web. Giữ nguyên dữ liệu tuyến và móng đã khóa. Xem journey.cjs và props.cjs trong Paperwood-Motion-source.zip.
+Bản xem hiện tại đi từ Nhà 1 tới Nhà 15. Chỉ duyệt ý tưởng bố cục theo 5 vùng, dùng SVG tạm cho khối kiến trúc và cảnh phụ. Chưa duyệt artwork. Không gen hình và không đưa lên web. Giữ bản gốc đã khóa. Bố cục 5 vùng được chấp nhận, chờ duyệt hai điều chỉnh trong test.cjs. Nhà 5 nới sân và tách hiên khỏi đầu cầu. Nhà 14 có thang trái, sân ngang và dốc phải. Kiểm tra khoảng trống hai bên công trình và đường đi khi nhân vật di chuyển. Xem journey.cjs và props.cjs trong Paperwood-Motion-source.zip.
 
 Khi bắt đầu HSK 2 hoặc map mới, đọc .agents/skills/paperwood-world/SKILL.md trong sali5610/paperwood và chạy scripts/check-world.mjs của skill trên dữ liệu map mới. Kế thừa quy tắc, lấy chủ đề từ giáo trình mới và dựng địa hình riêng. Các số đo bên dưới thuộc HSK 1.
 
