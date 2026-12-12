@@ -110,6 +110,18 @@ try{
   await game.locator(':scope > summary').click();
   await page.locator('#pw-demo-tab').click();
   await page.emulateMedia({reducedMotion:'no-preference'});
+  // Living World must have one rolling active runtime, regardless of its version.
+  const worlds=await page.locator('#pw-demo-view > details').evaluateAll(ps=>ps.filter(p=>p.querySelector(':scope > summary')?.textContent.startsWith('Living World')).map(p=>p.id));
+  if(JSON.stringify(worlds)!=='["pw-living-world"]')throw Error('Living World duplicate/stale panels: '+worlds);
+  if(report.scriptUrls.filter(p=>p.endsWith('/living-world.js')).length!==1||report.scriptUrls.some(p=>/(?:landscape-integration-v\d+|living-world-v\d+)\.js$/.test(p)))throw Error('Living World stale entry scripts');
+  const world=page.locator('#pw-living-world');
+  await world.locator(':scope > summary').click();
+  await page.waitForFunction(()=>['1','error'].includes(document.querySelector('#pw-living-world-mount')?.dataset.ready),{},{timeout:120000});
+  if(await page.locator('#pw-living-world-mount').getAttribute('data-ready')!=='1')throw Error('Current Living World failed to mount');
+  const worldState=await page.locator('#pw-living-world-mount').evaluate(h=>({version:window.PWLivingWorldCurrent.VERSION,current:h.pwLandscape.state.current,width:h.shadowRoot.querySelector('canvas').width}));
+  if(!worldState.version||!worldState.width)throw Error('Living World invalid current canvas');
+  await world.locator(':scope > summary').click();
+  report.livingWorld=worldState;
   // SP07 scene integration: exercise the existing approved scene renderer in the actual Asset Lab.
   const sp=page.locator('#pw-sp05');
   await sp.locator(':scope > summary').click();
