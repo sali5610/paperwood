@@ -4,11 +4,13 @@ Cập nhật 12/12/2026. Mở tài liệu này trước mỗi lần làm tiếp 
 
 ## Điểm tiếp tục
 
-Phần 1, Phố Gặp Gỡ. Đã dựng bản thử chuyển động dọc Pho-Gap-Go.mp4, 37 giây, theo tuyến từ đầu group 1 tới h4 và ngược lại. Hai đoạn 12 bậc, dốc từ h3 xuống g1 và cửa nối j12. Dời chân cổng từ y=498 lên y=481 để đường ra tránh trụ phải. Kiểm tra mô hình chân trụ và điểm tì ở 120 Hz. Chỉ là mô hình kỹ thuật, hình khối và nhân vật tạm. Chưa duyệt phối cảnh, chuyển động hay artwork. Bản live vẫn là V13.
+Phần 1, Phố Gặp Gỡ. Pho-Gap-Go.mp4 kiểm tra đường ngang hai chiều từ h2 đến g1 rồi qua j12 đến h4 ở Z=100, dài 15 giây. Đường cũ qua h3 vẫn mở. Cổng y=481. Mô hình kỹ thuật, chưa duyệt mỹ thuật hay chuyển động. V13 vẫn là bản live cũ.
 
 Tiếp tục từ phản hồi về tuyến đi. Giữ nguyên các mốc, hoàn thiện hình học chiếu nghỉ, mở rộng phần nối phía Làng Sen và kiểm tra vùng che mái cổng, chân thật cùng biên độ của guồng quay. Dùng mẫu Hẻm Hanzi Group 01 cho hình thức, tuyệt đối không lấy phong cách của mô hình kỹ thuật làm master. Chưa đưa bản thử lên trang hoặc triển khai gameplay.
 
 ## Đã duyệt
+
+- Đi tự do và học tự do trên cả 5 group. Số bài chỉ gợi ý thứ tự. Không khóa nhà, đường, cổng hay bài học theo tiến độ. Đi qua cổng không tự mở hoặc bắt làm tổng ôn. Tại Phố Gặp Gỡ, đường ngang h2 ↔ g1 ở Z=100 bổ sung vào sơ đồ gốc. Nhánh lên h3 luôn là lựa chọn.
 
 - Giữ sơ đồ 5 group, 15 nhà, 5 cổng và 4 đoạn nối. Mỗi group có 3 cao độ đi được. Giữ đường cong, hướng đi và các nhánh trong paperwood-art/scripts/valley-plan.mjs. Sơ đồ gốc Paperwood-5-group.png và terrain-plan-approved.zip. Tên mới theo paperwood-art/approved/hsk1-themes.json, thay cho tên tạm trên sơ đồ.
 - Mỗi nhà ứng với một bài theo thứ tự. Cổng ôn đúng 3 bài của vùng vừa đi qua. Không đặt điều kiện điểm số. Nhà chưa học vẫn có đồ vật, chưa bật đèn, chưa có người. Giữ lối đi thông.

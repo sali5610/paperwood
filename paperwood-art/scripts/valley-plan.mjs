@@ -7,7 +7,8 @@ import {readFileSync} from 'node:fs';
 import {runInNewContext} from 'node:vm';
 export const scenes=[
  {name:'Phố Gặp Gỡ',width:940,composition:'A rising zigzag around the market. The upper courtyard doubles back to the central gate.',
- route:[['start',0,920,0],['h1',178,890,0],['foot',420,855,0],['square',246,595,100,'stairs'],['h2',440,590,100],['high',614,304,200,'stairs'],['h3',758,312,200],['bend',855,470,100,'ramp'],['g1',894,516,100],['j12',940,516,100]]},
+ route:[['start',0,920,0],['h1',178,890,0],['foot',420,855,0],['square',246,595,100,'stairs'],['h2',440,590,100],['high',614,304,200,'stairs'],['h3',758,312,200],['bend',855,470,100,'ramp'],['g1',894,516,100],['j12',940,516,100]],
+ branch:[['h2',440,590,100],['lane',572,565,100],['rock',712,541,100],['entry',773,507,100],['turn2',794,446,100],['porch',836,443,100],['bend',855,470,100]]},
  {name:'Làng Sen',width:1160,composition:'Follow the pond rim, drop to a low causeway then climb the rice terraces. Leave at the high saddle.',
  route:[['j12',0,516,100],['h4',125,521,100],['pool',282,866,0,'ramp'],['h5',447,883,0],['ford',652,883,0,'bridge'],['mill',776,645,100,'stairs'],['h6',925,338,200,'ramp'],['g2',1070,311,200],['j23',1160,311,200]]},
  {name:'Thị Trấn Đồi Tre',width:860,composition:'Enter above the valley. Traverse an upper bridge and descend in two unequal flights through bamboo.',
@@ -61,3 +62,10 @@ for(const [a,b] of [['1/start','5/end'],['5/end','1/start']]){
  for(const id of [...joins,'g1','g2','g3','g4','g5'])assert(route.includes(id))
 }
 console.log(nodes.length,'anchors,',edges.length,'paths,',nodes.length*(nodes.length-1),'directed routes checked');
+
+for(const [from,to] of [['h2','g1'],['g1','h2'],['h2','h4'],['h4','h2']]){
+ const route=nav.route(from,to);
+ assert(route.includes('1/lane')&&route.every(id=>nav.by[id].z===100));
+ assert(!route.includes('h3'));
+}
+assert(nav.route('h2','h3').includes('1/high'));

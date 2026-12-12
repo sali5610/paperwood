@@ -1,3 +1,6 @@
+## Living World — open navigation
+Direct route h2 ↔ g1 ↔ h4 at Z100 tested in the planning graph and motion mockup. h3 optional. No runtime or release change.
+
 ## Living World — Phố Gặp Gỡ motion blockout, 2026-12-12
 Private Pho-Gap-Go.mp4 and Pho-Gap-Go-source.zip. Route preview only. Art approval and real collision pending. See paperwood-art/LIVING_WORLD.md. No runtime change.
 
