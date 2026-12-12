@@ -11,19 +11,36 @@ function shaOk(s){return typeof s==="string"&&/^[a-f0-9]{64}$/.test(s)}
 
 function unique(arr){return [...new Set(arr)]}
 
+// Active visual assembly contract; historical evidence remains unchanged.
+const ASSEMBLY_SHA="202e1eaf86c2579562c3b1bd0fb63a74f6f7cdf6fca7a3c6a081dc0538c292d9";
+const FAST_GATES=[
+ {id:"PW-VIS-GEOMETRY",rule:"Broad irregular flat cut-paper planes, selective curves, sparse purposeful detail at actual game scale; avoid repetitive micro-facets and texture-led shapes.",check:"Compare matched-size reference and real assembled render: silhouette, large/medium/small plane hierarchy and material readability.",source:"ART_DIRECTION.md#pw-vis-01"},
+ {id:"PW-VIS-SHADOW",rule:"Consistent upper-left light where compatible with the scene; thin local paper overlap/contact shadows and clear depth; separate placement shadows from asset alpha, no floating or heavy ambient shading.",check:"Inspect joins, ground contact, occlusion and direction of shadows in real assembled render; inspect isolated alpha for baked external shadow.",source:"ART_DIRECTION.md#pw-vis-01"},
+ {id:"PW-VIS-2D",rule:"Flat matte paper layers; no extruded bevels, realistic volumetric shading, smooth glossy gradients or isometric toy-block appearance.",check:"Inspect native and game-scale views against canonical scene; distinguish intentional paper layering from 3D volume.",source:"ART_DIRECTION.md#pw-vis-01"},
+ {id:"PW-VIS-ASSEMBLY",rule:"Match canonical scene camera, material palette, scale and detail density; quiet clear backgrounds, coherent physical attachment; no stretched finished sprites.",check:"Compare assembled raster fixture with reference at equivalent scale, check projected axes, supports and hierarchy.",source:"ART_DIRECTION.md#pw-assembly-01"},
+ {id:"PW-OUTPUT",rule:"Return only requested artwork; for isolated sprites real transparent PNG with complete independent parts and no text, labels, infographic or presentation board. Retain native visible pixel budget; no upscale passed off as native.",check:"Inspect delivered file format, alpha, visible bounding boxes, native provenance, requested count, parts and exclusions.",source:"BRIEF_LOCK.md"}
+];
+function activeRequirements(b){
+ const base=b.requirements;
+ requireThat(Array.isArray(base)&&base.length>0,"locked requirements required");
+ // Canonical gates cannot be weakened by duplicate user-defined IDs.
+ return [...base.filter(r=>!FAST_GATES.some(g=>g.id===r.id)),...FAST_GATES];
+}
+
 function compile(b){
  const kinds=["prop","character","environment","scene_extension","state","local_edit","rig"];
  requireThat(nonempty(b.batch)&&nonempty(b.objective)&&kinds.includes(b.kind)&&Number.isInteger(b.revision)&&b.revision>0,"missing batch/objective/kind/revision");
  requireThat(Array.isArray(b.assets)&&b.assets.length>0&&b.assets.every(nonempty)&&unique(b.assets).length===b.assets.length,"unique asset IDs required");
  requireThat(Array.isArray(b.requirements)&&b.requirements.length>0,"locked requirements required");
- const req=b.requirements;requireThat(req.every(r=>nonempty(r.id)&&nonempty(r.rule)&&nonempty(r.check)&&nonempty(r.source))&&unique(req.map(r=>r.id)).length===req.length,"requirements need unique ID, rule, check, source");
+ const req=activeRequirements(b);requireThat(req.every(r=>nonempty(r.id)&&nonempty(r.rule)&&nonempty(r.check)&&nonempty(r.source))&&unique(req.map(r=>r.id)).length===req.length,"requirements need unique ID, rule, check, source");
  requireThat(req.every(r=>r.assetIds===undefined||(Array.isArray(r.assetIds)&&r.assetIds.length>0&&unique(r.assetIds).length===r.assetIds.length&&r.assetIds.every(id=>b.assets.includes(id)))),"invalid requirement asset scope");
  const style=({prop:"batch05",character:"lao-ly",environment:"group01",scene_extension:"group01"})[b.kind]||b.style;
  requireThat(["batch05","lao-ly","group01"].includes(style),"explicit style role required");
  const refs=[
  {id:"batch05",role:"object geometry/material",files:["batch-05-original-source.png","batch-05-style-reference.png","batch-05-approved-master.zip"]},
  {id:"lao-ly",role:"character shape language",files:["lao-ly-character-reference-original.jpeg"]},
- {id:"group01",role:"environment composition/camera",files:["hanzi-group-01-environment-approved.png"]}
+ {id:"group01",role:"historical composition; immutable Group 01 only",files:["hanzi-group-01-environment-approved.png"]},
+ {id:"scene-assembly",role:"highest scene assembly, style, camera and palette authority",files:["scene-assembly-reference-2026-12-13.webp"],sha256:ASSEMBLY_SHA}
  ];
  const refsRanked=(b.references||[]).filter(r=>r.status==="approved"&&shaOk(r.sha256)&&nonempty(r.id)&&nonempty(r.file)&&nonempty(r.approvalRecord)&&r.family===b.family)
  .map(r=>({...r,score:(b.identity&&r.identity===b.identity?100:0)+(b.view&&r.view===b.view?20:0)+(b.state&&r.state===b.state?10:0)}))
@@ -32,7 +49,7 @@ function compile(b){
  const specific=refsRanked[0]||null;
  let blockers=[];if(needsIdentity&&!nonempty(b.family))blockers.push("explicit asset family required for specific reference routing");if(needsIdentity&&!nonempty(b.identity))blockers.push("explicit immutable asset/scene identity required");if(needsIdentity&&!specific&&b.kind!=="scene_extension")blockers.push("specific approved identity/source not selected");
  if(b.kind==="scene_extension"&&(!specific||!b.identity))blockers.push("exact approved extension source must be explicitly selected");
- if(b.referenceInputsVerified!==true)blockers.push("five canonical reference files need existing checksum/CRC check and actual inspection");
+ if(b.referenceInputsVerified!==true||b.assemblyReferenceSha256!==ASSEMBLY_SHA)blockers.push("six canonical files need verified checksum/CRC and actual inspection including exact scene assembly reference");
  let route=({prop:"generate-family",character:"generate-character",environment:"scene-first",scene_extension:"generate-new-region-then-compose",state:"generate-missing-state",local_edit:"edit-local-region-then-compose",rig:"generate-missing-geometry"})[b.kind];
  if(["prop","character","environment","state","rig"].includes(b.kind)&&b.reuse?.compatible===true&&nonempty(b.reuse.evidence)&&specific&&b.reuse.id===specific.id&&b.reuse.sha256===specific.sha256)route="reuse-approved";
  if(b.rigid?.complete===true&&nonempty(b.rigid.evidence)&&specific&&b.rigid.id===specific.id&&b.rigid.sha256===specific.sha256&&["state","rig"].includes(b.kind))route="transform-registered-layers";
@@ -57,7 +74,7 @@ function compile(b){
  const makePrompt=(ids,whole=false)=>{
  const applicable=req.filter(r=>!r.assetIds||r.assetIds.some(id=>ids.includes(id)));
  const ordered=applicable.map(r=>`[${r.id}] ${r.rule}${r.assetIds?" (applies to "+r.assetIds.filter(id=>ids.includes(id)).join(", ")+")":" (global)"}`);
- return [whole?`Batch deliverable: ${b.objective}`:`Batch objective for context only: ${b.objective}`,`Generate ONLY these output IDs: ${ids.join(", ")}. Other batch outputs are not additional drawing requests.`,`Style authority: ${style}`,specific?`Specific reference: ${specific.id} (${specific.sha256})`:"",`Route: ${route}`,`Locked applicable requirements (global rules retain full meaning; verify cross-sheet constraints on assembly):\n${ordered.join("\n")}`,`Requested delta (only apply within current scope): ${b.delta||"none"}`].filter(Boolean).join("\n\n");
+ return [`Generate ONLY these artwork IDs: ${ids.join(", ")}. Do not render a report, review sheet or typography.`,whole?`Artwork objective: ${b.objective}`:"",`Canonical visual assembly authority: scene-assembly; object/character reference role: ${style}`,specific?`Specific reference: ${specific.id} (${specific.sha256})`:"",`Route: ${route}`,`Locked applicable requirements (global rules retain full meaning; verify cross-sheet constraints on assembly):\n${ordered.join("\n")}`,`Requested delta (only apply within current scope): ${b.delta||"none"}`].filter(Boolean).join("\n\n");
  };
  const prompt=makePrompt(b.assets,true);
  const capacity=b.kind==="prop"&&budget?.fit&&route==="generate-family"?budget.capacity:b.assets.length;
@@ -69,12 +86,12 @@ function compile(b){
 
 function review(b,record){
  const plan=compile(b);requireThat(record.batch===b.batch&&record.revision===b.revision&&shaOk(record.candidateSha256),"review must bind exact batch revision and candidate hash");
- const rows=record.checks||[];requireThat(Array.isArray(rows)&&unique(rows.map(r=>r.id)).length===rows.length&&rows.every(r=>b.requirements.some(q=>q.id===r.id)),"duplicate or unknown check IDs");
+ const req=activeRequirements(b);const rows=record.checks||[];requireThat(Array.isArray(rows)&&unique(rows.map(r=>r.id)).length===rows.length&&rows.every(r=>req.some(q=>q.id===r.id)),"duplicate or unknown check IDs");
  const results=plan.review.map(q=>{
  const v=rows.find(r=>r.id===q.id);let status=v?.status||"UNVERIFIED";
  if(!["PASS","FAIL","UNVERIFIED","N/A"].includes(status))status="UNVERIFIED";
  if(status==="PASS"&&!nonempty(v.evidence))status="UNVERIFIED";
- if(status==="N/A"&&(!nonempty(v.evidence)||!nonempty(b.requirements.find(r=>r.id===q.id).naReason)))status="UNVERIFIED";
+ if(status==="N/A"&&(!nonempty(v.evidence)||!nonempty(req.find(r=>r.id===q.id).naReason)))status="UNVERIFIED";
  return {id:q.id,status,evidence:v?.evidence||null};});
  return {results,recordedGate:!plan.blockers.length&&results.every(r=>["PASS","N/A"].includes(r.status))?"RECORDED_CHECKS_COMPLETE":"BLOCKED",blockers:plan.blockers,ownerApproval:"NOT_EVALUATED",note:"Validates supplied evidence records, not the actual image."};
 }
@@ -98,7 +115,7 @@ function semantic(contract,observations){
 function retry(failures,history){
  requireThat(Array.isArray(failures)&&failures.length>0&&failures.every(f=>nonempty(f.id)&&nonempty(f.category)),"failures required");
  requireThat(Array.isArray(history)&&history.every(h=>nonempty(h.method)&&Array.isArray(h.failedIds)),"history required");
- const methods={preservation:"registered-local-composite",layout:"layout-guide-or-independent-regions",identity:"nearest-approved-identity-reference",style:"canonical-material-reference",alpha:"reextract-if-complete-else-regenerate-part",anatomy:"isolated-pose-or-missing-part",seam:"boundary-conditioned-extension",resolution:"split-native-sheet",motion:"registered-layer-repair"};
+ const methods={preservation:"registered-local-composite",layout:"layout-guide-or-independent-regions",identity:"nearest-approved-identity-reference",style:"canonical-material-reference",alpha:"reextract-if-complete-else-regenerate-part",anatomy:"isolated-pose-or-missing-part",seam:"boundary-conditioned-extension",resolution:"split-native-sheet",motion:"registered-layer-repair",shadow:"separate-contact-shadow-and-local-overlap",geometry:"reference-scale-plane-simplification",volume:"flat-paper-redraw",format:"isolated-artwork-only-context"};
  const steps=failures.map(f=>{const prior=history.filter(h=>h.failedIds.includes(f.id));const last=prior.at(-1)?.method;const same=prior.filter(h=>h.method===last).length;const method=methods[f.category]||"inspect-root-cause";const proposedFailures=prior.filter(h=>h.method===method).length;return {id:f.id,category:f.category,proposed:method,decision:proposedFailures>=2?"STOP_METHOD":same>=2?"SWITCH_METHOD":method===last?"ONE_CORRECTIVE_RETRY":"CHANGE_METHOD",previousFailuresOnLastMethod:same,previousFailuresOnProposedMethod:proposedFailures}});
  return {steps,note:"Proposal only. Confirm tool capability and preserve full brief; do not retry stopped methods."};
 }
