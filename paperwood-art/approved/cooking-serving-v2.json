@@ -1,0 +1,873 @@
+{
+  "batch": "Cooking Serving V2",
+  "approval": "Duyệt, tiếp (then sleeve removal correction; no hand poses included)",
+  "scope": "static visual variants, not new final masters or rig approval",
+  "sources": [
+    {
+      "file": "source/papercraft_recipe_assembly_kit.png",
+      "sha256": "f28b89daffb50cc69ce1bd5055682c5602cfe945ae1903cef88e743c6d921b04",
+      "size": [
+        1448,
+        1086
+      ]
+    },
+    {
+      "file": "source/paperwood_cooking_motion_sprite_sheet.png",
+      "sha256": "868c2ff4f102dd669f564b6218ab932a0d9e7ff321a1b8186ad2cf1c9dd5d1e7",
+      "size": [
+        1448,
+        1086
+      ]
+    }
+  ],
+  "sprites": [
+    {
+      "id": "cooking-serving-v2-jiaozi-composition-reference",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 1,
+      "crop": [
+        31,
+        20,
+        394,
+        293
+      ],
+      "file": "sprites/jiaozi-composition-reference.png",
+      "sha256": "85bf396111bdfc5689e28156109e1fecd40f1632a4f593346015157798d50951",
+      "dimensions": [
+        371,
+        281
+      ],
+      "status": "static-reference"
+    },
+    {
+      "id": "cooking-serving-v2-jiaozi-01",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 2,
+      "crop": [
+        759,
+        52,
+        941,
+        156
+      ],
+      "file": "sprites/jiaozi-01.png",
+      "sha256": "86e974c3506f2a2081a762a001170b7b23d9c99c7acdaedcc268cd92683f77e1",
+      "dimensions": [
+        190,
+        112
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-jiaozi-02",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 3,
+      "crop": [
+        953,
+        52,
+        1133,
+        163
+      ],
+      "file": "sprites/jiaozi-02.png",
+      "sha256": "61a6a8ffe85a46240399c54eebfb6e3b01c56dddb3bba6d7ad110d82937deb72",
+      "dimensions": [
+        188,
+        119
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-jiaozi-plate",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 4,
+      "crop": [
+        417,
+        59,
+        727,
+        275
+      ],
+      "file": "sprites/jiaozi-plate.png",
+      "sha256": "1bb6d9c4a0d792023365c67bd5a10a1f1015c8b8d1ad1038590c03f6e23f6f8d",
+      "dimensions": [
+        318,
+        224
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-scallion-01",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 5,
+      "crop": [
+        1198,
+        98,
+        1234,
+        133
+      ],
+      "file": "sprites/scallion-01.png",
+      "sha256": "45fa49646422761c04a8ae13edea1a53c5c4ad93d7a84166f9c9fd708deb557c",
+      "dimensions": [
+        44,
+        43
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-scallion-02",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 6,
+      "crop": [
+        1323,
+        99,
+        1358,
+        133
+      ],
+      "file": "sprites/scallion-02.png",
+      "sha256": "0a0bdbcfd1a5c76922e286e5902eed18ddb5cbe4fd9c80db82613c615744645e",
+      "dimensions": [
+        43,
+        42
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-scallion-03",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 7,
+      "crop": [
+        1262,
+        101,
+        1294,
+        133
+      ],
+      "file": "sprites/scallion-03.png",
+      "sha256": "adcdc04f607d7ca6066f066515ef6693bed0846c5258374592ee0b24332e2fbc",
+      "dimensions": [
+        40,
+        40
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-scallion-04",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 8,
+      "crop": [
+        1317,
+        167,
+        1352,
+        203
+      ],
+      "file": "sprites/scallion-04.png",
+      "sha256": "61b7d3f66cde6ae204a42830e5ebdb07d37ca8c7f0a4697a2b53fd099588e7a0",
+      "dimensions": [
+        43,
+        44
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-jiaozi-03",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 9,
+      "crop": [
+        760,
+        168,
+        943,
+        279
+      ],
+      "file": "sprites/jiaozi-03.png",
+      "sha256": "2f109cf8f8270151702f339fb4c4fe95d41ae9aa3f6491ff6fe4a96708cc7fbc",
+      "dimensions": [
+        191,
+        119
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-jiaozi-04",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 10,
+      "crop": [
+        954,
+        168,
+        1138,
+        282
+      ],
+      "file": "sprites/jiaozi-04.png",
+      "sha256": "9b15748fd7be83ef972b6910c4f761449855c34b6400296f64628bb0d6697295",
+      "dimensions": [
+        192,
+        122
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-scallion-05",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 11,
+      "crop": [
+        1196,
+        171,
+        1231,
+        206
+      ],
+      "file": "sprites/scallion-05.png",
+      "sha256": "8a767562c4f9f9c5f31da1e39c6ecc72603b18b035d00e1d7bd1612a1c91f6f6",
+      "dimensions": [
+        43,
+        43
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-scallion-06",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 12,
+      "crop": [
+        1261,
+        173,
+        1292,
+        204
+      ],
+      "file": "sprites/scallion-06.png",
+      "sha256": "57968b1762617bd05e60471af9fe9682880c329a693092be8bd871c790dc9439",
+      "dimensions": [
+        39,
+        39
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-bao-composition-reference",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 13,
+      "crop": [
+        30,
+        307,
+        336,
+        568
+      ],
+      "file": "sprites/bao-composition-reference.png",
+      "sha256": "fb82cffb53143c3ccbcd98673a2a39f0e249128f8b07bf0253ac6f9ef81a3f2a",
+      "dimensions": [
+        314,
+        269
+      ],
+      "status": "static-reference"
+    },
+    {
+      "id": "cooking-serving-v2-steamer-ring",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 14,
+      "crop": [
+        362,
+        330,
+        634,
+        558
+      ],
+      "file": "sprites/steamer-ring.png",
+      "sha256": "29944091dc969e5ea4119683329b4ff395302424315f831e704c45d88b6a7f45",
+      "dimensions": [
+        280,
+        236
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-steamer-base",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 15,
+      "crop": [
+        646,
+        360,
+        883,
+        531
+      ],
+      "file": "sprites/steamer-base.png",
+      "sha256": "71ceea9f57264362414bea13e84ffb18c5093563c30592128693847d4c3eb1e3",
+      "dimensions": [
+        245,
+        179
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-bao-cut",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 16,
+      "crop": [
+        1238,
+        362,
+        1417,
+        512
+      ],
+      "file": "sprites/bao-cut.png",
+      "sha256": "a9ef43e02116f9176fa91c064c0a4ca1f85cafe63631ba267e23990e31dd74cd",
+      "dimensions": [
+        187,
+        158
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-bao-02",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 17,
+      "crop": [
+        1062,
+        365,
+        1225,
+        515
+      ],
+      "file": "sprites/bao-02.png",
+      "sha256": "ba759a6c681c13ad7fd082cf48cd6cc8958306e4ae00c2c3220ca72210804930",
+      "dimensions": [
+        171,
+        158
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-bao-01",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 18,
+      "crop": [
+        899,
+        371,
+        1053,
+        513
+      ],
+      "file": "sprites/bao-01.png",
+      "sha256": "d8efada31f6d69789dc70021d0740949d8e3bfafda2fc83b1feee48e60b55465",
+      "dimensions": [
+        162,
+        150
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-noodle-composition-reference",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 19,
+      "crop": [
+        19,
+        577,
+        325,
+        830
+      ],
+      "file": "sprites/noodle-composition-reference.png",
+      "sha256": "26631f2e7b194555d68659f32c6d1563e3d8907722efa332c4e0600969ed9288",
+      "dimensions": [
+        314,
+        261
+      ],
+      "status": "static-reference"
+    },
+    {
+      "id": "cooking-serving-v2-noodle-bowl",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 20,
+      "crop": [
+        332,
+        617,
+        568,
+        794
+      ],
+      "file": "sprites/noodle-bowl.png",
+      "sha256": "be270f1ac802db0deee068a28e80afb21a0bfd84e5985442a77b4f1f91292096",
+      "dimensions": [
+        244,
+        185
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-noodle-nest",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 21,
+      "crop": [
+        575,
+        629,
+        768,
+        771
+      ],
+      "file": "sprites/noodle-nest.png",
+      "sha256": "05ecddae6d5b39335508aef33549516bf7ad596e4bee9afef889b15b82788361",
+      "dimensions": [
+        201,
+        150
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-bok-choy",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 22,
+      "crop": [
+        1140,
+        632,
+        1245,
+        761
+      ],
+      "file": "sprites/bok-choy.png",
+      "sha256": "5613e6d3db88e61245f2840011709fb718cc663b1e60ab352425dfdb03c45a71",
+      "dimensions": [
+        113,
+        137
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-broth-surface",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 23,
+      "crop": [
+        772,
+        635,
+        962,
+        762
+      ],
+      "file": "sprites/broth-surface.png",
+      "sha256": "6977ca49222dabf2bba78865cb3ba45c78acdfc6b2cf778a86a3310686d1c1bd",
+      "dimensions": [
+        198,
+        135
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-beef-slices",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 24,
+      "crop": [
+        967,
+        636,
+        1131,
+        770
+      ],
+      "file": "sprites/beef-slices.png",
+      "sha256": "d06cc659cbf325037302c14abee309d68df0ea54c9a068b22ef4d0d59d9d5c41",
+      "dimensions": [
+        172,
+        142
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-egg-half",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 25,
+      "crop": [
+        1245,
+        662,
+        1338,
+        745
+      ],
+      "file": "sprites/egg-half.png",
+      "sha256": "8fca85b618b5f80631f58d38ecc692efcdad751e2701fcd333a6abc40f16c4fd",
+      "dimensions": [
+        101,
+        91
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-scallion-07",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 26,
+      "crop": [
+        1349,
+        668,
+        1378,
+        694
+      ],
+      "file": "sprites/scallion-07.png",
+      "sha256": "d115253d191ac1c086fea7add7c1e8c3a581e536dd22bc073d4b58e45716d0e2",
+      "dimensions": [
+        37,
+        34
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-scallion-08",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 27,
+      "crop": [
+        1392,
+        672,
+        1419,
+        698
+      ],
+      "file": "sprites/scallion-08.png",
+      "sha256": "a9368b736106423bc56bd06f1679da325b702d8eb2ee567324c688f37f74cfc9",
+      "dimensions": [
+        35,
+        34
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-scallion-09",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 28,
+      "crop": [
+        1357,
+        700,
+        1387,
+        727
+      ],
+      "file": "sprites/scallion-09.png",
+      "sha256": "b2f7e7c04a6e043b800990fd283e8b1abe8ead0a732a372fe12c0c320144cc53",
+      "dimensions": [
+        38,
+        35
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-scallion-10",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 29,
+      "crop": [
+        1397,
+        709,
+        1426,
+        735
+      ],
+      "file": "sprites/scallion-10.png",
+      "sha256": "0acdd8d00b03be63e11f55c5ebf5fd890d4437a1b9a64f7f272b2d5931ca6fe3",
+      "dimensions": [
+        37,
+        34
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-vegetable-composition-reference",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 30,
+      "crop": [
+        17,
+        839,
+        351,
+        1074
+      ],
+      "file": "sprites/vegetable-composition-reference.png",
+      "sha256": "3bbbcda82c1caa24f465334658241e06e3cfbd191917135ae45237a4439e8227",
+      "dimensions": [
+        342,
+        243
+      ],
+      "status": "static-reference"
+    },
+    {
+      "id": "cooking-serving-v2-greens-01",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 31,
+      "crop": [
+        658,
+        854,
+        801,
+        978
+      ],
+      "file": "sprites/greens-01.png",
+      "sha256": "e48395568cb6c7813cda4c6793175efe6179aba60919d8ed0151070a995e84ba",
+      "dimensions": [
+        151,
+        132
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-greens-02",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 32,
+      "crop": [
+        796,
+        856,
+        964,
+        979
+      ],
+      "file": "sprites/greens-02.png",
+      "sha256": "dfa2f5e71986bef8375b94b1a85fb2efbccb50531cb533d78e3507c4e4329e97",
+      "dimensions": [
+        176,
+        131
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-vegetable-plate",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 33,
+      "crop": [
+        354,
+        863,
+        638,
+        1055
+      ],
+      "file": "sprites/vegetable-plate.png",
+      "sha256": "6953b97b1a7f7b27034e9d83abe2922d7fa9aca52eac89295d72ddc461702293",
+      "dimensions": [
+        292,
+        200
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-mushroom-01",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 34,
+      "crop": [
+        1204,
+        868,
+        1300,
+        949
+      ],
+      "file": "sprites/mushroom-01.png",
+      "sha256": "27c76bcd47b239eaed9fc067a287d2afad02a8ae187013868ec57d05ac1b86ae",
+      "dimensions": [
+        104,
+        89
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-carrot-01",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 35,
+      "crop": [
+        1048,
+        870,
+        1141,
+        922
+      ],
+      "file": "sprites/carrot-01.png",
+      "sha256": "360dec2c095c6d58e86a794654a1738b8b610a0652c85163387455e6fc3cb47d",
+      "dimensions": [
+        101,
+        60
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-mushroom-02",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 36,
+      "crop": [
+        1322,
+        870,
+        1421,
+        955
+      ],
+      "file": "sprites/mushroom-02.png",
+      "sha256": "4eb69e3d4837b3040f8d6e58700356eb7a522496dd9e4c73c1437b6426038f25",
+      "dimensions": [
+        107,
+        93
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-carrot-02",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 37,
+      "crop": [
+        977,
+        914,
+        1080,
+        974
+      ],
+      "file": "sprites/carrot-02.png",
+      "sha256": "edfcea2f6c32b73e60445ad03f8707770c8f5e78dde1efabfc184b463c18acde",
+      "dimensions": [
+        111,
+        68
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-carrot-03",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 38,
+      "crop": [
+        1063,
+        946,
+        1169,
+        1011
+      ],
+      "file": "sprites/carrot-03.png",
+      "sha256": "d46b16af61b8d12ee65ae3f00c7ad7a88211d67c9b6fd8bb9c2281125fcbb049",
+      "dimensions": [
+        114,
+        73
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-stem-01",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 39,
+      "crop": [
+        655,
+        947,
+        782,
+        1037
+      ],
+      "file": "sprites/stem-01.png",
+      "sha256": "1d3e2309cc83808ab055c7c857c23833fefd0030b05ee7c03e172da7e42d8fa3",
+      "dimensions": [
+        135,
+        98
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-mushroom-03",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 40,
+      "crop": [
+        1251,
+        948,
+        1355,
+        1037
+      ],
+      "file": "sprites/mushroom-03.png",
+      "sha256": "3b6377920c133bb552ad93e874c8df8743723925be110aa94dfbecb4e7342d73",
+      "dimensions": [
+        112,
+        97
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-stem-02",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 41,
+      "crop": [
+        815,
+        961,
+        947,
+        1046
+      ],
+      "file": "sprites/stem-02.png",
+      "sha256": "5c5d21a6f70a79c63cdfb0920d5466b9d9fb6c0874c38ef6385bd53fd5cfed68",
+      "dimensions": [
+        140,
+        93
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-stem-03",
+      "source": "papercraft_recipe_assembly_kit",
+      "component": 42,
+      "crop": [
+        700,
+        993,
+        793,
+        1049
+      ],
+      "file": "sprites/stem-03.png",
+      "sha256": "c7d6c274d00d74311f6c36741fc9b1ae08748670fd1d30248a9334d07df988c5",
+      "dimensions": [
+        101,
+        64
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-rolling-pin",
+      "source": "paperwood_cooking_motion_sprite_sheet",
+      "component": 4,
+      "crop": [
+        24,
+        63,
+        310,
+        155
+      ],
+      "file": "sprites/rolling-pin.png",
+      "sha256": "af6e8d5c5ebe863126af0e9395fb15a1d1475abf7113031d9f5d07e9b1814f87",
+      "dimensions": [
+        294,
+        100
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-broth-drop-small",
+      "source": "paperwood_cooking_motion_sprite_sheet",
+      "component": 36,
+      "crop": [
+        546,
+        976,
+        576,
+        1016
+      ],
+      "file": "sprites/broth-drop-small.png",
+      "sha256": "16c18a6886aa921744c48b6bf4cdd169a772259cc161dec145667f1011a0a1dd",
+      "dimensions": [
+        38,
+        48
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-broth-drop-medium",
+      "source": "paperwood_cooking_motion_sprite_sheet",
+      "component": 30,
+      "crop": [
+        592,
+        963,
+        634,
+        1023
+      ],
+      "file": "sprites/broth-drop-medium.png",
+      "sha256": "c407d628363a9e8e27fa22ac4404dbf31c48d3ff6bc6792aaae2be07d94fce1d",
+      "dimensions": [
+        50,
+        68
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-broth-drop-large",
+      "source": "paperwood_cooking_motion_sprite_sheet",
+      "component": 26,
+      "crop": [
+        649,
+        944,
+        703,
+        1026
+      ],
+      "file": "sprites/broth-drop-large.png",
+      "sha256": "9da8846cdaf4192baeb97e7988dd52e8f4d688349da0aeda607d7eef346b7177",
+      "dimensions": [
+        62,
+        90
+      ],
+      "status": "static-only"
+    },
+    {
+      "id": "cooking-serving-v2-steam-01",
+      "source": "paperwood_cooking_motion_sprite_sheet",
+      "component": 24,
+      "crop": [
+        1152,
+        929,
+        1211,
+        1027
+      ],
+      "file": "sprites/steam-01.png",
+      "sha256": "8b009bc6ece56532e07c1f9c99976eed155ebfecde5bfc313a489c7bfcb8de06",
+      "dimensions": [
+        67,
+        106
+      ],
+      "status": "static-only"
+    }
+  ],
+  "excluded": "all composite hand poses; connected pour bowls and fragmented effects not promoted",
+  "preview_sha256": "0501d2e79c3c96f71dd53a7d7aa6a57398fa0821ab0aee35c9c352df80c90b50"
+}
