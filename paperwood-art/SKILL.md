@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric 2D paper-cut artwork, assets, scenes, raster rigs, educational illustrations and Asset Lab for Li, Hẻm Hanzi and future apps. Apply to Living World terrain and maps for HSK 2 and later courses.
 metadata:
-  version: "2.10.0"
+  version: "2.11.0"
   status: pilot
 ---
 
@@ -15,6 +15,9 @@ Use approved/hsk1-route.json for the HSK 1 terrain and level bamboo bridge appro
 Every Living World object needs an animation or physically grounded response plan before art production. Record moving parts, anchors, clearance, depth and revealed surfaces. Review motion in context before master approval.
 
 All lessons, paths and gates are open in any order. Review is optional. Keep the direct h2 to g1 branch and the upper h3 loop.
+
+## Default production fast path
+For each Next, resume the current batch manifest, inspect the canonical references once per new session, compile a compact output-only brief using the production engine, and generate compatible sheets at sufficient native pixel density. Apply the automatically included PW-VIS-01 gates (geometry, shadow, 2D, assembly, output) immediately; reject failing pieces before rigging. Extract and register approved-compatible pieces and test motion/depth as required. Assemble one real raster review of the complete batch at game scale; run scoped desktop/mobile QA and archive the candidate. One batch, one owner review; no intermediate Next requests. Keep historical guidance for targeted exceptions only. See BRIEF_LOCK fast path, ART_DIRECTION PW-VIS-01 and QA_RELEASE. No change to immutable masters.
 
 ## Start here (once per task/batch)
 1. Read [AGENTS.md](../AGENTS.md) first for ownership, batch execution, approval and release policy. Read only the relevant current [WORK_STATUS.md](../WORK_STATUS.md) section and module(s) below. For a scoped generation task, use [context_pack.mjs](scripts/context_pack.mjs) where available: `node paperwood-art/scripts/context_pack.mjs REPO_ROOT TASK.json` (kind: prop/character/environment/scene_extension/local_edit/state/rig/release/research; set preservesPixels, groupExtension, release false only when explicitly inapplicable). The pack retains verbatim active requirements, defers only reviewed unchanged scoped sections, and lists additional required modules. Unknown/changed sections remain visible; reload any deferred section when scope changes. No master inspection or approval checks waived. Preserve current scope, approved IDs, source bytes, and pending/blocked status.
