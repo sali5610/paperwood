@@ -5,6 +5,9 @@ For every Living World task, including new HSK 2 maps, apply [paperwood-world](.
 ## Canonical scene assembly standard (owner decision 2026-12-13)
 Apply [PW-ASSEMBLY-01](paperwood-art/MASTER_REFERENCES.md#pw-assembly-01--canonical-scene-assembly-reference-owner-decision-2026-12-13) to every asset family. New reference supersedes conflicting older scene visual guidance. Re-audit existing batches sequentially starting with roof family; preserve exact previously approved master bytes. One Next is one major batch, one consolidated review. Do not publish density regressions or incompatible modules.
 
+## Mandatory fast visual gates
+Use the current production engine and PW-VIS-01 in paperwood-art/ART_DIRECTION.md for every artwork batch. Missing/incorrect contact shadows, excessive or insufficient geometric detail, faux 3D, incompatible assembly or wrong output/native density independently block candidate promotion. Apply gates immediately to actual output before unnecessary rig/export work; consolidate review from real raster assembly. A Next is not permission to skip a gate, split the task or move to an unrelated batch.
+
 ## Mandatory perspective gate for every asset
 Apply [PW-CAM-01](paperwood-art/SPATIAL.md#mandatory-perspective-lock-pw-cam-01-owner-decision-2026-12-12) before generation and at scene QA. Regenerate mismatched views. Never patch incompatible art into a composition. This overrides earlier provisional V7 assembly guidance.
 
