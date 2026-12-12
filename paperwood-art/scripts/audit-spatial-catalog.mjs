@@ -217,50 +217,67 @@ try{
   await game.locator(':scope > summary').click();
   await page.locator('#pw-demo-tab').click();
   await page.emulateMedia({reducedMotion:'no-preference'});
-  // Living World must have one rolling active runtime, regardless of its version.
-  const worlds=await page.locator('#pw-demo-view > details').evaluateAll(ps=>ps.filter(p=>p.querySelector(':scope > summary')?.textContent.startsWith('Living World')).map(p=>p.id));
-  if(JSON.stringify(worlds)!=='["pw-living-world"]')throw Error('Living World duplicate/stale panels: '+worlds);
-  if(report.scriptUrls.filter(p=>p.endsWith('/living-world.js')).length!==1||report.scriptUrls.some(p=>/(?:landscape-integration-v\d+|living-world-v\d+)\.js$/.test(p)))throw Error('Living World stale entry scripts');
+  // Current Living World is the owner-selected five-region map dialog, not the retired V13 panel.
+  // Retain real map load/navigation assertions; do not assert obsolete gameplay contracts.
+  const stale=await page.locator('#pw-living-world').count();
+  if(stale||report.scriptUrls.some(p=>/(?:landscape-integration-v\d+|living-world-v\d+|living-world)\.js$/.test(p)))throw Error('Living World stale panel or entry script');
+  const map=page.locator('#pw-map'),openMap=page.locator('#pw-map-open');
+  if(await map.locator('iframe').count())throw Error('Living World must lazy-load');
+  await openMap.click();
+  await map.locator('iframe').waitFor({state:'visible',timeout:30000});
+  const mf=map.frameLocator('iframe');
+  await mf.locator('nav button').last().waitFor({state:'visible',timeout:30000});
+  await mf.locator('#person').evaluate(i=>i.decode());
+  await mf.locator('img[data-tile]').evaluateAll(async imgs=>{await Promise.all(imgs.map(i=>i.decode()));if(imgs.length!==8||imgs.some(i=>!i.naturalWidth))throw Error('Map tile load regression');});
+  if(await mf.locator('nav button').count()!==6)throw Error('Living World missing region or path control');
+  const beforeScroll=await mf.locator('#view').evaluate(v=>v.scrollLeft);
+  await mf.locator('nav button').nth(4).click();
+  await mf.locator('#view').evaluate(v=>{if(v.scrollLeft<=0)throw Error('Region navigation failed');});
+  await mf.locator('nav button').last().click();
+  if(!await mf.locator('#path').isVisible())throw Error('Path display failed');
+  await mf.locator('nav button').last().click();
+  if(await mf.locator('#path').isVisible())throw Error('Path hide failed');
+  await map.screenshot({path:'spatial-audit-output/living-world-'+viewport.width+'.png'});
+  await page.locator('#pw-map-close').click();
+  await map.locator('iframe').waitFor({state:'detached'});
+  await openMap.click();
+  await map.locator('iframe').waitFor({state:'visible',timeout:30000});
+  if(await map.locator('iframe').count()!==1)throw Error('Duplicate map iframe');
+  await page.locator('#pw-map-close').click();
+  await map.locator('iframe').waitFor({state:'detached'});
+  report.livingWorld={variant:'five-region-dialog',tiles:8,regions:5,pathToggle:true,regionNavigation:true,reopen:true,previousScroll:beforeScroll,retiredGameplayNotCertified:true};
+  // Exercise the six V6 assets through the real Asset Lab inspector.
+  await page.locator('#pw-library-tab').click();
   await page.emulateMedia({reducedMotion:'reduce'});
-  const world=page.locator('#pw-living-world');
-  await world.locator(':scope > summary').click();
-  await page.waitForFunction(()=>['1','error'].includes(document.querySelector('#pw-living-world-mount')?.dataset.ready),{},{timeout:120000});
-  if(await page.locator('#pw-living-world-mount').getAttribute('data-ready')!=='1')throw Error('Current Living World failed to mount');
-  const worldState=await page.locator('#pw-living-world-mount').evaluate(h=>({version:window.PWLivingWorldCurrent.VERSION,current:h.pwLandscape.state.current,width:h.shadowRoot.querySelector('canvas').width}));
-  if(!worldState.version||!worldState.width)throw Error('Living World invalid current canvas');
-  const worldHost=page.locator('#pw-living-world-mount');
-  const state=()=>worldHost.evaluate(h=>h.pwLandscape.state);
-  const manifest=await worldHost.evaluate(h=>h.pwLandscape.manifest);
-  const shells=manifest.objects.filter(o=>o.asset.startsWith('lw-house-'));
-  if(new Set(shells.map(o=>o.asset)).size!==4||manifest.objects.some(o=>o.id.endsWith('-side-return'))||shells.some(o=>!report.assets.some(a=>a.id===o.asset)))throw Error('Invalid approved shell registration');
-  if(manifest.nodes.length!==42||manifest.edges.length!==46)throw Error('Living World traversal regression');
-  await world.locator('.view canvas').screenshot({path:'spatial-audit-output/living-world-'+viewport.width+'.png'});
-  const arrivals=[];
-  for(const dest of ['upper-center','low-center','gate','village2','sen-review','wharf','low-center','market-west','bank']){
-    await world.locator('[data-go="'+dest+'"]').click();
-    await page.waitForFunction(id=>{const s=document.querySelector('#pw-living-world-mount').pwLandscape.state;return s.current===id&&!s.moving},dest,{timeout:20000});
-    if(dest==='gate'||dest==='village2'||dest==='wharf'){
-      const st=await state();
-      if(st.actor.z!==100||st.mode!=='follow')throw Error('Cross-village tracking failed');
-      await world.locator('.view canvas').screenshot({path:'spatial-audit-output/'+dest+'-'+viewport.width+'.png'});
+  const v6checks=[];
+  for(const id of ['book-stack-001','teapot-001','teacup-001','basket-001','lantern-001','potted-plant-001']){
+    await page.evaluate(id=>{const a=pack.assets.find(x=>x.id===id);if(!a?.pw04V6||a.rigVersion!=='group1-v6')throw Error('Missing V6 '+id);pwJumpToAsset(a);},id);
+    await page.locator('#play').click();
+    const stage=page.locator('#stage'),cv=stage.locator('canvas'),sel=stage.getByLabel('Animation'),seek=stage.getByLabel('Khung animation');
+    await cv.waitFor({state:'visible',timeout:30000});
+    const options=await sel.locator('option').evaluateAll(es=>es.map(e=>e.value));
+    let changes=0;
+    for(const clip of options){
+      await sel.selectOption(clip);
+      const zero=await cv.evaluate(c=>c.toDataURL());
+      for(const phase of [25,50,75]){
+        await seek.evaluate((e,v)=>{e.value=v;e.dispatchEvent(new Event('input',{bubbles:true}));},String(phase));
+        if(await cv.evaluate(c=>c.toDataURL())!==zero)changes++;
+      }
     }
-    arrivals.push(dest);
+    if(!changes)throw Error('V6 motion did not change pixels '+id);
+    const expected=await cv.evaluate(c=>c.toDataURL());
+    const dl=page.waitForEvent('download');await stage.getByRole('button',{name:'PNG ↓',exact:true}).click();
+    if(!(await readFile(await (await dl).path())).equals(Buffer.from(expected.split(',')[1],'base64')))throw Error('V6 export parity '+id);
+    v6checks.push({id,clips:options,changedFrames:changes,exportParity:true});
+    await page.locator('#play').click();
+    if(viewport.width===390)await page.locator('#close-review').click();
   }
-  const before=await state();
-  await world.locator('[data-focus="study"]').click();
-  await page.waitForFunction(()=>document.querySelector('#pw-living-world-mount').shadowRoot.querySelector('dialog').open,{},{timeout:20000});
-  await world.getByRole('button',{name:'山',exact:true}).click();
-  await world.locator('[data-close]').click();
-  const afterStudy=await state();
-  const same=(a,b)=>JSON.stringify([a.current,a.actor,a.camera,a.mode])===JSON.stringify([b.current,b.actor,b.camera,b.mode]);
-  if(!same(before,afterStudy)||afterStudy.progress.study!==1)throw Error('Study restore regression');
-  await world.locator('[data-focus="kitchen"]').click();
-  await page.waitForFunction(()=>window.PWFocusCooking?.active,{},{timeout:20000});
-  await page.locator('#pw-cook-view .pw-focus-back button').click();
-  if(!same(before,await state()))throw Error('Cooking focus restore regression');
-  await world.locator(':scope > summary').click();
+  if(v6checks.reduce((n,v)=>n+v.clips.length,0)!==11)throw Error('V6 clip inventory mismatch');
+  report.batch04V6=v6checks;
+  console.log('BATCH04 V6 CHECKS',JSON.stringify({viewport,v6checks}));
+  await page.locator('#pw-demo-tab').click();
   await page.emulateMedia({reducedMotion:'no-preference'});
-  report.livingWorld={...worldState,arrivals,studyRestore:true,cookingRestore:true,houseShells:4};
   // SP07 scene integration: exercise the existing approved scene renderer in the actual Asset Lab.
   const sp=page.locator('#pw-sp05');
   await sp.locator(':scope > summary').click();
