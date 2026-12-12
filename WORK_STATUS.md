@@ -1,3 +1,6 @@
+## Living World V14 — approved direct forecourt route
+Existing ground, both directions at Z100. Approval limited to route. No new art or gameplay. Private source and review checksums in paperwood-art/approved/forecourt.json.
+
 ## Living World — forecourt correction
 House 2 route now follows the existing forecourt at Z100 both ways. Preview only. V13 unchanged.
 
