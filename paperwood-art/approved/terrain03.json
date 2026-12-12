@@ -1,0 +1,305 @@
+{
+  "batch": "Terrain 03",
+  "status": "owner-approved static visual",
+  "approved_at": "2026-12-12",
+  "archive_sha256": "f9776d071ed827452067a0e9df2afd16c5e4d5e1972f081519a13cd3409b1061",
+  "source_sha256": "c4928aaf72d212f39c4dee70d9777f9bfdecdf9f237880febad359367c865d6e",
+  "assets": [
+    {
+      "id": "terrain03-cliff-west",
+      "size": [
+        670,
+        255
+      ],
+      "bbox": [
+        27,
+        6,
+        693,
+        257
+      ],
+      "sha256": "5507a53a8f8ee724fb8e30a21927a8aa27d073c1951bb0d760e716351df480a2",
+      "status": "owner-approved static visual",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "preview_sha256": "cb544f1fd8558c16571e0fcebaceaf68587bc74adcedca389655f9726a876bc3"
+    },
+    {
+      "id": "terrain03-cliff-east",
+      "size": [
+        661,
+        244
+      ],
+      "bbox": [
+        737,
+        15,
+        1394,
+        255
+      ],
+      "sha256": "10cb0daa4d220e60e30c90a6029d29bd9f827bb81bef63fe9516c9b63d83afee",
+      "status": "owner-approved static visual",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "preview_sha256": "73df66e381199b61b388ff9ae050509dcf71f189e1826a3c518ec082b2d0ff9a"
+    },
+    {
+      "id": "terrain03-landing-stair-integrated",
+      "size": [
+        691,
+        409
+      ],
+      "bbox": [
+        5,
+        262,
+        692,
+        667
+      ],
+      "sha256": "cc38c0454a642da375755dbda224304c7ca87962fd4c0ad73052e2443436e327",
+      "status": "owner-approved static visual",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "preview_sha256": "d1868aaae43aa6e9305d08f98e0158021d457d20de8d45b7bb37dd579b4d929d"
+    },
+    {
+      "id": "terrain03-landing-deep",
+      "size": [
+        744,
+        182
+      ],
+      "bbox": [
+        702,
+        269,
+        1442,
+        447
+      ],
+      "sha256": "be930fc22b3cec434525b32c09bc58220c5829c68aa840c53f3aa9d1dc338fbb",
+      "status": "owner-approved static visual",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "preview_sha256": "17490fb80c943cdb1156d64aeac812104465f9719be994fa6667d1e8e20e3032"
+    },
+    {
+      "id": "terrain03-stair-diagonal",
+      "size": [
+        406,
+        234
+      ],
+      "bbox": [
+        402,
+        439,
+        804,
+        669
+      ],
+      "sha256": "0168ceb459670cddc6fe585c46a17c03e5fab92dd2ce2bce71de03ccef3a0f8f",
+      "status": "owner-approved static visual",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "preview_sha256": "4521dfb89aa3ddd81f2e7a0d4e73a34bfdef7e02ba1dac629cd8132100281efc"
+    },
+    {
+      "id": "terrain03-stair-short",
+      "size": [
+        214,
+        179
+      ],
+      "bbox": [
+        806,
+        490,
+        1016,
+        665
+      ],
+      "sha256": "ebbf0733a109bdae87fb6c724a642d19e96feb87fb2397e72af1b2312ce55971",
+      "status": "owner-approved static visual",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "preview_sha256": "325bbefc663a6da3ccc7bcc9dc414e7d7c4a035a1858627800a6acf66aa97648"
+    },
+    {
+      "id": "terrain03-slope-long",
+      "size": [
+        400,
+        199
+      ],
+      "bbox": [
+        1033,
+        459,
+        1429,
+        654
+      ],
+      "sha256": "365ed4c1da4f2f412484df5995fd21a95cadb0622db06262a05d6e7c46ae0907",
+      "status": "owner-approved static visual",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "preview_sha256": "ad5a7e3cfef6295502c3ea0fe37dce82dd474a9b18a2a4b214d0231f69fab8aa"
+    },
+    {
+      "id": "terrain03-bank-rocks",
+      "size": [
+        350,
+        167
+      ],
+      "bbox": [
+        16,
+        677,
+        362,
+        840
+      ],
+      "sha256": "609b7bdf9d3ebf2a514ca57d95da4893593d12b08281dd618bd102fe4b09e525",
+      "status": "owner-approved static visual",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "preview_sha256": "ca8f793930030b70fa7d11ef9e2542864292f261ff1f37ce9c24e8544cef3382"
+    },
+    {
+      "id": "terrain03-bank-recess",
+      "size": [
+        340,
+        163
+      ],
+      "bbox": [
+        377,
+        678,
+        713,
+        837
+      ],
+      "sha256": "36c7ef760bba55be7f433a19d01c7651a8002b663580234c25425232073e01a6",
+      "status": "owner-approved static visual",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "preview_sha256": "61ad0a9035c7c91cf17dc428ec79732aaf6dac0587d04bfc0cd5ed71e03cf53d"
+    },
+    {
+      "id": "terrain03-slope-low",
+      "size": [
+        328,
+        160
+      ],
+      "bbox": [
+        734,
+        679,
+        1058,
+        835
+      ],
+      "sha256": "0bbeab15c85e0f40d63dce2dfae97809cc0ccce58576f01b17b7cfaf65af498a",
+      "status": "owner-approved static visual",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "preview_sha256": "299995d9627c2667670fdfbbcc6ec142f2403da382b82c4a6814c2fb26e57275"
+    },
+    {
+      "id": "terrain03-slope-high",
+      "size": [
+        337,
+        175
+      ],
+      "bbox": [
+        1093,
+        659,
+        1426,
+        830
+      ],
+      "sha256": "c71d05d783040aca9078df29bbdf5752ce093e01a9c64fefc15fadea1b852b63",
+      "status": "owner-approved static visual",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "preview_sha256": "ba04823239318cbd553c7030df09fc921aae66dc2a802635ce434453db46f4e0"
+    },
+    {
+      "id": "terrain03-side-wall",
+      "size": [
+        183,
+        233
+      ],
+      "bbox": [
+        109,
+        847,
+        288,
+        1076
+      ],
+      "sha256": "7986dc188b2f8e37768cf2a9dd8ee4764d8b71b50deac83c0d42bc91b0b97e02",
+      "status": "owner-approved static visual",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "preview_sha256": "0d3526cac17f237a318ba8f2e364e905470fb901589e18b69559b2dbf28b7c16"
+    },
+    {
+      "id": "terrain03-market-stall",
+      "size": [
+        336,
+        220
+      ],
+      "bbox": [
+        397,
+        861,
+        729,
+        1077
+      ],
+      "sha256": "6385e9a70b9a971b30819874522589a795e5ba15ac715dc86ca8f9e6b4f07f8a",
+      "status": "owner-approved static visual",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "preview_sha256": "9b5e69f7e003e64fa088a52365920b58fc0968bd8c393fb154095d17f7be0d93"
+    },
+    {
+      "id": "terrain03-rail",
+      "size": [
+        373,
+        79
+      ],
+      "bbox": [
+        779,
+        947,
+        1148,
+        1022
+      ],
+      "sha256": "13b10ac5a322c854fa81315562b60ee6552519449e45e510bd772c1eeefd0610",
+      "status": "owner-approved static visual",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "preview_sha256": "019d070dd402033c6a7d269111621c5c3817a71eeda174954a92acc30b23afdb"
+    }
+  ],
+  "runtime_sha256": "3cbcc9f115eb32e166825037817b9f98e5883a430b47b520f266be50b836d7bb",
+  "preview_chunks": 6,
+  "limits": "No seamless, rig, collision, normal motion, cooking, production or live certification. Internal archived candidate labels preserved as provenance.",
+  "privateArchive": "/Paperwood/terrain03-approved-master.zip",
+  "privateManifest": "/Paperwood/terrain03-approved-manifest.json",
+  "manifest_sha256": "ca8cd3f556fabd1087d82e86300a0b71d3d2e1eb2e18c0b966807eca2bbb0ede",
+  "runtime_blob": "67e3501e166de31c467586454624865e356ab544",
+  "mount": "88dbb038f94d71f70649b8d1dd435ca908958571",
+  "preview_blobs": [
+    "6dcaa7244b4d3bdddcde92b6d72e556b7d4ff81b",
+    "28798bc7baa18ed5fc7f5398f16dfdca6ba7aa15",
+    "78acd9b41ce1b66aae69c9bc1d4f7a3202a51ff9",
+    "4e2f11b039c708fab0666130f331414341073b2a",
+    "99e4b6e133d08fa5d9ffb263b4cbff7e11a899bb",
+    "38341298f397851d4c243fe7f8830c75debe2679"
+  ]
+}
