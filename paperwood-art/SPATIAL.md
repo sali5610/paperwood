@@ -2,6 +2,10 @@
 
 ## Living World village layout (owner decision 2026-12-12)
 
+The owner retired the book concept before selecting continuous terrain. No page base, book spine, page turns or hinged village reveals. Papercraft governs the visual material. Camera travel and terrain connect settlements.
+
+At the village establishing view, use the approved approximate 20/70/10 composition. The far 20% contains separate sky/clouds, distant mountains and secondary hills. The playable middle 70% needs three physically traversable elevations in EACH village. Keep elevation independent of screen Y. Connect lower, middle and upper ground via terrain, staggered stairs, ramps or bridges. Verify actual ascent, descent, collision, foot contact and occlusion. The near 10% includes river, banks and independent foreground framing. Maintain side coverage and depth parallax while panning X/Y and zooming. Test each village independently. Three houses on one level or painted terraces do not meet the traversal requirement.
+
 Plan each village as one continuous landscape before placing independent props. Reserve **three distinct lesson houses, one per lesson, and one cumulative review gate per village**. For village n (1-based), assign lessons 3n−2, 3n−1 and 3n. The gate reviews precisely that trio. A decorative hut, kitchen activity or transit-only arch does not satisfy a lesson or review slot. A boundary gate may also provide onward travel, but its review belongs to the outgoing village only. Do not infer unlock conditions.
 
 Block out all four entrances, walkable approaches and camera views before rendering. Vary layout and silhouettes by village. Check actual touch traversal, individual lesson destinations, review coverage, occlusion, terrain continuity and pixel density on phone and desktop before declaring a village complete.
