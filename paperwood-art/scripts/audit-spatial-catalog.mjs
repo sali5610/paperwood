@@ -253,7 +253,7 @@ try{
   for(const id of ['book-stack-001','teapot-001','teacup-001','basket-001','lantern-001','potted-plant-001']){
     await page.evaluate(id=>{const a=pack.assets.find(x=>x.id===id);if(!a?.pw04V6||a.rigVersion!=='group1-v6')throw Error('Missing V6 '+id);pwJumpToAsset(a);},id);
     await page.locator('#play').click();
-    const stage=page.locator('#stage'),cv=stage.locator('canvas'),sel=stage.getByLabel('Animation'),seek=stage.getByLabel('Khung animation');
+    const stage=page.locator('#stage'),cv=stage.locator('canvas'),sel=stage.getByRole('combobox',{name:'Animation',exact:true}),seek=stage.getByRole('slider',{name:'Khung animation',exact:true});
     await cv.waitFor({state:'visible',timeout:30000});
     const options=await sel.locator('option').evaluateAll(es=>es.map(e=>e.value));
     let changes=0;
