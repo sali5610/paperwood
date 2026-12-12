@@ -1,0 +1,352 @@
+{
+  "batch": "Landscape 03",
+  "status": "owner-approved visual derivative designs; 2026-12-12",
+  "reviewSHA256": "0e84ae5a0ced1679db1a5e455527ff7df9971a6de108f88ff9c5a1b1997d289f",
+  "sourceArchives": [
+    {
+      "path": "/Paperwood/landscape-03-rig-wheel-approved-master.zip",
+      "sha256": "9ce32a9acc3a06f0fe9bcaa597e0913ad4fab0b87c4d81f31fd016f695819304"
+    },
+    {
+      "path": "/Paperwood/landscape-03-rig-refined-approved-master.zip",
+      "sha256": "e9066d5e2ebdd4376f87a1f8ec15348993d2429843f24dbbef627ec20b503ea4"
+    }
+  ],
+  "assets": [
+    {
+      "id": "land03-blossom-tree",
+      "kind": "tree",
+      "parts": [
+        {
+          "file": "land03-blossom-tree-trunk.webp",
+          "name": "trunk",
+          "w": 384,
+          "h": 285,
+          "nativeW": 647,
+          "nativeH": 480,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "trunk",
+          "sha256": "8b779ff5835a7bab0b779002a690da6b87e1c70b81f9db73ce5ba29f5024e95d"
+        },
+        {
+          "file": "land03-blossom-tree-branch.webp",
+          "name": "branch",
+          "w": 384,
+          "h": 267,
+          "nativeW": 642,
+          "nativeH": 446,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "branch",
+          "sha256": "9a81ff85e317f8fbfc4aff2cda5db48148ff6c494338d5d80c36c717cabecf15"
+        },
+        {
+          "file": "land03-blossom-tree-tree-ground.webp",
+          "name": "tree-ground",
+          "w": 228,
+          "h": 81,
+          "nativeW": 228,
+          "nativeH": 81,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "tree-ground",
+          "sha256": "1a4a86c0326dacd8b217853243ec0f4000ded09a6159c98e69d16cb96a1176bd"
+        }
+      ]
+    },
+    {
+      "id": "land03-golden-field",
+      "kind": "field",
+      "parts": [
+        {
+          "file": "land03-golden-field-field-base.webp",
+          "name": "field-base",
+          "w": 384,
+          "h": 110,
+          "nativeW": 841,
+          "nativeH": 242,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "field-base",
+          "sha256": "e2ad7e6dd49c871715f2f8363de610db8a6d1189506029e402f0f0625d0bba54"
+        },
+        {
+          "file": "land03-golden-field-rice-a.webp",
+          "name": "rice-a",
+          "w": 384,
+          "h": 339,
+          "nativeW": 543,
+          "nativeH": 479,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "rice-a",
+          "sha256": "05473cd3de8fe2dcbd320ad2ec2f3d5bc286db12553da2000b63f415d2571d7f"
+        },
+        {
+          "file": "land03-golden-field-rice-b.webp",
+          "name": "rice-b",
+          "w": 384,
+          "h": 360,
+          "nativeW": 560,
+          "nativeH": 525,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "rice-b",
+          "sha256": "aba85863a60fa6123bb80203780706c2e74a162171d6148a004e49e201a1c3b6"
+        },
+        {
+          "file": "land03-golden-field-sheaves-foreground.webp",
+          "name": "sheaves-foreground",
+          "w": 384,
+          "h": 149,
+          "nativeW": 560,
+          "nativeH": 218,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "sheaves-foreground",
+          "sha256": "26508bf8c849fb7c07c467614d6a86e96c14de6fcd533dd07d91dbf3ac2e00b7"
+        }
+      ]
+    },
+    {
+      "id": "land03-vegetable-trellis",
+      "kind": "trellis",
+      "parts": [
+        {
+          "file": "land03-vegetable-trellis-garden-hill.webp",
+          "name": "garden-hill",
+          "w": 163,
+          "h": 57,
+          "nativeW": 163,
+          "nativeH": 57,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "garden-hill",
+          "sha256": "ab81a349b3945b01af3df71b38ec14df1c1e95dfb5eaa11bc5d75577c7059a3b"
+        },
+        {
+          "file": "land03-vegetable-trellis-garden-rocks.webp",
+          "name": "garden-rocks",
+          "w": 171,
+          "h": 39,
+          "nativeW": 171,
+          "nativeH": 39,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "garden-rocks",
+          "sha256": "c26161dd75cabece6be46815d1bafebc0f13595b3d796115e842f1c7dac48dd4"
+        },
+        {
+          "file": "land03-vegetable-trellis-trellis-base.webp",
+          "name": "trellis-base",
+          "w": 384,
+          "h": 198,
+          "nativeW": 749,
+          "nativeH": 386,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "trellis-base",
+          "sha256": "b85f822e451356ea6fb345a561506b2bc34498ea94220b7c17937d5c124d37c0"
+        },
+        {
+          "file": "land03-vegetable-trellis-vine-fixed.webp",
+          "name": "vine-fixed",
+          "w": 384,
+          "h": 253,
+          "nativeW": 615,
+          "nativeH": 405,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "vine-fixed",
+          "sha256": "52d7e6f79af8eaac1a8ebdae8d51cb10056a93bff084ac51258e53d5aec6d671"
+        },
+        {
+          "file": "land03-vegetable-trellis-gourd-left.webp",
+          "name": "gourd-left",
+          "w": 384,
+          "h": 253,
+          "nativeW": 615,
+          "nativeH": 405,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "gourd-left",
+          "sha256": "2c56ced03a6bb43a25916d14b09a97c3add4ad7d0d011cfd01410308f0c1a42a"
+        },
+        {
+          "file": "land03-vegetable-trellis-gourd-right.webp",
+          "name": "gourd-right",
+          "w": 384,
+          "h": 253,
+          "nativeW": 615,
+          "nativeH": 405,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "gourd-right",
+          "sha256": "9b387b73a6ba398308f25583facb38552ef4ee6395f69cd6d4b2a3d940e2f14f"
+        },
+        {
+          "file": "land03-vegetable-trellis-cabbage.webp",
+          "name": "cabbage",
+          "w": 384,
+          "h": 262,
+          "nativeW": 1262,
+          "nativeH": 862,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "cabbage",
+          "sha256": "c5aa9d4635d5520c8f1a840e52bb960647d7d5736c9df9159dd9a493d1b6816d"
+        }
+      ]
+    },
+    {
+      "id": "land03-waterwheel",
+      "kind": "wheel",
+      "config": {
+        "size": [
+          264,
+          154
+        ],
+        "frontCenter": [
+          96,
+          68
+        ],
+        "rearCenter": [
+          112,
+          66
+        ],
+        "radius": [
+          46,
+          57
+        ],
+        "period": 9.5,
+        "paddles": 8,
+        "phase": 0,
+        "variant": "complete paired rotor review"
+      },
+      "parts": [
+        {
+          "file": "land03-waterwheel-rotor-front.webp",
+          "name": "rotor-front",
+          "w": 356,
+          "h": 384,
+          "nativeW": 588,
+          "nativeH": 635,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "rotor-front",
+          "sha256": "7841fe78122d0b5c9a89938ef2b5e0b6ae7793243a30e1ca9c1a0df8a9070f36",
+          "land03V4Role": "rotor-front"
+        },
+        {
+          "file": "land03-waterwheel-rotor-rear.webp",
+          "name": "rotor-rear",
+          "w": 357,
+          "h": 384,
+          "nativeW": 590,
+          "nativeH": 634,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "rotor-rear",
+          "sha256": "e1cdea75309741feedbf94adfd98412e49c7617deb723b52d56683eb4ee23622",
+          "land03V4Role": "rotor-rear"
+        },
+        {
+          "file": "land03-waterwheel-paddle.webp",
+          "name": "paddle",
+          "w": 384,
+          "h": 165,
+          "nativeW": 390,
+          "nativeH": 168,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "paddle",
+          "sha256": "b455758ceb6799bb6f127e9e7ac14d1838dcb11ba1baee314cb6425abf0b545e",
+          "land03V4Role": "paddle"
+        },
+        {
+          "file": "land03-waterwheel-axle.webp",
+          "name": "axle",
+          "w": 384,
+          "h": 150,
+          "nativeW": 523,
+          "nativeH": 204,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "axle",
+          "sha256": "4e7f7f4c901f48d0a2698a8535bed6e8455bc96036bc82364a8ccc201c79fba6",
+          "land03V4Role": "axle"
+        },
+        {
+          "file": "land03-waterwheel-background.webp",
+          "name": "background",
+          "w": 264,
+          "h": 154,
+          "nativeW": 264,
+          "nativeH": 154,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "background",
+          "sha256": "46706b94fbe3860eede8988b928a426fe181188cb08ac9f66e2797139c5dff44",
+          "land03V4Role": "background"
+        },
+        {
+          "file": "land03-waterwheel-water.webp",
+          "name": "water",
+          "w": 264,
+          "h": 154,
+          "nativeW": 264,
+          "nativeH": 154,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "water",
+          "sha256": "b8f782442e0f4d1b7bdae2555f23664453d30928ee8308f0b16c1c55e072f0d2",
+          "land03V4Role": "water"
+        },
+        {
+          "file": "land03-waterwheel-support.webp",
+          "name": "support",
+          "w": 264,
+          "h": 154,
+          "nativeW": 264,
+          "nativeH": 154,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "support",
+          "sha256": "00fa2e66fbe95b988d7a5423e1364a238692681e12df05424711851431a6c1cd",
+          "land03V4Role": "support"
+        },
+        {
+          "file": "land03-waterwheel-hub.webp",
+          "name": "hub",
+          "w": 264,
+          "h": 154,
+          "nativeW": 264,
+          "nativeH": 154,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "hub",
+          "sha256": "d4c4fbf7aa27c2f3f8f881d04e95a91afecf4d441d3bf8bf1b437fdd2e20f581",
+          "land03V4Role": "hub"
+        },
+        {
+          "file": "land03-waterwheel-foreground.webp",
+          "name": "foreground",
+          "w": 264,
+          "h": 154,
+          "nativeW": 264,
+          "nativeH": 154,
+          "derived": true,
+          "previewOnly": true,
+          "releaseRole": "foreground",
+          "sha256": "8d342ba72f87d1f4a32c9be13bf9cd5ab9cf40dcafd7f6340d1a0b29986e2d46",
+          "land03V4Role": "foreground"
+        }
+      ]
+    }
+  ],
+  "limits": "Existing approved original art unchanged. Preview 384 px maximum, logical registration restored by canvas. Hidden rotor background transparent. Other trees retain ambient motion. No integrated gameplay or physical-device certification.",
+  "readback": "Both immutable approved archives byte-identical and CRC verified; 27 archived layer hashes checked",
+  "qa": "Exact preview data and adapter tested in isolated Chromium 1440x900 DPR1 and 390x844 DPR3: four actual moving canvases, zero errors or horizontal overflow; reduced motion zero scheduled frames. Full catalog and live HTTP not verified.",
+  "publicStatus": "Staged, mount pending"
+}
