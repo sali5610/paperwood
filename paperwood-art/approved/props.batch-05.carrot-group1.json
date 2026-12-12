@@ -1,0 +1,14 @@
+{
+  "asset": "carrot-001",
+  "batch": "05",
+  "revision": "group1-prep-v1",
+  "status": "owner-approved-carrot-only",
+  "approval_date": "2026-12-13",
+  "archive": "/Paperwood/batch-05-carrot-group1-approved-master.zip",
+  "archive_sha256": "b6808df36a90864d6ef8090360fb1844c925eebd922f320f1a0d478acf0b5886",
+  "manifest": "/Paperwood/batch-05-carrot-group1-approved.json",
+  "manifest_sha256": "36956f54d0232cc4e39b35e26a70d1f6b22566f8300162e3c400555a8ce3d177",
+  "scope": "Whole carrot and four registered cut pieces only. No implied approval of cutting board, other cookware, or complete prep motion.",
+  "verified": "Library readback archive and manifest SHA256, CRC, original source and five carrot layer SHA256 verified",
+  "release": "Private approved master; public stable-ID replacement not performed. Batch 05 paused by owner."
+}
