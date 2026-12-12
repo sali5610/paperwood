@@ -1,0 +1,857 @@
+{
+  "schema": "paperwood-group1-completion-v1",
+  "status": "active; HSK04 paused by owner correction",
+  "date": "2026-12-13",
+  "reference": "PW-ASSEMBLY-01 sha256 202e1eaf86c2579562c3b1bd0fb63a74f6f7cdf6fca7a3c6a081dc0538c292d9",
+  "sourceInventory": "CI 49036316027 (407 groups), PW_LESSONS 1–3",
+  "counts": {
+    "direct": 88,
+    "union": 101,
+    "missing": [],
+    "byLesson": [
+      {
+        "lesson": 1,
+        "direct": 45
+      },
+      {
+        "lesson": 2,
+        "direct": 24
+      },
+      {
+        "lesson": 3,
+        "direct": 19
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "roof-001",
+      "batch": "01",
+      "priorApproval": "Đã duyệt visual · Roof V3",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "doorframe-001",
+      "batch": "02",
+      "priorApproval": "Đã duyệt visual · bản phục dựng",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "window-001",
+      "batch": "02",
+      "priorApproval": "Đã duyệt visual · bản phục dựng",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "shelf-001",
+      "batch": "02",
+      "priorApproval": "Đã duyệt visual · bản phục dựng",
+      "parts": 13,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "table-001",
+      "batch": "02",
+      "priorApproval": "Đã duyệt visual · bản phục dựng",
+      "parts": 9,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "chair-001",
+      "batch": "02",
+      "priorApproval": "Đã duyệt visual · bản phục dựng",
+      "parts": 9,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "floor-001",
+      "batch": "03",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "wall-001",
+      "batch": "03",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "potted-plant-001",
+      "batch": "04",
+      "priorApproval": "Đã duyệt · Group 1 V6",
+      "parts": 4,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "general-tree-001",
+      "batch": "general-tree-01",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 5,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "general-tree-002",
+      "batch": "general-tree-01",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 5,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "general-tree-003",
+      "batch": "general-tree-01",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 5,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "general-tree-004",
+      "batch": "general-tree-01",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 6,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-teacher",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · phiên bản HD",
+      "parts": 21,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-boy",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · phiên bản HD",
+      "parts": 20,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-girl",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · phiên bản HD",
+      "parts": 20,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-ai",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-03",
+      "parts": 15,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-sign",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-05",
+      "parts": 3,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-frame",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-05",
+      "parts": 6,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-door-left",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-05",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-door-right",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-05",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-awning",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-05",
+      "parts": 3,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-lantern",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-07",
+      "parts": 4,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-window",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-05",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-easel",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD v2",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-plant",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-07",
+      "parts": 4,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-branch",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-07",
+      "parts": 3,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-chalkboard",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD v2",
+      "parts": 4,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-teacher-desk",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD v2",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-shelf",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-06",
+      "parts": 18,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-noticeboard",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD v2",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-desk-a",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD v2",
+      "parts": 9,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-desk-b",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-06",
+      "parts": 9,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-chair-a",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD v2",
+      "parts": 9,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-chair-b",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-06",
+      "parts": 9,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-scroll",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-07",
+      "parts": 4,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-clock",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-07",
+      "parts": 5,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-globe",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD v2",
+      "parts": 3,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-books",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD v2",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-book-open",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD v2",
+      "parts": 5,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-notebook",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD v2",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-pencils",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · sửa trục bút HD",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-backpack",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD v2",
+      "parts": 4,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-ink",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD v2",
+      "parts": 5,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-scrolls",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD v2",
+      "parts": 5,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-bubble-round",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-08",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-bubble-angle",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-08",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-bubble-cloud",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-08",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-wave",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-04",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-thanks",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-04",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-teacher-smile",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-04",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-teacher-surprise",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-04",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-boy-smile",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-04",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-boy-surprise",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-04",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-girl-smile",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-04",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-girl-surprise",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · HD-04",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-counter",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-card-cubby",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-card-rack",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-stool",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-easel",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-brush-caddy",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-brush",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-pen",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-tag-flower",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-card-label",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-optional-sign",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-name-badge",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-registration-ledger",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-ledger-pen",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-storefront",
+      "batch": "HSK02",
+      "priorApproval": "Chốt asset · bố cục ráp cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-lantern",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 5,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-curtain",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 5,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-plant-01",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 4,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-plant-02",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 4,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-doors",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 2,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-cards",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 4,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-card-display",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-tag",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk02-stamp",
+      "batch": "HSK02",
+      "priorApproval": "Đã duyệt visual · layer dẫn xuất cần QA",
+      "parts": 3,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-flag-cn",
+      "batch": "HSK03A",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-flag-fr",
+      "batch": "HSK03A",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-flag-stand",
+      "batch": "HSK03A",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-flag-th",
+      "batch": "HSK03A",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-phone",
+      "batch": "HSK03B",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 3,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-photo-frame",
+      "batch": "HSK03B",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 4,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-photo-card",
+      "batch": "HSK03B",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 2,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-album-open",
+      "batch": "HSK03B",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 13,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-album-closed",
+      "batch": "HSK03B",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 5,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-bai-jia-yue",
+      "batch": "HSK03C.1",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 2,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-chen-tian-zhong",
+      "batch": "HSK03C.1",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 2,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-chen-girlfriend",
+      "batch": "HSK03C.2",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 1,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-wang-yi-xue",
+      "batch": "HSK03C.2",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 2,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-wang-yi-fei",
+      "batch": "HSK03C.2",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 3,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-work-chair",
+      "batch": "HSK03D.1",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 10,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-work-desk",
+      "batch": "HSK03D.1",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 10,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-laptop",
+      "batch": "HSK03D.1",
+      "priorApproval": "Đã duyệt visual",
+      "parts": 5,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-cat-001",
+      "batch": "HSK-01",
+      "priorApproval": "9 trạng thái visual đã duyệt · Chờ dùng chung Ngồi",
+      "parts": 37,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk01-teacher-desk-clean-candidate",
+      "batch": "HSK-01",
+      "priorApproval": "Đã duyệt visual · Furniture V2–V4",
+      "parts": 9,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-work-chair-side-candidate",
+      "batch": "HSK-03",
+      "priorApproval": "Đã duyệt visual · Furniture V2–V4",
+      "parts": 9,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    },
+    {
+      "id": "hsk03-work-desk-endview-candidate",
+      "batch": "HSK-03",
+      "priorApproval": "Đã duyệt visual · Furniture V2–V4",
+      "parts": 10,
+      "group1Status": "unverified unless separately recorded in current canonical approval"
+    }
+  ],
+  "priorities": [
+    {
+      "order": 1,
+      "scope": "HSK01 classroom furniture and camera",
+      "ids": [
+        "hsk01-desk-a",
+        "hsk01-chair-a",
+        "hsk01-desk-b",
+        "hsk01-chair-b",
+        "hsk01-teacher-desk",
+        "hsk01-teacher-desk-clean-candidate",
+        "hsk01-shelf",
+        "hsk01-easel",
+        "hsk01-chalkboard"
+      ],
+      "evidence": "Direct preview inspection confirms excessive tabletop and seat top reveal on desk-a/chair-a vs canonical Group1. Existing furniture rig derives concealed geometry and has no physical camera certification. Other IDs require individual check, not blanket rejection.",
+      "gate": "Complete separate back/front/seat/tabletop supports; assembled student sit/read/write contact and camera at actual scale."
+    },
+    {
+      "order": 2,
+      "scope": "HSK01 character and school props",
+      "ids": [
+        "hsk01-teacher",
+        "hsk01-boy",
+        "hsk01-girl",
+        "hsk01-ai",
+        "hsk01-cat-001",
+        "hsk01-books",
+        "hsk01-book-open",
+        "hsk01-notebook",
+        "hsk01-pencils",
+        "hsk01-backpack",
+        "hsk01-ink",
+        "hsk01-scrolls",
+        "hsk01-globe"
+      ],
+      "gate": "Keep canonical identities; validate actual limb ownership, head/gesture registration, book/pen contact and shared approved V6 book variants; no duplicate redesign."
+    },
+    {
+      "order": 3,
+      "scope": "HSK02 introduction and registration",
+      "ids": [
+        "hsk02-counter",
+        "hsk02-card-cubby",
+        "hsk02-card-rack",
+        "hsk02-stool",
+        "hsk02-easel",
+        "hsk02-brush-caddy",
+        "hsk02-brush",
+        "hsk02-pen",
+        "hsk02-tag-flower",
+        "hsk02-card-label",
+        "hsk02-optional-sign",
+        "hsk02-name-badge",
+        "hsk02-registration-ledger",
+        "hsk02-ledger-pen",
+        "hsk02-storefront",
+        "hsk02-lantern",
+        "hsk02-curtain",
+        "hsk02-plant-01",
+        "hsk02-plant-02",
+        "hsk02-doors",
+        "hsk02-cards",
+        "hsk02-card-display",
+        "hsk02-tag",
+        "hsk02-stamp"
+      ],
+      "evidence": "Direct preview inspection of counter, card rack, ledger, display and brush caddy; ledger is high-angle and rack/caddy contain baked items. Current approval labels say derivative layers need QA.",
+      "gate": "Compatible low-view ledger; independent pen, cards, badges, rack pockets, back/front supports, open/close/pick/place; NPC name-introduction gestures."
+    },
+    {
+      "order": 4,
+      "scope": "HSK03 international exchange",
+      "ids": [
+        "hsk03-flag-cn",
+        "hsk03-flag-fr",
+        "hsk03-flag-stand",
+        "hsk03-flag-th",
+        "hsk03-phone",
+        "hsk03-photo-frame",
+        "hsk03-photo-card",
+        "hsk03-album-open",
+        "hsk03-album-closed",
+        "hsk03-bai-jia-yue",
+        "hsk03-chen-tian-zhong",
+        "hsk03-chen-girlfriend",
+        "hsk03-wang-yi-xue",
+        "hsk03-wang-yi-fei",
+        "hsk03-work-chair",
+        "hsk03-work-desk",
+        "hsk03-laptop",
+        "hsk03-work-chair-side-candidate",
+        "hsk03-work-desk-endview-candidate"
+      ],
+      "gate": "Verify flags/poles, phone, photo frame/album and separate portrait inserts; working and phone hand contact, desk/chair/laptop camera; no blanket redesign."
+    },
+    {
+      "order": 5,
+      "scope": "Shared environment and assembled lessons",
+      "ids": [
+        "roof-001",
+        "wall-001",
+        "floor-001",
+        "doorframe-001",
+        "window-001",
+        "table-001",
+        "chair-001",
+        "shelf-001",
+        "potted-plant-001",
+        "general-tree-001",
+        "general-tree-002",
+        "general-tree-003",
+        "general-tree-004"
+      ],
+      "gate": "Check actual approved Group1 reference, support/occlusion/scale; reuse only compatible approved shared assets, include entrance and architecture and real desktop/mobile scene proof."
+    }
+  ],
+  "excludedGeneration": [
+    "Desk/chair sheet returned RGB checkerboard (no alpha), saturated wood, seat reveal not resolved.",
+    "Second image returned unrelated multi-topic asset sheet. Neither approved nor archived as production."
+  ],
+  "gate": "Do not advance HSK04 until owner approves resolved lesson1–3 scope; preserve previously approved masters and already correct art. No new production fix claimed."
+}
