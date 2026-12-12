@@ -1,0 +1,157 @@
+{
+  "batch": "cooking-hands-v1",
+  "status": "owner-approved static artwork",
+  "approval": "Duyệt",
+  "approval_date": "2026-12-12",
+  "source_sha256": "ea05e669b936b1fc57687d3dcf73e66ede46811a6f949b321ee0a7051db6cf6d",
+  "source_dimensions": [
+    1774,
+    887
+  ],
+  "method": "Isolate each alpha >=128 connected component plus 2px dilation; retain original RGBA at retained pixels; six pixels transparent margin. No redrawing.",
+  "limitations": [
+    "seven complete hand silhouettes; not articulated rigs",
+    "chopsticks-reference contains baked chopsticks; static reference only, no separate moving tool layer",
+    "grip registration and contact animation remain unverified"
+  ],
+  "sprites": [
+    {
+      "id": "cooking-hands-grip-left",
+      "file": "sprites/grip-left.png",
+      "native_size": [
+        381,
+        331
+      ],
+      "source_bbox": [
+        20,
+        80,
+        401,
+        411
+      ],
+      "sha256": "a63e07b8244e8ba94dd4aad683b87cb4630fc3541b07398827a062439a369dca",
+      "status": "approved static hand silhouette; rig pending",
+      "pivot": null
+    },
+    {
+      "id": "cooking-hands-grip-right",
+      "file": "sprites/grip-right.png",
+      "native_size": [
+        378,
+        331
+      ],
+      "source_bbox": [
+        471,
+        80,
+        849,
+        411
+      ],
+      "sha256": "9d328e0398c430435df3f966da75769ff25d23af3f4c751e813fc881ed0dcc34",
+      "status": "approved static hand silhouette; rig pending",
+      "pivot": null
+    },
+    {
+      "id": "cooking-hands-utensil-grip",
+      "file": "sprites/utensil-grip.png",
+      "native_size": [
+        354,
+        312
+      ],
+      "source_bbox": [
+        882,
+        93,
+        1236,
+        405
+      ],
+      "sha256": "2c67901bd840cd71b2bb9b3b5637c783b27073bfff712d3c218f76b66a3816e5",
+      "status": "approved static hand silhouette; rig pending",
+      "pivot": null
+    },
+    {
+      "id": "cooking-hands-chopsticks-reference",
+      "file": "sprites/chopsticks-reference.png",
+      "native_size": [
+        486,
+        313
+      ],
+      "source_bbox": [
+        1254,
+        92,
+        1740,
+        405
+      ],
+      "sha256": "2bfac651ea1ce6cbeb9e2474bd6fe61fb9456b46c5ce527cb6a1964efda9f433",
+      "status": "static reference only; tool baked",
+      "pivot": null
+    },
+    {
+      "id": "cooking-hands-pinch-left",
+      "file": "sprites/pinch-left.png",
+      "native_size": [
+        395,
+        343
+      ],
+      "source_bbox": [
+        20,
+        467,
+        415,
+        810
+      ],
+      "sha256": "cf398a18cd1883b04612affd51a1a375791dd6efb3b9a640cd7c60b3503dc304",
+      "status": "approved static hand silhouette; rig pending",
+      "pivot": null
+    },
+    {
+      "id": "cooking-hands-pinch-right",
+      "file": "sprites/pinch-right.png",
+      "native_size": [
+        375,
+        343
+      ],
+      "source_bbox": [
+        459,
+        468,
+        834,
+        811
+      ],
+      "sha256": "fa97a6db438f9caf667add366784893258c7a50018d716b4863d13c48c54ade5",
+      "status": "approved static hand silhouette; rig pending",
+      "pivot": null
+    },
+    {
+      "id": "cooking-hands-support-left",
+      "file": "sprites/support-left.png",
+      "native_size": [
+        425,
+        231
+      ],
+      "source_bbox": [
+        857,
+        545,
+        1282,
+        776
+      ],
+      "sha256": "72a2bbdc3188e65df8b42ea5521435e94b83ea77138fdef332a00e745de6bb82",
+      "status": "approved static hand silhouette; rig pending",
+      "pivot": null
+    },
+    {
+      "id": "cooking-hands-support-right",
+      "file": "sprites/support-right.png",
+      "native_size": [
+        436,
+        233
+      ],
+      "source_bbox": [
+        1317,
+        543,
+        1753,
+        776
+      ],
+      "sha256": "819353690319b465d0b6dab0d72643249457e17fa4e7490cec930d231d516aa3",
+      "status": "approved static hand silhouette; rig pending",
+      "pivot": null
+    }
+  ],
+  "archive_sha256": "4e885af02aa0a17e0f6704a68e6c248dc57054dafdd32a84855ff0997cfe7982",
+  "archive_path": "/Paperwood/cooking-hands-v1-approved-master.zip"
+}
