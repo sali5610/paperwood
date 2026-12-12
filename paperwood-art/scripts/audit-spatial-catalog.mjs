@@ -142,6 +142,76 @@ try{
   if(!await game.evaluate(p=>p.open))await game.locator(':scope > summary').click();
   await game.getByRole('button',{name:'Sủi cảo luộc',exact:true}).waitFor({state:'visible'});
   if(JSON.stringify(await readSave())!==JSON.stringify(journal)||await game.getByRole('button',{name:'Tiếp tục bữa đang nấu',exact:true}).count())throw Error('Journal reload regression');
+  // v0.7.3: all recipes must persist committed checkpoints on the real origin.
+  const checkpoint=async(recipe,cook,assembly)=>{
+    await page.waitForFunction(({key,recipe,cook,assembly})=>{
+      const c=JSON.parse(localStorage.getItem(key)||'null')?.checkpoint;
+      return c?.recipe===recipe&&JSON.stringify(c.cook)===JSON.stringify(cook)&&c.assembly===assembly;
+    },{key:saveKey,recipe,cook,assembly},{timeout:30000});
+  };
+  const readyVegetables=async()=>{
+    await game.frameLocator('iframe.pc-frame').locator('body[data-ready="1"]').waitFor({timeout:30000});
+    await page.waitForFunction(()=>!!document.querySelector('#pw-cooking-game iframe.pc-frame')?.contentWindow?.audit,{},{timeout:30000});
+    return game.frameLocator('iframe.pc-frame');
+  };
+  const nativeRecipes=[];
+  for(const spec of [{id:'bao',name:'Bánh bao hấp',n:13},{id:'noodle',name:'Mì bò',n:8},{id:'vegetables',name:'Vào bếp · Rau xào nấm',n:7}]){
+    const before=(await readSave()).journal.meals;
+    await game.getByRole('button',{name:spec.name,exact:true}).click({timeout:30000});
+    let cookEnd;
+    if(spec.id==='vegetables'){
+      let f=await readyVegetables();
+      await f.locator('[data-add="greens"]').click();
+      await checkpoint(spec.id,{loaded:['greens'],served:[],stirred:false},-1);
+      await resumeGame();f=await readyVegetables();
+      await page.waitForFunction(()=>document.querySelector('#pw-cooking-game iframe.pc-frame')?.contentWindow?.audit?.loaded?.join(',')==='greens',{},{timeout:30000});
+      await f.locator('[data-add="mushroom"]').click();
+      await f.locator('[data-add="carrot"]').click();
+      await f.locator('#next').click();
+      await f.locator('[data-add="greens"]').click();
+      await checkpoint(spec.id,{loaded:['greens','mushroom','carrot'],served:['greens'],stirred:true},-1);
+      await resumeGame();f=await readyVegetables();
+      await page.waitForFunction(()=>{const a=document.querySelector('#pw-cooking-game iframe.pc-frame')?.contentWindow?.audit;return a?.stirred&&a.served?.join(',')==='greens'},{},{timeout:30000});
+      await f.locator('[data-add="mushroom"]').click();
+      await f.locator('[data-add="carrot"]').click();
+      cookEnd={loaded:['greens','mushroom','carrot'],served:['greens','mushroom','carrot'],stirred:true};
+    }else{
+      for(let i=0;i<2;i++)await game.locator('.pc-food .pc-actions button').first().click({timeout:30000});
+      await checkpoint(spec.id,2,-1);
+      await resumeGame();
+      await game.locator('.pc-food .pc-actions button').first().waitFor({state:'visible'});
+      if(!(await game.locator('.pc-food-head strong').textContent()).includes('3 / '+spec.n))throw Error('Native cooking checkpoint mismatch: '+spec.id);
+      for(let i=2;i<spec.n;i++)await game.locator('.pc-food .pc-actions button').first().click({timeout:30000});
+      cookEnd=spec.n;
+    }
+    await checkpoint(spec.id,cookEnd,-1);
+    await game.getByRole('button',{name:'Bày món',exact:true}).click({timeout:30000});
+    if(spec.id==='noodle')await page.emulateMedia({reducedMotion:'no-preference'});
+    await game.locator('.pwa-actions button').first().click({timeout:30000});
+    await checkpoint(spec.id,cookEnd,1);
+    await page.emulateMedia({reducedMotion:'reduce'});
+    await resumeGame();
+    await page.waitForFunction(()=>document.querySelector('#pw-cooking-game').pwAssembly?.()?.ready,{},{timeout:30000});
+    if(await game.evaluate(p=>p.pwAssembly().index)!==1)throw Error('Native assembly checkpoint mismatch: '+spec.id);
+    const count=await game.evaluate(p=>p.pwAssembly().count);
+    for(let i=1;i<count;i++)await game.locator('.pwa-actions button').first().click({timeout:30000});
+    const dish=await game.evaluate(p=>p.pwAssembly().dishCanvas().toDataURL());
+    await game.getByRole('button',{name:'Mang món ra',exact:true}).click({timeout:30000});
+    if(await game.evaluate((p,img)=>p.pwLastDishKind==='assembly'&&p.pwLastDish.toDataURL()===img,dish)!==true)throw Error('Dish handoff mismatch '+spec.id);
+    if((await readSave()).journal.meals!==before)throw Error('Reward given before acceptance '+spec.id);
+    await resumeGame();
+    await page.waitForFunction(()=>document.querySelector('#pw-cooking-game').pwAssembly?.()?.done,{},{timeout:30000});
+    if(await game.evaluate(p=>p.pwAssembly().dishCanvas().toDataURL())!==dish)throw Error('Dish changed after serving reload '+spec.id);
+    await game.getByRole('button',{name:'Mang món ra',exact:true}).click({timeout:30000});
+    await game.getByRole('button',{name:'Đặt món trước mặt khách',exact:true}).click({timeout:30000});
+    await game.getByRole('button',{name:'Mời bạn dùng món',exact:true}).click({timeout:30000});
+    const j=await readSave();
+    if(j.checkpoint!==null||j.journal.meals!==before+1||j.journal.memories.girl.counts[spec.id]!==1)throw Error('Duplicate or missing reward '+spec.id);
+    nativeRecipes.push({recipe:spec.id,cookResume:true,assemblyResume:true,serveResume:true,pixelParity:true,rewardOnce:true});
+    await game.getByRole('button',{name:'Nấu thêm một bữa',exact:true}).click({timeout:30000});
+  }
+  console.log('COOKING V073 NATIVE CHECKS',JSON.stringify({viewport,nativeRecipes}));
+  report.cookingV073={nativeRecipes};
   report.cookingRelease={nativeCookResume:true,nativeAssemblyResume:true,assembledHandoff:true,journalReload:true};
   console.log('COOKING V072 RELEASE CHECKS',JSON.stringify({viewport,...report.cookingRelease}));
   await game.locator(':scope > summary').click();
