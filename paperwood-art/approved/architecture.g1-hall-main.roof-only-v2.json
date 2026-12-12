@@ -1,0 +1,46 @@
+{
+  "id": "g1-hall-main",
+  "batch": "01",
+  "variant": "roof-only-tone-v2",
+  "approval_date": "2026-12-13",
+  "status": "owner-approved static visual master",
+  "supersedes_for_new_roof_production": "architecture.g1-hall-main.json (prior combined master remains immutable)",
+  "master": {
+    "library_path": "/Paperwood/batch-01-g1-hall-roof-only-v2-approved.png",
+    "size": [
+      2094,
+      682
+    ],
+    "mode": "RGBA",
+    "alpha_bbox": [
+      13,
+      22,
+      2075,
+      608
+    ],
+    "sha256": "1324a517fedaa5f9b6d0c34ad708c4d410d6a9bb2f1f469c101a19abf4554260"
+  },
+  "archive": {
+    "library_path": "/Paperwood/batch-01-g1-hall-roof-only-v2-approved.zip",
+    "sha256": "eb6b24eda95caa4596a30b03c53f0c5e8c42f74756e918bad9cf4434918337d4"
+  },
+  "manifest": {
+    "library_path": "/Paperwood/batch-01-g1-hall-roof-only-v2-approved-manifest.json",
+    "sha256": "2489732ac5542e3e4f26bb81c9cf82a24d33d98b7c0a16ea880c65d883e36866"
+  },
+  "source_panorama_sha256": "bd397cb540c7260d6a79665b80711e07d2b626ee75154b3fe4ef2b003f6ed34e",
+  "source_box": [
+    2228,
+    982,
+    3275,
+    1323
+  ],
+  "registered_scale": 2,
+  "scope": "Roof planes and trim only; independent structural support layers excluded. Exact owner-approved raster after 50% overlay review. Slightly less curled lower tips accepted.",
+  "qa": {
+    "library_readback": "all three files byte-identical; archive CRC and all internal hashes verified",
+    "runtime": "not tested",
+    "release": "pending stable catalog mapping and clean scene replacement QA",
+    "motion": "N/A static roof"
+  }
+}
