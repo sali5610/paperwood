@@ -6,16 +6,16 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {runInNewContext} from 'node:vm';
 export const scenes=[
- {name:'Làng Chợ',width:940,composition:'A rising zigzag around the market. The upper courtyard doubles back to the central gate.',
+ {name:'Phố Gặp Gỡ',width:940,composition:'A rising zigzag around the market. The upper courtyard doubles back to the central gate.',
  route:[['start',0,920,0],['h1',178,890,0],['foot',420,855,0],['square',246,595,100,'stairs'],['h2',440,590,100],['high',614,304,200,'stairs'],['h3',758,312,200],['bend',855,470,100,'ramp'],['g1',894,516,100],['j12',940,516,100]]},
  {name:'Làng Sen',width:1160,composition:'Follow the pond rim, drop to a low causeway then climb the rice terraces. Leave at the high saddle.',
  route:[['j12',0,516,100],['h4',125,521,100],['pool',282,866,0,'ramp'],['h5',447,883,0],['ford',652,883,0,'bridge'],['mill',776,645,100,'stairs'],['h6',925,338,200,'ramp'],['g2',1070,311,200],['j23',1160,311,200]]},
- {name:'Đèo tre',width:860,composition:'Enter above the valley. Traverse an upper bridge and descend in two unequal flights through bamboo.',
+ {name:'Thị Trấn Đồi Tre',width:860,composition:'Enter above the valley. Traverse an upper bridge and descend in two unequal flights through bamboo.',
  route:[['j23',0,311,200],['h7',135,315,200],['span',378,315,200,'bridge'],['turn',529,581,100,'stairs'],['h8',340,617,100],['foot',637,889,0,'ramp'],['h9',716,884,0],['g3',793,875,0],['j34',860,875,0]]},
- {name:'Bến sông',width:1200,composition:'Long low quay. Two paths split around a raised courtyard and meet again at the town wall.',
+ {name:'Phố Chợ Ven Sông',width:1200,composition:'Long low quay. Two paths split around a raised courtyard and meet again at the town wall.',
  route:[['j34',0,875,0],['h10',225,885,0],['fork',415,850,0],['h11',552,560,100,'stairs'],['h12',749,306,200,'ramp'],['merge',988,557,100,'stairs'],['g4',1103,589,100],['j45',1200,589,100]],
  branch:[['fork',415,850,0],['quay',783,838,0],['merge',988,557,100,'ramp']]},
- {name:'Đồi vườn',width:1060,composition:'The main terrace runs into a garden. A descending loop returns from the river before the final ascent.',
+ {name:'Phố Viễn Du',width:1060,composition:'The main terrace runs into a garden. A descending loop returns from the river before the final ascent.',
  route:[['j45',0,589,100],['h13',152,570,100],['orchard',248,611,100],['h14',415,875,0,'stairs'],['return',602,593,100,'ramp'],['h15',817,342,200,'stairs'],['g5',973,314,200],['end',1060,314,200]],
  branch:[['orchard',248,611,100],['return',602,593,100]]}
 ];

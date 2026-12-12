@@ -1,0 +1,150 @@
+{
+  "approved": "2026-12-12",
+  "scope": "HSK 1 themes, lesson settings and flight to HSK 2. Design only.",
+  "terrain": "scripts/valley-plan.mjs",
+  "groups": [
+    {
+      "theme": "Phố Gặp Gỡ",
+      "houses": [
+        {
+          "anchor": "h1",
+          "lesson": 1,
+          "setting": "Lớp học"
+        },
+        {
+          "anchor": "h2",
+          "lesson": 2,
+          "setting": "Hiên giao lưu"
+        },
+        {
+          "anchor": "h3",
+          "lesson": 3,
+          "setting": "Nhà giao lưu quốc tế"
+        }
+      ],
+      "gate": "g1",
+      "review": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "theme": "Làng Sen",
+      "houses": [
+        {
+          "anchor": "h4",
+          "lesson": 4,
+          "setting": "Nhà gia đình"
+        },
+        {
+          "anchor": "h5",
+          "lesson": 5,
+          "setting": "Sân vườn nghỉ ngơi"
+        },
+        {
+          "anchor": "h6",
+          "lesson": 6,
+          "setting": "Tiệm tạp hóa và liên lạc"
+        }
+      ],
+      "gate": "g2",
+      "review": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "theme": "Thị Trấn Đồi Tre",
+      "houses": [
+        {
+          "anchor": "h7",
+          "lesson": 7,
+          "setting": "Xưởng làm việc"
+        },
+        {
+          "anchor": "h8",
+          "lesson": 8,
+          "setting": "Phòng khám"
+        },
+        {
+          "anchor": "h9",
+          "lesson": 9,
+          "setting": "Trường học"
+        }
+      ],
+      "gate": "g3",
+      "review": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "theme": "Phố Chợ Ven Sông",
+      "houses": [
+        {
+          "anchor": "h10",
+          "lesson": 10,
+          "setting": "Chợ trái cây"
+        },
+        {
+          "anchor": "h11",
+          "lesson": 11,
+          "setting": "Khu sinh viên"
+        },
+        {
+          "anchor": "h12",
+          "lesson": 12,
+          "setting": "Nhà trú tuyết"
+        }
+      ],
+      "gate": "g4",
+      "review": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "theme": "Phố Viễn Du",
+      "houses": [
+        {
+          "anchor": "h13",
+          "lesson": 13,
+          "setting": "Trà quán"
+        },
+        {
+          "anchor": "h14",
+          "lesson": 14,
+          "setting": "Rạp chiếu phim"
+        },
+        {
+          "anchor": "h15",
+          "lesson": 15,
+          "setting": "Nhà ga sân bay Đại Hưng"
+        }
+      ],
+      "gate": "g5",
+      "review": [
+        13,
+        14,
+        15
+      ]
+    }
+  ],
+  "transition": {
+    "from": "h15",
+    "via": "g5",
+    "setting": "Cửa lên máy bay tại sân bay Đại Hưng",
+    "review": [
+      13,
+      14,
+      15
+    ],
+    "travel": "flight",
+    "destination": "HSK 2",
+    "unlockRule": null
+  }
+}
