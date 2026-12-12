@@ -4,7 +4,9 @@ Cập nhật 12/12/2026. Mở tài liệu này trước mỗi lần làm tiếp 
 
 ## Điểm tiếp tục
 
-Phần 1, Phố Gặp Gỡ. Bản phác chưa đạt. Dựng lại khối, kiểm tra hai chiều đường đi, mặt phẳng và khoảng chuyển động trước khi duyệt bố cục dọc. V13 vẫn là demo cũ. Chưa phát hành cảnh mới. Bản phác có lớp học dưới trái, hiên giữa, nhà giao lưu quốc tế trên phải, cổng giữa bên phải và guồng nước dưới phải. Cần làm rõ chân cầu thang trên bên trái nối sân hiên và lối dốc từ nhà 3 xuống cổng. Kiểm tra lại đường đi hai chiều ở mép nối với Làng Sen. Chưa duyệt artwork, chuyển động hay collision.
+Phần 1, Phố Gặp Gỡ. Đã dựng bản thử chuyển động dọc Pho-Gap-Go.mp4, 37 giây, theo tuyến từ đầu group 1 tới h4 và ngược lại. Hai đoạn 12 bậc, dốc từ h3 xuống g1 và cửa nối j12. Dời chân cổng từ y=498 lên y=481 để đường ra tránh trụ phải. Kiểm tra mô hình chân trụ và điểm tì ở 120 Hz. Chỉ là mô hình kỹ thuật, hình khối và nhân vật tạm. Chưa duyệt phối cảnh, chuyển động hay artwork. Bản live vẫn là V13.
+
+Tiếp tục từ phản hồi về tuyến đi. Giữ nguyên các mốc, hoàn thiện hình học chiếu nghỉ, mở rộng phần nối phía Làng Sen và kiểm tra vùng che mái cổng, chân thật cùng biên độ của guồng quay. Dùng mẫu Hẻm Hanzi Group 01 cho hình thức, tuyệt đối không lấy phong cách của mô hình kỹ thuật làm master. Chưa đưa bản thử lên trang hoặc triển khai gameplay.
 
 ## Đã duyệt
 

@@ -1,3 +1,6 @@
+## Living World — Phố Gặp Gỡ motion blockout, 2026-12-12
+Private Pho-Gap-Go.mp4 and Pho-Gap-Go-source.zip. Route preview only. Art approval and real collision pending. See paperwood-art/LIVING_WORLD.md. No runtime change.
+
 ## Living World — motion requirements (2026-12-12)
 Group 1 composition pending revision. Verify geometry, traversal and motion clearance before generating production layers. See LIVING_WORLD.md for the motion checklist. No runtime change.
 
