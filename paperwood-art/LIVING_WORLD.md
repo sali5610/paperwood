@@ -4,7 +4,7 @@ Cập nhật 12/12/2026. Mở tài liệu này trước mỗi lần làm tiếp 
 
 ## Điểm tiếp tục
 
-Đã duyệt địa hình HSK 1, cả hai chiều và ba nhánh tắt, gồm cầu tre ngang Nhà 7. Bản khóa nằm ở paperwood-art/approved/hsk1-route.json và Luot-ve-source.zip, video Luot-ve.mp4. Artwork và rig chưa duyệt. Chưa triển khai web. Bước tiếp theo là tách lớp và kiểm tra chuyển động theo địa hình đã khóa.
+Đã duyệt địa hình HSK 1, cả hai chiều và ba nhánh tắt, gồm cầu tre ngang Nhà 7. Bản khóa nằm ở paperwood-art/approved/hsk1-route.json và Luot-ve-source.zip, video Luot-ve.mp4. Artwork và rig chưa duyệt. Chưa triển khai web. Bản xem hiện tại Paperwood-Motion.mp4 và Paperwood-Motion-source.zip. Thử chuyển động môi trường trên 4 lớp RGBA, bờ gần, nước, cỏ, sen, đèn lồng và cánh hoa. Chỉ phần nan trong guồng đang xoay, cần tách riêng vành, nan, giá và lớp nền lộ ra cho rig hoàn chỉnh. Chưa duyệt chuyển động. Giữ nguyên hình học và đường đi đã khóa.
 
 Khi bắt đầu HSK 2 hoặc map mới, đọc .agents/skills/paperwood-world/SKILL.md trong sali5610/paperwood và chạy scripts/check-world.mjs của skill trên dữ liệu map mới. Kế thừa quy tắc, lấy chủ đề từ giáo trình mới và dựng địa hình riêng. Các số đo bên dưới thuộc HSK 1.
 
