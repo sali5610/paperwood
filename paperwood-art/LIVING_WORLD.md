@@ -6,7 +6,9 @@ Cập nhật 12/12/2026. Mở tài liệu này trước mỗi lần làm tiếp 
 
 Đã duyệt địa hình HSK 1, cả hai chiều và ba nhánh tắt, gồm cầu tre ngang Nhà 7. Bản khóa nằm ở paperwood-art/approved/hsk1-route.json và Luot-ve-source.zip, video Luot-ve.mp4. Artwork và rig chưa duyệt. Chưa triển khai web. Bản xem hiện tại Paperwood-Motion.mp4 và Paperwood-Motion-source.zip. Thử chuyển động môi trường trên 4 lớp RGBA, bờ gần, nước, cỏ, sen, đèn lồng và cánh hoa. Chỉ phần nan trong guồng đang xoay, cần tách riêng vành, nan, giá và lớp nền lộ ra cho rig hoàn chỉnh. Chưa duyệt chuyển động. Giữ nguyên hình học và đường đi đã khóa.
 
-Bước duyệt hiện tại là cảnh quan phụ. Chỉ dùng SVG tạm cho 10 mẫu trong Canh-phu.svg và placeholders.json, chưa tạo hình chính thức đến khi người dùng duyệt. Không xem SVG là master. Phố Gặp Gỡ có bảng tin và bàn đá, Làng Sen có ao sen và giếng, Đồi Tre có hồ suối và giàn phơi dược liệu, Phố Chợ có sạp trái cây và thuyền, Phố Viễn Du có luống trà và ống gió. Giữ bản đã duyệt riêng. Xem xét chủ đề và vị trí trong một lượt, không triển khai lên web.
+Hành trình thị giác bắt buộc của HSK 1 theo chiều Nhà 1 đến Đại Hưng là Phố cổ → Làng quê → Thị trấn → Phố thương mại → Thành phố. Mở rộng quy mô và hiện đại hóa dần. Đổi cùng lúc đường chân trời, mật độ, hình dáng công trình, chất liệu mặt đường, bờ nước và phương tiện. Từng vùng có khoảng thở, đoạn chuyển tiếp và dấu hiệu riêng. Thử che tên vùng, nhìn khung dọc ở mỗi vùng vẫn phải nhận ra khác biệt. Giữ chất giấy cắt hình học vintage xuyên suốt.
+
+Bản xem hiện tại đi từ Nhà 1 tới Nhà 15. Chỉ duyệt ý tưởng bố cục theo 5 vùng, dùng SVG tạm cho khối kiến trúc và cảnh phụ. Chưa duyệt artwork. Không gen hình và không đưa lên web. Giữ nguyên dữ liệu tuyến và móng đã khóa. Xem journey.cjs và props.cjs trong Paperwood-Motion-source.zip.
 
 Khi bắt đầu HSK 2 hoặc map mới, đọc .agents/skills/paperwood-world/SKILL.md trong sali5610/paperwood và chạy scripts/check-world.mjs của skill trên dữ liệu map mới. Kế thừa quy tắc, lấy chủ đề từ giáo trình mới và dựng địa hình riêng. Các số đo bên dưới thuộc HSK 1.
 
