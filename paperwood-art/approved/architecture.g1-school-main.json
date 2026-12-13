@@ -1,0 +1,60 @@
+{
+  "id": "g1-school-main",
+  "batch": "01",
+  "approval_date": "2026-12-13",
+  "status": "owner-approved static visual master; production pending",
+  "master": {
+    "archive_member": "master.png",
+    "size": [
+      2172,
+      724
+    ],
+    "mode": "RGBA",
+    "sha256": "b4bdcabc2f872849954df3ae5467351809526559a9e3ba02109d5f33b5957ae9"
+  },
+  "archive": {
+    "library_path": "/Paperwood/batch-01-g1-school-main-approved-master.zip",
+    "sha256": "21ae3393fbb590c26905160984a257747ce2c1279b415aa43b9344702304238d"
+  },
+  "manifest": {
+    "library_path": "/Paperwood/batch-01-g1-school-main-approved-manifest.json",
+    "sha256": "cb5909637f8c93bc9d07a45c83f96039fa51ddcf4377532e6071782c13c29905"
+  },
+  "workflow": {
+    "library_path": "/Paperwood/Paperwood-Art-Workflow-HARD-RULES.md",
+    "sha256": "ab876d9f6d96b2149e2b5d0bccd4ad18f90c19eef4c59136f666a5e673060197",
+    "canonical": "../ROOF_GEOMETRY.md#mandatory-source-first-hybrid-redraw--owner-approved-workflow-2026-12-13-pw-hybrid-01"
+  },
+  "source_panorama_sha256": "bd397cb540c7260d6a79665b80711e07d2b626ee75154b3fe4ef2b003f6ed34e",
+  "source_box_atlas": [
+    446,
+    3038,
+    1518,
+    3396
+  ],
+  "review": {
+    "archive_member": "review-original-vs-new.jpg",
+    "size": [
+      1000,
+      1054
+    ],
+    "sha256": "29fe6719e2f128f9a684f871a8dd225ed14f56eed67bf9deb0d738c3379b5464"
+  },
+  "geometry_guide": {
+    "archive_member": "geometry-guide.png",
+    "sha256": "dcacacd7370703449674a3c228f02a58c1ac1b0bec08c2be8734c95e87471a09"
+  },
+  "style": "Muted blue-gray medium-density facets, lowered placement toward beam, strong local overlap shadows; roof only, no independent supports.",
+  "registration": "Uniform scale and translation; exact final transform not persisted/verified.",
+  "qa": {
+    "owner_visual_approval": true,
+    "exact_master_preserved": true,
+    "source_geometry_pixel_exact": false,
+    "clean_replacement": "not certified",
+    "alpha_edge": "cleanup pending on derivative",
+    "occlusion": "temporary left blossom mask/residual original trim",
+    "motion": "N/A static roof",
+    "runtime_desktop_mobile": "not tested",
+    "deploy": "not performed"
+  }
+}
