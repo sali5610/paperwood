@@ -38,3 +38,5 @@ await inner.locator('[data-board=h10]').click();await inner.locator('#room[open]
 await lesson.locator('.back-link').click();await inner.locator('#room[open]').waitFor({state:'detached'});assert.deepEqual(errors,[]);
 await writeFile(out+'/'+viewport.width+'-report.json',JSON.stringify({viewport,quickEntry:true,walkEntry:true,actualUiSnapshot:true,apple:true,cup:true,returnState:true,errors},null,2));await page.close();
 }}finally{await browser.close();server.close()}
+
+// Verify the final integrated lesson fixture and raster room.
