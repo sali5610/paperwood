@@ -1,6 +1,6 @@
 <!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><style>
-*{box-sizing:border-box}body{margin:0;background:#a4cddb;overflow:hidden}#view{width:100vw;height:100dvh;overflow-x:auto;overflow-y:hidden;touch-action:pan-x;scrollbar-width:none}#strip{position:relative;height:100%;isolation:isolate}canvas,img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#person{inset:auto;width:1.375%;height:auto;transform:translate(-50%,-95%);z-index:5;filter:drop-shadow(0 2px 1px #48250744)}nav{position:fixed;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;background:#fff2d6;border:1px solid #945d39;border-radius:18px;box-shadow:0 2px 6px #4322;padding:4px}button{font:600 15px system-ui;color:#563925;background:none;border:0;border-radius:14px;min-width:36px;height:36px}button.on{background:#873b26;color:white}#path{z-index:4;display:none}nav button{white-space:nowrap;padding:0 8px}</style>
-<div id=view><div id=strip><img id=person src="world/walker.webp"><canvas id=path width=4364 height=687></canvas></div></div><nav></nav>
+*{box-sizing:border-box}body{margin:0;background:#a4cddb;overflow:hidden}#view{width:100vw;height:100dvh;overflow:auto;touch-action:none;scrollbar-width:none;overscroll-behavior:none;cursor:grab}#view:active{cursor:grabbing}#view::-webkit-scrollbar{display:none}#strip{position:relative;height:100%;isolation:isolate}canvas,img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#person{inset:auto;width:1.375%;height:auto;transform:translate(-50%,-95%);z-index:5;filter:drop-shadow(0 2px 1px #48250744)}nav{position:fixed;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;background:#fff2d6;border:1px solid #945d39;border-radius:18px;box-shadow:0 2px 6px #4322;padding:4px}button{font:600 15px system-ui;color:#563925;background:none;border:0;border-radius:14px;min-width:36px;height:36px}button.on{background:#873b26;color:white}#path{z-index:4;display:none}nav button{white-space:nowrap;padding:0 8px;min-height:44px}nav{max-width:calc(100vw - 16px);gap:0;align-items:center}#camera{position:fixed;right:12px;bottom:calc(max(12px,env(safe-area-inset-bottom)) + 64px);display:flex;flex-direction:column;background:#fff2d6;border:1px solid #945d39;border-radius:16px;padding:3px;box-shadow:0 2px 6px #4322}#camera button{width:44px;height:44px}#camera button:disabled{opacity:.4}#zoom-readout{font:600 11px system-ui;color:#563925;text-align:center;padding:3px 0}button:focus-visible{outline:2px solid #5e784d;outline-offset:1px}#camera-status{position:fixed;top:12px;left:12px;color:#563925;background:#fff2d6e8;border-radius:12px;padding:7px 10px;font:12px system-ui;pointer-events:none}</style>
+<div id=view><div id=strip><img id=person src="world/walker.webp"><canvas id=path width=4364 height=687></canvas></div></div><nav aria-label="Chuyển vùng"></nav><div id=camera aria-label="Điều khiển góc nhìn"></div><div id=camera-status role=status>Đi tự do</div>
 <script>
 let masks=[];function polygon(v,...p){masks.push([v,p])}
 // Distant ridges and buildings. The silhouette is traced around each tree crown.
@@ -93,8 +93,26 @@ window.exportOccluders=(x,callback)=>paintOccluders(x,document.querySelector('[d
 window.worldReview={status:'provisional-v4',occluders,roads,stopNodes,drawRecords,remaining:'Narrow ramp junction, full layer separation and physical-device QA pending'};
 let pos=[66,258],token=0,activeEdge=null
 function place(p){pos=p;person.style.left=p[0]/W*100+'%';person.style.top=p[1]/H*100+'%';applyDepth(p)}
-function fit(){strip.style.width=W*view.clientHeight/H+'px';place(pos)}
-onresize=fit;fit()
+const MIN_ZOOM=1,MAX_ZOOM=1.85,DEFAULT_ZOOM=1.15;
+let zoom=DEFAULT_ZOOM,follow=true,walking=false,cameraFrame=0,viewportSize=[0,0];
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+const camera=document.querySelector('#camera'),cameraStatus=document.querySelector('#camera-status');
+let zoomReadout=null,followButton=null,minusButton=null,plusButton=null;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function scale(){return strip.offsetHeight/H}
+function screenWorld(x,y){const b=strip.getBoundingClientRect();return [(x-b.left)*W/b.width,(y-b.top)*H/b.height]}
+function viewportPoint(x,y){const b=view.getBoundingClientRect();return [x-b.left,y-b.top]}
+function scrollToWorld(p,sx=view.clientWidth/2,sy=view.clientHeight*.58){const k=scale();view.scrollLeft=clamp(p[0]*k-sx,0,Math.max(0,strip.offsetWidth-view.clientWidth));view.scrollTop=clamp(p[1]*k-sy,0,Math.max(0,strip.offsetHeight-view.clientHeight))}
+function resizeScene(){strip.style.height=view.clientHeight*zoom+'px';strip.style.width=W*view.clientHeight*zoom/H+'px'}
+function fit(){const old=viewportSize[0]&&viewportSize[1]?[ (view.scrollLeft+viewportSize[0]/2)/scale(),(view.scrollTop+viewportSize[1]/2)/scale()]:pos;resizeScene();viewportSize=[view.clientWidth,view.clientHeight];scrollToWorld(follow?pos:old,view.clientWidth/2,view.clientHeight*(follow?.58:.5));place(pos)}
+function updateCameraUI(){if(zoomReadout)zoomReadout.textContent=Math.round(zoom*100)+'%';if(minusButton)minusButton.disabled=zoom<=MIN_ZOOM+.001;if(plusButton)plusButton.disabled=zoom>=MAX_ZOOM-.001;if(followButton){followButton.classList.toggle('on',follow);followButton.setAttribute('aria-pressed',String(follow))}cameraStatus.textContent=follow?'Bám nhân vật':'Đi tự do'}
+function cancelFollow(){follow=false;if(cameraFrame)cancelAnimationFrame(cameraFrame);cameraFrame=0;updateCameraUI()}
+function followTick(){cameraFrame=0;if(!follow)return;const k=scale(),tx=clamp(pos[0]*k-view.clientWidth/2,0,Math.max(0,strip.offsetWidth-view.clientWidth)),ty=clamp(pos[1]*k-view.clientHeight*.58,0,Math.max(0,strip.offsetHeight-view.clientHeight)),dx=tx-view.scrollLeft,dy=ty-view.scrollTop;
+if(reducedMotion.matches){if(!walking){view.scrollLeft=tx;view.scrollTop=ty}return}
+view.scrollLeft=Math.abs(dx)<2?tx:view.scrollLeft+dx*.16;view.scrollTop=Math.abs(dy)<2?ty:view.scrollTop+dy*.16;if(walking||Math.abs(dx)>2||Math.abs(dy)>2)cameraFrame=requestAnimationFrame(followTick)}
+function startFollow(){follow=true;updateCameraUI();if(!cameraFrame)cameraFrame=requestAnimationFrame(followTick)}
+function setZoom(z,anchor,sx=view.clientWidth/2,sy=view.clientHeight/2){zoom=clamp(z,MIN_ZOOM,MAX_ZOOM);resizeScene();scrollToWorld(anchor,sx,sy);updateCameraUI()}
+onresize=fit;fit();updateCameraUI();
 const distance=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
 function project(p,a,b){let dx=b[0]-a[0],dy=b[1]-a[1],u=Math.max(0,Math.min(1,((p[0]-a[0])*dx+(p[1]-a[1])*dy)/(dx*dx+dy*dy||1)));return [a[0]+dx*u,a[1]+dy*u]}
 function nearest(p){let best=null;for(const edge of edges){const q=project(p,...edge),d=distance(p,q);if(!best||d<best.d)best={q,edge,d}}return best}
@@ -110,13 +128,28 @@ function plan(start,target){
 }
 function walk(target){
  const start=activeEdge?{q:pos.slice(),edge:activeEdge}:nearest(pos),route=plan(start,target);let id=++token;let from=pos.slice(),last=performance.now();
- if(!route.length)return;
+ if(!route.length){walking=false;return;}walking=true;if(follow&&!cameraFrame)cameraFrame=requestAnimationFrame(followTick);
  function step(t){if(token!==id)return;let budget=Math.min(64,t-last)/19;last=t;
  while(route.length&&budget>=0){const next=route[0];activeEdge=next.edge;let d=distance(from,next.p);if(d<=budget+1e-6){place(next.p);from=next.p;budget-=d;route.shift()}else{let u=budget/d;from=from.map((v,i)=>v+(next.p[i]-v)*u);place(from);break}}
- if(route.length)requestAnimationFrame(step);else activeEdge=target.edge
+ if(route.length)requestAnimationFrame(step);else {activeEdge=target.edge;walking=false;if(follow&&!cameraFrame)cameraFrame=requestAnimationFrame(followTick)}
  }requestAnimationFrame(step)
 }
-let down=null,dragged=false;view.addEventListener('pointerdown',e=>{down=[e.clientX,e.clientY];dragged=false});view.addEventListener('pointermove',e=>{if(down&&Math.hypot(e.clientX-down[0],e.clientY-down[1])>7)dragged=true});view.addEventListener('pointercancel',()=>{dragged=true;down=null});view.addEventListener('pointerup',()=>{down=null});
-view.onclick=e=>{if(dragged)return;let b=strip.getBoundingClientRect(),goal=nearest([(e.clientX-b.left)*W/b.width,(e.clientY-b.top)*H/b.height]);if(goal.d<=20)walk(goal)};
-for(let [i,x] of [85,490,930,1420,1890,0].entries()){let b=document.createElement('button');b.textContent=x?i+1:'Lối đi';b.onclick=()=>{if(x)view.scrollTo({left:x*strip.offsetWidth/W-view.clientWidth/2});else path.style.display=b.classList.toggle('on')?'block':'none'};nav.append(b)}
+// One gesture owner: tap, pan, or pinch. Once a gesture moves, it cannot become a tap.
+const pointers=new Map();let gesture=null;
+const midpoint=(a,b)=>[(a[0]+b[0])/2,(a[1]+b[1])/2];
+function tapAt(x,y){const goal=nearest(screenWorld(x,y));if(goal.d*scale()<=Math.max(22,Math.min(44,20*scale()))){startFollow();walk(goal)}}
+view.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button!==0)return;view.setPointerCapture(e.pointerId);pointers.set(e.pointerId,[e.clientX,e.clientY]);if(pointers.size===1){gesture={mode:'tap',start:[e.clientX,e.clientY],left:view.scrollLeft,top:view.scrollTop}}else if(pointers.size===2){const [a,b]=[...pointers.values()],m=midpoint(a,b);cancelFollow();gesture={mode:'pinch',startZoom:zoom,d:Math.max(1,distance(a,b)),anchor:screenWorld(...m)}}else{gesture={mode:'blocked'};cancelFollow()}});
+view.addEventListener('pointermove',e=>{if(!pointers.has(e.pointerId))return;pointers.set(e.pointerId,[e.clientX,e.clientY]);if(!gesture)return;
+if(gesture.mode==='pinch'&&pointers.size===2){const [a,b]=[...pointers.values()],m=midpoint(a,b),q=viewportPoint(...m);setZoom(gesture.startZoom*distance(a,b)/gesture.d,gesture.anchor,...q);return}
+if(pointers.size!==1||!['tap','pan'].includes(gesture.mode))return;const dx=e.clientX-gesture.start[0],dy=e.clientY-gesture.start[1];if(gesture.mode==='tap'&&Math.hypot(dx,dy)>7){gesture.mode='pan';cancelFollow()}if(gesture.mode==='pan'){view.scrollLeft=gesture.left-dx;view.scrollTop=gesture.top-dy}});
+function finishGesture(e,cancelled=false){if(!pointers.has(e.pointerId))return;const tap=!cancelled&&pointers.size===1&&gesture?.mode==='tap'&&distance(gesture.start,[e.clientX,e.clientY])<=7;pointers.delete(e.pointerId);if(tap)tapAt(e.clientX,e.clientY);if(pointers.size===1){const p=[...pointers.values()][0];gesture={mode:'pan',start:p,left:view.scrollLeft,top:view.scrollTop}}else if(!pointers.size)gesture=null}
+view.addEventListener('pointerup',e=>finishGesture(e));view.addEventListener('pointercancel',e=>finishGesture(e,true));view.addEventListener('lostpointercapture',e=>finishGesture(e,true));
+view.addEventListener('wheel',e=>{e.preventDefault();cancelFollow();if(e.ctrlKey||e.metaKey){const anchor=screenWorld(e.clientX,e.clientY);setZoom(zoom*Math.exp(-e.deltaY*.003),anchor,...viewportPoint(e.clientX,e.clientY))}else{const factor=e.deltaMode===1?16:e.deltaMode===2?view.clientWidth:1;view.scrollLeft+=(e.deltaX||e.deltaY)*factor;if(e.deltaX)view.scrollTop+=e.deltaY*factor}},{passive:false});
+function cameraButton(label,description,action){const b=document.createElement('button');b.type='button';b.textContent=label;b.title=description;b.setAttribute('aria-label',description);b.onclick=action;camera.append(b);return b}
+function adjustZoom(value){cancelFollow();const b=view.getBoundingClientRect();setZoom(value,screenWorld(b.left+b.width/2,b.top+b.height/2))}
+plusButton=cameraButton('+','Phóng to',()=>adjustZoom(zoom+.15));zoomReadout=document.createElement('span');zoomReadout.id='zoom-readout';camera.append(zoomReadout);minusButton=cameraButton('−','Thu nhỏ',()=>adjustZoom(zoom-.15));
+cameraButton('1×','Đặt lại góc nhìn',()=>adjustZoom(DEFAULT_ZOOM));followButton=cameraButton('◎','Bám nhân vật',startFollow);
+for(let [i,x] of [85,490,930,1420,1890,0].entries()){let b=document.createElement('button');b.type='button';b.textContent=x?i+1:'Lối đi';b.setAttribute('aria-label',x?'Xem vùng '+(i+1):'Hiện lối đi');if(!x)b.setAttribute('aria-pressed','false');b.onclick=()=>{if(x){cancelFollow();scrollToWorld([x,H/2],view.clientWidth/2,view.clientHeight/2)}else{const on=b.classList.toggle('on');b.setAttribute('aria-pressed',String(on));path.style.display=on?'block':'none'}};nav.append(b)}
+updateCameraUI();
+window.worldInteraction={getState:()=>({zoom,follow,walking,position:pos.slice(),scroll:[view.scrollLeft,view.scrollTop],gesture:gesture?.mode??null}),screenWorld,limits:[MIN_ZOOM,MAX_ZOOM],defaultZoom:DEFAULT_ZOOM};
 </script>
