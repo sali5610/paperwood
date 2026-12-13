@@ -1,0 +1,41 @@
+{
+  "batch": "01",
+  "approval_date": "2026-12-13",
+  "status": "owner-approved static artwork",
+  "archive": {
+    "library_path": "/Paperwood/batch-01-g1-gate-pagoda-approved.zip",
+    "sha256": "0e14b0ce48e3e400c78b074c52951cd20cd2a24e7b9130cee118beb4dd48d7aa"
+  },
+  "manifest": {
+    "library_path": "/Paperwood/batch-01-g1-gate-pagoda-approved-manifest.json",
+    "sha256": "9d994226a4406dfaf79759cd76cf54974493b2c5617c9c482f712eac69371a7b"
+  },
+  "assets": [
+    {
+      "id": "g1-gate",
+      "size": [
+        1613,
+        463
+      ],
+      "sha256": "0f1153c1bcd847addc851c37e33b2106208a284e4a49b9f6c6ae4b82025b001b"
+    },
+    {
+      "id": "bg-g1-pagoda-top",
+      "size": [
+        608,
+        164
+      ],
+      "sha256": "8cb7b429713f7c990d0d1cfee7adfac8c9110f743b2febe39b8eac74c109bf7b"
+    },
+    {
+      "id": "bg-g1-pagoda-mid",
+      "size": [
+        989,
+        148
+      ],
+      "sha256": "43fd1c9bd8eac96e54c6a718d7bc38930f7541a45e00e6be93a89573dd503964"
+    }
+  ],
+  "process": "New generated art, shorten at internal material seam without warping, local tone correction, uniform scale and source overlay. Minor contour differences owner accepted.",
+  "qa": "Library archive and manifest byte identical, archive CRC and member hashes verified. Visual approval only; scene integration and runtime QA pending."
+}
