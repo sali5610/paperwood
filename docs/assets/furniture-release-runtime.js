@@ -31,7 +31,7 @@ function setupScene(all,kind){
  const prop=(key,x,y,w)=>{const p=extras[key];if(!p)throw Error('Thiếu ảnh '+key);return {p:{...p,file:'scene:'+key,layerId:key},x,y,w}};
  const base=[prop('wall',0,0,1000),prop('floor-continuation',0,590,1000)];
  const ch=get(chair);
- if(kind==='work'){
+ if(kind==='work'){throw Error('Cảnh làm việc đã loại: sai phối cảnh HSK1.');
  const d=rowsFor(get(desk),270,290,450,true);
  return {size:[1000,820],rows:[...base,...d.slice(0,2),...rowsFor(ch,129,389,240),prop('typing-body',180,150,336),...d.slice(2),prop('laptop',350,330,167),prop('typing-forearms',180,150,336)]};}
  return {size:[1000,820],rows:[...base,...rowsFor(ch,460,390,185),...rowsFor(get(teacher),340,470,550),prop('book-stack',400,430,66),prop('plant',780,425,55),prop('teacher',160,213,148)]};
@@ -55,7 +55,7 @@ function mountInspector({asset,detail,stage,all,stopMotion}){
  const scene=kind==='asset'?{size:asset.furnitureRig.nativeSize,rows:rowsFor(asset)}:setupScene(all,kind);const images=await decode(scene.rows);if(current!==epoch||!sec.isConnected)return;const active=scene.rows.map(()=>true);const c=document.createElement('canvas');c.style.cssText='width:100%;height:auto;object-fit:contain;max-height:360px;';stage.replaceChildren(c);const redraw=()=>draw(c,scene.size,scene.rows,images,active);redraw();renderState={canvas:c,scene,images,active};
  scene.rows.forEach((r,i)=>{const l=document.createElement('label');l.style.cssText='display:flex;align-items:center;gap:3px;font-size:12px;max-width:100%;overflow-wrap:anywhere';const ck=document.createElement('input');ck.type='checkbox';ck.checked=true;ck.onchange=()=>{active[i]=ck.checked;redraw()};l.append(ck,r.p.layerId||r.p.file);controls.append(l)});status.textContent=scene.rows.length+' lớp · '+(kind==='asset'?'tọa độ master':'bố cục thử nghiệm, góc chiếu hiệu chỉnh');
  }catch(e){if(current===epoch)status.textContent=e.message}};
- btn('Lắp lớp',()=>start('asset'));btn('Cảnh làm việc',()=>start('work'));btn('Cảnh lớp học',()=>start('classroom'));
+ btn('Lắp lớp',()=>start('asset'));btn('Cảnh lớp học',()=>start('classroom'));
  btn('Xuất PNG ghép',()=>{if(!renderState||!renderState.canvas.isConnected){status.textContent='Mở Lắp lớp hoặc cảnh trước khi xuất.';return}const {scene,images,active}=renderState;const c=draw(document.createElement('canvas'),scene.size,scene.rows,images,active);const a=document.createElement('a');a.href=c.toDataURL('image/png');a.download=asset.id+'-assembly.png';a.click();});
  stage.after(sec);
  return {start,getState:()=>renderState,draw};
