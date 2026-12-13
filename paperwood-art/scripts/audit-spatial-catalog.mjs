@@ -29,9 +29,12 @@ try{
   await page.goto(base,{waitUntil:'load',timeout:120000});
   await page.waitForFunction(()=>typeof pack!=='undefined'&&pack.assets?.length>0&&document.querySelector('#status')?.textContent.includes('Tự nạp asset'),{},{timeout:120000});
   // Retired public asset IDs must stay absent even when an obsolete local pack exists.
-  const retired=["roof-008","roof-010","hsk01-desk-a","hsk01-chair-a","hsk02-registration-ledger","hsk03-work-desk-endview-candidate","general-stepping-stone-001","general-stepping-stone-002","general-stepping-stone-003","general-stepping-stone-004","land03-stone-canal","land03-timber-bridge","land03-wood-dock","floor-001","general-floor-001","general-floor-002","general-floor-003","general-floor-004","general-path-straight-001","general-path-curved-001","terrain03-side-wall"];
+  const retired=["roof-008","roof-010","hsk01-desk-a","hsk01-chair-a","hsk02-registration-ledger","hsk03-work-desk-endview-candidate","general-stepping-stone-001","general-stepping-stone-002","general-stepping-stone-003","general-stepping-stone-004","land03-stone-canal","land03-timber-bridge","land03-wood-dock","floor-001","general-floor-001","general-floor-002","general-floor-003","general-floor-004","general-path-straight-001","general-path-curved-001","terrain03-side-wall","hsk01-ink"];
   for(const n of [1,2,3,4]){const response=await fetch(base+'general-floors-'+n+'.js');if(response.status!==404)throw Error('Retired floor payload still served: '+n);}
   const terrainResponse=await fetch(base+'terrain03-data-4.js');if(!terrainResponse.ok||(await terrainResponse.text()).includes('"id":"terrain03-side-wall"'))throw Error('Retired side-wall payload still served');
+  if((await fetch(base+'rig06-data-ink.js')).status!==404)throw Error('Retired ink rig still served');
+  const inkPayload=await page.evaluate(()=>({base:(window.PW_HSK01||[]).some(a=>a.id==='hsk01-ink'),hd:!!window.PW_HSK01_HD_PROPS?.['hsk01-ink'],rig:(window.PW_RIG06_DATA||[]).some(a=>a.owner==='hsk01-ink')}));
+  if(Object.values(inkPayload).some(Boolean))throw Error('Retired ink raster retained in public payload');
   const currentIds=await page.evaluate(()=>pack.assets.map(a=>a.id));
   if(currentIds.some(id=>retired.includes(id)))throw Error('Retired asset present in clean catalog');
   if(viewport.width===1440){
