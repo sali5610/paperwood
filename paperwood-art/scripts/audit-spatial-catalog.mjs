@@ -37,8 +37,12 @@ try{
   if(Object.values(inkPayload).some(Boolean))throw Error('Retired ink raster retained in public payload');
   const currentIds=await page.evaluate(()=>pack.assets.map(a=>a.id));
   if(currentIds.some(id=>retired.includes(id)))throw Error('Retired asset present in clean catalog');
+  const retirementMeta=await page.evaluate(()=>({active:[...retiredPerspective],topicLessonRefs:[...PW_TOPICS.flatMap(t=>t.ids||[]),...PW_LESSONS.flatMap(l=>[...(l.core||[]),...(l.reuse||[])])],rigRefs:pack.assets.flatMap(a=>a.hskRig?.sharedIds||[])}));
+  if(JSON.stringify([...retirementMeta.active].sort())!==JSON.stringify([...retired].sort()))throw Error('Retirement inventory differs from runtime');
+  const retiredRefs=[...retirementMeta.topicLessonRefs,...retirementMeta.rigRefs].filter(id=>retired.includes(id));
+  if(retiredRefs.length)throw Error('Retired asset remains in lesson/topic/rig mapping: '+retiredRefs.join(', '));
   if(viewport.width===1440){
-   await page.evaluate(async()=>{const a=pack.assets[0];await store({preview:false,assets:[{...a,id:'pw-obsolete-cache-fixture'},{...a,id:'floor-001'}],notes:{},favs:{}});});
+   await page.evaluate(async(retired)=>{const a=pack.assets[0];await store({preview:false,assets:[{...a,id:'pw-obsolete-cache-fixture'},...retired.map(id=>({...a,id}))],notes:{},favs:{}});},retired);
    await page.reload({waitUntil:'load',timeout:120000});
    await page.waitForFunction(()=>typeof pack!=='undefined'&&pack.assets?.length>0&&document.querySelector('#status')?.textContent.includes('Tự nạp asset'),{},{timeout:120000});
    await page.evaluate(async()=>{await read();});
@@ -341,7 +345,7 @@ try{
   report.overflow=report.overflow||await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth);
   console.log('SP07 SCENE CHECKS',JSON.stringify({viewport,sceneChecks}));
 
-  const retiredPerspectiveIds=new Set(["roof-008","roof-010","hsk01-desk-a","hsk01-chair-a","hsk02-registration-ledger","hsk03-work-desk-endview-candidate","general-stepping-stone-001","general-stepping-stone-002","general-stepping-stone-003","general-stepping-stone-004","land03-stone-canal","land03-timber-bridge","land03-wood-dock","floor-001","general-floor-001","general-floor-002","general-floor-003","general-floor-004","general-path-straight-001","general-path-curved-001"]);
+  const retiredPerspectiveIds=new Set(retired);
   const retiredHits=report.assets.filter(x=>retiredPerspectiveIds.has(x.id)).map(x=>x.id);
   if(retiredHits.length)throw Error('Retired perspective assets leaked into catalog: '+retiredHits.join(', '));
   console.log('RETIRED PERSPECTIVE CHECK',JSON.stringify({viewport,retiredHits}));
