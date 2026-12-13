@@ -16,6 +16,8 @@ Every Living World object needs an animation or physically grounded response pla
 
 All lessons, paths and gates are open in any order. Review is optional. Keep the direct h2 to g1 branch and the upper h3 loop.
 
+**Zero incremental cost (owner decision 2026-12-13):** No paid external generation, inference, GPU rental, API credits, paid trials with possible charges, or paid upgrades for Paperwood. Do not use fal.ai paid endpoints. Use only existing included ChatGPT capabilities or genuinely zero-cost, privacy-compatible local/open-source tools. Unknown pricing is not free. Do not upload private masters to external services. If a free route cannot meet the brief, report the specific limitation and continue independent feasible work; do not seek payment to compensate for failed generation.
+
 ## Default production fast path
 **Exact-reference architecture:** [PW-GEOMETRY-02](ROOF_GEOMETRY.md) is mandatory before any roof redraw or proportion repair. Require actual structural conditioning where available, measured source contract and early geometry/material screening; stop free-form retry loops. No unsupported claim of a locked guide. This supersedes conflicting older recovery suggestions; preserves earlier approvals.
 
