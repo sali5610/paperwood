@@ -5,6 +5,7 @@ import {resolve,extname} from 'node:path';
 import assert from 'node:assert/strict';
 const root=resolve('docs'),out=resolve('room-qa');await mkdir(out,{recursive:true});
 const server=createServer(async(req,res)=>{try{let p=resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(!p.startsWith(root+'/'))throw Error('path');if((await stat(p)).isDirectory())p=resolve(p,'index.html');res.setHeader('Content-Type',({'.html':'text/html','.txt':'text/plain','.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.json':'application/json','.js':'text/javascript','.css':'text/css'})[extname(p)]||'application/octet-stream');res.end(await readFile(p));}catch{res.statusCode=404;res.end('not found')}});await new Promise(r=>server.listen(0,'127.0.0.1',r));
+const manifest=JSON.parse(await readFile(resolve(root,'assets/world/lesson-room-10.json'),'utf8'));const table=manifest.layers.find(l=>l.id==='general-market-home-table-001');for(const l of manifest.layers.filter(l=>l.word)){assert(l.y+l.h>table.y+40&&l.y+l.h<table.y+110,'Object not registered on tabletop: '+l.id)}
 const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
 try{for(const viewport of [{width:390,height:844},{width:1280,height:800}]){
 const page=await browser.newPage({viewport});const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.route('https://**/*',r=>r.abort());
