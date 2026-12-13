@@ -1,0 +1,48 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Hẻm Hanzi · Bài 10 preview</title><link rel="stylesheet" href="hanzi-lesson-preview-a.css"><link rel="stylesheet" href="hanzi-lesson-preview-b.css"><style>
+#preview-loading{padding:24px;color:#684731}
+#preview-note{position:fixed;bottom:calc(84px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);max-width:calc(100% - 24px);z-index:100;background:#fff2d9;color:#684731;border:1px solid #a98b66;border-radius:10px;padding:10px 14px;font:14px system-ui;box-shadow:0 3px 12px #4432}
+#preview-note[hidden]{display:none}
+.lesson-room-hotspot::after{content:'';position:absolute;top:6%;right:3%;width:9px;height:9px;border-radius:50%;background:#fff0b3;border:2px solid #986a34;box-shadow:0 0 0 3px #fff4c580;pointer-events:none}
+.lesson-room-hotspot::before{content:'';position:absolute;top:50%;left:50%;width:max(44px,100%);height:max(44px,100%);transform:translate(-50%,-50%);background:transparent}
+.lesson-room-hotspot:focus-visible{outline:3px solid #f9edb1;outline-offset:2px}
+</style><body class="screen-hub"><p id="preview-loading" role="status">Đang mở phòng…</p><main id="preview-root"></main><dialog id="detail"><div id="detailbody" tabindex="-1" autofocus></div><div id="review-grade" hidden><button id="grade-no">Chưa nhớ</button><button id="grade-yes" class="primary">Đã nhớ</button></div><button id="continue" type="button" class="primary">Đóng thẻ</button></dialog><p id="preview-note" role="status" hidden></p>
+<script>
+'use strict';
+const q=s=>document.querySelector(s);
+const note=q('#preview-note'),detail=q('#detail');
+let noteTimer;
+function notice(text){note.textContent=text;note.hidden=false;clearTimeout(noteTimer);noteTimer=setTimeout(()=>note.hidden=true,2500)}
+function say(text){if(!('speechSynthesis' in window)){notice('Phát âm đầy đủ có trong app Hẻm Hanzi.');return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='zh-CN';speechSynthesis.speak(u)}
+function back(){if(parent!==window)parent.postMessage({type:'paperwood:preview-close'},window.origin)}
+q('#continue').onclick=()=>detail.close();
+detail.addEventListener('close',()=>{if('speechSynthesis' in window)speechSynthesis.cancel()});
+(async()=>{
+ const fetchOK=async (path,type)=>{const r=await fetch(path);if(!r.ok)throw Error(path+' '+r.status);return r[type]()};
+ const [b64,manifest,media]=await Promise.all([fetchOK('hanzi-lesson-fixture.b64','text'),fetchOK('lesson-room-10.json','json'),fetchOK('hanzi-lesson-preview-media.json','json')]);
+ const data=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b64.trim()),c=>c.charCodeAt(0))));
+ document.body.className=data.bodyClass;
+ q('#preview-root').outerHTML=data.lesson+data.nav;
+ const iconCSS=document.createElement('style');
+ iconCSS.textContent=['learn','review','collection'].map(id=>'#mainnav [data-nav="'+id+'"]:before{background-image:url('+media['assets/pho/nav-'+id+'.svg']+')!important}').join('\n');
+ document.head.append(iconCSS);
+ const mount=q('#room-mount');mount.style.aspectRatio=manifest.width+'/'+manifest.height;
+ function card(word){if(!data.cards[word])return notice('Thẻ này có trong app Hẻm Hanzi; preview chỉ gồm hai đồ vật.');
+  detail.style.setProperty('--detail-tint','#fae4e7');q('#detailbody').innerHTML=data.cards[word];
+  for(const i of q('#detailbody').querySelectorAll('img')){const key=i.getAttribute('src').split('?')[0];if(media[key])i.src=media[key]}
+  const listen=q('#listen');if(listen)listen.onclick=()=>say(word);
+  q('#detailbody').querySelectorAll('[data-example],[data-component]').forEach(b=>b.onclick=()=>say(b.dataset.example||b.dataset.component));
+  detail.showModal();q('#detailbody').scrollTop=0;detail.scrollTop=0;
+ }
+ for(const l of manifest.layers){const node=document.createElement(l.word?'button':'div');node.className='lesson-room-layer'+(l.word?' lesson-room-hotspot':'');node.dataset.roomLayer=l.id;
+  Object.assign(node.style,{left:100*l.x/manifest.width+'%',top:100*l.y/manifest.height+'%',width:100*l.w/manifest.width+'%',height:100*l.h/manifest.height+'%'});
+  const im=new Image();im.src=l.src;im.alt='';im.draggable=false;node.append(im);
+  if(l.word){node.type='button';node.dataset.word=l.word;node.setAttribute('aria-label',l.word==='苹果'?'Mở thẻ 苹果 · quả táo':'Mở thẻ 杯子 · cái cốc');node.onclick=()=>card(l.word)}else node.setAttribute('aria-hidden','true');
+  mount.append(node);
+ }
+ q('.back-link').onclick=e=>{e.preventDefault();back()};
+ q('#mainnav [data-nav="learn"]').onclick=e=>{e.preventDefault();back()};
+ q('#lessonpage').addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b||b.closest('#room-mount')||b.classList.contains('back-link'))return;e.preventDefault();if(b.dataset.syllabus){const w=b.textContent.trim().startsWith('苹果')?'苹果':b.textContent.trim().startsWith('杯子')?'杯子':null;if(w){card(w);return}}notice('Asset Lab chỉ demo phòng và thẻ từ. Gameplay giữ nguyên trong Hanzi.')});
+ q('#mainnav').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.dataset.nav!=='learn'){e.preventDefault();notice('Chức năng này nằm trong app Hẻm Hanzi.')}});
+ q('#preview-loading').remove();document.documentElement.dataset.ready='1';
+})().catch(e=>{q('#preview-loading').textContent='Không tải được preview phòng: '+e.message});
+</script></body></html>
