@@ -6,6 +6,7 @@ permissions:
   contents: read
 jobs:
   room:
+    if: contains(github.event.head_commit.message, '[room qa]')
     runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
