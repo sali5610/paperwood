@@ -32,10 +32,12 @@ try{
   const retired=["roof-008","roof-010","hsk01-desk-a","hsk01-chair-a","hsk02-registration-ledger","hsk03-work-desk-endview-candidate","general-stepping-stone-001","general-stepping-stone-002","general-stepping-stone-003","general-stepping-stone-004","land03-stone-canal","land03-timber-bridge","land03-wood-dock","floor-001","general-floor-001","general-floor-002","general-floor-003","general-floor-004","general-path-straight-001","general-path-curved-001","terrain03-side-wall","hsk01-ink","hsk03-laptop"];
   for(const n of [1,2,3,4]){const response=await fetch(base+'general-floors-'+n+'.js');if(response.status!==404)throw Error('Retired floor payload still served: '+n);}
   // R9: removed empty retired payload mounts; projected material is not a catalog sprite.
-  for(const file of ['general-garden-2.js','roof-retrofit-v3-data-3.js','hsk03d1-2.js']){
+  for(const file of ['general-garden-2.js','roof-retrofit-v3-data-3.js','hsk03d1-2.js','general-rig-v1.js','furniture-release-data-09.js','furniture-release-data-10.js','hsk01-hd06-desk-a.js','hsk01-hd06-chair-a.js']){
    if((await fetch(base+file)).status!==404)throw Error('Retired payload still served: '+file);
    if(await page.evaluate(file=>[...document.scripts].some(s=>s.src&&new URL(s.src).pathname.endsWith('/'+file)),file))throw Error('Retired payload still mounted: '+file);
   }
+  // R11: the public catalog uses General rig V2, not the unmounted V1 implementation.
+  if(!await page.evaluate(()=>[...document.scripts].some(s=>s.src&&new URL(s.src).pathname.endsWith('/general-rig-v2.js'))&&!!window.PWGeneralRig))throw Error('Active general rig V2 missing');
   const scenePlaneIds=['general-floor-001','general-floor-002-field','general-floor-003-field'];
   const sp05SceneResponse=await fetch(base+'sp05-scene-data.json');
   if(!sp05SceneResponse.ok)throw Error('SP05 scene data missing');
