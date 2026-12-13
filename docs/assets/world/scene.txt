@@ -9,13 +9,7 @@
 #strip.compact .board-name{display:none}
 @media(max-width:420px){#camera{right:8px}}
 #camera .walk-stop{font-size:14px}#camera .walk-stop[hidden]{display:none}
-#room{position:fixed;inset:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#f0e4cb;color:#563925;overflow:auto;font:15px system-ui;overscroll-behavior:contain}
-#room::backdrop{background:#f0e4cb}#room-inner{min-height:100%;max-width:860px;margin:auto;padding:14px 16px 28px}
-#room-header{display:flex;align-items:center;gap:12px;padding:0 48px 12px 0}#room-back{flex:none;background:#fff3d7;border:1px solid #bba07c;min-height:44px;padding:0 12px;font-size:14px}#room-header h1{font-size:21px;line-height:1.18;margin:0}#room-header small{display:block;color:#806d53;font-size:12px;margin-bottom:3px}
-#room-art{position:relative;overflow:hidden;min-height:100px;background:#e5dfce;border:1px solid #c6b895;border-radius:14px}#room-art canvas{display:block;position:relative;width:100%;height:auto}#room-art [hidden]{display:none}#room-art-status{padding:18px;text-align:center;color:#78694d;font-size:13px}#room-art-caption{font-size:11px;color:#7d6f55;margin:6px 2px 0}
-#room-title{font-size:20px;margin:20px 0 12px}#room-activities{display:grid;gap:10px}#room-activities button{height:auto;min-height:62px;display:flex;align-items:center;gap:10px;text-align:left;background:#fff3d7;border:1px solid #b79a71;padding:12px 14px;color:#563925}#room-activities button:disabled{opacity:.55}#room-activities .activity-no{flex:none;border-radius:9px;background:#865039;color:#fff4df;width:36px;height:36px;display:grid;place-items:center;font-size:17px}#room-activities button>span:nth-child(2){flex:1}#room-activities small{display:block;font-size:12px;font-weight:400;color:#78684f;margin-top:3px}#room-note{font-size:12px;color:#7c6a50;line-height:1.45}
-#room-sample{margin-top:16px}#room-sample[hidden],#room-hub[hidden]{display:none}#sample-back{height:44px;background:#fff3d7;border:1px solid #b79a71;padding:0 12px}#sample-heading{font-size:20px;margin:14px 0 8px}#sample-prompt{min-height:40px;color:#6c583e;line-height:1.4;margin:0 0 14px}
-#sample-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#sample-tiles button{font-family:'PingFang SC','Noto Sans CJK SC','Microsoft YaHei','SimHei',system-ui,sans-serif;min-height:66px;height:auto;padding:12px 8px;border:1px solid #b39b74;background:#fff4dc;color:#553824;font-size:24px}#sample-tiles button.selected{background:#e8c99c;border-color:#895838}#sample-tiles button.matched{background:#e1ead4;border-color:#809268;color:#39563b}#sample-tiles button:disabled{opacity:.65}#sample-tiles button.meaning{font-size:14px}#sample-slots{display:flex;justify-content:center;gap:10px;margin:14px 0}#sample-slots:empty{display:none}#sample-slots span{font-family:'PingFang SC','Noto Sans CJK SC','Microsoft YaHei','SimHei',sans-serif;display:grid;place-items:center;width:64px;height:64px;background:#fdf2d8;border:1px dashed #9e805c;border-radius:10px;font-size:35px}#sample-feedback{min-height:32px;line-height:1.4;font-size:14px;color:#654d34;margin:14px 0}#sample-next{min-height:44px;width:100%;background:#873b26;color:#fff5df}#sample-next[hidden]{display:none}#room .muted{color:#7b6b50;font-size:12px}
+#room{position:fixed;inset:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#f0e4cb;overflow:hidden}#room::backdrop{background:#f0e4cb}#room-frame{display:block;width:100%;height:100%;border:0;background:#f0e4cb}
 #quick-open{position:fixed;left:12px;top:48px;z-index:10;background:#fff2d6;border:1px solid #945d39;padding:0 14px;min-height:44px;box-shadow:0 2px 6px #4322}
 #quick-map{width:min(760px,calc(100% - 24px));max-height:calc(100dvh - 30px);padding:16px;border:1px solid #a27c53;border-radius:20px;background:#fff3d9;color:#563925;overflow:auto;font:14px system-ui;box-shadow:0 8px 28px #402b2540}
 #quick-map::backdrop{background:#28382f99}#quick-map header{display:flex;justify-content:space-between;align-items:center;gap:12px}#quick-map h1{font-size:20px;margin:0}#quick-map p{margin:6px 0 12px;color:#78644c}#quick-close{min-width:44px;height:44px;font-size:24px}
@@ -25,7 +19,7 @@
 .quick-art{position:absolute;height:100%;top:0;pointer-events:none;isolation:isolate}.quick-marker{position:absolute;z-index:3;transform:translate(-50%,-50%);min-width:44px;min-height:44px;padding:3px 7px;background:#873b26;color:#fff5df;border:2px solid #fff5df;border-radius:13px;box-shadow:0 2px 4px #4326;font-size:12px}.quick-marker.review{background:#4c684a}
 #quick-entries{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:10px}#quick-entries button{height:auto;min-height:44px;text-align:left;padding:8px 10px;background:#f7e7c6;border:1px solid #c7a77b;border-radius:12px;font-size:13px}#quick-entries button small{display:block;font-weight:500;line-height:1.3;margin-top:3px;color:#78644c}#quick-entries button.review{border-color:#84906d;background:#e9ecd8}#quick-message{min-height:20px}
 </style>
-<div id=view><div id=strip><img id=person src="world/walker.webp"><canvas id=path width=4364 height=687></canvas></div></div><nav aria-label="Chuyển vùng"></nav><div id=camera aria-label="Điều khiển góc nhìn"></div><div id=camera-status role=status>Đi tự do</div><button type="button" id="quick-open">Học nhanh ▦</button><dialog id="quick-map" aria-labelledby="quick-title"><header><h1 id="quick-title">Học nhanh</h1><button type="button" id="quick-close" aria-label="Đóng bản đồ">×</button></header><p>Chọn nhà hoặc cổng để vào học ngay, không cần đi bộ.</p><div id="quick-atlas" aria-hidden="true"></div><div id="quick-groups" aria-label="Chọn vùng"></div><strong id="quick-group-name"></strong><div id="quick-region" aria-label="Bản đồ vùng"></div><div id="quick-entries"></div><p id="quick-message" role="status"></p></dialog><dialog id="room" aria-labelledby="room-name"><main id="room-inner"><header id="room-header"><button type="button" id="room-back">← Dạo hẻm</button><div><small id="room-kicker"></small><h1 id="room-name"></h1></div></header><div id="room-hub"><div id="room-art"><p id="room-art-status">Đang mở phòng…</p><canvas id="room-canvas" width="1000" height="640" hidden></canvas></div><p id="room-art-caption"></p><h2 id="room-title">Hoạt động trong bài</h2><div id="room-activities"></div><p id="room-note"></p></div><section id="room-sample" hidden aria-label="Lượt chơi minh họa"><button type="button" id="sample-back">← Về phòng</button><h2 id="sample-heading"></h2><p id="sample-prompt"></p><div id="sample-slots"></div><div id="sample-tiles"></div><p id="sample-feedback" role="status"></p><button type="button" id="sample-next" hidden>Tiếp tục</button><p class="muted">Lượt minh họa UI, không ghi SRS hoặc tiến trình Hanzi.</p></section></main></dialog>
+<div id=view><div id=strip><img id=person src="world/walker.webp"><canvas id=path width=4364 height=687></canvas></div></div><nav aria-label="Chuyển vùng"></nav><div id=camera aria-label="Điều khiển góc nhìn"></div><div id=camera-status role=status>Đi tự do</div><button type="button" id="quick-open">Học nhanh ▦</button><dialog id="quick-map" aria-labelledby="quick-title"><header><h1 id="quick-title">Học nhanh</h1><button type="button" id="quick-close" aria-label="Đóng bản đồ">×</button></header><p>Chọn nhà hoặc cổng để vào học ngay, không cần đi bộ.</p><div id="quick-atlas" aria-hidden="true"></div><div id="quick-groups" aria-label="Chọn vùng"></div><strong id="quick-group-name"></strong><div id="quick-region" aria-label="Bản đồ vùng"></div><div id="quick-entries"></div><p id="quick-message" role="status"></p></dialog><dialog id="room" aria-label="Trang bài học Hẻm Hanzi"><iframe id="room-frame" title="Bài học Hẻm Hanzi" referrerpolicy="no-referrer"></iframe></dialog>
 <script>
 let masks=[];function polygon(v,...p){masks.push([v,p])}
 // Distant ridges and buildings. The silhouette is traced around each tree crown.
@@ -191,70 +185,20 @@ const quick=document.querySelector('#quick-map'),quickRegion=document.querySelec
 const groupBounds=[0,250,750,1200,1690,W];
 let quickGroup=0,hostConnected=false,hostGateReady={},hostLessonNames={},hostProgress={};
 function viewSnapshot(){return {pos:pos.slice(),zoom,follow,facing,scroll:[view.scrollLeft,view.scrollTop]}}
-let quickOrigin=null,roomOrigin=null,roomBoard=null,roomEpoch=0,roomRenderPromise=null,sampleStage=0,sampleUnlocked=0;
-const room=document.querySelector('#room'),roomHub=document.querySelector('#room-hub'),sample=document.querySelector('#room-sample'),roomCanvas=document.querySelector('#room-canvas'),roomArtStatus=document.querySelector('#room-art-status');
-const roomScenes={h1:'classroom',h2:'classroom',h3:'classroom',h5:'courtyard',h7:'work',h9:'classroom',h11:'work'};
-const activities=[['Bộ thủ','Nhận mặt thành phần'],['Ráp thành chữ','Ghép các thành phần'],['Ghép thành từ','Tạo từ có nghĩa']];
+let quickOrigin=null,roomOrigin=null,roomBoard=null;
+const room=document.querySelector('#room'),roomFrame=document.querySelector('#room-frame');
 function snapshotRestore(state){if(!state)return;cancelFollow();setZoom(state.zoom,state.pos);view.scrollLeft=state.scroll[0];view.scrollTop=state.scroll[1];follow=state.follow;updateCameraUI()}
-function requestEntry(id,source){const b=boards.find(v=>v.id===id);if(!b||room.open)return;if(b.kind==='review'&&hostConnected&&!hostGateReady[id]){if(quick.open)quickMessage.textContent='Hoàn thành ba bài để mở tổng ôn.';else cameraStatus.textContent='Chưa đủ điều kiện tổng ôn';return}
+function requestEntry(id,source){
+ const b=boards.find(v=>v.id===id);if(!b||room.open)return;
+ if(b.kind==='review'&&hostConnected&&!hostGateReady[id]){if(quick.open)quickMessage.textContent='Hoàn thành ba bài để mở tổng ôn.';else cameraStatus.textContent='Chưa đủ điều kiện tổng ôn';return}
  if(walking)stopWalk();const snapshot=source==='quick'&&quickOrigin?quickOrigin:viewSnapshot();
  if(hostConnected){parent.postMessage({type:'paperwood:enter',id,source,state:snapshot},window.origin);return}
- openRoom(b,snapshot);
+ if(id!=='h10'){const msg='Bản thử nội thất hiện có ở Bài 10.';if(quick.open)quickMessage.textContent=msg;else cameraStatus.textContent=msg;return}
+ roomOrigin=snapshot;quickOrigin=null;if(quick.open)quick.close();cancelFollow();clearDestination();roomBoard=b;
+ roomFrame.src=new URL('world/lesson10-preview.html',document.baseURI).href;room.showModal();roomFrame.focus();
 }
-async function getRoomRenderer(){
- if(!roomRenderPromise)roomRenderPromise=(async()=>{
- const base=new URL('.',document.baseURI).href;
- const renderer=document.createElement('script');renderer.src=base+'scene-renderer.js';
- await new Promise((resolve,reject)=>{renderer.onload=resolve;renderer.onerror=()=>reject(Error('Không tải renderer'));document.head.append(renderer)});
- const get=async name=>{const r=await fetch(base+name);if(!r.ok)throw Error(name+' '+r.status);return r.json()};
- const M=await get('sp05-scene-data.json'),A=Object.fromEntries([...M.records,...Object.values(M.contextAssets)].map(a=>[a.id,a]));
- const payload=Object.assign({},...await Promise.all(Array.from({length:9},(_,i)=>get('sp05-preview-'+String(i).padStart(2,'0')+'.json'))));
- const images={},loaded=new Map();
- return {M,async draw(id){const scene=M.scenes.find(s=>s.id===id);if(!scene)throw Error('Thiếu cảnh '+id);await Promise.all([...new Set(scene.layers.filter(l=>l.type!=='shadow').map(l=>l.asset))].map(async key=>{if(!loaded.has(key)){const im=new Image();im.src=payload[key];loaded.set(key,im.decode().then(()=>{images[key]=im}))}await loaded.get(key)}));return {scene,renderer:window.PWSceneRenderer(images,A)}}};
- })().catch(e=>{roomRenderPromise=null;throw e});
- return roomRenderPromise;
-}
-async function drawRoom(b,epoch){
- roomCanvas.hidden=true;roomArtStatus.hidden=false;const id=roomScenes[b.id];const cap=document.querySelector('#room-art-caption');
- cap.textContent='';
- if(!id){roomArtStatus.textContent='Chưa có cảnh nội thất phù hợp.';return}
- roomArtStatus.textContent='Đang mở phòng…';
- try{
- if(id==='classroom'||id==='work'){
-  const api=parent.PWFurnitureRelease;if(!api)throw Error('Thiếu renderer nội thất');
-  const all=api.merge([],true);const data=api.setupScene(all,id);const images=await api.decode(data.rows);
-  if(epoch!==roomEpoch||!room.open)return;api.draw(roomCanvas,data.size,data.rows,images,data.rows.map(()=>true));
- }else{
-  const api=await getRoomRenderer(),result=await api.draw(id);if(epoch!==roomEpoch||!room.open)return;roomCanvas.width=1000;roomCanvas.height=640;result.renderer.render(result.scene,roomCanvas)
- }
- roomArtStatus.hidden=true;roomCanvas.hidden=false;cap.textContent='Bố cục nội thất tái sử dụng để thử flow, chưa phải artwork riêng của '+b.short+'.'}catch(e){if(epoch===roomEpoch&&room.open)roomArtStatus.textContent='Không tải được cảnh phòng. Vẫn có thể xem luồng học.'}
-}
-function openRoom(b,state){if(quick.open)quick.close();quickOrigin=null;clearDestination();roomOrigin=state;cancelFollow();roomBoard=b;sampleUnlocked=0;sample.hidden=true;roomHub.hidden=false;document.querySelector('#room-kicker').textContent=b.group+' · '+b.short;document.querySelector('#room-name').textContent=b.title;document.querySelector('#room-title').textContent=b.kind==='review'?'Hoạt động tổng ôn':'Hoạt động trong bài';
- const entries=document.querySelector('#room-activities');entries.replaceChildren();
- for(const [i,act] of activities.entries()){const button=document.createElement('button');button.type='button';button.dataset.sample=String(i);const num=document.createElement('span');num.className='activity-no';num.textContent=String(i+1);const title=document.createElement('span');title.textContent=act[0];const note=document.createElement('small');note.textContent=act[1];title.append(note);const chevron=document.createElement('span');chevron.textContent='›';button.append(num,title,chevron);button.onclick=()=>startSample(i);entries.append(button)}
- document.querySelector('#room-note').textContent=b.id==='h2'?'Bài 2 · Demo một chuỗi bộ → chữ → từ. Không lưu tiến trình.':'Bản thử phòng; lượt chơi minh họa hiện dùng nội dung Bài 2.';
- updateRoomActivities();room.showModal();document.querySelector('#room-back').focus({preventScroll:true});room.scrollTop=0;drawRoom(b,++roomEpoch);
-}
-function updateRoomActivities(){for(const el of document.querySelectorAll('#room-activities button')){const i=Number(el.dataset.sample);el.disabled=roomBoard?.id!=='h2'||i>sampleUnlocked}}
-function closeRoom(){if(room.open)room.close()}
-room.addEventListener('close',()=>{++roomEpoch;roomBoard=null;sample.hidden=true;roomHub.hidden=false;snapshotRestore(roomOrigin);roomOrigin=null;clearDestination()});
-document.querySelector('#room-back').onclick=closeRoom;
-const tiles=document.querySelector('#sample-tiles'),slots=document.querySelector('#sample-slots'),feedback=document.querySelector('#sample-feedback'),nextSample=document.querySelector('#sample-next');
-const pairs=[['口','miệng'],['宀','mái nhà'],['夕','chiều tối'],['子','con']];
-const assembly=[{prompt:'Ghép thành chữ: tên, danh xưng',answer:'名',pinyin:'míng',parts:['夕','口'],options:['口','夕','宀','子'],layout:'offset'},{prompt:'Ghép thành chữ: chữ viết',answer:'字',pinyin:'zì',parts:['宀','子'],options:['子','口','宀','夕'],layout:'vertical'}];
-let sampleRound=0,samplePick=[],sampleMatched=new Set(),sampleSelected=null,sampleDone=false;
-function startSample(i){if(roomBoard?.id!=='h2'||i>sampleUnlocked)return;sampleStage=i;sampleRound=0;sample.hidden=false;roomHub.hidden=true;renderSample();room.scrollTop=0}
-document.querySelector('#sample-back').onclick=()=>{sample.hidden=true;roomHub.hidden=false;updateRoomActivities();room.scrollTop=0};
-function finishSample(message){sampleDone=true;feedback.textContent=message;for(const b of tiles.querySelectorAll('button'))b.disabled=true;sampleUnlocked=Math.max(sampleUnlocked,Math.min(2,sampleStage+1));nextSample.hidden=false;nextSample.textContent=sampleStage===2?'Về phòng':'Tiếp hoạt động '+(sampleStage+2)}
-function renderSample(){sampleDone=false;samplePick=[];sampleSelected=null;sampleMatched=new Set();tiles.replaceChildren();slots.replaceChildren();feedback.textContent='';nextSample.hidden=true;document.querySelector('#sample-heading').textContent=activities[sampleStage][0];const prompt=document.querySelector('#sample-prompt');
- const button=(label,action,cls='')=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.className=cls;b.onclick=()=>action(b);tiles.append(b);return b};
- if(sampleStage===0){prompt.textContent='Ghép mỗi thành phần với nghĩa tương ứng.';const select=(id,b)=>{if(sampleDone||sampleMatched.has(id)||b===sampleSelected?.b)return;if(!sampleSelected){sampleSelected={id,b};b.classList.add('selected');return}const prev=sampleSelected;prev.b.classList.remove('selected');sampleSelected=null;if(id===prev.id){sampleMatched.add(id);for(const x of [prev.b,b]){x.classList.add('matched');x.disabled=true}feedback.textContent='Đúng rồi.';if(sampleMatched.size===pairs.length)finishSample('Đã nhận diện đủ bốn thành phần trong lượt mẫu.')}else feedback.textContent='Chưa đúng, thử lại.'};
- const order=[0,2,1,3];for(const i of order)button(pairs[i][0],b=>select(i,b));for(const i of [3,1,0,2])button(pairs[i][1],b=>select(i,b),'meaning');return}
- const item=sampleStage===1?assembly[sampleRound]:{prompt:'Ghép hai chữ thành từ có nghĩa: tên',answer:'名字',pinyin:'míngzi',parts:['名','字'],options:['字','叫','名','你']};prompt.textContent=item.prompt;
- for(let i=0;i<2;i++){const p=document.createElement('span');p.textContent='?';slots.append(p)}if(item.layout==='vertical')slots.style.flexDirection='column',slots.style.alignItems='center';else slots.style.flexDirection='row',slots.style.alignItems='center';
- for(const option of item.options)button(option,b=>{if(sampleDone)return;const expected=item.parts[samplePick.length];if(option!==expected){feedback.textContent='Chưa đúng vị trí, thử thành phần khác.';return}samplePick.push(option);slots.children[samplePick.length-1].textContent=option;b.disabled=true;feedback.textContent='';if(samplePick.length===2){slots.replaceChildren();const solved=document.createElement('span');solved.style.width='auto';solved.style.minWidth='80px';solved.textContent=item.answer;slots.append(solved);feedback.textContent=item.answer+' · '+item.pinyin;if(sampleStage===1&&sampleRound===0){sampleDone=true;for(const x of tiles.querySelectorAll('button'))x.disabled=true;nextSample.hidden=false;nextSample.textContent='Ráp chữ tiếp theo'}else finishSample(item.answer+' · '+item.pinyin+(sampleStage===2?' · tên':''))}});
-}
-nextSample.onclick=()=>{if(sampleStage===1&&sampleRound===0){sampleRound=1;renderSample()}else if(sampleStage<2)startSample(sampleStage+1);else{sample.hidden=true;roomHub.hidden=false;updateRoomActivities()}};
+room.addEventListener('close',()=>{roomBoard=null;roomFrame.removeAttribute('src');snapshotRestore(roomOrigin);roomOrigin=null;clearDestination()});
+window.addEventListener('message',e=>{if(e.source===roomFrame.contentWindow&&e.origin===window.origin&&e.data?.type==='paperwood:room-close'&&room.open)room.close()});
 function mapArt(container,l,r){container.replaceChildren();const art=document.createElement('div');art.className='quick-art';art.style.width=100*W/(r-l)+'%';art.style.left=-100*l/(r-l)+'%';for(const rec of drawRecords.filter(v=>v.kind==='base'||v.kind==='patch')){const image=rec.el.cloneNode(false);image.removeAttribute('id');image.style.cssText='position:absolute;inset:auto;left:'+100*rec.x/W+'%;top:'+100*rec.y/H+'%;width:'+100*rec.w/W+'%;height:'+100*rec.h/H+'%;z-index:'+rec.z;art.append(image)}container.append(art)}
 function renderQuick(group){quickGroup=group;const l=groupBounds[group],r=groupBounds[group+1];quickRegion.style.aspectRatio=(r-l)+' / '+H;mapArt(quickRegion,l,r);quickEntries.replaceChildren();quickMessage.textContent='';document.querySelector('#quick-group-name').textContent=boards[group*4].group;
  for(const [i,b] of [...document.querySelector('#quick-groups').children].entries()){b.classList.toggle('on',i===group);b.setAttribute('aria-pressed',String(i===group))}
