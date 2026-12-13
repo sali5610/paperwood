@@ -57,13 +57,30 @@ try{
   assert(Math.abs((await inner.evaluate(()=>worldInteraction.getState())).zoom-1.15)<.01);
   await inner.evaluate(()=>{token++;walking=false;activeEdge=null;place([1310,246]);cancelFollow();scrollToWorld(pos);});
   // Tap a visible road position and confirm camera follows actual movement.
-  const click=await inner.evaluate(()=>{const p=[1360,246],b=strip.getBoundingClientRect();return {x:b.left+p[0]*b.width/W,y:b.top+p[1]*b.height/H}});
-  await page.mouse.click(ib.x+click.x,ib.y+click.y);
+  const click=await inner.evaluate(()=>{const p=[1280,246],b=strip.getBoundingClientRect(),x=b.left+p[0]*b.width/W,y=b.top+p[1]*b.height/H;return {x,y,hit:document.elementFromPoint(x,y)?.id}});
+  assert(['strip','view'].includes(click.hit),'road tap intercepted: '+JSON.stringify(click));await page.mouse.click(ib.x+click.x,ib.y+click.y);
   await inner.waitForFunction(()=>worldInteraction.getState().walking,{},{timeout:5000});
-  await inner.waitForFunction(()=>Math.abs(pos[0]-1360)<1,{},{timeout:5000});
+  await inner.waitForFunction(()=>Math.abs(pos[0]-1280)<1,{},{timeout:5000});
   await inner.waitForFunction(()=>!worldInteraction.getState().walking,{},{timeout:5000});
   assert((await inner.evaluate(()=>worldInteraction.getState())).follow);
   await page.screenshot({path:out+'/'+viewport.width+'-interaction.png'});
+  // All labels are stable world coordinates, no screen-edge clamping or fake progress.
+  assert.equal(await inner.locator('.world-board').count(),20);
+  const layout=await inner.evaluate(()=>{
+    cancelFollow();setZoom(1,[1310,200]);scrollToWorld([1310,200]);const b=strip.querySelector('[data-board="h10"]'),r=b.getBoundingClientRect(),compact=getComputedStyle(b.querySelector('.board-name')).display;
+    const anchor=[r.x+r.width/2,r.bottom];const p=screenWorld(...anchor);
+    setZoom(1.85,[1310,200]);scrollToWorld([1310,200]);const q=b.getBoundingClientRect(),large=getComputedStyle(b.querySelector('.board-name')).display;
+    const at=screenWorld(q.x+q.width/2,q.bottom);
+    setZoom(1.15,[1310,200]);scrollToWorld([1310,200]);
+    return {compact,large,p,at};
+  });assert.equal(layout.compact,'none');assert.equal(layout.large,'block');assert(Math.hypot(layout.at[0]-1310,layout.at[1]-145)<.8);assert(Math.hypot(layout.p[0]-1310,layout.p[1]-145)<.8);
+  const marker=inner.locator('[data-board="h10"]');await marker.click();
+  await inner.waitForFunction(()=>worldInteraction.getState().selectedBoard==='h10',{},{timeout:5000});
+  await inner.waitForFunction(()=>document.querySelector('#destination-status').textContent==='Đã đến nơi',{},{timeout:5000});
+  assert.equal(await inner.locator('#destination-title').textContent(),'Chợ trái cây');
+  await page.screenshot({path:out+'/'+viewport.width+'-lesson-board.png'});
+  await inner.locator('#destination .close').click();assert.equal(await inner.locator('#destination').isVisible(),false);
+  actual.boards={count:20,layout,arrival:true};
   actual.interaction={drag:true,pinch:true,anchorError:Math.hypot(...pstate.anchor.map((v,i)=>v-pinch.anchor[i])),tapFollow:true};
   await page.locator('#pw-map-close').click();await page.locator('#pw-map iframe').waitFor({state:'detached'});
   await writeFile(out+'/'+viewport.width+'-report.json',JSON.stringify({viewport,...actual,errors},null,2));
