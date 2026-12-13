@@ -2,7 +2,7 @@
 name: paperwood-art
 description: Produce, extend, review and integrate reusable geometric 2D paper-cut artwork, assets, scenes, raster rigs, educational illustrations and Asset Lab for Li, Hẻm Hanzi and future apps. Apply to Living World terrain and maps for HSK 2 and later courses.
 metadata:
-  version: "2.12.0"
+  version: "2.13.0"
   status: pilot
 ---
 
@@ -17,6 +17,8 @@ Every Living World object needs an animation or physically grounded response pla
 All lessons, paths and gates are open in any order. Review is optional. Keep the direct h2 to g1 branch and the upper h3 loop.
 
 ## Default production fast path
+**Exact-reference architecture:** [PW-GEOMETRY-02](ROOF_GEOMETRY.md) is mandatory before any roof redraw or proportion repair. Require actual structural conditioning where available, measured source contract and early geometry/material screening; stop free-form retry loops. No unsupported claim of a locked guide. This supersedes conflicting older recovery suggestions; preserves earlier approvals.
+
 Architecture uses PW-SOURCE-FIRST in ART_DIRECTION.md: a shared assembled family target, authored compatible complete components, then registered layers and scene checks. Exact reference cutouts are diagnostic only, not HD substitutes; no isolated-roof prompt loop or synthesized polygon-texture substitute. Preserve rig-first and one-batch review. 
 For each Next, resume the current batch manifest, inspect the canonical references once per new session, compile a compact output-only brief using the production engine, and generate compatible sheets at sufficient native pixel density. Apply the automatically included PW-VIS-01 gates (geometry, shadow, 2D, assembly, output) immediately; reject failing pieces before rigging. Extract and register approved-compatible pieces and test motion/depth as required. Assemble one real raster review of the complete batch at game scale; run scoped desktop/mobile QA and archive the candidate. One batch, one owner review; no intermediate Next requests. Keep historical guidance for targeted exceptions only. See BRIEF_LOCK fast path, ART_DIRECTION PW-VIS-01 and QA_RELEASE. No change to immutable masters.
 

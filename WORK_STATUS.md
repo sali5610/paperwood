@@ -1,3 +1,6 @@
+## HSK1 roof retrofit — method upgrade PW-GEOMETRY-02 (2026-12-13)
+- User requested research and faster proportion-correct production. Added active controlled-redraw workflow and executable geometry/material diagnostic in `paperwood-art/ROOF_GEOMETRY.md` and `scripts/roof_geometry_gate.py`, routed from skill v2.13.0. Local V5 school/main, wing, distant townhouse all fail diagnostic silhouette IoU (.761/.652/.762); rough source masks require verification. Shape test same-image and 20% flatten behaved as expected. No GPU/Diffusers in current environment; actual conditioned-generation benchmark and calibration pending. No new art or deployment. Seven existing approved roofs preserved. Continue school family using actual supported structural conditioning, not more blind prompt loops.
+
 ## HSK1 roof family reset — five-group panorama reference atlas (partial)
 - Latest owner approval: gate and two distant pagoda roofs (`g1-gate`, `bg-g1-pagoda-top`, `bg-g1-pagoda-mid`); see `paperwood-art/approved/architecture.g1-gate-pagoda.json`. Seven approved visual roof components total. All private masters preserved; exact new art corrected at material seams rather than warped. Incremental static preview catalog integration uses original source IDs as separate entries; old catalog IDs retained. Live verification pending.
 
