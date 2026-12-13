@@ -28,6 +28,18 @@ try{
   page.on('pageerror',e=>errors.push(e.message));page.on('requestfailed',r=>failures.push({url:r.url(),error:r.failure()}));page.on('response',r=>{if(r.status()>=400)failures.push({url:r.url(),status:r.status()})});
   await page.goto(base,{waitUntil:'load',timeout:120000});
   await page.waitForFunction(()=>typeof pack!=='undefined'&&pack.assets?.length>0&&document.querySelector('#status')?.textContent.includes('Tự nạp asset'),{},{timeout:120000});
+  // Retired public asset IDs must stay absent even when an obsolete local pack exists.
+  const retired=["roof-008","roof-010","hsk01-desk-a","hsk01-chair-a","hsk02-registration-ledger","hsk03-work-desk-endview-candidate","general-stepping-stone-001","general-stepping-stone-002","general-stepping-stone-003","general-stepping-stone-004","land03-stone-canal","land03-timber-bridge","land03-wood-dock","floor-001","general-floor-001","general-floor-002","general-floor-003","general-floor-004","general-path-straight-001","general-path-curved-001"];
+  const currentIds=await page.evaluate(()=>pack.assets.map(a=>a.id));
+  if(currentIds.some(id=>retired.includes(id)))throw Error('Retired asset present in clean catalog');
+  if(viewport.width===1440){
+   await page.evaluate(async()=>{const a=pack.assets[0];await store({preview:false,assets:[{...a,id:'pw-obsolete-cache-fixture'},{...a,id:'floor-001'}],notes:{},favs:{}});});
+   await page.reload({waitUntil:'load',timeout:120000});
+   await page.waitForFunction(()=>typeof pack!=='undefined'&&pack.assets?.length>0&&document.querySelector('#status')?.textContent.includes('Tự nạp asset'),{},{timeout:120000});
+   await page.evaluate(async()=>{await read();});
+   const restored=await page.evaluate(()=>pack.assets.map(a=>a.id));
+   if(restored.includes('pw-obsolete-cache-fixture')||restored.some(id=>retired.includes(id))||JSON.stringify(restored)!==JSON.stringify(currentIds))throw Error('Stale local pack changed published catalog');
+  }
   const report=await page.evaluate(async()=>{
    const digest=async src=>{if(typeof src!=='string'||!src.startsWith('data:'))return null;const b=Uint8Array.from(atob(src.slice(src.indexOf(',')+1)),c=>c.charCodeAt(0));const h=new Uint8Array(await crypto.subtle.digest('SHA-256',b));return Array.from(h,x=>x.toString(16).padStart(2,'0')).join('');};
    const assets=[];
