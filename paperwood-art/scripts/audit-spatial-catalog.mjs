@@ -324,6 +324,10 @@ try{
   report.overflow=report.overflow||await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth);
   console.log('SP07 SCENE CHECKS',JSON.stringify({viewport,sceneChecks}));
 
+  const retiredPerspectiveIds=new Set(["roof-008","roof-010","hsk01-desk-a","hsk01-chair-a","hsk02-registration-ledger","hsk03-work-desk-endview-candidate","general-stepping-stone-001","general-stepping-stone-002","general-stepping-stone-003","general-stepping-stone-004","land03-stone-canal","land03-timber-bridge","land03-wood-dock"]);
+  const retiredHits=report.assets.filter(x=>retiredPerspectiveIds.has(x.id)).map(x=>x.id);
+  if(retiredHits.length)throw Error('Retired perspective assets leaked into catalog: '+retiredHits.join(', '));
+  console.log('RETIRED PERSPECTIVE CHECK',JSON.stringify({viewport,retiredHits}));
   report.viewport=viewport;report.errors=errors;report.failures=failures;
   await writeFile('spatial-audit-output/catalog-'+viewport.width+'.json',JSON.stringify(report,null,2));
   console.log('SPATIAL AUDIT',JSON.stringify({viewport,groups:report.assets.length,parts:report.assets.reduce((n,x)=>n+x.parts.length,0),duplicates:report.duplicates,errors,failures,overflow:report.overflow,status:report.status}));
