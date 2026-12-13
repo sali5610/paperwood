@@ -1,0 +1,72 @@
+import {chromium} from 'playwright';
+import {mkdir,writeFile,readFile,stat} from 'node:fs/promises';
+import {createServer} from 'node:http';
+import {resolve,extname} from 'node:path';
+import assert from 'node:assert/strict';
+const root=resolve('docs'),out=resolve('world-qa');await mkdir(out,{recursive:true});
+const server=createServer(async(req,res)=>{try{let p=resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(!p.startsWith(root+'/'))throw Error('path');if((await stat(p)).isDirectory())p=resolve(p,'index.html');res.setHeader('Content-Type',({'.html':'text/html','.txt':'text/plain','.webp':'image/webp','.png':'image/png','.json':'application/json','.js':'text/javascript','.css':'text/css'})[extname(p)]||'application/octet-stream');res.end(await readFile(p));}catch{res.statusCode=404;res.end('not found')}});await new Promise(r=>server.listen(0,'127.0.0.1',r));
+const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
+try{
+ for(const viewport of [{width:390,height:844},{width:1280,height:800}]){
+  const page=await browser.newPage({viewport,deviceScaleFactor:1});const errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  await page.goto('http://127.0.0.1:'+server.address().port+'/assets/',{waitUntil:'domcontentloaded'});
+  await page.locator('#pw-map-open').click();await page.locator('#pw-map iframe').waitFor();
+  const frame=page.locator('#pw-map iframe').contentFrame();
+  await frame.locator('#person').waitFor();await frame.locator('nav button').last().waitFor();
+  const inner=page.frames().find(f=>f!==page.mainFrame()&&f.url()==='about:srcdoc');assert(inner);
+  assert.equal(await inner.evaluate(async()=>await window.worldReady),true,'actual image decode/occlusion registration');
+  const actual=await inner.evaluate(async()=>{
+   const rr=worldReview.drawRecords;let pairs=0;for(const a of stopNodes)for(const b of stopNodes){if(a===b)continue;const p=plan(nearest(a),nearest(b));if(!p.length||p.at(-1).p.join()!==b.join())throw Error('route disconnected');pairs++}
+   const tiles=[];for(let x=0;x<W;x+=300){
+    const c=await exportSceneTile(x),e=document.createElement('canvas');e.width=c.width;e.height=c.height;const g=e.getContext('2d');g.scale(6,6);g.translate(-x,0);
+    for(const r of rr.filter(r=>r.kind!=='occluder').sort((a,b)=>a.z-b.z)){if(r.x+r.w>x&&r.x<x+c.width/6)g.drawImage(r.el,r.x,r.y,r.w,r.h)}
+    const a=c.getContext('2d').getImageData(0,0,c.width,c.height).data,b=g.getImageData(0,0,e.width,e.height).data;let changed=0,max=0;for(let i=0;i<a.length;i+=4){let m=Math.max(Math.abs(a[i]-b[i]),Math.abs(a[i+1]-b[i+1]),Math.abs(a[i+2]-b[i+2]),Math.abs(a[i+3]-b[i+3]));if(m>2)changed++;max=Math.max(max,m)}tiles.push({x,changed,max});
+   }
+   return {pairs,tiles,records:rr.length,actor:[person.naturalWidth,person.naturalHeight],nodes:nodes.length};
+  });
+  await inner.evaluate(()=>{cancelFollow();setZoom(1,pos)});
+  const pts=[[66,258],[589,233],[770,188],[1310,246],[1558,131],[1602.4,145],[1637.6,165.4],[1655.2,181],[1652,190],[1809,212],[2057,200]];
+  for(const p of pts){await inner.evaluate(p=>{token++;activeEdge=null;place(p);view.scrollLeft=p[0]*strip.offsetWidth/W-view.clientWidth/2},p);await page.screenshot({path:out+'/'+viewport.width+'-'+p[0]+'.png'});}
+  await inner.evaluate(()=>{token++;activeEdge=null;place([1602.4,145]);walk(nearest([1637.6,165.4]))});
+  await inner.waitForFunction(()=>pos[0]>1608,{},{timeout:5000});
+  await inner.evaluate(()=>walk(nearest([1558,131])));
+  await inner.waitForFunction(()=>Math.hypot(pos[0]-1558,pos[1]-131)<.05,{},{timeout:5000});
+  await page.screenshot({path:out+'/'+viewport.width+'-reverse.png'});
+  // Interaction regression at game scale using actual iframe.
+  const result=await inner.evaluate(()=>{token++;walking=false;activeEdge=null;place([1310,246]);cancelFollow();setZoom(1.15,pos);scrollToWorld(pos);return worldInteraction.getState()});
+  const ib=await page.locator('#pw-map iframe').boundingBox();const before=await inner.evaluate(()=>worldInteraction.getState());
+  const sx=ib.x+viewport.width*.46,sy=ib.y+viewport.height*.46;
+  await page.mouse.move(sx,sy);await page.mouse.down();await page.mouse.move(sx-65,sy-30,{steps:6});await page.mouse.up();
+  const after=await inner.evaluate(()=>worldInteraction.getState());assert(!after.follow);assert.deepEqual(after.position,before.position);assert(after.scroll[0]>before.scroll[0]+40);
+  // Two touch pointers in the actual DOM exercise the shared pinch state machine.
+  const pinch=await inner.evaluate(()=>{
+    const b=view.getBoundingClientRect(),cx=b.left+b.width*.45,cy=b.top+b.height*.45;
+    // Synthetic pointer capture is unavailable without OS input; use actual browser CDP below for touch.
+    return {cx,cy,state:worldInteraction.getState(),anchor:screenWorld(cx,cy)};
+  });
+  const session=await page.context().newCDPSession(page);
+  const touch=(x,y,id)=>({x:ib.x+x,y:ib.y+y,id});
+  await session.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[touch(pinch.cx-40,pinch.cy,1),touch(pinch.cx+40,pinch.cy,2)]});
+  await session.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[touch(pinch.cx-60,pinch.cy,1),touch(pinch.cx+60,pinch.cy,2)]});
+  await session.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+  const pstate=await inner.evaluate(({cx,cy})=>({state:worldInteraction.getState(),anchor:screenWorld(cx,cy)}),pinch);
+  assert(pstate.state.zoom>pinch.state.zoom+.2,'pinch did not zoom');assert.deepEqual(pstate.state.position,pinch.state.position);
+  assert(Math.hypot(...pstate.anchor.map((v,i)=>v-pinch.anchor[i]))<2,'pinch anchor drift');
+  await inner.locator('button[aria-label="Phóng to"]').click();await inner.locator('button[aria-label="Đặt lại góc nhìn"]').click();
+  assert(Math.abs((await inner.evaluate(()=>worldInteraction.getState())).zoom-1.15)<.01);
+  await inner.evaluate(()=>{token++;walking=false;activeEdge=null;place([1310,246]);cancelFollow();scrollToWorld(pos);});
+  // Tap a visible road position and confirm camera follows actual movement.
+  const click=await inner.evaluate(()=>{const p=[1360,246],b=strip.getBoundingClientRect();return {x:b.left+p[0]*b.width/W,y:b.top+p[1]*b.height/H}});
+  await page.mouse.click(ib.x+click.x,ib.y+click.y);
+  await inner.waitForFunction(()=>worldInteraction.getState().walking,{},{timeout:5000});
+  await inner.waitForFunction(()=>Math.abs(pos[0]-1360)<1,{},{timeout:5000});
+  await inner.waitForFunction(()=>!worldInteraction.getState().walking,{},{timeout:5000});
+  assert((await inner.evaluate(()=>worldInteraction.getState())).follow);
+  await page.screenshot({path:out+'/'+viewport.width+'-interaction.png'});
+  actual.interaction={drag:true,pinch:true,anchorError:Math.hypot(...pstate.anchor.map((v,i)=>v-pinch.anchor[i])),tapFollow:true};
+  await page.locator('#pw-map-close').click();await page.locator('#pw-map iframe').waitFor({state:'detached'});
+  await writeFile(out+'/'+viewport.width+'-report.json',JSON.stringify({viewport,...actual,errors},null,2));
+  assert.equal(actual.pairs,380);assert(actual.records>=28);assert(actual.actor.every(x=>x>0));assert(actual.tiles.every(t=>t.changed===0),'neutral export changed the base+patch raster: '+JSON.stringify(actual.tiles));await page.close();
+ }
+}finally{await browser.close();server.close()}
