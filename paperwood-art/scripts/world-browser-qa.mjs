@@ -7,7 +7,7 @@ const root=resolve('docs'),out=resolve('world-qa');await mkdir(out,{recursive:tr
 const server=createServer(async(req,res)=>{try{let p=resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(!p.startsWith(root+'/'))throw Error('path');if((await stat(p)).isDirectory())p=resolve(p,'index.html');res.setHeader('Content-Type',({'.html':'text/html','.txt':'text/plain','.webp':'image/webp','.png':'image/png','.json':'application/json','.js':'text/javascript','.css':'text/css'})[extname(p)]||'application/octet-stream');res.end(await readFile(p));}catch{res.statusCode=404;res.end('not found')}});await new Promise(r=>server.listen(0,'127.0.0.1',r));
 const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
 try{
- for(const viewport of [{width:390,height:844},{width:1280,height:800}]){
+ for(const viewport of [{width:390,height:844},{width:768,height:1024},{width:1280,height:800}]){
   const page=await browser.newPage({viewport,deviceScaleFactor:1});const errors=[];
   page.on('pageerror',e=>errors.push(e.message));
   await page.goto('http://127.0.0.1:'+server.address().port+'/assets/',{waitUntil:'domcontentloaded'});
@@ -96,10 +96,34 @@ try{
   await inner.waitForFunction(()=>document.querySelector('#destination-status').textContent==='Đã đến nơi');
   actual.walker={left:true,right:true,pause:true,resume:true,realWalkCycle:false};
   await inner.locator('#destination .close').click();assert.equal(await inner.locator('#destination').isVisible(),false);
-  actual.boards={count:20,layout,arrival:true};
+  // Inspect every fixed roof anchor at min, default and max zoom; record any label overlaps.
+  const coverage=await inner.evaluate(()=>{
+    cancelFollow();const report=[];
+    for(const z of [1,1.15,1.85]){
+      setZoom(z,[1100,170]);const entries=boards.map(b=>{const el=strip.querySelector('[data-board="'+b.id+'"]'),r=el.getBoundingClientRect(),p=screenWorld(r.x+r.width/2,r.bottom);return {id:b.id,err:Math.hypot(p[0]-b.anchor[0],p[1]-b.anchor[1]),x:r.x,y:r.y,w:r.width,h:r.height,compact:getComputedStyle(el.querySelector('.board-name')).display==='none'}});
+      const overlaps=[];for(let i=0;i<entries.length;i++)for(let j=i+1;j<entries.length;j++){const a=entries[i],b=entries[j],w=Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x),h=Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y);if(w>1&&h>1)overlaps.push({a:a.id,b:b.id,area:w*h})}
+      report.push({zoom:z,entries,overlaps});
+    }return report;
+  });
+  for(const c of coverage){assert.equal(c.entries.length,20);assert(c.entries.every(e=>e.err<.8&&e.compact===(c.zoom<=1.05)),'anchor/state regression')}
+  const allBoards=await inner.evaluate(()=>boards.map(b=>({id:b.id,title:b.title,anchor:b.anchor})));
+  const arrivals=[];
+  for(const [i,b] of allBoards.entries()){
+    const z=[1,1.15,1.85][i%3];
+    await inner.evaluate(({id,z})=>{token++;setActorState('idle');paused=false;clearDestination();cancelFollow();const b=boards.find(b=>b.id===id),p=stopNodes[b.stopIndex],edge=edges.find(e=>e.some(q=>key(q)===key(p)));if(!edge)throw Error('Missing support edge '+id);const q=edge.find(q=>key(q)!==key(p));const t=Math.min(.85,9/distance(p,q));place(p.map((v,i)=>v+(q[i]-v)*t));activeEdge=edge;setZoom(z,b.anchor);scrollToWorld(b.anchor,view.clientWidth*.5,view.clientHeight*.40);},{id:b.id,z});
+    try{
+      await inner.locator('[data-board="'+b.id+'"]').click({timeout:4000});
+      await inner.waitForFunction(id=>worldInteraction.getState().selectedBoard===id&&document.querySelector('#destination-status').textContent==='Đã đến nơi'&&!walking,b.id,{timeout:5000});
+      assert.equal(await inner.locator('#destination-title').textContent(),b.title);
+      const p=await inner.evaluate(()=>({pos:pos.slice(),goal:stopNodes[boards.find(b=>b.id===selectedBoard).stopIndex]}));assert(Math.hypot(p.pos[0]-p.goal[0],p.pos[1]-p.goal[1])<.1);
+      arrivals.push({id:b.id,zoom:z,ok:true});await inner.evaluate(()=>{cancelFollow();const b=boards.find(b=>b.id===selectedBoard);scrollToWorld([b.anchor[0],(b.anchor[1]+pos[1])/2],view.clientWidth/2,view.clientHeight*.45)});
+    }catch(e){arrivals.push({id:b.id,zoom:z,ok:false,error:String(e).slice(0,900)})}
+    if(viewport.width===390||!arrivals.at(-1).ok)await page.screenshot({path:out+'/'+viewport.width+'-board-'+b.id+'.png'});
+  }
+  actual.boards={count:20,layout,arrival:true,coverage,arrivals};
   actual.interaction={drag:true,pinch:true,anchorError:Math.hypot(...pstate.anchor.map((v,i)=>v-pinch.anchor[i])),tapFollow:true};
   await page.locator('#pw-map-close').click();await page.locator('#pw-map iframe').waitFor({state:'detached'});
   await writeFile(out+'/'+viewport.width+'-report.json',JSON.stringify({viewport,...actual,errors},null,2));
-  assert.equal(actual.pairs,380);assert(actual.records>=28);assert(actual.actor.every(x=>x>0));assert(actual.tiles.every(t=>t.changed===0),'neutral export changed the base+patch raster: '+JSON.stringify(actual.tiles));await page.close();
+  assert(actual.boards.arrivals.every(a=>a.ok),'Board arrival failures '+JSON.stringify(actual.boards.arrivals.filter(a=>!a.ok)));assert.equal(actual.pairs,380);assert(actual.records>=28);assert(actual.actor.every(x=>x>0));assert(actual.tiles.every(t=>t.changed===0),'neutral export changed the base+patch raster: '+JSON.stringify(actual.tiles));await page.close();
  }
 }finally{await browser.close();server.close()}
