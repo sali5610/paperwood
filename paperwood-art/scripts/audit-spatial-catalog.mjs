@@ -29,12 +29,12 @@ try{
   await page.goto(base,{waitUntil:'load',timeout:120000});
   await page.waitForFunction(()=>typeof pack!=='undefined'&&pack.assets?.length>0&&document.querySelector('#status')?.textContent.includes('Tự nạp asset'),{},{timeout:120000});
   // Retired public asset IDs must stay absent even when an obsolete local pack exists.
-  const retired=["roof-008","roof-010","hsk01-desk-a","hsk01-chair-a","hsk02-registration-ledger","hsk03-work-desk-endview-candidate","general-stepping-stone-001","general-stepping-stone-002","general-stepping-stone-003","general-stepping-stone-004","land03-stone-canal","land03-timber-bridge","land03-wood-dock","floor-001","general-floor-001","general-floor-002","general-floor-003","general-floor-004","general-path-straight-001","general-path-curved-001","terrain03-side-wall","hsk01-ink"];
+  const retired=["roof-008","roof-010","hsk01-desk-a","hsk01-chair-a","hsk02-registration-ledger","hsk03-work-desk-endview-candidate","general-stepping-stone-001","general-stepping-stone-002","general-stepping-stone-003","general-stepping-stone-004","land03-stone-canal","land03-timber-bridge","land03-wood-dock","floor-001","general-floor-001","general-floor-002","general-floor-003","general-floor-004","general-path-straight-001","general-path-curved-001","terrain03-side-wall","hsk01-ink","hsk03-laptop"];
   for(const n of [1,2,3,4]){const response=await fetch(base+'general-floors-'+n+'.js');if(response.status!==404)throw Error('Retired floor payload still served: '+n);}
   // R9: removed empty retired payload mounts; projected material is not a catalog sprite.
-  for(const file of ['general-garden-2.js','roof-retrofit-v3-data-3.js']){
-   if((await fetch(base+file)).status!==404)throw Error('Empty retired payload still served: '+file);
-   if(await page.evaluate(file=>[...document.scripts].some(s=>s.src&&new URL(s.src).pathname.endsWith('/'+file)),file))throw Error('Empty retired payload still mounted: '+file);
+  for(const file of ['general-garden-2.js','roof-retrofit-v3-data-3.js','hsk03d1-2.js']){
+   if((await fetch(base+file)).status!==404)throw Error('Retired payload still served: '+file);
+   if(await page.evaluate(file=>[...document.scripts].some(s=>s.src&&new URL(s.src).pathname.endsWith('/'+file)),file))throw Error('Retired payload still mounted: '+file);
   }
   const scenePlaneIds=['general-floor-001','general-floor-002-field','general-floor-003-field'];
   const sp05SceneResponse=await fetch(base+'sp05-scene-data.json');
@@ -47,6 +47,7 @@ try{
   if((await fetch(base+'rig06-data-ink.js')).status!==404)throw Error('Retired ink rig still served');
   const inkPayload=await page.evaluate(()=>({base:(window.PW_HSK01||[]).some(a=>a.id==='hsk01-ink'),hd:!!window.PW_HSK01_HD_PROPS?.['hsk01-ink'],rig:(window.PW_RIG06_DATA||[]).some(a=>a.owner==='hsk01-ink')}));
   if(Object.values(inkPayload).some(Boolean))throw Error('Retired ink raster retained in public payload');
+  if(await page.evaluate(()=> (window.PW_HSK03D1||[]).some(a=>a.id==='hsk03-laptop')))throw Error('Retired laptop raster still registered');
   const currentIds=await page.evaluate(()=>pack.assets.map(a=>a.id));
   if(currentIds.some(id=>retired.includes(id)))throw Error('Retired asset present in clean catalog');
   const retirementMeta=await page.evaluate(()=>({active:[...retiredPerspective],topicLessonRefs:[...PW_TOPICS.flatMap(t=>t.ids||[]),...PW_LESSONS.flatMap(l=>[...(l.core||[]),...(l.reuse||[])])],rigRefs:pack.assets.flatMap(a=>a.hskRig?.sharedIds||[])}));
